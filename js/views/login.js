@@ -1,5 +1,6 @@
 // Sign in, create an account, and forgotten password.
-// Routes: #/login, #/signup, #/forgot.
+// Routes: #/login, #/signup, #/forgot, and #/admin/login (the same sign-in, without
+// the student links, that opens the Admin Panel).
 //
 // With config.emailSignIn off, all three show one "Continue with Google" card.
 
@@ -94,7 +95,9 @@ function googleOnly(main, mode) {
 }
 
 export default async function login(main, ctx, mode = 'login') {
-  if (auth.user && mode !== 'forgot') { location.hash = '#/account'; return; }
+  const forAdmin = mode === 'admin';
+  if (forAdmin) mode = 'login';
+  if (auth.user && mode !== 'forgot') { location.hash = forAdmin ? '#/admin' : '#/account'; return; }
 
   if (!accountsEnabled) {
     mount(main, html`<div class="wrap narrow card">
@@ -112,7 +115,7 @@ export default async function login(main, ctx, mode = 'login') {
     ${googleButton()}
     <div class="divider"><span>or use your email</span></div>` : '';
 
-  const tabs = mode === 'forgot' ? '' : html`<nav class="auth-tabs" aria-label="Sign in or create an account">
+  const tabs = mode === 'forgot' || forAdmin ? '' : html`<nav class="auth-tabs" aria-label="Sign in or create an account">
     <a href="#/login" class="${mode === 'login' ? 'active' : ''}" ${mode === 'login' ? html`aria-current="page"` : ''}>Sign in</a>
     <a href="#/signup" class="${mode === 'signup' ? 'active' : ''}" ${mode === 'signup' ? html`aria-current="page"` : ''}>Create account</a>
   </nav>`;
@@ -167,20 +170,20 @@ export default async function login(main, ctx, mode = 'login') {
         <input type="email" id="email" name="email" autocomplete="username" required placeholder="you@example.com">
       </div>
       ${passwordField({ id: 'password', label: 'Password', autocomplete: 'current-password' })}
-      <p class="forgot-link"><a href="#/forgot">Forgot password?</a></p>
+      ${forAdmin ? '' : html`<p class="forgot-link"><a href="#/forgot">Forgot password?</a></p>`}
       <div class="field" id="turnstile"></div>
       <button type="submit" class="btn primary wide">Sign in</button>
     </form>`;
   }
 
-  const heading = { login: 'Welcome back', signup: 'Create your free account', forgot: adminReset ? 'Forgot your password?' : 'Reset your password' }[mode];
-  const lead = {
+  const heading = forAdmin ? 'Admin login' : { login: 'Welcome back', signup: 'Create your free account', forgot: adminReset ? 'Forgot your password?' : 'Reset your password' }[mode];
+  const lead = forAdmin ? 'Sign in with your admin account to open the Admin Panel.' : {
     login: 'Sign in to carry on practising.',
     signup: 'It takes a minute. Then practise every question type for free.',
     forgot: '',
   }[mode];
 
-  mount(main, html`<div class="wrap auth-wrap">
+  mount(main, html`<div class="wrap ${forAdmin ? 'narrow' : 'auth-wrap'}">
     <div class="card auth-card">
       <h1>${heading}</h1>
       ${lead ? html`<p class="muted">${lead}</p>` : ''}
@@ -188,9 +191,9 @@ export default async function login(main, ctx, mode = 'login') {
       ${google}
       ${body}
       <div id="auth-status" aria-live="polite"></div>
-      ${mode === 'forgot' ? '' : legal}
+      ${forAdmin ? html`<p class="small muted login-legal">Are you a student? <a href="#/login">Sign in here</a>.</p>` : mode === 'forgot' ? '' : legal}
     </div>
-    ${benefits()}
+    ${forAdmin ? '' : benefits()}
   </div>`);
 
   const status = main.querySelector('#auth-status');
@@ -207,7 +210,10 @@ export default async function login(main, ctx, mode = 'login') {
     });
     return;
   }
-  main.querySelector('[data-act="google"]')?.addEventListener('click', signInWithGoogle);
+  main.querySelector('[data-act="google"]')?.addEventListener('click', () => {
+    if (forAdmin) rememberNext('/admin');
+    signInWithGoogle();
+  });
 
   // Bot check: one widget for the page; every request uses a fresh token.
   let captchaToken = null;
@@ -272,7 +278,13 @@ export default async function login(main, ctx, mode = 'login') {
               return;
             }
           }
-          const dest = await finishSignIn();
+          let dest = await finishSignIn();
+          if (forAdmin) {
+            // Back to the admin page they asked for, or the student list.
+            if (dest !== '#/welcome' && !dest.startsWith('#/admin')) dest = '#/admin';
+          } else if (dest.startsWith('#/admin') && !auth.isAdmin) {
+            dest = '#/dashboard';
+          }
           if (mode === 'signup' && dest !== '#/welcome' && mocksLocked() && !auth.isAdmin) {
             // New account: show how to unlock mock tests, then carry on to where they were going.
             rememberNext(dest.slice(1));
@@ -281,7 +293,9 @@ export default async function login(main, ctx, mode = 'login') {
             location.hash = dest;
           }
         } catch (err) {
-          say('error', friendlyError(err));
+          const text = friendlyError(err);
+          // The admin login has no “Forgot password” link to point to.
+          say('error', forAdmin ? text.replace('Check them, or use “Forgot password”.', 'Check them and try again.') : text);
         } finally {
           usedCaptcha();
         }

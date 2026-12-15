@@ -172,14 +172,14 @@ async function guard(main, ctx) {
     mount(main, html`<div class="wrap narrow card"><h1>Admin</h1><p>Accounts aren’t switched on yet. See README.md, “Turn on accounts”.</p></div>`);
     return false;
   }
-  if (!auth.user) { location.hash = '#/login'; return false; }
+  if (!auth.user) { location.hash = '#/admin/login'; return false; }
   if (!auth.session?.profile) {
     try { await loadProfile(); } catch (e) { console.warn(e); }
     if (!ctx.alive) return false;
   }
   if (!auth.isAdmin) {
     mount(main, html`<div class="wrap narrow card"><h1>Admins only</h1>
-      <p>This page is for the site’s administrators. README.md explains how to make an account an admin.</p>
+      <p>The account you’re signed in with isn’t an admin. If you have an admin account, log out and sign in with that one.</p>
       <a class="btn" href="#/">Back to practice</a></div>`);
     return false;
   }

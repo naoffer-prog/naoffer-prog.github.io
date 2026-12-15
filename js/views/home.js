@@ -23,6 +23,7 @@ export default async function home(main, ctx) {
   const est = skillEstimates(attempts, TYPES);
   const mine = SKILLS.some((s) => est[s].estimate !== null);
   const signUpFirst = accountsEnabled && config.requireSignIn && !auth.user;
+  const signUpWith = !config.googleSignIn ? 'your email' : config.emailSignIn ? 'Google or email' : 'Google';
   const first = auth.profile?.full_name?.split(/\s+/)[0];
 
   const card = (t) => {
@@ -60,7 +61,7 @@ export default async function home(main, ctx) {
               ? html`<a class="btn primary" href="#/signup">Create free account</a><a class="btn" href="#/login">Sign in</a>`
               : html`<a class="btn primary" href="#/practice/${TYPES[0].id}">Start practising</a>${mocksComingSoon() ? '' : html`<a class="btn" href="#/mock">Take a mock test</a>`}`}
           </div>
-          <p class="hero-note">${signUpFirst ? 'Sign up with Google or email in under a minute. No card needed.'
+          <p class="hero-note">${signUpFirst ? `Sign up with ${signUpWith} in under a minute. No card needed.`
             : auth.user ? 'Your progress saves to your account.'
             : accountsEnabled ? 'No account needed to start. Sign up to keep your progress on any device.'
             : 'No account needed. Your progress is saved in this browser.'}</p>

@@ -45,6 +45,7 @@ const routes = [
   { re: /^\/welcome\/?$/, view: (m, c) => profile(m, c, 'welcome'), title: 'Your details', nav: '', setup: true },
   { re: /^\/profile\/?$/, view: (m, c) => profile(m, c, 'profile'), title: 'My Profile', nav: '/account', setup: true },
   { re: /^\/account\/?$/, view: account, title: 'My Profile', nav: '/account', setup: true },
+  { re: /^\/admin\/login\/?$/, view: (m, c) => login(m, c, 'admin'), title: 'Admin login', nav: '', open: true, setup: true },
   { re: /^\/admin\/?$/, view: admin, title: 'Admin Panel', nav: '/admin' },
   { re: /^\/admin\/student\/([0-9a-f-]{36})\/?$/, view: admin, title: 'Student · Admin Panel', nav: '/admin' },
   { re: /^\/privacy\/?$/, view: privacy, title: 'Privacy & terms', nav: '', open: true, setup: true },
@@ -146,7 +147,13 @@ async function route() {
     location.replace('#/dashboard');
     return;
   }
-  // Gates: signed-out students go to sign-up; new students finish their profile first.
+  // Gates: signed-out admins go to the admin login and signed-out students to sign-up;
+  // new students finish their profile first.
+  if (match?.r.view === admin && accountsEnabled && !auth.user) {
+    rememberNext(path);
+    location.replace('#/admin/login');
+    return;
+  }
   if (match && signInRequired() && !auth.user && !match.r.open) {
     rememberNext(path);
     setFlash('Create a free account, or sign in, to start practising.', 'info');
