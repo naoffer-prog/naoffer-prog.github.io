@@ -12,8 +12,8 @@ export const config = {
 
   // From Supabase: Project Settings -> API. The publishable (anon) key is
   // meant to be public; row-level security in supabase/schema.sql protects data.
-  supabaseUrl: '',
-  supabaseKey: '',
+  supabaseUrl: 'https://aawdpnhirlcupovyzxem.supabase.co',
+  supabaseKey: 'sb_publishable_cGasZ6pa6phP7ALaugrDOw_j42IQ-LJ',
 
   // true: students must create a free account before they practise.
   // false: anyone can practise as a guest and sign up later to keep progress.
@@ -24,11 +24,16 @@ export const config = {
   googleSignIn: false,
 
   // true: students can also sign up with an email address and a password.
-  // Forgotten passwords are reset with an emailed link, which needs a free
-  // email sender set up in Supabase (see README.md, "Free email sending").
   // false: Google sign-in only. Nothing to set up for email, and no passwords
   // to forget. Turn googleSignIn on first.
   emailSignIn: true,
+
+  // Who resets a forgotten password.
+  // 'admin': the student messages you (WhatsApp) and you set a new password
+  //   on the admin page (open the student -> "Set new password"). No emails.
+  // 'email': the student gets an emailed reset link. Needs a free email
+  //   sender set up in Supabase (see README.md, "Free email sending").
+  passwordReset: 'admin',
 
   // Mock tests. true: each student's mock tests stay locked until you unlock
   // them on the admin page (open a student -> "Mock test access").

@@ -8,7 +8,7 @@ import { config, accountsEnabled } from '../config.js';
 import { auth, signInWithPassword, signUp, signInWithGoogle, sendResetEmail, friendlyError } from '../auth.js';
 import { finishSignIn, rememberNext } from '../signin.js';
 import { phoneField, readPhone } from '../phone.js';
-import { mocksLocked } from '../mocks.js';
+import { mocksLocked, whatsappButton, whatsappLink } from '../mocks.js';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 export const MIN_PASSWORD = 8;
@@ -117,8 +117,22 @@ export default async function login(main, ctx, mode = 'login') {
     <a href="#/signup" class="${mode === 'signup' ? 'active' : ''}" ${mode === 'signup' ? html`aria-current="page"` : ''}>Create account</a>
   </nav>`;
 
+  const adminReset = mode === 'forgot' && config.passwordReset !== 'email';
+
   let body;
-  if (mode === 'signup') {
+  if (adminReset) {
+    // No reset emails: the student asks the site team, who set a new password.
+    const wa = whatsappButton('Ask on WhatsApp', 'wide', 'reset', { email: '' }, null);
+    body = html`
+      <p class="muted">We reset passwords for you. Send us a message with the email you signed up with, and we’ll set a new password and send it to you, usually within a day.</p>
+      <div class="field">
+        <label for="email">Email you signed up with</label>
+        <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com">
+      </div>
+      ${wa || html`<div class="notice info"><p>Contact the site team${config.contactEmail ? html` at <a href="mailto:${config.contactEmail}">${config.contactEmail}</a>` : ''} and tell them the email you signed up with.</p></div>`}
+      <p class="small muted">After you sign in with the new password, you can change it on your My Profile page.</p>
+      <p class="small"><a href="#/login">Back to sign in</a></p>`;
+  } else if (mode === 'signup') {
     body = html`<form id="auth-form" novalidate>
       <div class="field">
         <label for="fullName">Full name</label>
@@ -159,7 +173,7 @@ export default async function login(main, ctx, mode = 'login') {
     </form>`;
   }
 
-  const heading = { login: 'Welcome back', signup: 'Create your free account', forgot: 'Reset your password' }[mode];
+  const heading = { login: 'Welcome back', signup: 'Create your free account', forgot: adminReset ? 'Forgot your password?' : 'Reset your password' }[mode];
   const lead = {
     login: 'Sign in to carry on practising.',
     signup: 'It takes a minute. Then practise every question type for free.',
@@ -182,6 +196,17 @@ export default async function login(main, ctx, mode = 'login') {
   const status = main.querySelector('#auth-status');
   const say = (kind, text) => mount(status, notice(kind, text));
   wirePasswordToggles(main);
+
+  if (adminReset) {
+    // Keep the WhatsApp message in step with the email typed in.
+    const input = main.querySelector('#email');
+    const link = main.querySelector('a.whatsapp');
+    input.addEventListener('input', () => {
+      const email = input.value.trim();
+      if (link) link.href = whatsappLink(EMAIL_RE.test(email) ? { email } : { email: '' }, null, 'reset');
+    });
+    return;
+  }
   main.querySelector('[data-act="google"]')?.addEventListener('click', signInWithGoogle);
 
   // Bot check: one widget for the page; every request uses a fresh token.

@@ -79,6 +79,8 @@ test('WhatsApp link has the number and a filled-in message', () => {
     ok(/unlock my mock tests/.test(text) && /Name: Asha Rao/.test(text) && /Email: student@example\.test/.test(text), 'message');
     const help = decodeURIComponent(whatsappLink(null, null, 'help').split('text=')[1]);
     ok(/have a question/.test(help) && !/unlock/.test(help) && !/Email:/.test(help), 'help message, guest');
+    const reset = decodeURIComponent(whatsappLink({ email: 'a@b.test' }, null, 'reset').split('text=')[1]);
+    ok(/forgotten my .* password/.test(reset) && /Email: a@b\.test/.test(reset) && !/unlock/.test(reset), 'reset message has the email');
     config.whatsappNumber = '';
     eq(whatsappLink({ email: 'a@b.c' }, null), null, 'no number, no link');
   } finally {

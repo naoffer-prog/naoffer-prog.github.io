@@ -113,15 +113,17 @@ export function clearLocalMockResults() {
 /**
  * A wa.me link that opens a chat with the site owner, with a message already
  * filled in so they can find the student on the admin page. Null when no
- * WhatsApp number is set. purpose: 'unlock' (ask for mock tests) or 'help'.
+ * WhatsApp number is set. purpose: 'unlock' (ask for mock tests), 'help', or
+ * 'reset' (forgotten password).
  */
 export function whatsappLink(user = auth.user, profile = auth.profile, purpose = 'unlock') {
   const number = String(config.whatsappNumber ?? '').replace(/\D/g, '');
   if (!number) return null;
   const name = profile?.full_name || user?.name || '';
-  const lines = [purpose === 'help'
-    ? `Hi! I have a question about ${config.siteName}.`
-    : `Hi! I’ve signed up on ${config.siteName}. Please unlock my mock tests.`];
+  const lines = [{
+    help: `Hi! I have a question about ${config.siteName}.`,
+    reset: `Hi! I’ve forgotten my ${config.siteName} password. Please set a new one for me.`,
+  }[purpose] ?? `Hi! I’ve signed up on ${config.siteName}. Please unlock my mock tests.`];
   if (name) lines.push(`Name: ${name}`);
   if (user?.email) lines.push(`Email: ${user.email}`);
   return `https://wa.me/${number}?text=${encodeURIComponent(lines.join('\n'))}`;
@@ -130,10 +132,17 @@ export function whatsappLink(user = auth.user, profile = auth.profile, purpose =
 const chatIcon = html`<svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>`;
 
 /** The green "Message us on WhatsApp" button, or '' when no number is set. */
-export function whatsappButton(label = 'Message us on WhatsApp', extra = '', purpose = 'unlock') {
-  const href = whatsappLink(auth.user, auth.profile, purpose);
+export function whatsappButton(label = 'Message us on WhatsApp', extra = '', purpose = 'unlock', user = auth.user, profile = auth.profile) {
+  const href = whatsappLink(user, profile, purpose);
   if (!href) return '';
   return html`<a class="btn whatsapp ${extra}" href="${href}" target="_blank" rel="noopener noreferrer">${chatIcon}<span>${label}</span></a>`;
+}
+
+/** A chat with someone else's number (a student's), with no message filled in. */
+export function whatsappChat(phone, label) {
+  const number = String(phone ?? '').replace(/\D/g, '');
+  if (!number) return '';
+  return html`<a class="btn whatsapp" href="https://wa.me/${number}" target="_blank" rel="noopener noreferrer">${chatIcon}<span>${label}</span></a>`;
 }
 
 /** How a student gets their mock tests unlocked. */

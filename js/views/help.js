@@ -14,9 +14,11 @@ export default function help(main) {
     ['How does the 10–90 estimate work?', 'It turns your average score in the question types that feed each skill into a number on the 10–90 scale. Pearson doesn’t publish its own conversion, so use it as a guide to your progress, not a prediction of your test result.'],
     ['My microphone isn’t working', html`Open <a href="#/mic">Microphone Check</a>. Allow the microphone when your browser asks. If you said no by mistake, click the padlock or settings icon in the address bar and allow the microphone for this site. Chrome or Edge on a computer works best for speaking questions.`],
     ['Speaking answers say my words weren’t recognised', 'Speak clearly at a normal pace, close to the microphone, in a quiet room. Speech recognition needs an internet connection and works best in Chrome or Edge.'],
-    accountsEnabled && ['I forgot my password', config.emailSignIn
-      ? html`Use <a href="#/forgot">Forgot password</a> on the sign-in page. We email you a link to choose a new one. If you signed up with Google, just use “Continue with Google”.`
-      : 'You sign in with Google, so there’s no password. Use “Continue with Google” with the same Google account.'],
+    accountsEnabled && ['I forgot my password', !config.emailSignIn
+      ? 'You sign in with Google, so there’s no password. Use “Continue with Google” with the same Google account.'
+      : config.passwordReset !== 'email'
+        ? html`Open <a href="#/forgot">Forgot password</a> on the sign-in page and message us with the email you signed up with. We set a new password and send it to you, usually within a day. After signing in, you can change it on <a href="#/account">My Profile</a>.`
+        : html`Use <a href="#/forgot">Forgot password</a> on the sign-in page. We email you a link to choose a new one. If you signed up with Google, just use “Continue with Google”.`],
     accountsEnabled && ['How do I change my name or phone number?', html`Go to <a href="#/account">My Profile</a> and choose “Edit name or number”.`],
     accountsEnabled && ['How do I delete my account?', html`Go to <a href="#/account">My Profile</a> and use “Delete my account and data”. It removes your account and all your practice history straight away.`],
     ['Are these real exam questions?', 'No. All questions are original and written for practice. They follow the format and difficulty of the real test.'],

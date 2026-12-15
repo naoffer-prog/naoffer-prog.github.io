@@ -3,14 +3,21 @@
 // so hiding the page is a convenience, not the protection.
 
 import { html, raw, mount, meter, formatDate, setFlash } from '../ui.js';
-import { accountsEnabled } from '../config.js';
+import { accountsEnabled, config } from '../config.js';
 import { auth, rest, loadProfile, friendlyError } from '../auth.js';
 import { formatPhone, phoneField, readPhone } from '../phone.js';
 import { SECTIONS, TYPES, getType } from '../types.js';
 import { summarize, streak } from '../store.js';
 import { percent, skillEstimates } from '../scoring.js';
 import { skillPanel } from './dashboard.js';
-import { MOCK_KINDS, mockCounts, mockId, mockTitle, mocksLocked } from '../mocks.js';
+import { MOCK_KINDS, mockCounts, mockId, mockTitle, mocksLocked, whatsappChat } from '../mocks.js';
+
+/** A random password that's easy to read out: no 0/O, 1/l/I. */
+export function suggestPassword(length = 10) {
+  const chars = 'abcdefghjkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const bytes = crypto.getRandomValues(new Uint8Array(length));
+  return Array.from(bytes, (b) => chars[b % chars.length]).join('');
+}
 
 /** The "Mock test access" card on a student's page. */
 function mockAccessCard(s, counts) {
@@ -380,10 +387,27 @@ async function student(main, ctx, id) {
       <div><h1>${s.full_name || 'No name yet'}${s.is_admin ? html` <span class="badge">Admin</span>` : ''}</h1><p class="muted">${s.email}</p></div>
       <div class="q-actions">
         <button type="button" class="btn" data-act="edit">Edit details</button>
+        ${s.is_admin ? '' : html`<button type="button" class="btn" data-act="password">Set new password</button>`}
         ${s.is_admin || isSelf ? '' : html`<button type="button" class="btn danger" data-act="delete">Delete account</button>`}
       </div>
     </div>
     <div id="student-status" aria-live="polite"></div>
+    ${s.is_admin ? '' : html`<section class="card" id="pw-card" aria-labelledby="pw-h" hidden>
+      <h2 id="pw-h">Set a new password</h2>
+      <p class="small muted">For a student who has forgotten their password. They are signed out everywhere and can sign in with the new one straight away. Send it to them, and suggest they change it on their My Profile page.</p>
+      <form id="pw-form" class="pw-form" novalidate>
+        <div class="field">
+          <label for="newPw">New password</label>
+          <div class="pw-row">
+            <input id="newPw" name="newPw" type="text" autocomplete="off" spellcheck="false" autocapitalize="off" maxlength="72" aria-describedby="newPw-hint">
+            <button type="button" class="btn" data-act="suggest">Suggest one</button>
+          </div>
+          <p class="hint" id="newPw-hint">At least 8 characters. It’s shown so you can send it to the student.</p>
+        </div>
+        <div class="q-actions"><button type="button" class="btn" data-act="pw-cancel">Cancel</button><button type="submit" class="btn primary">Set password</button></div>
+      </form>
+      <div id="pw-status" aria-live="polite"></div>
+    </section>`}
     ${mocksLocked() && !s.is_admin && !(s.mocks ?? []).length ? mockAccessCard(s, counts) : ''}
 
     <div class="two-col">
@@ -486,6 +510,62 @@ async function student(main, ctx, id) {
       mount(status, errorBox(err));
     }
   });
+
+  const pwCard = main.querySelector('#pw-card');
+  if (pwCard) {
+    const pwForm = pwCard.querySelector('#pw-form');
+    const pwStatus = pwCard.querySelector('#pw-status');
+    main.querySelector('[data-act="password"]').addEventListener('click', () => {
+      pwCard.hidden = false;
+      pwForm.hidden = false;
+      mount(pwStatus, '');
+      pwCard.scrollIntoView({ block: 'nearest' });
+      pwForm.newPw.focus();
+    });
+    pwForm.querySelector('[data-act="pw-cancel"]').addEventListener('click', () => {
+      pwForm.reset();
+      pwCard.hidden = true;
+    });
+    pwForm.querySelector('[data-act="suggest"]').addEventListener('click', () => {
+      pwForm.newPw.value = suggestPassword();
+      pwForm.newPw.focus();
+    });
+    pwForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const pw = pwForm.newPw.value;
+      if (pw.length < 8) {
+        mount(pwStatus, html`<div class="notice error" role="alert"><p>Please use at least 8 characters.</p></div>`);
+        pwForm.newPw.focus();
+        return;
+      }
+      const btn = pwForm.querySelector('button[type="submit"]');
+      btn.disabled = true;
+      try {
+        await rest('rpc/admin_set_password', { method: 'POST', body: { target: s.id, new_password: pw } });
+        const first = (s.full_name || '').split(' ')[0];
+        const site = `${location.origin}${location.pathname}`;
+        const message = `Hi${first ? ` ${first}` : ''}! Your new ${config.siteName} password is: ${pw}\nSign in at ${site} with your email (${s.email}). You can change the password on your My Profile page.`;
+        pwForm.reset();
+        pwForm.hidden = true;
+        mount(pwStatus, html`<div class="notice ok" role="status">
+          <p>New password set for ${s.full_name || s.email}: <strong class="pw-shown">${pw}</strong></p>
+          <p class="small">They’ve been signed out everywhere. Send them the password:</p>
+          <div class="q-actions start">
+            <button type="button" class="btn" data-act="copy-msg">Copy message</button>
+            ${whatsappChat(s.phone, `Open WhatsApp chat with ${first || 'them'}`)}
+          </div>
+        </div>`);
+        pwStatus.querySelector('[data-act="copy-msg"]').addEventListener('click', async (ev) => {
+          const b = ev.currentTarget;
+          try { await navigator.clipboard.writeText(message); b.textContent = 'Copied ✓'; } catch { b.textContent = 'Couldn’t copy: select the password above'; }
+        });
+      } catch (err) {
+        mount(pwStatus, errorBox(err));
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  }
 
   const mockForm = main.querySelector('#mock-form');
   if (mockForm) {
