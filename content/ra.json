@@ -1,0 +1,56 @@
+{
+  "type": "ra",
+  "format": "text is read aloud by the student (up to 60 words).",
+  "items": [
+    {
+      "id": "ra-001",
+      "title": "Why people volunteer",
+      "text": "Volunteering offers benefits that extend beyond the people being helped. Studies have found that regular volunteers often report greater life satisfaction and lower stress. Working alongside others towards a shared goal can build friendships, develop practical skills and give a sense of purpose, which may be especially valuable for people who have recently retired or moved to a new city."
+    },
+    {
+      "id": "ra-002",
+      "title": "Refrigeration",
+      "text": "The invention of refrigeration transformed the way people eat. Before it was widely available, most food had to be eaten soon after it was harvested or preserved by drying, salting or smoking. Refrigerated transport made it possible to move fresh produce across great distances, so that fruit grown on one continent could be sold on another within days."
+    },
+    {
+      "id": "ra-003",
+      "title": "Group projects",
+      "text": "Universities increasingly encourage students to work in teams on research projects. Supporters argue that collaboration mirrors the way problems are solved in most workplaces, and that students learn as much from explaining ideas to each other as from listening to lectures. Critics point out, however, that group marks can hide unequal contributions."
+    },
+    {
+      "id": "ra-004",
+      "title": "What museums do",
+      "text": "Museums do far more than store old objects. By presenting collections in thoughtful ways, they help visitors understand how people lived in the past and how societies have changed. Many museums now offer interactive displays and digital archives, allowing people who cannot visit in person to explore their collections from anywhere in the world."
+    },
+    {
+      "id": "ra-005",
+      "title": "Storing renewable energy",
+      "text": "Solar and wind power have become the cheapest sources of new electricity in many countries. However, because the sun does not always shine and the wind does not always blow, energy systems need ways to store power and balance supply with demand. Large batteries, pumped hydroelectric storage and better connections between regions are all part of the solution."
+    },
+    {
+      "id": "ra-006",
+      "title": "Critical thinking",
+      "text": "Critical thinking is the ability to evaluate information carefully rather than accepting it at face value. It involves asking where a claim comes from, what evidence supports it and whether other explanations are possible. Universities value this skill highly, because it allows students to engage with complex ideas and form their own well-reasoned judgements."
+    },
+    {
+      "id": "ra-007",
+      "title": "Bees and farming",
+      "text": "Bees play a vital role in agriculture by pollinating many of the fruits, vegetables and nuts that we eat. In recent decades, however, bee populations in several regions have declined because of habitat loss, disease and the use of certain pesticides. Protecting wildflowers and reducing chemical use can help these important insects to recover."
+    },
+    {
+      "id": "ra-008",
+      "title": "Online courses",
+      "text": "Online courses have made education more accessible than ever before. Learners can study at their own pace, revisit difficult material and combine their studies with work or family responsibilities. Nevertheless, research suggests that completion rates for online courses are often low, which highlights the importance of motivation, clear structure and regular contact with teachers."
+    },
+    {
+      "id": "ra-009",
+      "title": "Fresh water",
+      "text": "Although water covers most of the Earth's surface, only a small fraction of it is fresh water that people can easily use. Growing populations, expanding agriculture and changing rainfall patterns are putting increasing pressure on these limited supplies. As a result, many countries are investing in water recycling, more efficient irrigation and campaigns to reduce household waste."
+    },
+    {
+      "id": "ra-010",
+      "title": "Teamwork",
+      "text": "Employers frequently list teamwork among the most important skills they look for in graduates. Working effectively in a team requires more than simply getting along with colleagues. It involves listening carefully, sharing responsibility, giving constructive feedback and resolving disagreements in a respectful way, especially when deadlines are tight and opinions differ."
+    }
+  ]
+}

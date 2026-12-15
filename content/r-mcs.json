@@ -1,0 +1,146 @@
+{
+  "type": "r-mcs",
+  "format": "answer is the index (counting from 0) of the correct option.",
+  "items": [
+    {
+      "id": "r-mcs-001",
+      "title": "Studying diets",
+      "passage": "The Mediterranean diet, based on vegetables, legumes, whole grains, olive oil and modest amounts of fish, has been associated with lower rates of heart disease in many studies. However, researchers caution that people who follow this diet often differ in other ways too: they may be more physically active, smoke less, or have higher incomes. Separating the effect of the diet itself from these other factors is difficult, which is why randomised trials, in which participants are assigned to different diets, are considered especially valuable.",
+      "question": "What is the main point the writer makes about studies of the Mediterranean diet?",
+      "options": [
+        "They prove that olive oil prevents heart disease.",
+        "Their results may be influenced by other differences in lifestyle.",
+        "They have mainly been carried out on people with low incomes.",
+        "Randomised trials have shown the diet to be ineffective."
+      ],
+      "answer": 1,
+      "explanation": "The passage stresses that followers of the diet differ in activity, smoking and income, which makes the diet's own effect hard to isolate."
+    },
+    {
+      "id": "r-mcs-002",
+      "title": "Glaciers as water towers",
+      "passage": "In many mountain regions, glaciers act as natural water towers. They store snowfall during the winter and release meltwater during the warm, dry months, when rivers would otherwise run low. As temperatures rise, many glaciers are melting faster than before, which can temporarily increase river flow. In the long term, however, as glaciers shrink, the amount of meltwater available in summer is expected to decline, creating difficulties for farmers and cities that depend on it.",
+      "question": "According to the passage, why might rising temperatures eventually cause water shortages?",
+      "options": [
+        "Higher temperatures reduce winter snowfall in all regions.",
+        "Faster melting leads to floods that damage reservoirs.",
+        "Smaller glaciers will supply less meltwater during summer.",
+        "Farmers will use more water as the climate warms."
+      ],
+      "answer": 2,
+      "explanation": "Faster melting raises river flow only for a while; once glaciers shrink, there is less meltwater in the dry season."
+    },
+    {
+      "id": "r-mcs-003",
+      "title": "Nudges",
+      "passage": "Governments increasingly use 'nudges' — small changes in the way choices are presented — to encourage behaviour such as saving for retirement or eating healthily. For example, when employees are automatically enrolled in a pension scheme and must actively choose to leave it, participation rates rise dramatically compared with schemes that require workers to sign up. Supporters argue that nudges are cheap and preserve freedom of choice. Critics respond that they can be manipulative, particularly when people are unaware that their decisions are being steered.",
+      "question": "Which of the following best describes the critics' concern?",
+      "options": [
+        "Nudges are too expensive for most governments.",
+        "Nudges remove people's freedom to choose.",
+        "Nudges may influence people without their knowledge.",
+        "Nudges have no measurable effect on behaviour."
+      ],
+      "answer": 2,
+      "explanation": "Critics call nudges manipulative 'when people are unaware that their decisions are being steered'. Freedom of choice is what supporters say nudges preserve."
+    },
+    {
+      "id": "r-mcs-004",
+      "title": "How long does a habit take?",
+      "passage": "It is often claimed that a new habit takes 21 days to form. This figure appears to come from anecdotal observations rather than careful research. When psychologists at a British university followed volunteers who were trying to adopt simple daily habits, such as drinking a glass of water after breakfast, they found that the time needed for the behaviour to become automatic varied enormously, from a few weeks to most of a year, with an average of around two months. Missing a single day did not seriously affect progress. The researchers concluded that repeating a behaviour consistently in the same situation matters more than any fixed number of days.",
+      "question": "What does the passage suggest about forming habits?",
+      "options": [
+        "Most habits form in exactly 21 days.",
+        "The time it takes varies widely between people and behaviours.",
+        "Missing one day means starting again from the beginning.",
+        "Habits form faster when people change the situation every day."
+      ],
+      "answer": 1,
+      "explanation": "The study found times ranging from a few weeks to most of a year. A is the myth the passage questions, C is contradicted, and D is the opposite of the conclusion."
+    },
+    {
+      "id": "r-mcs-005",
+      "title": "Birdsong in the city",
+      "passage": "Birds living in cities face a problem that their rural relatives do not: constant background noise from traffic. Several studies have found that some urban birds, such as great tits, sing at a higher pitch than members of the same species in quieter forests. Because traffic noise is mostly low-pitched, singing higher may help their songs to be heard. Other birds have been observed singing louder, or singing earlier in the morning before traffic builds up. These changes show how quickly animals can adjust their behaviour to environments shaped by humans.",
+      "question": "What is the main idea of the passage?",
+      "options": [
+        "Traffic noise is causing birds to leave cities.",
+        "Some birds change the way they sing to cope with urban noise.",
+        "Forest birds sing at a higher pitch than city birds.",
+        "Great tits sing more quietly in cities to save energy."
+      ],
+      "answer": 1,
+      "explanation": "Every example (higher pitch, louder songs, earlier singing) shows birds adapting their song to noise. C reverses the finding, and A and D are not mentioned."
+    },
+    {
+      "id": "r-mcs-006",
+      "title": "Brain drain",
+      "passage": "When highly educated people leave their home countries to work abroad, the loss is often described as a 'brain drain'. Countries that train doctors and engineers at public expense may see those professionals take their skills elsewhere. However, some economists argue that the picture is more complicated. Migrants often send money home, which supports families and local businesses, and some eventually return with new skills, contacts and savings. In addition, the possibility of working abroad may encourage more young people to pursue higher education in the first place, not all of whom will actually leave.",
+      "question": "Which statement best reflects the economists' view described in the passage?",
+      "options": [
+        "Skilled migration has only negative effects on the home country.",
+        "Skilled migration can bring benefits to the home country as well as costs.",
+        "Governments should stop training doctors and engineers.",
+        "Most skilled migrants never send money home."
+      ],
+      "answer": 1,
+      "explanation": "The economists say 'the picture is more complicated' and list benefits: money sent home, returning migrants and more people studying."
+    },
+    {
+      "id": "r-mcs-007",
+      "title": "Rewilding",
+      "passage": "Rewilding is an approach to conservation that aims to restore natural processes rather than carefully managing every part of a landscape. Instead of mowing, planting and controlling species, rewilding projects may reintroduce animals that were once native, such as beavers, and then largely allow nature to take its course. Beavers, for example, build dams that slow the flow of streams, creating wetlands that support insects, birds and fish and can reduce flooding downstream. Critics worry that rewilding could harm farming interests or produce unpredictable results, so most projects involve careful consultation with local communities.",
+      "question": "Why does the writer give the example of beavers?",
+      "options": [
+        "To show that reintroduced animals can reshape landscapes in useful ways",
+        "To prove that rewilding always reduces flooding",
+        "To explain why farmers support rewilding",
+        "To show that native animals are difficult to manage"
+      ],
+      "answer": 0,
+      "explanation": "Beaver dams create wetlands and can reduce flooding: an example of natural processes doing useful work. 'Always' (B) overstates it, and the passage says critics worry about farming (C)."
+    },
+    {
+      "id": "r-mcs-008",
+      "title": "Anchoring",
+      "passage": "In one well-known experiment, people were asked to write down the last two digits of an identification number before estimating how much they would pay for items such as wine and chocolate. Those with higher numbers were willing to pay noticeably more, even though the numbers obviously had nothing to do with the products' value. Psychologists call this tendency to rely too heavily on the first piece of information we receive 'anchoring'. It helps to explain why a high 'original price' next to a discounted one can make a product seem like a bargain, and why the first offer in a negotiation often shapes the final agreement.",
+      "question": "What does the experiment described in the passage demonstrate?",
+      "options": [
+        "People can be influenced by numbers that are irrelevant to a decision.",
+        "People with higher identification numbers usually earn more money.",
+        "Discounts make products less attractive to customers.",
+        "People estimate prices accurately when they are given time to think."
+      ],
+      "answer": 0,
+      "explanation": "The numbers 'had nothing to do with the products' value', yet they changed what people would pay."
+    },
+    {
+      "id": "r-mcs-009",
+      "title": "Earthquake-resistant buildings",
+      "passage": "Earthquakes themselves rarely kill people directly; most deaths are caused by buildings that collapse. This is why building design is one of the most effective forms of protection. In countries with strict building codes, structures are designed to bend and sway rather than break, using flexible joints, steel reinforcement and, in some cases, base isolators, which sit between a building and its foundations and absorb much of the ground's movement. The challenge in many developing regions is not a lack of knowledge but the cost of applying it, especially to older buildings that were constructed before modern codes existed.",
+      "question": "According to the passage, what is the main challenge in many developing regions?",
+      "options": [
+        "Engineers do not know how to design safe buildings.",
+        "Earthquakes there are much stronger than elsewhere.",
+        "Applying earthquake-resistant design, especially to older buildings, is expensive.",
+        "Base isolators cannot be used in modern buildings."
+      ],
+      "answer": 2,
+      "explanation": "The last sentence says the challenge is 'not a lack of knowledge but the cost of applying it'. A is directly contradicted."
+    },
+    {
+      "id": "r-mcs-010",
+      "title": "Typing or handwriting notes?",
+      "passage": "As laptops become common in lecture halls, researchers have asked whether typing notes is as effective as writing them by hand. In several experiments, students who typed tended to record more words, often copying the lecturer's sentences almost exactly. Students who wrote by hand recorded less, but because they could not keep up with every word, they had to summarise and rephrase ideas as they listened. On later tests of understanding, the handwriting group sometimes performed better, although later studies have not always found the same advantage. The key factor may be how actively students process information rather than the tool itself.",
+      "question": "What conclusion does the writer suggest?",
+      "options": [
+        "Laptops should be banned from all lecture halls.",
+        "Typing notes always leads to lower test scores.",
+        "Processing ideas actively may matter more than whether notes are typed or handwritten.",
+        "Students who write by hand record more words than those who type."
+      ],
+      "answer": 2,
+      "explanation": "The final sentence gives the writer's conclusion. B is too strong ('not always'), and D reverses the finding."
+    }
+  ]
+}

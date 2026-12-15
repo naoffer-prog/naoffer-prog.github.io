@@ -1,0 +1,163 @@
+{
+  "type": "r-mcm",
+  "format": "answer lists the indexes (counting from 0) of every correct option.",
+  "items": [
+    {
+      "id": "r-mcm-001",
+      "title": "Wild pollinators",
+      "passage": "Honeybees are often credited with pollinating the world's crops, but they are only part of the story. Wild insects, including bumblebees, solitary bees, hoverflies and beetles, visit the flowers of many food plants, and studies across several continents have found that fields with a greater variety of wild pollinators produce more fruit, even when honeybees are plentiful. One explanation is that different insects behave differently: some forage in cooler or wetter weather when honeybees stay in their hives, while others vibrate flowers in a way that releases pollen honeybees cannot reach. Unfortunately, intensive farming tends to remove the hedges, wildflowers and undisturbed soil that wild pollinators need for food and nesting.",
+      "question": "According to the passage, which of the following are true of wild pollinators?",
+      "options": [
+        "Some are active in weather that keeps honeybees inside their hives.",
+        "They matter less when honeybees are plentiful.",
+        "Some can release pollen that honeybees cannot reach.",
+        "They are found mainly on large, intensively managed farms.",
+        "A greater variety of them is linked to higher fruit production."
+      ],
+      "answer": [0, 2, 4],
+      "explanation": "B contradicts the passage (fruit increased even when honeybees were plentiful). D is the opposite of the last sentence: intensive farming removes their habitat."
+    },
+    {
+      "id": "r-mcm-002",
+      "title": "City centres after remote work",
+      "passage": "When large numbers of office workers began working from home, many commentators predicted the decline of city centres. The reality has been more complicated. Footfall in central business districts has fallen, and some cafés and lunchtime shops that depended on commuters have closed. Yet residential neighbourhoods on the edges of cities have seen new life, with local high streets reporting more customers during the working week. At the same time, some city-centre office buildings are being converted into apartments, a process that is expensive and technically difficult because offices are often too deep to give every room natural light. Planners now speak less about the death of the city centre and more about its reinvention as a place to live, rather than only to work.",
+      "question": "Which of the following statements are supported by the passage?",
+      "options": [
+        "Some businesses that relied on commuters have closed.",
+        "Converting offices into homes can be difficult because of how offices are designed.",
+        "City centres have fully recovered since workers returned to offices.",
+        "Local high streets in outer neighbourhoods have gained customers.",
+        "Planners believe city centres should remain purely commercial."
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "C is never claimed. E is the opposite of the final sentence, which describes city centres becoming places to live."
+    },
+    {
+      "id": "r-mcm-003",
+      "title": "Age and language learning",
+      "passage": "It is widely believed that children learn languages more easily than adults, but the evidence suggests the picture depends on what is being measured. In the early stages of learning, adults and older teenagers usually make faster progress than young children, largely because they can apply conscious strategies, use their knowledge of grammar, and study in a focused way. Over many years, however, people who began learning in early childhood are more likely to achieve a native-like accent. One reason may be that young children are exposed to large amounts of informal input through play and daily interaction, whereas adults often learn in classrooms with limited time. Researchers therefore caution against concluding that adults cannot become highly proficient; many do, particularly when they live in an environment where the language is used every day.",
+      "question": "Which of the following can be inferred from the passage?",
+      "options": [
+        "Adults often progress more quickly than children at first.",
+        "People who start young tend to have an advantage in pronunciation over the long term.",
+        "Adults are unable to reach a high level in a new language.",
+        "Classroom learning provides more input than everyday interaction.",
+        "Children learn grammar rules more consciously than adults."
+      ],
+      "answer": [0, 1],
+      "explanation": "C is directly rejected in the last sentence. D and E reverse what the passage says about input and conscious strategies."
+    },
+    {
+      "id": "r-mcm-004",
+      "title": "When local newspapers close",
+      "passage": "Over the past two decades, thousands of local newspapers have closed or drastically reduced their staff, particularly in the United States and the United Kingdom. The main cause is financial: advertising, which once paid for most local journalism, has moved to search engines and social media platforms that can target readers more precisely. The consequences reach beyond the newspaper industry. Researchers have found that when a town loses its local paper, fewer candidates tend to stand in local elections, and voter turnout often falls. Some studies have even linked newspaper closures to higher borrowing costs for local governments, possibly because no one is closely examining how public money is spent. Non-profit newsrooms and reader-funded websites have emerged in some areas, but so far they cover only a fraction of the communities that have lost reporters.",
+      "question": "According to the passage, which of the following are consequences of local newspaper closures?",
+      "options": [
+        "Fewer people may compete in local elections.",
+        "Advertising moves to social media platforms.",
+        "Local governments may pay more to borrow money.",
+        "Non-profit newsrooms replace most of the lost papers.",
+        "Fewer people may vote in local elections.",
+        "Search engines become less accurate."
+      ],
+      "answer": [0, 2, 4],
+      "explanation": "B is the cause of the closures, not a consequence. D is contradicted: new newsrooms cover only a fraction of communities. F is never mentioned."
+    },
+    {
+      "id": "r-mcm-005",
+      "title": "Ocean acidification",
+      "passage": "The oceans absorb roughly a quarter of the carbon dioxide that human activities release into the atmosphere. This slows global warming, but it comes at a cost. When carbon dioxide dissolves in seawater, it forms carbonic acid, gradually lowering the water's pH, a process known as ocean acidification. The change also reduces the amount of carbonate available in the water, which many marine organisms need to build their shells and skeletons. Corals, oysters and some types of plankton are therefore considered especially vulnerable. Because plankton sit near the bottom of many food chains, scientists worry that the effects could spread to fish and to the people who depend on them. Some species appear able to adapt, but laboratory experiments suggest that young shellfish are particularly sensitive during their early stages of growth.",
+      "question": "According to the passage, which of the following are true?",
+      "options": [
+        "The ocean's absorption of carbon dioxide helps to slow global warming.",
+        "Acidification makes it harder for some organisms to build shells.",
+        "Plankton are unaffected because they live near the surface.",
+        "All marine species have been shown to adapt to a lower pH.",
+        "Effects on plankton could reach fish and people.",
+        "Adult shellfish are more sensitive than young ones."
+      ],
+      "answer": [0, 1, 4],
+      "explanation": "C contradicts the passage, which calls plankton vulnerable. D overstates it: only some species appear able to adapt. F reverses the point about young shellfish."
+    },
+    {
+      "id": "r-mcm-006",
+      "title": "Learning by testing yourself",
+      "passage": "Most students revise by rereading their notes or highlighting key passages. These methods feel productive because the material becomes familiar, but familiarity is not the same as being able to remember something when it matters. A large body of research shows that a more effective strategy is retrieval practice: deliberately trying to recall information, for example by answering practice questions or explaining a topic without looking at the book. The effort of recalling strengthens memory, even when the attempt is unsuccessful, provided that learners check the correct answer afterwards. Retrieval practice is even more powerful when sessions are spread out over days or weeks rather than crammed into one evening. Despite this evidence, surveys suggest that many students rarely test themselves, partly because it feels harder and therefore seems less effective.",
+      "question": "Which of the following statements are supported by the passage?",
+      "options": [
+        "Rereading notes can create a misleading sense of learning.",
+        "Retrieval practice only helps if the learner recalls the answer correctly.",
+        "Spreading practice over time increases its benefits.",
+        "Most students already rely mainly on testing themselves.",
+        "Students may avoid self-testing because it feels difficult.",
+        "Highlighting is more effective than answering practice questions."
+      ],
+      "answer": [0, 2, 4],
+      "explanation": "B is contradicted: recall helps even when unsuccessful, if the answer is checked. D is the opposite of the surveys. F reverses the passage's main claim."
+    },
+    {
+      "id": "r-mcm-007",
+      "title": "Roman concrete",
+      "passage": "Many Roman harbour walls and buildings have survived for around two thousand years, while some modern concrete structures begin to crack within decades. Researchers have long tried to explain this durability. One factor is the volcanic ash the Romans mixed into their concrete, which reacts chemically with lime and, in harbour structures, with seawater, forming minerals that strengthen the material over time. More recently, scientists studying samples from ancient sites found small white lumps of lime that had once been dismissed as evidence of careless mixing. They now believe these lumps allowed the concrete to repair itself: when cracks formed and water seeped in, the lime dissolved and then hardened again, sealing the gaps. Engineers are now investigating whether similar ingredients could make modern concrete last longer and so reduce the large carbon emissions associated with producing cement.",
+      "question": "According to the passage, what helps to explain the durability of Roman concrete?",
+      "options": [
+        "The use of volcanic ash",
+        "Reactions with seawater in harbour structures",
+        "Steel bars placed inside the concrete",
+        "Lumps of lime that helped to seal cracks",
+        "Very careful mixing that removed all lumps",
+        "A thin protective layer of paint"
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Steel and paint (C, F) are never mentioned. E is the opposite of the finding: the lumps were once seen as careless mixing but turned out to be useful."
+    },
+    {
+      "id": "r-mcm-008",
+      "title": "The gig economy",
+      "passage": "The term 'gig economy' describes work arranged through digital platforms, such as delivery and ride-hailing apps, where people are paid for individual tasks rather than receiving a regular salary. For workers, the main attraction is flexibility: they can often choose when and how much to work, which suits students, carers and people with other jobs. Yet this flexibility comes with insecurity. Earnings can vary greatly from week to week, and because platform workers are usually classified as self-employed, they may not receive sick pay, holiday pay or pension contributions. Courts in several countries have been asked to decide whether some platform workers should in fact be treated as employees, with mixed results. Meanwhile, some platforms argue that stricter rules would raise prices for customers and reduce the number of available jobs.",
+      "question": "Which of the following are described in the passage as disadvantages for gig workers?",
+      "options": [
+        "Income that changes from week to week",
+        "Being unable to choose their working hours",
+        "A lack of sick pay and holiday pay",
+        "Higher prices for customers",
+        "No pension contributions",
+        "Having to work for a single employer"
+      ],
+      "answer": [0, 2, 4],
+      "explanation": "B contradicts the passage: flexibility over hours is the main attraction. D is the platforms' argument about customers, not a disadvantage for workers. F is not mentioned."
+    },
+    {
+      "id": "r-mcm-009",
+      "title": "Light pollution",
+      "passage": "Artificial light at night has transformed human life, but it is increasingly recognised as a form of pollution. Satellite measurements suggest that the area of the Earth's surface lit at night continues to grow each year. For wildlife, the effects can be serious. Newly hatched sea turtles, which find the sea by moving towards the brighter horizon, can be drawn inland by coastal lights. Many migrating birds fly at night and can become disoriented by brightly lit buildings, sometimes colliding with them. Night-flying insects are attracted to street lamps, where they may die of exhaustion or be eaten, which may contribute to declines in insect populations. Fortunately, light pollution is relatively easy to reduce: shielding lamps so that light points downwards, using warmer colours and switching off unnecessary lighting can make a large difference without making streets less safe.",
+      "question": "According to the passage, which of the following are effects of artificial light on wildlife?",
+      "options": [
+        "Young sea turtles may move away from the sea.",
+        "Birds may fly into illuminated buildings.",
+        "Insects may gather around lamps and die.",
+        "Bats are forced to hunt during the day.",
+        "Fish stop migrating along lit coastlines.",
+        "Plants grow faster near street lamps."
+      ],
+      "answer": [0, 1, 2],
+      "explanation": "The passage describes turtles, birds and insects. Bats, fish and plants (D, E, F) are never mentioned."
+    },
+    {
+      "id": "r-mcm-010",
+      "title": "Ice cores",
+      "passage": "Some of the most valuable records of the Earth's past climate are stored in the ice sheets of Antarctica and Greenland. As snow falls and is gradually compressed into ice, it traps tiny bubbles of air. By drilling cores several kilometres deep and analysing these bubbles, scientists can measure the concentration of gases such as carbon dioxide in the atmosphere hundreds of thousands of years ago. The ice itself also contains information: the ratio of different forms of oxygen and hydrogen reveals how cold it was when the snow fell, while layers of dust and volcanic ash record past droughts and eruptions. Ice cores have shown that carbon dioxide levels and temperatures have risen and fallen together over many ice ages, and that current carbon dioxide levels are far higher than at any point in that record.",
+      "question": "According to the passage, what can scientists learn from ice cores?",
+      "options": [
+        "Past concentrations of carbon dioxide",
+        "Past temperatures",
+        "The exact dates of future ice ages",
+        "Evidence of past volcanic eruptions",
+        "The number of animals living in Antarctica",
+        "How quickly glaciers moved across Europe"
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Air bubbles record carbon dioxide, the chemistry of the ice records temperature, and ash layers record eruptions. Ice cores show the past, not the future (C), and animals and European glaciers (E, F) are not mentioned."
+    }
+  ]
+}

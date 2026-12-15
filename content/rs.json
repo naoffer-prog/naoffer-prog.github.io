@@ -1,0 +1,106 @@
+{
+  "type": "rs",
+  "format": "audioText is played once; the student repeats it.",
+  "items": [
+    {
+      "id": "rs-001",
+      "accent": "en-GB",
+      "audioText": "Please make sure you return your library books before the end of the month."
+    },
+    {
+      "id": "rs-002",
+      "accent": "en-US",
+      "audioText": "The seminar on climate policy has been moved to Thursday afternoon."
+    },
+    {
+      "id": "rs-003",
+      "accent": "en-AU",
+      "audioText": "Most students find that reviewing their notes each week saves time before exams."
+    },
+    {
+      "id": "rs-004",
+      "accent": "en-GB",
+      "audioText": "The results of the experiment will be published in next month's journal."
+    },
+    {
+      "id": "rs-005",
+      "accent": "en-AU",
+      "audioText": "Remember to bring your student card to every exam."
+    },
+    {
+      "id": "rs-006",
+      "accent": "en-US",
+      "audioText": "The assignment must be submitted online before midnight on Friday."
+    },
+    {
+      "id": "rs-007",
+      "accent": "en-GB",
+      "audioText": "Most of the reading materials are available in the university library."
+    },
+    {
+      "id": "rs-008",
+      "accent": "en-AU",
+      "audioText": "The professor will hold extra office hours before the final exam."
+    },
+    {
+      "id": "rs-009",
+      "accent": "en-US",
+      "audioText": "Please turn off your mobile phones during the lecture."
+    },
+    {
+      "id": "rs-010",
+      "accent": "en-GB",
+      "audioText": "Group presentations will take place in the second half of the semester."
+    },
+    {
+      "id": "rs-011",
+      "accent": "en-AU",
+      "audioText": "The laboratory is closed at weekends for safety reasons."
+    },
+    {
+      "id": "rs-012",
+      "accent": "en-US",
+      "audioText": "You can find the timetable for next term on the student website."
+    },
+    {
+      "id": "rs-013",
+      "accent": "en-GB",
+      "audioText": "Several students have asked for an extension on the research project."
+    },
+    {
+      "id": "rs-014",
+      "accent": "en-AU",
+      "audioText": "The guest speaker has worked in renewable energy for over twenty years."
+    },
+    {
+      "id": "rs-015",
+      "accent": "en-US",
+      "audioText": "Tutorials are an excellent opportunity to ask questions about the lectures."
+    },
+    {
+      "id": "rs-016",
+      "accent": "en-GB",
+      "audioText": "The cafeteria offers discounted meals to students after six o'clock."
+    },
+    {
+      "id": "rs-017",
+      "accent": "en-AU",
+      "audioText": "Make sure you cite all of your sources correctly in the essay."
+    },
+    {
+      "id": "rs-018",
+      "accent": "en-US",
+      "audioText": "The field trip has been postponed because of the bad weather."
+    },
+    {
+      "id": "rs-019",
+      "accent": "en-GB",
+      "audioText": "Applications for the scholarship close at the end of this month."
+    },
+    {
+      "id": "rs-020",
+      "accent": "en-AU",
+      "audioText": "Our study group meets in the library every Tuesday evening."
+    }
+  ]
+}

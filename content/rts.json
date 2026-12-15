@@ -1,0 +1,148 @@
+{
+  "type": "rts",
+  "format": "situation is shown and read aloud (up to 60 words). keyPoints work as in di.json.",
+  "items": [
+    {
+      "id": "rts-001",
+      "title": "Forgotten notes",
+      "accent": "en-GB",
+      "situation": "You borrowed lecture notes from your classmate Alex and promised to return them yesterday, but you forgot. Alex needs them to revise for an exam tomorrow. Speak to Alex.",
+      "keyPoints": [
+        {"text": "Apologise", "match": ["sorry|apolog"]},
+        {"text": "Explain what happened", "match": ["forgot|forget|left|slipped"]},
+        {"text": "Offer a quick solution (bring them today, send photos)", "match": ["bring|photo|scan|drop|send|email|today|tonight|right now"]},
+        {"text": "Show you understand the exam is tomorrow", "match": ["exam|test|revis"]},
+        {"text": "End politely (thanks, good luck)", "match": ["thank|good luck|appreciate"]}
+      ],
+      "model": "Hi Alex, I'm really sorry. I completely forgot to bring your notes yesterday. I know you need them to revise for your exam tomorrow, so I'll take photos of every page and send them to you right now, and I'll drop the originals at your place this evening. Thanks for being so understanding, and good luck tomorrow."
+    },
+    {
+      "id": "rts-002",
+      "title": "An extra shift",
+      "accent": "en-US",
+      "situation": "Your manager at your part-time job has asked you to work an extra shift this Saturday. You can't, because you have a family event that day. Speak to your manager.",
+      "keyPoints": [
+        {"text": "Thank them for asking", "match": ["thank|appreciate"]},
+        {"text": "Decline politely", "match": ["can't|cannot|unable|not able|won't be able|afraid|unfortunately"]},
+        {"text": "Give the reason", "match": ["family|event|wedding|birthday|celebration"]},
+        {"text": "Offer an alternative", "match": ["another|instead|swap|next|other day|sunday|friday|cover|extra hours"]},
+        {"text": "Apologise or show goodwill", "match": ["sorry|apolog|happy to help|hope"]}
+      ],
+      "model": "Hi, thanks for thinking of me for the Saturday shift. Unfortunately, I won't be able to work this weekend because I have a family wedding that day. I'm sorry for the short notice. I'd be happy to cover a shift on Sunday instead, or pick up extra hours next week if that helps."
+    },
+    {
+      "id": "rts-003",
+      "title": "The club party",
+      "accent": "en-AU",
+      "situation": "Your student club plans to hold its end-of-year party at an expensive restaurant, but many members can't afford it. Speak at the club meeting.",
+      "keyPoints": [
+        {"text": "Raise the cost problem", "match": ["cost|expens|afford|price|money"]},
+        {"text": "Explain why it matters: everyone should be included", "match": ["member|everyone|include|left out|all of us"]},
+        {"text": "Suggest a cheaper alternative", "match": ["suggest|propose|instead|alternative|cheaper|picnic|campus|potluck|venue"]},
+        {"text": "Invite others to decide together", "match": ["vote|survey|ask|opinion|discuss|agree|what do you think"]}
+      ],
+      "model": "Hi everyone, before we book the restaurant, I'd like to raise a concern. It's quite expensive, and I know several members can't afford it, so they might miss the party. The end-of-year celebration should include everyone. Could we consider a cheaper option, like booking a room on campus and sharing food, or a picnic in the park? Maybe we could vote on it today so that everyone has a say."
+    },
+    {
+      "id": "rts-004",
+      "title": "A noisy neighbour",
+      "accent": "en-AU",
+      "situation": "Your neighbour plays loud music late at night, and you have an important exam next week. You have never spoken to them before. You decide to knock on their door and talk to them.",
+      "keyPoints": [
+        {"text": "Introduce yourself as the neighbour", "match": ["neighbour|neighbor|next door"]},
+        {"text": "Describe the problem politely", "match": ["music|noise|loud"]},
+        {"text": "Explain why it matters (your exam)", "match": ["exam|study|revis"]},
+        {"text": "Make a polite request or suggestion", "match": ["could you|would you|would it be possible|turn it down|lower"]},
+        {"text": "End positively", "match": ["thank|appreciate"]}
+      ],
+      "model": "Hi, sorry to bother you. I'm Sam, and I live next door. I wanted to mention that the music has been quite loud late at night, and I can hear it clearly from my flat. I have an important exam next week, so I really need to sleep and study. Would it be possible to turn it down after ten o'clock? I'd really appreciate it. Thanks so much for understanding."
+    },
+    {
+      "id": "rts-005",
+      "title": "Asking for an extension",
+      "accent": "en-GB",
+      "situation": "You missed the deadline for an assignment because you were ill for three days. You have a doctor's note. Speak to your tutor, Dr Patel, and ask for an extension.",
+      "keyPoints": [
+        {"text": "Greet your tutor politely", "match": ["dr patel|hello|good morning|good afternoon"]},
+        {"text": "Explain that you were ill", "match": ["ill|sick|unwell"]},
+        {"text": "Mention the doctor's note", "match": ["doctor|note|certificate"]},
+        {"text": "Ask for an extension", "match": ["extension|extra time|more time"]},
+        {"text": "Thank your tutor", "match": ["thank|appreciate"]}
+      ],
+      "model": "Good morning, Dr Patel. I'm sorry to bother you, but I wanted to talk to you about the assignment deadline. Unfortunately, I was ill for three days last week and couldn't finish it on time. I have a doctor's note that I can show you. Would it be possible to have a short extension, perhaps until Friday? I'd really appreciate it. Thank you for your understanding."
+    },
+    {
+      "id": "rts-006",
+      "title": "The wrong laptop",
+      "accent": "en-US",
+      "situation": "You ordered a laptop online, but the company sent you the wrong model. It is the wrong colour and has less memory than the one you paid for. Call the customer service team.",
+      "keyPoints": [
+        {"text": "Explain what you ordered", "match": ["order|bought|purchas"]},
+        {"text": "Describe the problem: wrong model, colour and memory", "match": ["wrong|colour|color|memory"]},
+        {"text": "Ask for the correct laptop or a refund", "match": ["replace|exchange|refund|correct"]},
+        {"text": "Ask how to return the wrong one", "match": ["return|collect|send back|pick up"]},
+        {"text": "End politely", "match": ["thank|appreciate"]}
+      ],
+      "model": "Hello, I'm calling about a laptop I ordered from your website last week. Unfortunately, you sent me the wrong model. It's the wrong colour, and it has less memory than the one I paid for. Could you please send me the correct laptop as soon as possible, or give me a full refund? Also, could you tell me how to return this one? Thank you for your help."
+    },
+    {
+      "id": "rts-007",
+      "title": "Choosing a course",
+      "accent": "en-GB",
+      "situation": "A friend is choosing between two courses next semester. One is easy but not very interesting, and the other is challenging but useful for their future career. Give your friend some advice.",
+      "keyPoints": [
+        {"text": "Acknowledge the decision", "match": ["decision|choos|choice"]},
+        {"text": "Discuss the easy course", "match": ["easy|stress"]},
+        {"text": "Discuss the benefits of the challenging course", "match": ["career|future|employer"]},
+        {
+          "text": "Give a clear recommendation",
+          "match": ["i'd recommend|i would recommend|i think you should|i suggest|i'd choose|go for|if i were you"]
+        },
+        {"text": "Offer support or encouragement", "match": ["help|support|manage|good luck"]}
+      ],
+      "model": "That's a tough decision. The easy course would give you a good grade without much stress, but if it isn't interesting, you might find it boring. The challenging course will take more work, but it's useful for your future career, and employers will value it. If I were you, I'd choose the challenging one. I'm happy to help you study, and I'm sure you can manage it. Good luck!"
+    },
+    {
+      "id": "rts-008",
+      "title": "A damaged library book",
+      "accent": "en-AU",
+      "situation": "You borrowed a book from the university library, and you accidentally spilled coffee on it. Several pages are damaged. Speak to the librarian.",
+      "keyPoints": [
+        {"text": "Explain which book you borrowed", "match": ["borrow|book"]},
+        {"text": "Apologise", "match": ["sorry|apolog"]},
+        {"text": "Describe the damage", "match": ["coffee|spill|damag|pages"]},
+        {"text": "Offer to pay or replace it", "match": ["pay|replace|fine"]},
+        {"text": "Ask what to do next", "match": ["what should|what can|how can|what do"]}
+      ],
+      "model": "Hi, I'm really sorry, but I need to tell you about a book I borrowed from the library. I accidentally spilled coffee on it, and several pages are damaged. I feel terrible about it. I'm happy to pay for a replacement or any fine. What should I do next? Thank you, and sorry again."
+    },
+    {
+      "id": "rts-009",
+      "title": "A missing team member",
+      "accent": "en-US",
+      "situation": "You are working on a group project, and one team member has not attended any meetings or done any work. The deadline is in two weeks. Speak to this team member.",
+      "keyPoints": [
+        {"text": "Raise the issue politely", "match": ["meeting|attend|contribut"]},
+        {"text": "Ask if everything is all right", "match": ["okay|ok|alright|all right|everything"]},
+        {"text": "Mention the deadline", "match": ["deadline|two weeks"]},
+        {"text": "Suggest a task or a plan", "match": ["could you|task|section|plan|take on"]},
+        {"text": "End positively", "match": ["thank|together|team"]}
+      ],
+      "model": "Hi Jordan, have you got a minute? I noticed you haven't been able to attend our meetings, and we haven't seen any of your work yet. Is everything okay? The deadline is in two weeks, so we really need everyone to contribute. Could you take on the section about the survey results? We can meet tomorrow to plan it together. Thanks, I think we can do a great job as a team."
+    },
+    {
+      "id": "rts-010",
+      "title": "An interview clash",
+      "accent": "en-GB",
+      "situation": "You have a job interview tomorrow morning, but your university has just scheduled a compulsory exam at the same time. Call the company's HR manager to explain.",
+      "keyPoints": [
+        {"text": "Say who you are and mention the interview", "match": ["interview"]},
+        {"text": "Explain the clash with your exam", "match": ["exam|clash|same time"]},
+        {"text": "Apologise", "match": ["sorry|apolog"]},
+        {"text": "Ask to reschedule", "match": ["reschedule|another day|another time|rearrange"]},
+        {"text": "Show you are still interested, and thank them", "match": ["interest|look forward|thank"]}
+      ],
+      "model": "Hello, this is Alex Chen. I have an interview with you tomorrow morning at ten. I'm very sorry, but my university has just scheduled a compulsory exam at exactly the same time. I'm still very interested in the position. Would it be possible to reschedule the interview for another day? I'm free on Thursday or Friday. Thank you very much for understanding, and I look forward to meeting you."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Hosts such as GitHub Pages can't send security headers, so the policy is set here too. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; connect-src 'self' https://*.supabase.co; img-src 'self' data:; media-src 'self' blob: https:; style-src 'self'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PTE Headers — Free PTE practice with instant scoring</title>
+  <meta name="description" content="Free PTE Academic practice for all 22 question types: speaking, writing, reading and listening, with instant scoring, mock tests and progress tracking.">
+  <meta name="theme-color" content="#2158d6">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar" aria-label="Site menu">
+      <a class="brand" href="#/" id="brand-link"><span class="brand-mark" aria-hidden="true">PH</span><span data-site-name>PTE Headers</span></a>
+      <nav class="side-nav" aria-label="Main" id="nav"></nav>
+    </aside>
+    <div class="scrim" id="scrim" hidden></div>
+    <div class="shell-main">
+      <header class="topbar">
+        <button type="button" class="menu-btn" id="menu-btn" aria-controls="sidebar" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+        </button>
+        <span class="topbar-title" id="page-title"></span>
+        <div class="topbar-user" id="topbar-user"></div>
+      </header>
+      <div class="wrap" id="flash" role="status"></div>
+      <main id="app" tabindex="-1">
+        <div class="wrap"><p class="muted">Loading…</p></div>
+      </main>
+      <footer class="site-footer">
+        <div class="wrap">
+          <p><span data-site-name>PTE Headers</span> is an independent practice site. It is not affiliated with, endorsed by or connected to Pearson. PTE and PTE Academic are trademarks of Pearson. All questions are original, and scores are practice estimates, not official results.</p>
+          <p><a href="#/privacy">Privacy &amp; terms</a> · <a href="#/help">Need help?</a></p>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <noscript><p class="wrap">This site needs JavaScript to run practice questions.</p></noscript>
+</body>
+</html>

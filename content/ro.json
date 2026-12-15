@@ -1,0 +1,125 @@
+{
+  "type": "ro",
+  "format": "List paragraphs in the correct order; the site shuffles them.",
+  "items": [
+    {
+      "id": "ro-001",
+      "title": "The printing press",
+      "paragraphs": [
+        "Before the fifteenth century, books in Europe were copied by hand, a slow process that made them rare and expensive.",
+        "Around 1440, Johannes Gutenberg developed a press that used movable metal type.",
+        "This allowed pages to be reproduced quickly and in large numbers.",
+        "As a result, the price of books fell sharply, and reading spread beyond a small, wealthy elite.",
+        "Some historians argue that this wider access to information helped to make the scientific revolution possible."
+      ],
+      "explanation": "Follow the time order (before, around 1440) and the linking words: 'This allowed…' refers back to the press, and 'As a result' gives its consequence."
+    },
+    {
+      "id": "ro-002",
+      "title": "Why recycling isn't enough",
+      "paragraphs": [
+        "Only a small proportion of the plastic produced worldwide is ever recycled.",
+        "Part of the problem is that there are many different types of plastic, and most recycling plants can process only a few of them.",
+        "Even when a type is accepted, food residue or mixed materials can make an item impossible to recycle.",
+        "For these reasons, many experts argue that reducing plastic use is more effective than relying on recycling alone."
+      ],
+      "explanation": "The topic sentence states the problem; 'Part of the problem' and 'Even when' add reasons; 'For these reasons' concludes."
+    },
+    {
+      "id": "ro-003",
+      "title": "Watching volcanoes",
+      "paragraphs": [
+        "Scientists cannot yet predict exactly when a volcano will erupt.",
+        "They can, however, watch for warning signs.",
+        "These include small earthquakes, changes in the shape of the ground, and increased release of gases such as sulphur dioxide.",
+        "When several of these signals appear together, authorities may decide to evacuate nearby communities.",
+        "Such decisions are difficult, since an evacuation that turns out to be unnecessary can reduce public trust in future warnings."
+      ],
+      "explanation": "'They… however' contrasts with the first sentence; 'These include' lists the signs; 'Such decisions' refers back to the evacuation."
+    },
+    {
+      "id": "ro-004",
+      "title": "The first vaccine",
+      "paragraphs": [
+        "In the eighteenth century, smallpox killed a large proportion of the people it infected and left many survivors scarred.",
+        "Edward Jenner, an English doctor, noticed that milkmaids who had caught cowpox, a mild disease, seemed to be protected from smallpox.",
+        "In 1796, he tested this idea by infecting a boy with material from a cowpox sore and later exposing him to smallpox.",
+        "The boy did not become ill, and Jenner's method, which became known as vaccination, soon spread across Europe.",
+        "Nearly two centuries later, a global vaccination campaign led to smallpox being declared eradicated in 1980."
+      ],
+      "explanation": "Follow the time order: the eighteenth century, then Jenner's observation, his 1796 test, its result, and finally 1980."
+    },
+    {
+      "id": "ro-005",
+      "title": "The water cycle",
+      "paragraphs": [
+        "Water on the Earth's surface is constantly moving in a process known as the water cycle.",
+        "It begins when heat from the sun causes water in oceans, lakes and rivers to evaporate.",
+        "As this water vapour rises, it cools and condenses into tiny droplets that form clouds.",
+        "When the droplets combine and become heavy enough, they fall back to the ground as rain or snow.",
+        "Much of this water eventually flows back into rivers and oceans, where the cycle begins again."
+      ],
+      "explanation": "The first sentence names the topic. 'It begins' refers to the cycle, 'this water vapour' to the evaporated water, 'the droplets' to those in the clouds, and 'this water' to the rain and snow."
+    },
+    {
+      "id": "ro-006",
+      "title": "Testing a business idea",
+      "paragraphs": [
+        "Many new businesses fail within their first few years, often because the founders misjudge demand for their product.",
+        "For this reason, experts recommend testing an idea on a small scale before investing large sums.",
+        "One way to do this is to offer a simple version of the product to a limited group of customers.",
+        "Their reactions can then be used to improve the product or, if necessary, to abandon the idea early.",
+        "Although this approach takes time, it greatly reduces the risk of spending money on something nobody wants."
+      ],
+      "explanation": "'For this reason' refers to the problem in the opening sentence, 'One way to do this' to testing, and 'Their reactions' to the customers."
+    },
+    {
+      "id": "ro-007",
+      "title": "The waggle dance",
+      "paragraphs": [
+        "Honeybees that find a good source of food need a way to share its location with the rest of the colony.",
+        "They do this by performing a so-called waggle dance on the surface of the honeycomb.",
+        "The direction of the dance indicates the direction of the food relative to the sun, while its length indicates the distance.",
+        "Other bees follow the dancer closely, learn this information and then fly directly to the food.",
+        "This remarkable system was first decoded by the Austrian scientist Karl von Frisch, who later shared a Nobel Prize for his work."
+      ],
+      "explanation": "'They do this' answers the need in the first sentence, 'The direction of the dance' explains the dance, 'this information' refers to direction and distance, and 'This remarkable system' sums up the whole process."
+    },
+    {
+      "id": "ro-008",
+      "title": "Caring for city trees",
+      "paragraphs": [
+        "Many cities planted large numbers of trees in the past but now struggle to pay for their care.",
+        "Young trees need regular watering for several years, and older ones must be pruned and inspected for disease.",
+        "When these tasks are neglected, trees can die early or even become dangerous.",
+        "To address this problem, some councils have asked residents to adopt a tree on their street and water it during dry periods.",
+        "Early results suggest that such schemes improve survival rates while also strengthening residents' connection to their neighbourhood."
+      ],
+      "explanation": "The opener states the problem. 'These tasks' refers to watering and pruning, 'this problem' to neglect, and 'such schemes' to tree adoption."
+    },
+    {
+      "id": "ro-009",
+      "title": "Peer review",
+      "paragraphs": [
+        "Before a scientific study is published in a journal, it usually goes through a process called peer review.",
+        "In this process, the editor sends the manuscript to several independent experts in the same field.",
+        "These reviewers assess whether the methods are sound and whether the conclusions are supported by the data.",
+        "Based on their comments, the editor may accept the paper, reject it or ask the authors to revise it.",
+        "Peer review is not perfect, however, and errors sometimes go unnoticed until other researchers try to repeat the work."
+      ],
+      "explanation": "'In this process' refers to peer review, 'These reviewers' to the experts, 'their comments' to the reviewers' assessment, and 'however' introduces a final limitation."
+    },
+    {
+      "id": "ro-010",
+      "title": "Endangered languages",
+      "paragraphs": [
+        "Of the roughly seven thousand languages spoken today, a large proportion are considered endangered.",
+        "A language becomes endangered when children stop learning it from their parents.",
+        "This often happens when families move to cities or when another language offers better opportunities for education and work.",
+        "Once the last fluent speakers die, the language, along with much knowledge about local plants, history and traditions, may be lost.",
+        "In response, some communities have set up schools and recording projects to keep their languages alive."
+      ],
+      "explanation": "The opener gives the overall situation. 'This often happens' explains why children stop learning, 'Once the last fluent speakers die' gives the consequence, and 'In response' introduces the solution."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "type": "r-fib",
+  "format": "Each {answer} becomes a gap. distractors are extra words in the box that fit no gap.",
+  "items": [
+    {
+      "id": "r-fib-001",
+      "title": "Coffee's journey",
+      "text": "Coffee is believed to have {originated} in the highlands of Ethiopia, and by the fifteenth century it was being grown in Yemen. From there it {spread} to the rest of the Middle East and, eventually, to Europe, where coffee houses became popular places for conversation and the {exchange} of news. Today, coffee is one of the most widely traded agricultural {products} in the world.",
+      "distractors": ["generated", "flowed", "trade", "producers"]
+    },
+    {
+      "id": "r-fib-002",
+      "title": "Antibiotic resistance",
+      "text": "Antibiotics have saved millions of lives since they first became widely {available} in the 1940s. However, every time these drugs are used, there is a chance that some bacteria will {survive} and pass on their resistance. The problem is made worse when antibiotics are prescribed for viral infections, against which they have no {effect}. Health agencies therefore {encourage} doctors to prescribe them only when they are genuinely needed.",
+      "distractors": ["affect", "survival", "discourage", "availability"]
+    },
+    {
+      "id": "r-fib-003",
+      "title": "Museums online",
+      "text": "Many museums have {digitised} large parts of their collections, allowing people anywhere in the world to view objects that were once {accessible} only to visitors. Some critics worry that online images will {replace} the experience of seeing the real thing. Evidence so far suggests the opposite: people who explore a collection online are often more {likely} to visit in person.",
+      "distractors": ["digital", "access", "replacing", "probable"]
+    },
+    {
+      "id": "r-fib-004",
+      "title": "Living near volcanoes",
+      "text": "Although volcanic eruptions can be {devastating}, the land around many volcanoes is among the most {fertile} in the world. Volcanic ash breaks down into soil that is rich in minerals, which is why farmers have {settled} on the slopes of volcanoes for thousands of years despite the obvious {risks}.",
+      "distractors": ["fertilise", "settlement", "risky", "devastation"]
+    },
+    {
+      "id": "r-fib-005",
+      "title": "Paper or screen?",
+      "text": "Studies comparing reading on paper with reading on screens have produced {mixed} results. For short texts, there is little difference in how much readers {understand}. For longer, more complex texts, however, readers on paper tend to perform slightly better, perhaps because people {skim} more on screens. Researchers suggest that the {medium} matters less than the reading habits people bring to it.",
+      "distractors": ["mixture", "understanding", "skimming", "mediums"]
+    },
+    {
+      "id": "r-fib-006",
+      "title": "Smart meters",
+      "text": "Smart meters record how much electricity a household uses and send the data {automatically} to the energy supplier. Because customers can see their {consumption} in real time, many reduce their use, for example by switching off devices left on standby. Smart meters also allow suppliers to {charge} different prices at different times of day, encouraging people to use appliances when {demand} is low.",
+      "distractors": ["automatic", "consumer", "charging", "demanding"]
+    },
+    {
+      "id": "r-fib-007",
+      "title": "The Rosetta Stone",
+      "text": "The Rosetta Stone, found by French soldiers in Egypt in 1799, {contains} the same official decree written in three scripts: hieroglyphs, demotic and ancient Greek. Because scholars could already read Greek, the stone offered a {key} to understanding the other two. Even so, it took more than twenty years of work before Jean-François Champollion {announced} in 1822 that he had {deciphered} the hieroglyphic system.",
+      "distractors": ["container", "lock", "denounced", "decided"]
+    },
+    {
+      "id": "r-fib-008",
+      "title": "Wind farms at sea",
+      "text": "Offshore wind farms have several {advantages} over those built on land. Winds at sea are generally stronger and more {consistent}, so each turbine can generate more electricity. Turbines placed far from the coast also cause fewer {complaints} about noise and views. The main drawback is cost, since building and {maintaining} equipment in rough seas is difficult.",
+      "distractors": ["advances", "consisting", "compliments", "maintained"]
+    },
+    {
+      "id": "r-fib-009",
+      "title": "Why we yawn",
+      "text": "Despite being one of the most common human behaviours, yawning is still not fully {understood}. A popular belief is that we yawn to take in more oxygen, but experiments have found little {evidence} for this. One alternative theory is that yawning helps to cool the brain. Yawning is also {contagious}: simply seeing or even reading about someone yawning can {trigger} a yawn.",
+      "distractors": ["understanding", "evident", "contiguous", "trickle"]
+    },
+    {
+      "id": "r-fib-010",
+      "title": "The first universities",
+      "text": "Some of the oldest universities still in {operation} were founded in North Africa and Europe more than eight hundred years ago. Early universities were {communities} of teachers and students rather than collections of buildings, and lectures were often held in rented rooms or churches. Students usually {studied} subjects such as law, medicine and theology, and in much of Europe teaching was {conducted} in Latin.",
+      "distractors": ["operator", "commodities", "studious", "conducting"]
+    }
+  ]
+}

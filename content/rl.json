@@ -1,0 +1,155 @@
+{
+  "type": "rl",
+  "format": "audioText is the lecture. keyPoints work as in di.json.",
+  "items": [
+    {
+      "id": "rl-001",
+      "title": "The placebo effect",
+      "accent": "en-GB",
+      "audioText": "Today I'd like to talk about the placebo effect. A placebo is a treatment with no active ingredient, such as a sugar pill. Remarkably, patients who receive a placebo often report real improvements, particularly for symptoms like pain, nausea and tiredness. Researchers believe this happens partly because expecting to feel better changes how the brain processes signals from the body. Interestingly, the effect can be influenced by details that seem irrelevant: larger pills, more expensive pills and even injections tend to produce stronger placebo responses than small, cheap tablets. However, it's important to understand the limits. Placebos do not shrink tumours or cure infections. So the lesson for medicine is not that placebos should replace real treatment, but that the way care is delivered, including the doctor's manner and the patient's expectations, can affect how people feel.",
+      "keyPoints": [
+        {"text": "Topic: the placebo effect", "match": ["placebo"]},
+        {"text": "Patients often feel better without an active ingredient", "match": ["improv|better|benefit|relief|help"]},
+        {"text": "Expectations change how the brain processes signals", "match": ["expect|brain|belie|mind"]},
+        {"text": "Details like pill size, price or injections matter", "match": ["larger|size|expensive|price|injection|cost"]},
+        {
+          "text": "Limits: placebos don't cure diseases",
+          "match": ["not cure|cannot cure|can't cure|don't cure|doesn't cure|limit|tumour|tumor|infection"]
+        },
+        {"text": "Conclusion: how care is delivered affects how people feel", "match": ["care|doctor|deliver|manner"]}
+      ],
+      "model": "The lecture was about the placebo effect, where patients feel better after a treatment with no active ingredient. The speaker explained that expectations change how the brain processes signals, and that details such as larger or more expensive pills make the effect stronger. However, placebos cannot cure diseases like infections. The main conclusion was that the way care is delivered, including the doctor's manner, affects how patients feel."
+    },
+    {
+      "id": "rl-002",
+      "title": "The shipping container",
+      "accent": "en-US",
+      "audioText": "Let's look at one of the most important inventions of the twentieth century, one most people never think about: the shipping container. Before the 1950s, cargo was loaded onto ships piece by piece, in sacks, barrels and crates, all handled by teams of dock workers. Loading a single ship could take a week or more, and goods were often damaged or stolen. The idea of the standard container was simple: pack goods into large steel boxes of the same size that could be moved directly between ships, trains and trucks without being opened. Once international standards were agreed, the cost of shipping fell dramatically. Ports that adopted containers became busier, while some traditional ports declined. Many economists argue that the container did as much to drive globalisation as trade agreements did, because it made it cheap to manufacture goods in one country and sell them in another.",
+      "keyPoints": [
+        {"text": "Topic: the shipping container", "match": ["container"]},
+        {"text": "Before: cargo was loaded by hand, slowly", "match": ["hand|piece by piece|slow|week|dock worker|manual"]},
+        {"text": "Standard steel boxes moved between ships, trains and trucks", "match": ["standard|same size|train|truck|steel box"]},
+        {"text": "Shipping costs fell sharply", "match": ["cost|cheap|price|expens", "fell|fall|lower|reduc|drop|cheaper|decreas"]},
+        {"text": "Some ports grew and others declined", "match": ["port"]},
+        {"text": "Conclusion: containers helped drive globalisation", "match": ["global|international trade|world trade"]}
+      ],
+      "model": "The speaker described the shipping container as a hugely important but overlooked invention. Before the 1950s, cargo was loaded by hand, which was slow and led to damage and theft. Standard steel boxes could be moved directly between ships, trains and trucks, so shipping costs fell dramatically and container ports grew. The speaker concluded that containers drove globalisation as much as trade agreements did."
+    },
+    {
+      "id": "rl-003",
+      "title": "Teenagers and school start times",
+      "accent": "en-AU",
+      "audioText": "Teenagers are often described as lazy because they find it hard to get up in the morning. But research suggests that biology plays a big role. During adolescence, the body releases the sleep hormone melatonin later in the evening, which shifts the natural sleep cycle by up to two hours. So a teenager who can't fall asleep until eleven o'clock still needs around eight to ten hours of sleep, but school often starts at eight or earlier. Several school districts have experimented with later start times. In many cases, students slept longer, attendance improved and there were fewer car accidents involving teenage drivers. The challenges are practical: later start times can affect bus schedules, after-school sports and parents' working hours. Even so, a number of health organisations now recommend that secondary schools start no earlier than eight thirty.",
+      "keyPoints": [
+        {"text": "Topic: teenagers' sleep", "match": ["teen|adolescen", "sleep"]},
+        {"text": "Biology: melatonin is released later, shifting the sleep cycle", "match": ["melatonin|hormone|biolog|body clock"]},
+        {"text": "Teens need 8–10 hours but school starts early", "match": ["early|school start|start early|eight|8"]},
+        {
+          "text": "Later starts: more sleep, better attendance, fewer accidents",
+          "match": ["attendance|accident|crash|slept longer|sleep longer|more sleep"]
+        },
+        {"text": "Practical challenges: buses, sport, parents' hours", "match": ["bus|sport|parent|challeng|difficult|practical"]},
+        {"text": "Recommendation: start no earlier than 8:30", "match": ["8:30|830|eight thirty|half past eight|recommend"]}
+      ],
+      "model": "The lecture explained that teenagers struggle to wake up early mainly because of biology: melatonin is released later in adolescence, shifting their sleep cycle by up to two hours. When schools started later, students slept longer, attended more and had fewer car accidents. Although later starts create practical problems with buses, sport and parents' schedules, health organisations recommend secondary schools start no earlier than 8:30."
+    },
+    {
+      "id": "rl-004",
+      "title": "Biomimicry",
+      "accent": "en-US",
+      "audioText": "Today's topic is biomimicry, which means solving human problems by copying designs found in nature. Living things have had millions of years of evolution to develop efficient solutions, so engineers increasingly study them for ideas. A famous example is Velcro, which was invented after an engineer noticed how burrs from a plant stuck to his dog's fur. Another is the nose of Japan's high-speed trains, which was redesigned to resemble the beak of a kingfisher. This reduced the loud boom the trains made when leaving tunnels and also cut their energy use. Researchers are also studying termite mounds, which stay cool in hot climates without air conditioning, to design more energy-efficient buildings. The key lesson is that nature can be a valuable source of tested, sustainable designs.",
+      "keyPoints": [
+        {"text": "Topic: biomimicry, copying designs from nature", "match": ["biomimic|nature|natural"]},
+        {"text": "Evolution has produced efficient solutions", "match": ["evolution|evolv|million|efficient"]},
+        {"text": "Example: Velcro, inspired by plant burrs", "match": ["velcro|burr"]},
+        {"text": "Example: train nose modelled on a kingfisher's beak", "match": ["train|kingfisher|beak"]},
+        {"text": "Example: termite mounds for cooler buildings", "match": ["termite|building|cool"]}
+      ],
+      "model": "The lecture is about biomimicry, which means copying designs from nature to solve human problems, since evolution has produced efficient solutions. For example, Velcro was inspired by plant burrs, and Japanese high-speed trains were redesigned to resemble a kingfisher's beak, reducing noise and energy use. Termite mounds are also being studied to design cooler buildings. The speaker concludes that nature is a valuable source of sustainable designs."
+    },
+    {
+      "id": "rl-005",
+      "title": "Public goods",
+      "accent": "en-GB",
+      "audioText": "Economists use the term 'public goods' for things that everyone can benefit from, whether or not they pay for them. A classic example is a lighthouse. Once it's built, every ship that passes can see its light, and it's impossible to stop a ship from benefiting just because it hasn't paid. This creates what's called the free-rider problem: if people can benefit without paying, many won't pay, and private companies have little reason to provide the service. That's why public goods such as national defence, street lighting and basic scientific research are usually funded through taxes. However, technology can change the picture. For example, television broadcasts were once public goods, but encryption allowed companies to charge subscribers, turning them into private products.",
+      "keyPoints": [
+        {"text": "Topic: public goods benefit everyone, whether or not they pay", "match": ["public good"]},
+        {"text": "Example: a lighthouse", "match": ["lighthouse|ship"]},
+        {"text": "The free-rider problem", "match": ["free rider|free-rider|without paying|won't pay"]},
+        {"text": "So public goods are usually funded by taxes", "match": ["tax|government"]},
+        {"text": "Technology can turn them into private goods (TV encryption)", "match": ["technolog|television|encrypt|subscri"]}
+      ],
+      "model": "The speaker explains public goods, which everyone can benefit from whether or not they pay, using the example of a lighthouse that every passing ship can see. This causes the free-rider problem: many people won't pay, so private companies have little reason to provide them. Therefore, goods like defence and street lighting are funded through taxes. However, technology can change this, as encryption allowed television companies to charge subscribers."
+    },
+    {
+      "id": "rl-006",
+      "title": "Eyewitness memory",
+      "accent": "en-AU",
+      "audioText": "Courts have traditionally placed great trust in eyewitnesses, but research over the past fifty years has shown that memory is far less reliable than we assume. Memory doesn't work like a video recording. Each time we recall an event, we reconstruct it, and details can change in the process. In classic experiments, people who watched a film of a car accident gave higher estimates of the cars' speed when asked how fast they were going when they 'smashed' into each other, rather than 'hit' each other. Some even remembered broken glass that wasn't there. Studies of wrongful convictions have found that mistaken eyewitness identification was a factor in many cases. As a result, police in many countries have changed their procedures, for example by making sure the officer running an identity parade doesn't know who the suspect is.",
+      "keyPoints": [
+        {"text": "Topic: eyewitness memory is unreliable", "match": ["eyewitness|witness", "memor|reliab"]},
+        {"text": "Memory is reconstructed, not recorded like a video", "match": ["reconstruct|video"]},
+        {"text": "Experiment: 'smashed' versus 'hit' changed speed estimates", "match": ["smash|hit|speed|wording|glass"]},
+        {"text": "Mistaken identification led to wrongful convictions", "match": ["wrongful|convict|innocent|mistaken"]},
+        {"text": "Police have changed their procedures", "match": ["police|procedure|identity parade|line-up|lineup"]}
+      ],
+      "model": "The lecture explains that eyewitness memory is much less reliable than courts have assumed. Memory does not work like a video recording; we reconstruct events each time we recall them. In one experiment, people who heard the word 'smashed' rather than 'hit' estimated higher speeds and even remembered broken glass. Mistaken identification has contributed to many wrongful convictions, so police have changed their procedures, for example for identity parades."
+    },
+    {
+      "id": "rl-007",
+      "title": "The fifteen-minute city",
+      "accent": "en-GB",
+      "audioText": "In recent years, many urban planners have promoted the idea of the fifteen-minute city. The aim is for residents to be able to reach most of their daily needs, such as shops, schools, doctors, parks and workplaces, within a fifteen-minute walk or bike ride from home. Supporters argue this would reduce traffic and pollution, improve health by encouraging walking and cycling, and strengthen local communities. Paris is often cited as an example, having expanded its cycle lanes and turned some streets into spaces for pedestrians. Critics, however, worry that the idea is easier to achieve in dense, wealthy city centres than in suburbs, and that improving neighbourhoods can push up housing costs. So the challenge is to make these benefits available to everyone, not just to people who can already afford central locations.",
+      "keyPoints": [
+        {"text": "Topic: the fifteen-minute city", "match": ["fifteen|15", "minute|city"]},
+        {"text": "Daily needs within a short walk or bike ride", "match": ["walk|bike|cycl|shop|school"]},
+        {"text": "Benefits: less traffic and pollution, better health, community", "match": ["traffic|pollution|health|communit"]},
+        {"text": "Example: Paris", "match": ["paris"]},
+        {"text": "Criticisms: harder in suburbs, rising housing costs", "match": ["suburb|housing|wealthy|critic"]}
+      ],
+      "model": "The speaker describes the fifteen-minute city, in which residents can reach shops, schools, doctors and workplaces within a short walk or bike ride. Supporters say it reduces traffic and pollution, improves health and strengthens communities, and Paris is a well-known example. However, critics argue it is easier in wealthy city centres than in suburbs and may raise housing costs, so the benefits must reach everyone."
+    },
+    {
+      "id": "rl-008",
+      "title": "The Black Death and wages",
+      "accent": "en-US",
+      "audioText": "The Black Death, which swept across Europe in the mid-fourteenth century, killed somewhere between a third and a half of the population. Beyond the terrible human cost, it had lasting economic effects. With so many workers dead, labour suddenly became scarce, and the survivors found themselves in a much stronger bargaining position. In many regions, wages for farm workers and craftsmen rose significantly, and landowners struggled to find people to work their fields. Some rulers tried to fix wages at their old levels by law, but these laws were difficult to enforce and caused resentment, contributing to revolts such as the English Peasants' Revolt of 1381. Some historians argue that, over the long term, these changes helped to weaken the feudal system in western Europe.",
+      "keyPoints": [
+        {"text": "The Black Death killed a third to a half of Europe's population", "match": ["black death|plague", "third|half|population"]},
+        {"text": "Labour became scarce", "match": ["labour|labor|worker|scarce|shortage"]},
+        {"text": "Wages rose", "match": ["wage|pay"]},
+        {"text": "Laws fixing wages caused resentment and revolts", "match": ["law|revolt|resentment|rebellion|peasant"]},
+        {"text": "The feudal system was weakened", "match": ["feudal"]}
+      ],
+      "model": "The lecture explains that the Black Death killed between a third and a half of Europe's population in the fourteenth century. As a result, labour became scarce and surviving workers could demand higher wages. Some rulers passed laws to keep wages low, but these were hard to enforce and led to resentment and revolts such as the Peasants' Revolt of 1381. In the long term, these changes helped weaken the feudal system."
+    },
+    {
+      "id": "rl-009",
+      "title": "The gut microbiome",
+      "accent": "en-AU",
+      "audioText": "Each of us carries trillions of microbes in our digestive system, a community known as the gut microbiome. For a long time, these bacteria were seen mainly as passengers, but we now know they play an active role in our health. They help to digest fibre that our own bodies can't break down, producing substances that nourish the cells lining the gut. They also train the immune system and help to protect us from harmful bacteria. Researchers have found links between the microbiome and conditions ranging from obesity to allergies, although it's often unclear which is the cause and which is the effect. Diet appears to be one of the strongest influences. People who eat a wide variety of plant foods tend to have a more diverse microbiome, which is generally considered healthier.",
+      "keyPoints": [
+        {"text": "Topic: the gut microbiome, trillions of microbes", "match": ["microbiome|microb|bacteria", "gut|digest"]},
+        {"text": "They digest fibre", "match": ["fibre|fiber"]},
+        {"text": "They train the immune system and protect against harmful bacteria", "match": ["immun|protect"]},
+        {"text": "Linked to obesity and allergies, but cause and effect unclear", "match": ["obesity|allerg|unclear"]},
+        {"text": "A varied plant-based diet increases diversity", "match": ["diet|plant", "divers|variety|varied|different"]}
+      ],
+      "model": "The lecture describes the gut microbiome, the trillions of microbes in our digestive system. Rather than being passengers, these bacteria help digest fibre, train the immune system and protect us from harmful bacteria. They have been linked to conditions such as obesity and allergies, although cause and effect are unclear. Diet is a major influence, and eating many different plant foods leads to a more diverse, healthier microbiome."
+    },
+    {
+      "id": "rl-010",
+      "title": "How time zones began",
+      "accent": "en-GB",
+      "audioText": "It may seem natural that clocks across a whole country show the same time, but this is a fairly recent development. Until the nineteenth century, most towns kept their own local time, based on the position of the sun, so noon in one town might be several minutes different from noon in the next. This didn't matter much when travel was slow. The arrival of the railways changed everything. Train timetables became confusing when every station used a different time, so railway companies began to adopt a single standard time. In 1884, an international conference agreed to use Greenwich in London as the prime meridian, which laid the foundation for the system of time zones used around the world today.",
+      "keyPoints": [
+        {"text": "Towns once kept their own local time, based on the sun", "match": ["local|town", "sun|noon"]},
+        {"text": "Railways made this confusing", "match": ["railway|train|timetable"]},
+        {"text": "Railway companies adopted a standard time", "match": ["standard|single"]},
+        {"text": "An 1884 conference chose Greenwich as the prime meridian", "match": ["1884|greenwich|meridian"]},
+        {"text": "This led to today's time zones", "match": ["time zone|zones"]}
+      ],
+      "model": "The speaker explains that standard time is a recent development. Until the nineteenth century, towns kept their own local time based on the sun. The arrival of railways made this confusing for timetables, so railway companies adopted a single standard time. In 1884, an international conference chose Greenwich as the prime meridian, which laid the foundation for today's system of time zones."
+    }
+  ]
+}

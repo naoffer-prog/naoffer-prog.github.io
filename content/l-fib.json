@@ -1,0 +1,66 @@
+{
+  "type": "l-fib",
+  "format": "The audio reads text aloud; each {word} becomes a typed gap. accent picks the voice (en-GB, en-US, en-AU). Add an audio URL to use a recording instead of the browser voice.",
+  "items": [
+    {
+      "id": "l-fib-001",
+      "title": "How birds navigate",
+      "accent": "en-GB",
+      "text": "Today I want to talk about how {migratory} birds find their way across thousands of kilometres. Scientists believe they use several {sources} of information at once. During the day, many species navigate using the {position} of the sun, while at night they rely on the pattern of the stars. Some birds also appear to detect the Earth's magnetic {field}, which gives them a kind of internal compass."
+    },
+    {
+      "id": "l-fib-002",
+      "title": "Opportunity cost",
+      "accent": "en-US",
+      "text": "In economics, the idea of {opportunity} cost is fundamental. Whenever you make a choice, you give up the next best {alternative}. So if you spend an evening studying, the cost isn't just the price of your books; it's also the time you could have {spent} working or relaxing. Understanding this concept helps explain why people and governments make the {decisions} they do."
+    },
+    {
+      "id": "l-fib-003",
+      "title": "The Great Barrier Reef",
+      "accent": "en-AU",
+      "text": "The Great Barrier Reef is the largest {coral} reef system in the world, stretching for more than two thousand kilometres along the coast of Queensland. It supports an extraordinary {variety} of marine life. In recent decades, however, rising sea temperatures have caused repeated episodes of {bleaching}, in which corals lose the algae that provide much of their {energy}."
+    },
+    {
+      "id": "l-fib-004",
+      "title": "Supply chains",
+      "accent": "en-US",
+      "text": "Most of the products we buy are the result of long supply {chains} that cross many countries. A smartphone, for example, may contain {components} made in a dozen places before it is assembled. This system keeps costs low, but recent disruptions have shown how {vulnerable} it can be. As a result, many companies are now trying to {diversify} their suppliers."
+    },
+    {
+      "id": "l-fib-005",
+      "title": "Tides",
+      "accent": "en-GB",
+      "text": "The tides are caused mainly by the {gravitational} pull of the Moon. As the Earth rotates, most coastlines experience two high tides and two low tides roughly every {day}. When the Sun and Moon line up, their combined pull produces especially large tides, known as spring tides, which have nothing to do with the {season}. Tides matter for shipping and fishing and, increasingly, for generating {electricity}."
+    },
+    {
+      "id": "l-fib-006",
+      "title": "Introverts",
+      "accent": "en-AU",
+      "text": "Psychologists often describe {personality} using five broad traits. One of these, extraversion, describes how much people seek {stimulation} from the world around them. Contrary to popular belief, introverts are not necessarily shy; they simply tend to {prefer} quieter settings and may feel drained after long periods of social {interaction}."
+    },
+    {
+      "id": "l-fib-007",
+      "title": "Making glass",
+      "accent": "en-GB",
+      "text": "Glass is made by heating sand, which is mostly silica, to a very high {temperature} until it melts. Other ingredients, such as soda and lime, are added to lower the melting point and make the glass more {durable}. While it is still hot, the glass can be blown, pressed or rolled into almost any {shape}. Because glass can be melted down again without losing quality, it is ideal for {recycling}."
+    },
+    {
+      "id": "l-fib-008",
+      "title": "Inflation",
+      "accent": "en-US",
+      "text": "Inflation is a general rise in {prices} across an economy over time. A small amount of inflation is usually considered healthy, and many central banks aim for a {rate} of about two per cent a year. When inflation is high, however, money loses its value quickly, which particularly hurts people on fixed {incomes}. Central banks usually respond by raising interest rates, which makes {borrowing} more expensive."
+    },
+    {
+      "id": "l-fib-009",
+      "title": "The deep ocean",
+      "accent": "en-AU",
+      "text": "We know surprisingly little about the deep ocean. Large parts of the sea floor have never been mapped in {detail}, and scientists estimate that many deep-sea species have yet to be {discovered}. Exploring these depths is difficult because of the enormous {pressure}, the cold and the complete darkness. Today, much of this work is carried out by remotely operated {vehicles}."
+    },
+    {
+      "id": "l-fib-010",
+      "title": "Gothic cathedrals",
+      "accent": "en-GB",
+      "text": "Gothic cathedrals, built in Europe from the twelfth century onwards, are famous for their height and their large {windows}. Their builders achieved this by using pointed arches, which direct weight downwards more {efficiently} than rounded ones. Flying buttresses on the outside of the building {supported} the walls, so that they could be thinner and filled with stained glass. The result was an {interior} flooded with coloured light."
+    }
+  ]
+}

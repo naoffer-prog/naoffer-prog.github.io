@@ -1,0 +1,146 @@
+{
+  "type": "sst",
+  "format": "audioText is the lecture (60–90 seconds). keyPoints estimate content.",
+  "items": [
+    {
+      "id": "sst-001",
+      "title": "Microplastics",
+      "accent": "en-GB",
+      "audioText": "Today we're going to look at microplastics, which are pieces of plastic smaller than five millimetres. Some are manufactured at that size, for example the tiny beads once used in cosmetics, but most come from larger items breaking down: plastic bags, bottles and, perhaps surprisingly, synthetic clothing, which releases fibres every time it's washed. Microplastics have now been found almost everywhere scientists have looked, from deep ocean sediments to Arctic snow, and in drinking water and food. What we don't yet know is how harmful they are to human health. Laboratory studies suggest they can cause inflammation in cells, but the doses used are often much higher than people are actually exposed to. So researchers are calling for better ways to measure exposure, while many governments are acting as a precaution, for instance by banning microbeads and encouraging filters on washing machines.",
+      "keyPoints": [
+        {"text": "Microplastics are pieces smaller than 5 mm", "match": ["microplastic", "small|five|5|millimet|tiny|mm"]},
+        {"text": "Most come from larger items and clothing breaking down", "match": ["break|clothing|clothes|fibre|fiber|bottle|bag|cosmetic|bead"]},
+        {"text": "They are found almost everywhere, including food and water", "match": ["everywhere|ocean|snow|water|food|arctic|environment"]},
+        {"text": "Their health effects are still uncertain", "match": ["unknown|unclear|not known|uncertain|don't know|do not know|not yet|health"]},
+        {"text": "Governments act as a precaution: bans and filters", "match": ["ban|filter|precaution|government"]}
+      ],
+      "model": "The lecture explained that microplastics are plastic pieces smaller than five millimetres, mostly coming from larger items and synthetic clothing breaking down. They have been found almost everywhere, including in food and water, but their effects on human health remain unclear. Researchers want better measurement, while governments are acting as a precaution by banning microbeads and encouraging washing machine filters."
+    },
+    {
+      "id": "sst-002",
+      "title": "Bilingualism and the brain",
+      "accent": "en-US",
+      "audioText": "Is speaking two languages good for your brain? For decades, researchers have tried to answer this question. Early studies suggested that bilingual children had an advantage in what psychologists call executive function, the ability to switch attention, ignore distractions and plan ahead. The idea was that constantly managing two languages gives the brain a kind of workout. However, more recent and much larger studies have often failed to find this advantage, and some researchers now argue that the original results were influenced by small samples and differences in the participants' backgrounds. There is somewhat stronger evidence that bilingualism may delay the symptoms of dementia by a few years, although this too is debated. What isn't in doubt are the practical benefits: speaking more than one language opens up opportunities for work, travel and connecting with other cultures.",
+      "keyPoints": [
+        {"text": "Topic: whether bilingualism benefits the brain", "match": ["bilingual|two languages|second language|more than one language"]},
+        {"text": "Early studies found an advantage in executive function", "match": ["executive|attention|advantage|switch|cognitive"]},
+        {"text": "Larger, recent studies often failed to confirm it", "match": ["larger|recent|fail|not find|didn't find|doubt|sample|question"]},
+        {"text": "It may delay dementia, though this is debated", "match": ["dementia|ageing|aging|alzheimer"]},
+        {"text": "Practical benefits are clear: work, travel, culture", "match": ["practical|work|job|travel|culture|career|opportunit"]}
+      ],
+      "model": "The speaker discussed whether bilingualism benefits the brain. Early studies suggested bilingual children had better executive function, but larger recent studies have often failed to confirm this, possibly because of small samples. There is stronger but debated evidence that bilingualism delays dementia. However, its practical benefits for work, travel and cultural connection are clear."
+    },
+    {
+      "id": "sst-003",
+      "title": "Automation and jobs",
+      "accent": "en-US",
+      "audioText": "Every wave of new technology brings fears of mass unemployment, and artificial intelligence is no exception. History offers some reassurance. When agriculture was mechanised, the share of people working on farms collapsed, yet new jobs appeared in factories and later in offices. Economists point out that technology tends to change the tasks within jobs rather than eliminate whole occupations. For example, cash machines were expected to replace bank tellers, but tellers moved on to advising customers instead. However, the transition can be painful. Workers whose skills become outdated may face long periods of lower pay, and the new jobs are often in different places. So the key challenge for governments is not preventing automation but helping people retrain and move into new roles.",
+      "keyPoints": [
+        {"text": "Topic: fears that automation will destroy jobs", "match": ["automat|technolog|artificial|machine", "job|work|employ|occupation"]},
+        {"text": "History: new jobs appeared after earlier changes, such as farming", "match": ["histor|past|farm|agricultur|new jobs|factor"]},
+        {"text": "Technology changes tasks rather than whole jobs (bank tellers)", "match": ["task|bank|teller|cash machine"]},
+        {"text": "The transition can be painful: outdated skills, lower pay", "match": ["painful|difficult|lower pay|outdated|hard|struggle"]},
+        {"text": "Governments should help people retrain", "match": ["retrain|train|skill|educat"]}
+      ],
+      "model": "The speaker discusses fears that automation and artificial intelligence will destroy jobs. History suggests new jobs usually appear, as happened when farming was mechanised, and technology often changes tasks rather than whole occupations, as with bank tellers. However, the transition can be painful, with outdated skills leading to lower pay. Therefore, governments should focus on helping workers retrain rather than preventing automation."
+    },
+    {
+      "id": "sst-004",
+      "title": "Language and thought",
+      "accent": "en-GB",
+      "audioText": "Does the language we speak shape the way we think? Early in the twentieth century, some scholars claimed that it determined thought completely, so that speakers of different languages lived in different mental worlds. That strong version has largely been rejected: people can clearly think about things their language has no word for. However, research supports a weaker version. For example, some languages describe directions using north, south, east and west rather than left and right, and speakers of these languages are remarkably good at keeping track of where they are. Similarly, languages that have separate basic words for light blue and dark blue seem to help their speakers tell those shades apart slightly faster. So language doesn't imprison thought, but it can make certain distinctions easier and more habitual.",
+      "keyPoints": [
+        {"text": "Topic: whether language shapes thought", "match": ["language", "think|thought|mind"]},
+        {"text": "The strong claim that language determines thought is rejected", "match": ["reject|strong|determin|completely"]},
+        {"text": "A weaker version is supported", "match": ["weak|influenc|shape|affect"]},
+        {"text": "Examples: compass directions, words for blue", "match": ["direction|north|compass|colour|color|blue|shade"]},
+        {"text": "Language makes some distinctions easier", "match": ["easier|habitual|distinction|notice"]}
+      ],
+      "model": "The lecture asks whether language shapes thought. The strong claim that language completely determines thinking has been rejected, because people can think about things they have no words for. However, a weaker version is supported: speakers who use compass directions track their location well, and languages with two words for blue help speakers distinguish shades. Language therefore makes some distinctions easier rather than limiting thought."
+    },
+    {
+      "id": "sst-005",
+      "title": "Continental drift",
+      "accent": "en-AU",
+      "audioText": "In 1912, the German scientist Alfred Wegener proposed that the continents had once been joined together and had slowly drifted apart. He pointed to the way the coastlines of South America and Africa fit together like puzzle pieces, and to matching fossils and rock formations on opposite sides of the Atlantic. Yet most geologists rejected his idea for decades, mainly because he couldn't explain what force could move entire continents. The breakthrough came in the 1950s and 1960s, when studies of the ocean floor revealed that new crust is constantly forming at mid-ocean ridges and spreading outwards. This evidence led to the theory of plate tectonics, which explains not only continental drift but also earthquakes, volcanoes and the formation of mountains. Wegener's story shows that a correct idea may need a convincing mechanism before it is accepted.",
+      "keyPoints": [
+        {"text": "Wegener proposed that the continents drifted apart", "match": ["wegener|continent|drift"]},
+        {"text": "Evidence: matching coastlines and fossils", "match": ["coast|fossil|fit|rock|puzzle"]},
+        {"text": "Rejected for decades because there was no mechanism", "match": ["reject|mechanism|force|explain"]},
+        {"text": "Ocean-floor studies led to plate tectonics", "match": ["ocean floor|sea floor|seafloor|ridge|crust|spread|plate"]},
+        {"text": "Plate tectonics also explains earthquakes, volcanoes and mountains", "match": ["earthquake|volcano|mountain"]}
+      ],
+      "model": "Wegener proposed in 1912 that the continents had drifted apart, citing matching coastlines and fossils across the Atlantic. Geologists rejected the idea for decades because he could not explain the force involved. In the 1950s and 1960s, ocean floor studies showed new crust spreading from ridges, leading to plate tectonics, which also explains earthquakes, volcanoes and mountains."
+    },
+    {
+      "id": "sst-006",
+      "title": "The power of defaults",
+      "accent": "en-US",
+      "audioText": "Behavioural economists have shown that small changes in how choices are presented can have large effects on what people do. One of the most powerful tools is the default option, meaning what happens if a person makes no active choice. Take workplace pension schemes. When employees have to sign up themselves, many never get round to it, even though they intend to save. But when companies enrol workers automatically and allow them to opt out, participation rises dramatically, often to around ninety per cent. Crucially, nobody is forced to save; the choice remains open. Critics, however, warn that defaults can also be used to steer people towards options that benefit companies rather than customers, such as subscriptions that renew automatically. So designing defaults carries real responsibility.",
+      "keyPoints": [
+        {"text": "Topic: default options shape behaviour", "match": ["default|choice|present"]},
+        {"text": "Automatic pension enrolment greatly increases saving", "match": ["pension|enrol|saving|save"]},
+        {"text": "People remain free to opt out", "match": ["opt out|opt-out|free to|forced|letting them"]},
+        {"text": "Defaults can be misused by companies", "match": ["misus|compan|subscription|steer|manipulat"]},
+        {"text": "Designing defaults is a responsibility", "match": ["responsib|careful|ethic"]}
+      ],
+      "model": "The speaker explains that default options, what happens when people make no active choice, strongly influence behaviour. Automatically enrolling employees in pension schemes raises participation to around ninety per cent, while still letting them opt out. However, companies can also use defaults to steer customers into options such as automatic subscriptions, so designing defaults carries real responsibility."
+    },
+    {
+      "id": "sst-007",
+      "title": "The story of penicillin",
+      "accent": "en-GB",
+      "audioText": "The story of penicillin is often told as a lucky accident. In 1928, Alexander Fleming returned from holiday to find that mould had contaminated one of his bacterial cultures, and that the bacteria around the mould had been killed. But the accident was only the beginning. Fleming found it difficult to produce penicillin in useful quantities, and for about a decade little progress was made. It was a team at Oxford, led by Howard Florey and Ernst Chain, who purified the drug and showed that it could cure infections in mice and then in people. During the Second World War, American companies developed methods of mass production. So penicillin wasn't the work of one lucky scientist but of many people, combining chance with years of careful research and industrial effort.",
+      "keyPoints": [
+        {"text": "Fleming noticed mould killing bacteria in 1928", "match": ["fleming|mould|mold|1928"]},
+        {"text": "Producing it was difficult and progress was slow", "match": ["difficult|hard|quantit|progress"]},
+        {"text": "An Oxford team (Florey and Chain) purified and tested it", "match": ["oxford|florey|chain|purif"]},
+        {"text": "Mass production during the Second World War", "match": ["mass|war|industr|american"]},
+        {"text": "Conclusion: the work of many people, not just luck", "match": ["many|team|not just|not only|collaborat"]}
+      ],
+      "model": "Penicillin's discovery is often described as luck: in 1928 Fleming noticed mould killing bacteria. However, producing it was difficult, and little progress was made until an Oxford team led by Florey and Chain purified it and showed it cured infections. American companies then developed mass production during the war. Penicillin therefore resulted from many people's work, not just chance."
+    },
+    {
+      "id": "sst-008",
+      "title": "Why false stories spread",
+      "accent": "en-AU",
+      "audioText": "Why do false stories spread so easily online? Research suggests that it's not simply because people are gullible. One factor is repetition: the more often we encounter a claim, the more familiar it feels, and familiarity is easily mistaken for truth. Another is emotion. Posts that provoke anger or surprise are shared more widely, and false stories are often designed to do exactly that. Interestingly, studies have found that many people share misleading content not because they believe it, but because they don't stop to think about accuracy before clicking. Simple prompts that ask users to consider whether a headline is accurate can significantly reduce the sharing of false news. So improving the information environment may depend less on correcting individual beliefs and more on encouraging people to pause before they share.",
+      "keyPoints": [
+        {"text": "Topic: why false stories spread online", "match": ["false|misinform|fake|mislead"]},
+        {"text": "Repetition makes claims feel familiar and true", "match": ["repet|repeat|familiar"]},
+        {"text": "Emotional posts are shared more", "match": ["emotion|anger|angry|surprise"]},
+        {"text": "People share without thinking about accuracy", "match": ["accura|without thinking|pause|attention"]},
+        {"text": "Accuracy prompts reduce sharing", "match": ["prompt|remind|nudge|reduce"]}
+      ],
+      "model": "The speaker explains why false stories spread online. Repetition makes claims feel familiar and therefore true, and emotional posts provoking anger or surprise are shared widely. Many people share misleading content without thinking about accuracy, so simple prompts asking users to consider accuracy reduce sharing. Encouraging people to pause before sharing may matter more than correcting beliefs."
+    },
+    {
+      "id": "sst-009",
+      "title": "Ancient DNA",
+      "accent": "en-US",
+      "audioText": "Over the past fifteen years, scientists have learned to extract DNA from bones that are tens of thousands of years old. This has transformed our understanding of human history. For example, ancient DNA has shown that most people whose ancestors lived outside Africa carry a small percentage of Neanderthal DNA, which means our ancestors interbred with Neanderthals. It has also revealed a previously unknown group of ancient humans, the Denisovans, identified largely from a single finger bone found in a Siberian cave. Closer to the present, ancient DNA has shown that prehistoric populations moved and mixed far more than archaeologists once assumed. There are limits, though. DNA survives best in cold, dry conditions, so samples from hot regions such as much of Africa are scarce, which leaves important gaps in the story.",
+      "keyPoints": [
+        {"text": "Scientists can now extract ancient DNA", "match": ["dna|genetic|genom"]},
+        {"text": "Our ancestors interbred with Neanderthals", "match": ["neanderthal|interbre"]},
+        {"text": "The Denisovans were found from a finger bone", "match": ["denisovan|finger|siberia"]},
+        {"text": "Prehistoric populations moved and mixed a lot", "match": ["mix|moved|migrat"]},
+        {"text": "Limits: DNA survives poorly in hot regions", "match": ["hot|limit|scarce|gap"]}
+      ],
+      "model": "Scientists can now extract DNA from ancient bones, transforming human history. It shows that people with ancestors outside Africa carry some Neanderthal DNA, and it revealed the Denisovans from a single finger bone. Prehistoric populations also moved and mixed more than expected. However, DNA survives poorly in hot regions, so samples from much of Africa are scarce, leaving gaps."
+    },
+    {
+      "id": "sst-010",
+      "title": "Overtourism",
+      "accent": "en-GB",
+      "audioText": "Tourism brings enormous benefits to many places, supporting jobs and helping to preserve historic buildings. But in some popular destinations, such as certain historic city centres and small islands, the number of visitors has grown so large that it's damaging the very things people come to see. This is often called overtourism. Residents complain of crowded streets and rising rents, as homes are converted into short-term holiday rentals. Fragile sites can be physically worn down by millions of feet. In response, some cities have introduced entry fees for day visitors, limits on cruise ships and restrictions on holiday rentals. Experts also suggest spreading visitors more evenly, by promoting less famous attractions and travel outside the peak season.",
+      "keyPoints": [
+        {"text": "Tourism brings benefits: jobs, preserving buildings", "match": ["benefit|job|econom|preserv|income"]},
+        {"text": "Overtourism damages popular destinations", "match": ["overtourism|too many|damag"]},
+        {"text": "Residents face crowding and rising rents", "match": ["rent|resident|housing|crowd"]},
+        {"text": "Responses: entry fees, cruise limits, rental rules", "match": ["fee|limit|restrict|cruise"]},
+        {"text": "Spread visitors across places and seasons", "match": ["spread|less famous|season|evenly|off-peak|off peak"]}
+      ],
+      "model": "Although tourism supports jobs and helps preserve historic buildings, overtourism is damaging some popular destinations. Residents suffer crowded streets and rising rents as homes become holiday rentals, and fragile sites are worn down. Some cities have responded with entry fees, limits on cruise ships and rental restrictions, while experts recommend spreading visitors to less famous attractions and outside peak season."
+    }
+  ]
+}

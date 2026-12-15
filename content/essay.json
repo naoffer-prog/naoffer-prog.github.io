@@ -1,0 +1,181 @@
+{
+  "type": "essay",
+  "format": "prompt is the essay question. keyPoints estimate content; model is a sample answer or plan.",
+  "items": [
+    {
+      "id": "essay-001",
+      "title": "Free university education",
+      "prompt": "Some people believe university education should be free for all students, while others think students should pay for their own studies. Discuss both views and give your own opinion.",
+      "keyPoints": [
+        {
+          "text": "The case for free education (access, equality, less debt)",
+          "match": ["free", "access|equal|opportunit|afford|everyone|poor|disadvantag|debt"]
+        },
+        {
+          "text": "The case for paying (cost to taxpayers, personal benefit)",
+          "match": ["pay|fee|tuition", "tax|government|fund|budget|value|responsib|benefit|earn"]
+        },
+        {"text": "Your own clear opinion", "match": ["i believe|i think|in my opinion|in my view|i would argue|i agree|personally|i am convinced"]},
+        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+      ],
+      "model": "Whether university should be free is a question that divides governments and families alike. While there are strong arguments on both sides, I believe that tuition should be free or heavily subsidised, with students contributing in other ways.\n\nThose who support free education argue that it widens access. When tuition is free, talented students from low-income families are not discouraged by the prospect of large debts, and society benefits from a more skilled workforce. Countries such as Germany, which charge little or no tuition, show that free higher education can be sustainable.\n\nOn the other hand, critics point out that university is expensive to provide, and that graduates usually earn more than non-graduates over their lifetimes. From this perspective, it seems unfair to ask all taxpayers, including those who never attended university, to pay for a private benefit. Charging fees may also encourage students to choose their courses more carefully.\n\nIn my view, the benefits of an educated population are shared by everyone, so the cost should largely be shared too. However, a fair compromise would be to make tuition free while asking higher-earning graduates to repay part of the cost through the tax system.\n\nIn conclusion, although paying for university has some logic, free tuition supported by graduate contributions offers the best balance between fairness and opportunity."
+    },
+    {
+      "id": "essay-002",
+      "title": "Working from home",
+      "prompt": "Technology has made it easier for people to work from home. Do the advantages of remote work outweigh the disadvantages?",
+      "keyPoints": [
+        {"text": "Advantages (no commute, flexibility, work–life balance)", "match": ["commut|flexib|balance|productiv|save time|saves time|cost"]},
+        {
+          "text": "Disadvantages (isolation, communication, blurred boundaries)",
+          "match": ["isolat|lonel|communicat|distract|boundar|teamwork|collaborat"]
+        },
+        {"text": "Your own clear opinion", "match": ["i believe|i think|in my opinion|in my view|i would argue|i agree|personally|outweigh"]},
+        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+      ],
+      "model": "Sample plan. Introduction: remote work is now common; state your view (e.g., the advantages outweigh the disadvantages when work is well organised). Body 1, advantages: no commute saves time and money; flexibility improves work–life balance; employers can hire from anywhere. Example: a parent who can work school hours. Body 2, disadvantages: isolation and weaker teamwork; home distractions; work and personal life blur. Show how they can be reduced: regular office days, clear working hours. Conclusion: restate your view and the condition (good organisation, some face-to-face time)."
+    },
+    {
+      "id": "essay-003",
+      "title": "Public transport or roads?",
+      "prompt": "Governments should spend more money on public transport than on building new roads. To what extent do you agree or disagree?",
+      "keyPoints": [
+        {
+          "text": "Benefits of public transport (less pollution and congestion)",
+          "match": ["public transport|bus|train|rail|metro", "pollut|emission|congestion|traffic|environment|climate"]
+        },
+        {
+          "text": "The case for roads (rural areas, freight, flexibility)",
+          "match": ["road|car|highway", "rural|freight|goods|flexib|countryside|remote"]
+        },
+        {
+          "text": "Your own clear position",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|to a large extent"
+          ]
+        },
+        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+      ],
+      "model": "Sample plan. Introduction: state how far you agree (e.g., largely agree, with exceptions). Body 1, why public transport deserves more funding: moves more people per lane, cuts emissions and congestion, helps people who can't drive. Example: a new metro line reducing city traffic. Body 2, why roads still matter: rural areas without rail, freight and emergency services, maintaining existing roads safely. Conclusion: in cities prioritise public transport; keep investing in essential road maintenance and rural links."
+    },
+    {
+      "id": "essay-004",
+      "title": "Technology in the classroom",
+      "prompt": "Some people think that technology such as laptops and tablets improves learning in schools, while others believe it distracts students. Discuss both views and give your own opinion.",
+      "keyPoints": [
+        {
+          "text": "How technology can improve learning",
+          "match": ["technolog|laptop|tablet|computer|digital", "improve|help|access|interactive|benefit|skill"]
+        },
+        {"text": "How technology can distract students", "match": ["distract|social media|games|attention|focus|concentrat"]},
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+      ],
+      "model": "Sample plan. Introduction: laptops and tablets are now common in classrooms; state your view (e.g., technology helps when teachers guide how it is used). Body 1, benefits: instant access to information; interactive tools and simulations; digital skills needed for work. Example: a science class using simulations to see experiments that would be too dangerous in a lab. Body 2, problems: games and social media distract students; less deep reading and handwriting; unequal access at home. Example: students checking messages during lessons. Conclusion: technology improves learning when it is used with clear rules and a clear purpose."
+    },
+    {
+      "id": "essay-005",
+      "title": "Space exploration",
+      "prompt": "Some people believe that governments should spend money on space exploration, while others think this money should be spent on solving problems on Earth. Discuss both views and give your own opinion.",
+      "keyPoints": [
+        {
+          "text": "Arguments for space exploration (science, technology, inspiration)",
+          "match": ["space", "science|technolog|discover|innovat|inspir|satellite"]
+        },
+        {
+          "text": "Arguments for spending on problems on Earth (poverty, health, climate)",
+          "match": ["poverty|health|hunger|education|climate|problems on earth"]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+      ],
+      "model": "Sample plan. Introduction: space programmes cost billions; state your view (e.g., a moderate level of spending is justified because space research also helps life on Earth). Body 1, for space: new technology (satellites for weather forecasting, GPS, communications); scientific discovery; inspiring young people to study science. Example: satellite data used to monitor crops and climate. Body 2, for Earth first: urgent needs such as poverty, health care and climate change; the money could save lives now. Example: the cost of one mission compared with a national vaccination programme. Conclusion: balance both, and focus space spending on research that benefits people on Earth."
+    },
+    {
+      "id": "essay-006",
+      "title": "Renting or buying a home",
+      "prompt": "In many countries, young people are choosing to rent rather than buy a home. Is this a positive or negative development? Give reasons and examples to support your answer.",
+      "keyPoints": [
+        {"text": "Advantages of renting (flexibility, lower upfront cost)", "match": ["rent", "flexib|move|deposit|cost|cheap|maintenance"]},
+        {"text": "Disadvantages of renting (no ownership, insecurity)", "match": ["own|secur|investment|landlord|wealth"]},
+        {"text": "Your clear position", "match": ["positive|negative|i believe|i think|in my opinion|in my view|personally"]},
+        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+      ],
+      "model": "Sample plan. Introduction: house prices have risen faster than wages, so more young people rent; state your view (e.g., it is mostly negative because it is often not a free choice). Body 1, advantages: flexibility to move for work or study; no large deposit; no repair costs. Example: a graduate who moves city for a first job. Body 2, disadvantages: rent payments build no wealth; less security because landlords can sell or raise rents; harder to settle and start a family. Example: tenants forced to move several times in a few years. Conclusion: renting suits some young people, but governments should make buying a realistic option."
+    },
+    {
+      "id": "essay-007",
+      "title": "Students with part-time jobs",
+      "prompt": "Many university students now work part-time while they study. What are the advantages and disadvantages of this? Give your own opinion.",
+      "keyPoints": [
+        {"text": "Advantages (money, experience, skills)", "match": ["part-time|part time|job|work", "money|experience|skill|independen|financ"]},
+        {"text": "Disadvantages (less time, stress, lower grades)", "match": ["time|stress|tired|grade|marks|exhaust"]},
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+      ],
+      "model": "Sample plan. Introduction: rising costs mean many students work; state your view (e.g., a limited number of hours is beneficial). Body 1, advantages: income reduces debt; work experience and skills such as teamwork and time management; a stronger CV. Example: a student working in a café who learns customer service. Body 2, disadvantages: less time for study and rest; stress and tiredness; lower grades if hours are too long. Example: a student working night shifts before exams. Conclusion: part-time work is positive if it stays at around 10 to 15 hours a week."
+    },
+    {
+      "id": "essay-008",
+      "title": "Advertising aimed at children",
+      "prompt": "Advertising aimed at children should be banned. To what extent do you agree or disagree?",
+      "keyPoints": [
+        {
+          "text": "Reasons for a ban (children are vulnerable, unhealthy products, pressure on parents)",
+          "match": ["child", "vulnerab|influenc|unhealthy|junk|pressure|persuad|manipul"]
+        },
+        {"text": "Reasons against a ban (parents' role, freedom, useful products)", "match": ["parent|freedom|business|education|responsib"]},
+        {"text": "Your clear position", "match": ["i agree|i disagree|i partly agree|i strongly|to some extent|in my opinion|i believe|i think"]},
+        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+      ],
+      "model": "Sample plan. Introduction: children see many adverts online and on TV; state your position (e.g., I largely agree, especially for unhealthy food). Body 1, for a ban: young children cannot recognise persuasion; adverts for sugary food contribute to obesity; children pressure parents to buy. Example: countries that restrict food advertising during children's programmes. Body 2, against a full ban: parents can teach children about advertising; some adverts promote useful products such as books; a ban is hard to enforce online. Conclusion: ban adverts for unhealthy products aimed at young children, and teach media literacy in schools."
+    },
+    {
+      "id": "essay-009",
+      "title": "Is history worth studying?",
+      "prompt": "Some people think that studying history is a waste of time for students today, because the world has changed so much. Others think it is essential. Discuss both views and give your own opinion.",
+      "keyPoints": [
+        {"text": "Why some think history is less useful", "match": ["history", "waste|irrelevant|useless|outdated|practical|changed"]},
+        {
+          "text": "Why history is valuable (lessons, identity, critical thinking)",
+          "match": ["lesson|mistake|identity|culture|understand|critical|evidence"]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+      ],
+      "model": "Sample plan. Introduction: schools have limited time, and some say practical subjects matter more; state your view (e.g., history is essential). Body 1, the critics' view: technology and society change quickly; students need job-related skills such as coding. Example: careers in technology that did not exist twenty years ago. Body 2, the value of history: it explains how today's world developed; it teaches lessons from past mistakes; it trains critical thinking about sources and evidence. Example: learning to judge propaganda helps students judge misinformation today. Conclusion: history remains essential, especially if it is taught through skills as well as facts."
+    },
+    {
+      "id": "essay-010",
+      "title": "Taxing unhealthy food",
+      "prompt": "Some people believe that governments should tax unhealthy foods, such as sugary drinks and fast food, to improve public health. Do you agree or disagree? Give reasons and examples.",
+      "keyPoints": [
+        {"text": "Arguments for a tax (health, obesity, funding)", "match": ["tax", "health|obesity|sugar|disease|fund|revenue"]},
+        {"text": "Arguments against (unfair to poorer people, freedom of choice)", "match": ["poor|low-income|low income|unfair|freedom|choice"]},
+        {"text": "Your clear position", "match": ["i agree|i disagree|i partly agree|i strongly|in my opinion|i believe|i think|personally"]},
+        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+      ],
+      "model": "Sample plan. Introduction: diet-related diseases such as obesity and diabetes are rising; state your position (e.g., I agree, if the money is used well). Body 1, for a tax: higher prices reduce consumption; companies reformulate products with less sugar; the money can fund health services. Example: sugar taxes that led manufacturers to cut sugar in soft drinks. Body 2, against: it hits low-income families hardest; it limits personal choice; education may work better. Conclusion: a tax is justified if combined with cheaper healthy food and health education."
+    }
+  ]
+}

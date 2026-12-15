@@ -1,0 +1,156 @@
+{
+  "type": "l-mcs",
+  "format": "audioText is read aloud. answer is the index (counting from 0) of the correct option.",
+  "items": [
+    {
+      "id": "l-mcs-001",
+      "title": "A little exercise goes a long way",
+      "accent": "en-US",
+      "audioText": "One of the most surprising findings in recent research on exercise is how much benefit comes from relatively small amounts of activity. People who move from doing no exercise at all to doing even fifteen to twenty minutes of brisk walking a day see substantial improvements in health, including a lower risk of heart disease. Additional exercise does bring further benefits, but the gains become smaller as the amount increases. So, from a public health perspective, the priority is encouraging inactive people to do a little, rather than persuading active people to do more.",
+      "question": "What is the speaker's main point?",
+      "options": [
+        "Only intense exercise produces real health benefits.",
+        "The greatest health gains come when inactive people start doing some exercise.",
+        "Active people should double the amount of exercise they do.",
+        "Walking is less effective than other forms of exercise."
+      ],
+      "answer": 1,
+      "explanation": "The speaker's conclusion is that the priority is getting inactive people to do a little."
+    },
+    {
+      "id": "l-mcs-002",
+      "title": "Diaries as evidence",
+      "accent": "en-GB",
+      "audioText": "In today's session I want to explain why historians are cautious about using personal diaries as evidence. Diaries can be wonderfully vivid. They tell us what ordinary people ate, what they worried about, and how they reacted to major events. But a diary reflects one person's point of view, and writers may leave things out, exaggerate, or even write with a future reader in mind. So historians usually compare diaries with other sources, such as official records, newspapers and letters, before drawing firm conclusions.",
+      "question": "Why, according to the speaker, are historians cautious about diaries?",
+      "options": [
+        "Diaries rarely describe everyday life.",
+        "Diaries are usually written long after the events they describe.",
+        "Diaries present a single point of view that may be incomplete or biased.",
+        "Diaries were mostly kept by government officials."
+      ],
+      "answer": 2,
+      "explanation": "The speaker says a diary reflects one person's view and writers may leave things out or exaggerate. A contradicts the speaker, who says diaries show what ordinary people ate and worried about."
+    },
+    {
+      "id": "l-mcs-003",
+      "title": "Free public transport",
+      "accent": "en-AU",
+      "audioText": "Many cities are experimenting with free public transport. The idea is appealing: removing fares should encourage people to leave their cars at home, reducing traffic and pollution. Results so far have been mixed, however. In several cities, passenger numbers rose sharply, but many of the new passengers were people who previously walked or cycled, rather than drivers. To persuade drivers to switch, it seems that frequent, reliable services matter at least as much as price.",
+      "question": "What does the speaker suggest about free public transport?",
+      "options": [
+        "It has removed car traffic in most cities that have tried it.",
+        "It mainly attracts people who used to drive.",
+        "It may not change drivers' behaviour unless services are also frequent and reliable.",
+        "It has caused passenger numbers to fall."
+      ],
+      "answer": 2,
+      "explanation": "New passengers were mostly former walkers and cyclists; to win over drivers, frequency and reliability matter as much as price."
+    },
+    {
+      "id": "l-mcs-004",
+      "title": "Returning museum objects",
+      "accent": "en-GB",
+      "audioText": "In recent years, a growing number of museums in Europe and North America have returned objects to the countries or communities they were taken from, often during the colonial period. Supporters argue that these objects have deep cultural or religious meaning for the communities that made them, and that keeping them is a continuing injustice. Some museum directors worried that returns would empty their galleries. In practice, though, many returns have led to new partnerships, such as shared exhibitions, loans and joint research, which benefit both sides.",
+      "question": "What does the speaker suggest about returning museum objects?",
+      "options": [
+        "It has emptied most museum galleries.",
+        "Museum directors have all supported it from the start.",
+        "It only happens with objects of no cultural value.",
+        "It can lead to cooperation that benefits both museums and communities."
+      ],
+      "answer": 3,
+      "explanation": "The final sentence describes new partnerships that 'benefit both sides'. The fear of empty galleries (A) has not come true."
+    },
+    {
+      "id": "l-mcs-005",
+      "title": "Space junk",
+      "accent": "en-US",
+      "audioText": "Thousands of satellites now orbit the Earth, along with millions of pieces of debris, from old rocket stages to flecks of paint. Because objects in orbit travel at extremely high speeds, even a tiny fragment can seriously damage a working satellite. The real danger is a chain reaction: each collision creates more debris, which increases the chance of further collisions. Space agencies are therefore developing ways to remove large pieces of junk and requiring new satellites to leave orbit at the end of their working lives.",
+      "question": "What is the speaker's main concern?",
+      "options": [
+        "Satellites are too expensive to launch.",
+        "Collisions could create more debris and lead to further collisions.",
+        "Paint on satellites is harmful to the atmosphere.",
+        "Old rockets often fall on populated areas."
+      ],
+      "answer": 1,
+      "explanation": "The speaker calls the chain reaction of collisions 'the real danger'."
+    },
+    {
+      "id": "l-mcs-006",
+      "title": "Ten thousand hours?",
+      "accent": "en-AU",
+      "audioText": "You may have heard that it takes ten thousand hours of practice to become an expert at anything. The idea became popular through a bestselling book, but it oversimplifies the original research. The studies of musicians it was based on reported an average, and individuals varied widely. More importantly, the researchers stressed that the type of practice matters: deliberate practice, which focuses on specific weaknesses with feedback from a teacher, is far more valuable than simply repeating what you can already do.",
+      "question": "What point does the speaker make about the 'ten thousand hours' idea?",
+      "options": [
+        "It applies exactly to every skill.",
+        "Musicians need fewer hours of practice than athletes.",
+        "The quality of practice matters more than a fixed number of hours.",
+        "Feedback from teachers slows down progress."
+      ],
+      "answer": 2,
+      "explanation": "The speaker says the idea oversimplifies the research and that 'the type of practice matters'."
+    },
+    {
+      "id": "l-mcs-007",
+      "title": "Charging electric cars",
+      "accent": "en-GB",
+      "audioText": "A common concern about electric cars is that charging millions of them will overwhelm the electricity grid. In reality, the picture depends largely on when people charge. Most cars sit parked for more than twenty hours a day, and if they're charged overnight, when demand for electricity is low, the existing grid can handle a large number of them. Problems arise mainly if everyone charges at the same time in the early evening. That's why many energy companies now offer cheaper rates for night-time charging.",
+      "question": "What is the speaker's main point?",
+      "options": [
+        "The effect of electric cars on the grid depends mainly on when they are charged.",
+        "Electric cars will inevitably overload the grid.",
+        "Most electric cars are driven for twenty hours a day.",
+        "Energy companies charge more for electricity at night."
+      ],
+      "answer": 0,
+      "explanation": "'The picture depends largely on when people charge.' C and D reverse details from the talk."
+    },
+    {
+      "id": "l-mcs-008",
+      "title": "The first writing",
+      "accent": "en-US",
+      "audioText": "Writing seems to have been invented independently in several places, including Mesopotamia, China and Central America. In Mesopotamia, the earliest written records weren't poems or stories but accounts: lists of goods such as grain and livestock, recorded on clay tablets. Over many centuries, these simple symbols developed into a full writing system capable of recording laws, letters and literature. So, interestingly, one of humanity's greatest inventions seems to have started as a form of bookkeeping.",
+      "question": "According to the speaker, what were the earliest written records in Mesopotamia?",
+      "options": [
+        "Religious poems",
+        "Letters between kings",
+        "Laws carved in stone",
+        "Records of goods such as grain and animals"
+      ],
+      "answer": 3,
+      "explanation": "The earliest records were 'accounts: lists of goods such as grain and livestock'. Laws and letters came later."
+    },
+    {
+      "id": "l-mcs-009",
+      "title": "Why skyscrapers sway",
+      "accent": "en-AU",
+      "audioText": "Visitors to the top floors of skyscrapers are sometimes alarmed to feel the building move slightly in strong winds. In fact, this flexibility is deliberate. A building that was completely rigid would have to resist the full force of the wind and could crack. Instead, tall buildings are designed to sway a small amount. To stop the movement becoming uncomfortable, some contain a tuned mass damper: a huge weight near the top that moves against the sway and reduces it.",
+      "question": "Why are tall buildings designed to sway?",
+      "options": [
+        "To make them cheaper to build",
+        "Because complete rigidity could lead to damage",
+        "To give visitors a more exciting experience",
+        "Because heavy weights must be placed near the top"
+      ],
+      "answer": 1,
+      "explanation": "A completely rigid building 'would have to resist the full force of the wind and could crack'. The weight (D) reduces the sway; it is not the reason for it."
+    },
+    {
+      "id": "l-mcs-010",
+      "title": "Food waste",
+      "accent": "en-GB",
+      "audioText": "Roughly a third of all food produced in the world is lost or wasted. Where this happens differs between countries. In lower-income countries, much of the loss occurs early, during harvesting, storage and transport, because of a lack of refrigeration and good roads. In richer countries, by contrast, a large share is thrown away by shops and households, often because of confusion over date labels or because people simply buy more than they need. So the solutions need to be different: better storage and infrastructure in some places, and changes in consumer behaviour in others.",
+      "question": "What is the speaker's main point about food waste?",
+      "options": [
+        "Food waste happens mainly in households everywhere.",
+        "Date labels are the main cause of food waste worldwide.",
+        "Its causes differ between poorer and richer countries, so solutions must differ too.",
+        "Refrigeration has solved food waste in lower-income countries."
+      ],
+      "answer": 2,
+      "explanation": "The talk contrasts early losses in lower-income countries with household waste in richer ones and concludes that 'the solutions need to be different'."
+    }
+  ]
+}

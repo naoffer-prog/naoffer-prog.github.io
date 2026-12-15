@@ -1,0 +1,56 @@
+{
+  "type": "rw-fib",
+  "format": "In text, each {correct|wrong|wrong|wrong} becomes a dropdown. Put the correct option first; the site shuffles them.",
+  "items": [
+    {
+      "id": "rw-fib-001",
+      "title": "Green space in cities",
+      "text": "Over the past two decades, city planners have {increasingly|increase|increased|increasing} recognised that parks are not simply decorative. Research {suggests|denies|pretends|requires} that residents who live within walking distance of green space report lower levels of stress and are more likely to exercise regularly. Trees also {lower|raise|deepen|widen} summer temperatures by providing shade and releasing moisture into the air, an effect that is especially valuable in dense neighbourhoods with little natural cover. However, the benefits are not evenly {distributed|distributing|distribution|distribute}: wealthier districts typically enjoy far more green space per person than poorer ones. As a result, many cities now {prioritise|postpone|prohibit|overlook} new parks in areas where access has historically been limited."
+    },
+    {
+      "id": "rw-fib-002",
+      "title": "Sleep and memory",
+      "text": "Scientists have long {suspected|suspicious|suspicion|suspecting} that sleep plays an important role in learning. During deep sleep, the brain appears to replay experiences from the day, {strengthening|weakening|ignoring|erasing} the connections between neurons that store new information. In one well-known type of experiment, participants learn a list of words in the evening and are tested the next morning; those who sleep {between|among|beyond|despite} the two sessions consistently recall more words than those who stay awake for the same period. These findings have {practical|practise|practically|practicality} implications for students, who often sacrifice sleep in order to study late into the night. Ironically, the hours {spent|spending|spend|to spend} revising may be less useful than the rest that is lost."
+    },
+    {
+      "id": "rw-fib-003",
+      "title": "The first paper money",
+      "text": "Paper money was first used in China more than a thousand years ago, {when|where|which|whom} merchants began exchanging written receipts instead of carrying heavy strings of coins. Over time, the government {assumed|presumed|resumed|consumed} responsibility for issuing these notes, which helped to {standardise|standard|standardly|standards} their value. When European travellers described the system, many readers found it difficult to {believe|believing|belief|believable} that paper could be worth as much as gold. Today, of course, most money exists {neither|either|both|nor} as coins nor as notes, but simply as numbers in a bank's computer system."
+    },
+    {
+      "id": "rw-fib-004",
+      "title": "Why we procrastinate",
+      "text": "Procrastination is often {dismissed|admired|rewarded|encouraged} as simple laziness, but many psychologists now regard it as a problem of managing emotions. When a task feels boring, difficult or {threatening|threatened|threat|threaten} to our self-esteem, putting it off brings immediate relief from those unpleasant feelings. The price is paid {later|already|rarely|elsewhere}, when deadlines approach and stress rises sharply. Research suggests that breaking a task into small steps and {focusing|focus|focused|focuses} on the very first action, rather than the whole project, makes it easier to begin. Being kind to yourself after a delay also {appears|appear|appearing|appearance} to reduce the chance of delaying again."
+    },
+    {
+      "id": "rw-fib-005",
+      "title": "Desalination",
+      "text": "Desalination, the process of removing salt from seawater, has become a major {source|cause|result|sign} of drinking water in dry regions such as the Middle East. Most modern plants use reverse osmosis, in which water is {forced|forcing|force|forces} through membranes that allow water molecules to pass but block salt. Although the technology has become far more efficient, it still {requires|acquires|inquires|retires} large amounts of energy. Another concern is the very salty brine that is left over, which can harm marine life if it is {released|relieved|related|reduced} into the sea without being diluted. Researchers are therefore exploring ways to power plants with renewable energy and to find {uses|users|useful|using} for the brine."
+    },
+    {
+      "id": "rw-fib-006",
+      "title": "The Silk Road",
+      "text": "The Silk Road was not a single road but a {network|barrier|summit|surface} of trade routes that linked China with Central Asia, the Middle East and Europe for more than a thousand years. Although silk gave the routes their name, merchants {traded|traced|treated|trained} a wide range of goods, including spices, paper, glass and horses. Few traders travelled the entire distance; instead, goods were usually passed from one merchant to another {along|across|among|against} the way. Just as importantly, the routes carried ideas, religions and technologies, so the Silk Road played a central {role|roll|rule|rail} in the exchange of knowledge between distant cultures."
+    },
+    {
+      "id": "rw-fib-007",
+      "title": "Microfinance",
+      "text": "Microfinance refers to small loans made to people who have no {access|excess|assess|success} to ordinary banks. The idea {attracted|attracting|attraction|attractive} worldwide attention in the 1980s and 1990s, when organisations in Bangladesh showed that very poor borrowers, many of them women, usually repaid their loans {reliably|reliable|reliance|relied}. Supporters hoped microfinance would lift millions out of poverty. Later studies, however, found more {modest|massive|moist|modern} effects: loans helped some families manage risks and smooth their income, but on average they did not {transform|transmit|transfer|translate} household earnings."
+    },
+    {
+      "id": "rw-fib-008",
+      "title": "Citizen science",
+      "text": "Citizen science involves members of the public in genuine research projects. Volunteers might count birds in their gardens, classify galaxies in telescope images or {record|recall|repeat|resign} the dates on which local plants come into flower. Because thousands of people can take part, these projects can {gather|gathering|gathered|gathers} data on a scale that professional scientists could never achieve alone. Critics once {questioned|questioning|question|questions} the accuracy of data collected by amateurs, but careful training and checking have shown that volunteer data can be highly reliable. Many participants also report that the experience {deepens|deepen|deep|depth} their interest in science."
+    },
+    {
+      "id": "rw-fib-009",
+      "title": "Daylight in buildings",
+      "text": "Architects have long understood that natural light affects how people feel inside a building. Offices with large windows tend to have fewer complaints about headaches and {fatigue|fatal|fate|fatty}, and some studies have linked daylight in classrooms to better {concentration|consideration|construction|consultation} among pupils. Designing for daylight is not simple, however. Too much direct sun can cause glare and overheating, so designers must {balance|bounce|blame|borrow} the benefits of light against the need for comfort. Features such as light shelves, which {reflect|reject|respect|retract} sunlight deep into a room, can help to achieve this."
+    },
+    {
+      "id": "rw-fib-010",
+      "title": "Fermentation",
+      "text": "Fermentation is one of the oldest methods of preserving food. During the process, microorganisms such as yeast and bacteria {convert|convict|convey|confirm} sugars into acids, gases or alcohol. The acidic conditions that result make it {difficult|different|diffident|dutiful} for harmful bacteria to grow, which is why fermented foods like yoghurt, kimchi and sauerkraut can be stored for a long time. Fermentation also {alters|alter|altering|alteration} the flavour and texture of food, and in some cases it makes nutrients easier for the body to absorb. Recently, interest has grown in the possible {effects|affects|efforts|defects} of fermented foods on gut health."
+    }
+  ]
+}

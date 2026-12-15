@@ -1,0 +1,253 @@
+{
+  "type": "di",
+  "format": "chart is drawn by the site (kind: bar, line, pie or table). keyPoints: each point is covered when every match group appears in the answer; alternatives are separated by | and match from the start of a word.",
+  "items": [
+    {
+      "id": "di-001",
+      "title": "Study hours by year",
+      "chart": {
+        "kind": "bar",
+        "title": "Average weekly study hours, by year of degree",
+        "unit": "hours",
+        "categories": ["Year 1", "Year 2", "Year 3", "Year 4"],
+        "series": [
+          {"name": "Study hours", "values": [14, 17, 21, 26]}
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {"text": "What it shows: weekly study hours in each year", "match": ["hour", "stud"]},
+        {"text": "The trend: study time rises every year", "match": ["increas|rise|rises|rose|grow|grew|go up|goes up|went up|climb"]},
+        {"text": "Lowest: about 14 hours in Year 1", "match": ["14|fourteen"]},
+        {"text": "Highest: about 26 hours in Year 4", "match": ["26|twenty six|twenty-six"]},
+        {"text": "Conclusion: final-year students study nearly twice as much", "match": ["twice|double|two times"]}
+      ],
+      "model": "This bar chart shows how many hours a week students spend studying in each year of their degree. Study time rises steadily, from about 14 hours in the first year to 17 in the second and 21 in the third, reaching a peak of 26 hours in the final year. Overall, final-year students study nearly twice as much as first-year students, probably because their coursework becomes more demanding."
+    },
+    {
+      "id": "di-002",
+      "title": "Temperatures in Madrid and Sydney",
+      "chart": {
+        "kind": "line",
+        "title": "Average temperature through the year (°C)",
+        "unit": "°C",
+        "categories": ["Jan", "Mar", "May", "Jul", "Sep", "Nov"],
+        "series": [
+          {"name": "Madrid", "values": [6, 11, 18, 26, 21, 10]},
+          {"name": "Sydney", "values": [23, 22, 16, 13, 16, 20]}
+        ],
+        "yMax": 30,
+        "note": "Approximate averages"
+      },
+      "keyPoints": [
+        {"text": "What it compares: temperatures in Madrid and Sydney", "match": ["madrid", "sydney"]},
+        {"text": "Madrid peaks in July at about 26°C", "match": ["july", "26|twenty six|peak|highest|warmest|hottest"]},
+        {
+          "text": "The pattern is reversed: Sydney is warmest in January",
+          "match": ["opposite|reverse|revers|contrast|whereas|southern hemisphere|january"]
+        },
+        {
+          "text": "Sydney changes less, staying between about 13 and 23°C",
+          "match": ["13|thirteen|23|twenty three|less|stable|steady|smaller|narrow"]
+        },
+        {"text": "Conclusion: the seasons are opposite in the two cities", "match": ["season"]}
+      ],
+      "model": "This line graph compares average temperatures in Madrid and Sydney through the year. Madrid is coldest in January at about 6 degrees and warms steadily to a peak of around 26 degrees in July. Sydney shows the opposite pattern: it is warmest in January at about 23 degrees and coolest in July at around 13. Overall, the two cities have opposite seasons, and Sydney's temperatures vary much less than Madrid's."
+    },
+    {
+      "id": "di-003",
+      "title": "Travel to campus",
+      "chart": {
+        "kind": "pie",
+        "title": "How students travel to campus",
+        "slices": [
+          {"label": "Bus", "value": 34},
+          {"label": "Walking", "value": 26},
+          {"label": "Car", "value": 18},
+          {"label": "Bicycle", "value": 14},
+          {"label": "Train", "value": 8}
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {"text": "What it shows: how students get to campus", "match": ["travel|transport|get to|commut", "campus|university|college"]},
+        {"text": "The bus is the most popular, about a third", "match": ["bus", "34|third|most|largest|biggest|popular"]},
+        {"text": "Walking is second, about a quarter", "match": ["walk", "26|quarter|second"]},
+        {"text": "The train is least used, 8%", "match": ["train", "8|eight|least|smallest|lowest|fewest"]},
+        {"text": "Conclusion: most students don't drive", "match": ["majority|most students|more than half|over half|only 18|few drive|minority"]}
+      ],
+      "model": "This pie chart shows how students travel to campus. The bus is the most popular option, used by just over a third of students, followed by walking at 26 percent. Eighteen percent drive, 14 percent cycle and only 8 percent take the train, the least common choice. Overall, the large majority of students use public transport or travel actively rather than by car."
+    },
+    {
+      "id": "di-004",
+      "title": "Smartphone ownership by age",
+      "chart": {
+        "kind": "table",
+        "title": "Smartphone ownership by age group (%)",
+        "columns": ["Age group", "2015", "2025"],
+        "rows": [
+          ["18–29", "86", "97"],
+          ["30–49", "83", "95"],
+          ["50–64", "64", "89"],
+          ["65 and over", "30", "71"]
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {"text": "What it shows: smartphone ownership by age, 2015 and 2025", "match": ["smartphone|phone", "age"]},
+        {"text": "Ownership rose in every age group", "match": ["increas|rose|rise|grew|higher|went up|every"]},
+        {"text": "The youngest group owns the most, 97% in 2025", "match": ["18|youngest|young", "97|highest|most"]},
+        {
+          "text": "The oldest group grew the most, from 30% to 71%",
+          "match": ["65|oldest|older|elderly", "30|71|biggest|largest|doubl|more than doubl"]
+        },
+        {"text": "Conclusion: the gap between age groups narrowed", "match": ["gap|difference", "narrow|smaller|clos|reduc|shrank|shrunk"]}
+      ],
+      "model": "This table shows the percentage of people in four age groups who owned a smartphone in 2015 and 2025. Ownership increased in every group. Young adults aged 18 to 29 had the highest rate, rising from 86 to 97 percent, while the biggest change was among people aged 65 and over, whose ownership more than doubled from 30 to 71 percent. Overall, the gap between younger and older people narrowed considerably."
+    },
+    {
+      "id": "di-005",
+      "title": "Internet use by age",
+      "chart": {
+        "kind": "bar",
+        "title": "Average daily internet use, by age group",
+        "unit": "hours",
+        "categories": ["16–24", "25–34", "35–54", "55+"],
+        "series": [
+          {"name": "Weekdays", "values": [6, 5, 4, 3]},
+          {"name": "Weekends", "values": [8, 6, 4, 3]}
+        ],
+        "yMax": 10,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {"text": "What it shows: daily internet use by age group", "match": ["internet|online", "age|group"]},
+        {"text": "The trend: use falls as age rises", "match": ["fall|falls|declin|decreas|less|lower|drops"]},
+        {"text": "Highest: 16–24-year-olds at weekends, about 8 hours", "match": ["8|eight"]},
+        {"text": "Lowest: over-55s, about 3 hours", "match": ["3|three"]},
+        {"text": "Weekend use is equal to or higher than weekday use", "match": ["weekend"]}
+      ],
+      "model": "This bar chart compares daily internet use on weekdays and weekends across four age groups. Use falls steadily with age. People aged 16 to 24 are online the most, about 6 hours on weekdays and 8 hours at weekends, while those over 55 use the internet for only about 3 hours. In every group, weekend use is equal to or higher than weekday use."
+    },
+    {
+      "id": "di-006",
+      "title": "International students",
+      "chart": {
+        "kind": "line",
+        "title": "International students at a university, 2016–2024",
+        "unit": "students",
+        "categories": ["2016", "2018", "2020", "2022", "2024"],
+        "series": [
+          {"name": "International students", "values": [3200, 3800, 2100, 4100, 5200]}
+        ],
+        "yMax": 6000,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {"text": "What it shows: international students, 2016–2024", "match": ["international", "student"]},
+        {"text": "An early rise from about 3,200 to 3,800", "match": ["2016", "rose|increas|grew|rise|went up"]},
+        {"text": "A sharp fall to about 2,100 in 2020", "match": ["2020", "fall|fell|drop|declin|decreas"]},
+        {"text": "Recovery to a peak of about 5,200 in 2024", "match": ["2024", "peak|highest|recover"]},
+        {"text": "Conclusion: overall growth", "match": ["overall|in general|in summary|in conclusion"]}
+      ],
+      "model": "This line graph shows the number of international students at a university between 2016 and 2024. Numbers rose from about 3,200 in 2016 to 3,800 in 2018, then dropped sharply to around 2,100 in 2020. After that, they recovered quickly, reaching a peak of about 5,200 in 2024. Overall, the university now has many more international students than before."
+    },
+    {
+      "id": "di-007",
+      "title": "Household spending",
+      "chart": {
+        "kind": "pie",
+        "title": "How households spend their monthly budget",
+        "slices": [
+          {"label": "Housing", "value": 32},
+          {"label": "Food", "value": 18},
+          {"label": "Transport", "value": 15},
+          {"label": "Other", "value": 13},
+          {"label": "Savings", "value": 12},
+          {"label": "Leisure", "value": 10}
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {"text": "What it shows: how a monthly budget is spent", "match": ["spend|spent|budget|expenditure"]},
+        {"text": "Housing is the largest share, 32%", "match": ["housing|rent", "32|largest|biggest"]},
+        {"text": "Food is second, 18%", "match": ["food", "18|second|followed"]},
+        {"text": "Leisure is the smallest share, 10%", "match": ["leisure|entertain", "10|smallest|least"]},
+        {"text": "Savings make up 12%", "match": ["sav", "12"]}
+      ],
+      "model": "This pie chart shows how households spend their monthly budget. Housing takes the largest share at 32 per cent, followed by food at 18 per cent and transport at 15 per cent. Households save 12 per cent of their income, while leisure accounts for the smallest share, just 10 per cent. Other expenses make up the remaining 13 per cent."
+    },
+    {
+      "id": "di-008",
+      "title": "Study methods survey",
+      "chart": {
+        "kind": "table",
+        "title": "Student survey: study methods (%)",
+        "columns": ["Study method", "Use it often", "Find it useful"],
+        "rows": [
+          ["Rereading notes", "78", "41"],
+          ["Highlighting", "64", "35"],
+          ["Practice questions", "52", "83"],
+          ["Flashcards", "45", "67"],
+          ["Group study", "30", "58"]
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {"text": "What it shows: how often students use study methods and how useful they find them", "match": ["study|method|revis"]},
+        {"text": "Rereading is used most (78%) but rated low (41%)", "match": ["reread", "78|most"]},
+        {"text": "Practice questions are rated most useful (83%)", "match": ["practice", "83|most useful|highest"]},
+        {"text": "Highlighting is rated least useful (35%)", "match": ["highlight", "35|least"]},
+        {"text": "Conclusion: the most popular methods are not the most useful", "match": ["not the most|overall|in contrast|however"]}
+      ],
+      "model": "This table shows how often students use different study methods and how useful they find them. Rereading notes is the most common method at 78 per cent, but only 41 per cent find it useful. In contrast, practice questions are rated the most useful at 83 per cent, although only 52 per cent use them often. Highlighting is rated least useful at 35 per cent. Overall, the most popular methods are not the most useful."
+    },
+    {
+      "id": "di-009",
+      "title": "Water use in five cities",
+      "chart": {
+        "kind": "bar",
+        "title": "Average daily water use per person (litres)",
+        "unit": "litres",
+        "categories": ["City A", "City B", "City C", "City D", "City E"],
+        "series": [
+          {"name": "Water use", "values": [320, 250, 180, 140, 95]}
+        ],
+        "yMax": 350,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {"text": "What it shows: daily water use per person in five cities", "match": ["water", "person|people|daily|day"]},
+        {"text": "City A uses the most, 320 litres", "match": ["320|highest|most"]},
+        {"text": "City E uses the least, 95 litres", "match": ["95|lowest|least"]},
+        {"text": "Use falls steadily from City A to City E", "match": ["fall|falls|declin|decreas|followed"]},
+        {"text": "City A uses more than three times as much as City E", "match": ["three times|triple|more than three"]}
+      ],
+      "model": "This bar chart compares average daily water use per person in five cities. City A has the highest use at 320 litres, followed by City B at 250 litres and City C at 180 litres. Use then falls to 140 litres in City D and just 95 litres in City E, the lowest. Overall, people in City A use more than three times as much water as those in City E."
+    },
+    {
+      "id": "di-010",
+      "title": "Printed books and e-books",
+      "chart": {
+        "kind": "line",
+        "title": "Book sales, 2014–2024 (millions of copies)",
+        "unit": "million",
+        "categories": ["2014", "2016", "2018", "2020", "2022", "2024"],
+        "series": [
+          {"name": "Printed books", "values": [60, 57, 55, 58, 56, 54]},
+          {"name": "E-books", "values": [18, 22, 21, 27, 24, 23]}
+        ],
+        "yMax": 70,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {"text": "What it shows: printed book and e-book sales", "match": ["print", "e-book|ebook|electronic|digital"]},
+        {"text": "Printed books sold far more throughout", "match": ["more|higher|outsold|dominat"]},
+        {"text": "Printed sales stayed fairly stable (54–60 million)", "match": ["stable|steady|fairly|slight"]},
+        {"text": "E-books peaked at 27 million in 2020", "match": ["2020|27|peak"]},
+        {"text": "Conclusion", "match": ["overall|in conclusion|in general"]}
+      ],
+      "model": "This line graph compares sales of printed books and e-books between 2014 and 2024. Printed books sold far more throughout the period, remaining fairly stable at between 54 and 60 million copies. E-book sales rose from 18 million to a peak of 27 million in 2020, before falling slightly to 23 million. Overall, printed books remain much more popular than e-books."
+    }
+  ]
+}

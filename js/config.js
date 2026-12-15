@@ -1,0 +1,56 @@
+// Site settings. This is the only file you need to edit to go live.
+//
+// Leave supabaseUrl / supabaseKey empty and the site still works: students
+// practise as guests and progress is kept in their own browser. Fill them in
+// (see README.md, "Turn on accounts") to let students sign up and keep their
+// progress on any device, and to see your students on the admin page.
+
+export const config = {
+  // Shown in the header, page titles and footer. ("PTE" is a Pearson trademark;
+  // the footer disclaimer says the site is independent.)
+  siteName: 'PTE Headers',
+
+  // From Supabase: Project Settings -> API. The publishable (anon) key is
+  // meant to be public; row-level security in supabase/schema.sql protects data.
+  supabaseUrl: '',
+  supabaseKey: '',
+
+  // true: students must create a free account before they practise.
+  // false: anyone can practise as a guest and sign up later to keep progress.
+  // (Only applies once accounts are switched on.)
+  requireSignIn: true,
+
+  // Set to true after enabling Google in Supabase -> Authentication -> Providers.
+  googleSignIn: false,
+
+  // true: students can also sign up with an email address and a password.
+  // Forgotten passwords are reset with an emailed link, which needs a free
+  // email sender set up in Supabase (see README.md, "Free email sending").
+  // false: Google sign-in only. Nothing to set up for email, and no passwords
+  // to forget. Turn googleSignIn on first.
+  emailSignIn: true,
+
+  // Mock tests. true: each student's mock tests stay locked until you unlock
+  // them on the admin page (open a student -> "Mock test access").
+  // false: every signed-in student can take every mock test.
+  lockMockTests: true,
+
+  // Your WhatsApp number, with the country code and digits only, e.g.
+  // '919876543210'. Students see a "Message us on WhatsApp" button that opens
+  // a chat with you, already filled in with their name and email, to ask for
+  // their mock tests. Leave empty to hide the button.
+  whatsappNumber: '917034474555',
+
+  // Country picked first in the phone-number box (two-letter code, e.g. 'IN',
+  // 'AU', 'NP'), unless the student's browser says they're somewhere else.
+  defaultCountry: 'IN',
+
+  // Cloudflare Turnstile site key (bot check on sign-up). Also turn on CAPTCHA
+  // protection in Supabase -> Authentication -> Attack Protection.
+  turnstileSiteKey: '',
+
+  // Shown on the privacy page so students can reach you about their data.
+  contactEmail: '',
+};
+
+export const accountsEnabled = Boolean(config.supabaseUrl && config.supabaseKey);

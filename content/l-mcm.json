@@ -1,0 +1,171 @@
+{
+  "type": "l-mcm",
+  "format": "audioText is read aloud. answer lists the indexes (counting from 0) of every correct option.",
+  "items": [
+    {
+      "id": "l-mcm-001",
+      "title": "Renewable energy's real obstacles",
+      "accent": "en-GB",
+      "audioText": "Good morning, everyone. Before we begin today's lecture on renewable energy, I'd like to clear up a common misunderstanding. Many people assume that the biggest obstacle to wind and solar power is the cost of the panels and turbines themselves. In fact, those costs have fallen dramatically over the past fifteen years. The more serious challenges now are storing electricity for times when the wind isn't blowing or the sun isn't shining, and upgrading electricity grids so that power can be moved from where it's generated to where it's needed. Battery technology is improving, but large-scale storage remains expensive.",
+      "question": "According to the speaker, what are the main challenges currently facing renewable energy?",
+      "options": [
+        "The high price of solar panels",
+        "Storing electricity for later use",
+        "Improving the networks that carry electricity",
+        "A lack of public support for wind farms",
+        "A shortage of suitable land for turbines"
+      ],
+      "answer": [1, 2],
+      "explanation": "The speaker says equipment costs have fallen dramatically, so A is the misunderstanding being corrected. D and E are never mentioned."
+    },
+    {
+      "id": "l-mcm-002",
+      "title": "Why new words survive",
+      "accent": "en-US",
+      "audioText": "In this part of the course we'll look at why some new words survive and others disappear. Linguists have identified a few factors. First, a word is more likely to last if it fills a genuine gap, if it names something that didn't have a convenient name before. Second, frequency matters: words that are used across many different groups of speakers, rather than within one small community, tend to spread. And third, words that are easy to pronounce and fit the sound patterns of the language have an advantage. Interestingly, whether dictionary editors approve of a word seems to make very little difference.",
+      "question": "Which factors does the speaker say help a new word to survive?",
+      "options": [
+        "Naming something that previously lacked a convenient name",
+        "Being approved by dictionary editors",
+        "Being used by many different groups of speakers",
+        "Being borrowed from another language",
+        "Fitting the usual sound patterns of the language"
+      ],
+      "answer": [0, 2, 4],
+      "explanation": "The speaker lists three factors in order (first, second, third) and says dictionary approval makes very little difference."
+    },
+    {
+      "id": "l-mcm-003",
+      "title": "Urban heat islands",
+      "accent": "en-AU",
+      "audioText": "Cities are often several degrees warmer than the surrounding countryside, a phenomenon known as the urban heat island effect. There are a few reasons for this. Dark surfaces such as roads and roofs absorb sunlight during the day and release heat at night. Buildings block wind that would otherwise carry heat away, and there are fewer trees and plants to provide shade and cooling through evaporation. Heat from vehicles and air conditioners adds to the problem. Some cities are responding by painting roofs white and planting more trees along streets.",
+      "question": "Which of the following does the speaker mention as causes of the urban heat island effect?",
+      "options": [
+        "Dark surfaces that absorb sunlight",
+        "Higher levels of rainfall in cities",
+        "Buildings that reduce the movement of air",
+        "Roofs that have been painted white",
+        "Heat produced by vehicles and air conditioners"
+      ],
+      "answer": [0, 2, 4],
+      "explanation": "White roofs are part of the response to the problem, not a cause. Rainfall is not mentioned."
+    },
+    {
+      "id": "l-mcm-004",
+      "title": "Video call fatigue",
+      "accent": "en-US",
+      "audioText": "Since online meetings became common, many people have reported feeling unusually tired after a day of video calls. Researchers have proposed several explanations. One is the intense eye contact: on screen, everyone appears to be looking at you all the time, which the brain may treat as a stressful situation. Another is seeing your own image constantly, which can make people more self-critical. Video calls also reduce our ability to move around, since we have to stay within the camera's view. Simple changes can help, such as hiding your own image, turning the camera off for part of a meeting and scheduling short breaks between calls.",
+      "question": "According to the speaker, what contributes to tiredness after video calls?",
+      "options": [
+        "Constant apparent eye contact",
+        "Seeing your own image all the time",
+        "Poor internet connections",
+        "Having to stay in one place",
+        "Meetings that are too short",
+        "Using headphones for long periods"
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "The speaker gives three causes: eye contact, seeing yourself, and staying within the camera's view. Connections, meeting length and headphones are not mentioned."
+    },
+    {
+      "id": "l-mcm-005",
+      "title": "Separated bike lanes",
+      "accent": "en-GB",
+      "audioText": "Many cities want more people to cycle, both to reduce traffic and to improve public health. Surveys consistently show that the main reason people give for not cycling is fear of traffic, rather than distance or bad weather. That's why separated bike lanes, which use kerbs or barriers to keep bicycles apart from cars, have proved so effective. When cities build connected networks of these lanes, the number of cyclists often rises sharply, and the new riders include more women, children and older people. Painted lines alone, by contrast, tend to make little difference, because they don't make inexperienced riders feel safe.",
+      "question": "Which of the following statements are supported by the talk?",
+      "options": [
+        "Fear of traffic is the main reason people give for not cycling.",
+        "Bad weather is the biggest barrier to cycling.",
+        "Connected networks of separated lanes can greatly increase cycling.",
+        "Painted lines are as effective as physical barriers.",
+        "Separated lanes attract a wider range of cyclists."
+      ],
+      "answer": [0, 2, 4],
+      "explanation": "B is contradicted ('rather than distance or bad weather'), and D is the opposite of the final sentence."
+    },
+    {
+      "id": "l-mcm-006",
+      "title": "Crop rotation",
+      "accent": "en-AU",
+      "audioText": "For centuries, farmers have known that growing the same crop in the same field year after year tends to reduce yields. The traditional solution is crop rotation: changing what is planted in each field from one season to the next. Rotation helps in several ways. Pests and diseases that attack one crop often die out when their host plant disappears for a year. Different crops also take different nutrients from the soil, and some, such as beans and peas, actually add nitrogen to it. Modern fertilisers and pesticides reduced the need for rotation in the twentieth century, but interest is growing again as farmers look for ways to cut costs and protect their soil.",
+      "question": "According to the lecture, how does crop rotation help farmers?",
+      "options": [
+        "It reduces pests and diseases.",
+        "It removes the need for any fertiliser.",
+        "Some crops in the rotation add nitrogen to the soil.",
+        "It allows farmers to grow two crops in a field at once.",
+        "It avoids taking the same nutrients from the soil every year.",
+        "It increases the price farmers receive for beans."
+      ],
+      "answer": [0, 2, 4],
+      "explanation": "The speaker mentions pests dying out, crops taking different nutrients, and beans and peas adding nitrogen. Nothing is said about removing all fertiliser, growing two crops at once or prices."
+    },
+    {
+      "id": "l-mcm-007",
+      "title": "Clever crows",
+      "accent": "en-US",
+      "audioText": "Crows and their relatives are among the most intelligent animals studied by scientists. New Caledonian crows, for instance, make tools from twigs and leaves to pull insects out of holes, and some can solve puzzles that require several steps in the right order. In cities, crows have been seen dropping nuts onto roads so that passing cars crack them open. They can also recognise individual human faces and remember people who have treated them badly, sometimes for years. Interestingly, crows achieve all this with brains much smaller than those of apes, which suggests that intelligence can evolve in very different ways.",
+      "question": "What does the speaker say crows are able to do?",
+      "options": [
+        "Make tools to reach food",
+        "Use cars to open nuts",
+        "Learn to speak human words",
+        "Recognise individual human faces",
+        "Count to more than one hundred",
+        "Build nests from metal wire"
+      ],
+      "answer": [0, 1, 3],
+      "explanation": "Tools, nut-cracking cars and face recognition are all described. Speaking, counting and wire nests are not mentioned."
+    },
+    {
+      "id": "l-mcm-008",
+      "title": "Bioplastics",
+      "accent": "en-GB",
+      "audioText": "Bioplastics are often presented as the answer to plastic pollution, but the term covers two quite different things. Some bioplastics are made from plants such as maize or sugar cane instead of oil, yet they are chemically identical to ordinary plastic and do not break down any faster. Others are biodegradable, but many of these only break down in industrial composting facilities, at high temperatures, and not in the sea or in a garden compost heap. So if a biodegradable cup ends up in the ocean, it may persist for years. Bioplastics can play a role, but reducing the amount of single-use plastic we use remains far more important.",
+      "question": "Which of the following points does the speaker make about bioplastics?",
+      "options": [
+        "Some are made from plants but behave like ordinary plastic.",
+        "All bioplastics break down quickly in the sea.",
+        "Many biodegradable plastics need industrial composting.",
+        "Bioplastics are the best solution to plastic pollution.",
+        "Reducing single-use plastic is more important."
+      ],
+      "answer": [0, 2, 4],
+      "explanation": "B is contradicted (a cup in the ocean may persist for years), and D is the claim the speaker questions at the start."
+    },
+    {
+      "id": "l-mcm-009",
+      "title": "Noise and health",
+      "accent": "en-AU",
+      "audioText": "We usually think of noise as an annoyance, but there's growing evidence that long-term exposure to loud environmental noise, particularly from road traffic and aircraft, can affect our health. The most obvious effect is disturbed sleep. Even when people don't wake up, noise at night can raise heart rate and blood pressure. Over many years, this appears to increase the risk of heart disease. Studies of schoolchildren near busy airports have also found poorer reading skills, perhaps because constant noise makes it harder to concentrate. Solutions include quieter road surfaces, better insulation in homes and restrictions on night flights.",
+      "question": "According to the speaker, what are the effects of long-term exposure to noise?",
+      "options": [
+        "Disturbed sleep",
+        "Improved concentration in children",
+        "A higher risk of heart disease",
+        "Better reading skills near airports",
+        "A raised heart rate at night",
+        "Hearing loss in all adults"
+      ],
+      "answer": [0, 2, 4],
+      "explanation": "B and D reverse what the speaker says about children near airports. Hearing loss (F) is not mentioned."
+    },
+    {
+      "id": "l-mcm-010",
+      "title": "Volunteer tourism",
+      "accent": "en-US",
+      "audioText": "Volunteer tourism, where travellers pay to work on projects abroad, such as teaching in schools or building houses, has become a big industry. It can bring real benefits when projects are well organised and led by local communities. However, critics point out several problems. Short-term volunteers often lack the skills of local workers, who may lose paid work as a result. In orphanages, a constant stream of visitors can harm children who form attachments to adults who then leave. And some organisations charge high fees while passing little money to the communities involved. The advice from experts is to choose projects that match your skills and to ask exactly where the money goes.",
+      "question": "Which problems with volunteer tourism does the speaker mention?",
+      "options": [
+        "Local workers may lose paid jobs.",
+        "Volunteers often stay too long.",
+        "Children may be harmed by repeated goodbyes.",
+        "Little of the fee may reach local communities.",
+        "Travel insurance is too expensive.",
+        "Projects are always led by local communities."
+      ],
+      "answer": [0, 2, 3],
+      "explanation": "The speaker criticises short-term volunteers, not long stays (B). Insurance (E) is not mentioned, and F is not a problem; the speaker says benefits come when projects are locally led."
+    }
+  ]
+}

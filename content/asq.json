@@ -1,0 +1,126 @@
+{
+  "type": "asq",
+  "format": "audioText is the question; answers lists every accepted answer.",
+  "items": [
+    {
+      "id": "asq-001",
+      "accent": "en-GB",
+      "audioText": "What do we call a period of ten years?",
+      "answers": ["decade"]
+    },
+    {
+      "id": "asq-002",
+      "accent": "en-US",
+      "audioText": "Which organ in the human body pumps blood?",
+      "answers": ["heart"]
+    },
+    {
+      "id": "asq-003",
+      "accent": "en-AU",
+      "audioText": "What is the opposite of ancient?",
+      "answers": ["modern", "new", "recent"]
+    },
+    {
+      "id": "asq-004",
+      "accent": "en-GB",
+      "audioText": "At the airport, what document do you show with your passport to get on the plane?",
+      "answers": ["boarding pass", "boarding card", "ticket"]
+    },
+    {
+      "id": "asq-005",
+      "accent": "en-US",
+      "audioText": "What instrument do scientists use to look at very small things, such as cells?",
+      "answers": ["microscope"]
+    },
+    {
+      "id": "asq-006",
+      "accent": "en-US",
+      "audioText": "What do we call a person who writes books for a living?",
+      "answers": ["author", "writer", "novelist"]
+    },
+    {
+      "id": "asq-007",
+      "accent": "en-GB",
+      "audioText": "Which season comes after summer?",
+      "answers": ["autumn", "fall"]
+    },
+    {
+      "id": "asq-008",
+      "accent": "en-AU",
+      "audioText": "What is frozen water called?",
+      "answers": ["ice"]
+    },
+    {
+      "id": "asq-009",
+      "accent": "en-US",
+      "audioText": "How many sides does a triangle have?",
+      "answers": ["three", "3"]
+    },
+    {
+      "id": "asq-010",
+      "accent": "en-GB",
+      "audioText": "What do you call the person who leads an orchestra?",
+      "answers": ["conductor"]
+    },
+    {
+      "id": "asq-011",
+      "accent": "en-AU",
+      "audioText": "Which planet is known as the Red Planet?",
+      "answers": ["mars"]
+    },
+    {
+      "id": "asq-012",
+      "accent": "en-US",
+      "audioText": "What do people wear on their wrist to tell the time?",
+      "answers": ["watch", "wristwatch", "smartwatch"]
+    },
+    {
+      "id": "asq-013",
+      "accent": "en-GB",
+      "audioText": "If an event happens once every twelve months, how often does it happen?",
+      "answers": ["annually", "yearly", "once a year", "every year"]
+    },
+    {
+      "id": "asq-014",
+      "accent": "en-AU",
+      "audioText": "What do we call a doctor who looks after people's teeth?",
+      "answers": ["dentist"]
+    },
+    {
+      "id": "asq-015",
+      "accent": "en-US",
+      "audioText": "What is the opposite of increase?",
+      "answers": ["decrease", "reduce", "reduction", "decline", "fall", "drop"]
+    },
+    {
+      "id": "asq-016",
+      "accent": "en-GB",
+      "audioText": "Where do students usually go to borrow books?",
+      "answers": ["library"]
+    },
+    {
+      "id": "asq-017",
+      "accent": "en-AU",
+      "audioText": "Which part of a plant takes in water from the soil?",
+      "answers": ["root", "roots"]
+    },
+    {
+      "id": "asq-018",
+      "accent": "en-US",
+      "audioText": "What do we call a drawing of an area that shows roads, rivers and towns?",
+      "answers": ["map"]
+    },
+    {
+      "id": "asq-019",
+      "accent": "en-GB",
+      "audioText": "How many minutes are there in an hour?",
+      "answers": ["sixty", "60"]
+    },
+    {
+      "id": "asq-020",
+      "accent": "en-AU",
+      "audioText": "What is the money called that you pay each month to live in a flat you don't own?",
+      "answers": ["rent"]
+    }
+  ]
+}

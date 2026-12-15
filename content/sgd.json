@@ -1,0 +1,426 @@
+{
+  "type": "sgd",
+  "format": "dialogue is played with a different voice for each speaker. keyPoints work as in di.json.",
+  "items": [
+    {
+      "id": "sgd-001",
+      "title": "A 24-hour library?",
+      "dialogue": [
+        {
+          "speaker": "Maya",
+          "accent": "en-GB",
+          "text": "I think the library should be open twenty-four hours, at least during the exam period. Lots of students work part-time during the day, so evenings and nights are the only time they can study properly."
+        },
+        {
+          "speaker": "Daniel",
+          "accent": "en-US",
+          "text": "I understand that, but opening all night is expensive. You need security staff, cleaners and heating. I'd rather the money went into longer evening hours for the whole semester, say until midnight."
+        },
+        {
+          "speaker": "Priya",
+          "accent": "en-AU",
+          "text": "I'm also worried about wellbeing. If the library never closes, some students will feel pressure to stay up all night, and that's not good for their health or their marks."
+        },
+        {
+          "speaker": "Maya",
+          "accent": "en-GB",
+          "text": "That's fair, but students are adults. Closing the building doesn't make them sleep. It just sends them to study in noisy kitchens."
+        },
+        {
+          "speaker": "Daniel",
+          "accent": "en-US",
+          "text": "Maybe there's a compromise: keep one floor open all night during exams, with fewer staff, and open until midnight for the rest of the year."
+        },
+        {
+          "speaker": "Priya",
+          "accent": "en-AU",
+          "text": "I could support that, as long as the university also reminds students how important sleep is."
+        }
+      ],
+      "keyPoints": [
+        {"text": "Topic: whether the library should open 24 hours", "match": ["library", "24|twenty four|twenty-four|all night|overnight|open"]},
+        {"text": "Maya: students who work part-time need to study at night", "match": ["work|job|part time|part-time"]},
+        {"text": "Daniel: all-night opening is expensive (staff, security, heating)", "match": ["cost|expens|money|staff|security"]},
+        {"text": "Priya: concerns about health and sleep", "match": ["health|wellbeing|well-being|sleep|pressure"]},
+        {"text": "Outcome: compromise of one floor open during exams, midnight otherwise", "match": ["compromise|one floor|midnight|agree"]}
+      ],
+      "model": "The speakers discussed whether the university library should open twenty-four hours. Maya supported the idea because many students work part-time and can only study at night. Daniel argued that all-night opening is expensive because of security and other staff, and preferred longer evening hours. Priya was concerned about students' health and sleep. They reached a compromise: one floor would stay open all night during exams, and the library would open until midnight for the rest of the year, with reminders about the importance of sleep."
+    },
+    {
+      "id": "sgd-002",
+      "title": "Recorded lectures",
+      "dialogue": [
+        {
+          "speaker": "Tom",
+          "accent": "en-GB",
+          "text": "Recording lectures and putting them online is the best thing that has happened to first-year teaching. Students can pause, rewind and watch at a time that suits them."
+        },
+        {
+          "speaker": "Aisha",
+          "accent": "en-US",
+          "text": "The flexibility is great, but attendance in our department dropped by almost half once recordings were available. First-year students especially need the routine of coming to campus and meeting people."
+        },
+        {
+          "speaker": "Ken",
+          "accent": "en-AU",
+          "text": "I agree about the social side, but removing recordings isn't the answer. Students with disabilities, or those who commute long distances, really depend on them."
+        },
+        {
+          "speaker": "Tom",
+          "accent": "en-GB",
+          "text": "Exactly. Maybe the solution is to make live sessions worth attending, with discussion and problem-solving, rather than someone reading slides."
+        },
+        {
+          "speaker": "Aisha",
+          "accent": "en-US",
+          "text": "That would help. If the in-person time is interactive, students have a reason to come, and the recordings become a revision tool rather than a replacement."
+        },
+        {
+          "speaker": "Ken",
+          "accent": "en-AU",
+          "text": "So we keep the recordings but redesign the live lectures around activities. I think we all agree on that."
+        }
+      ],
+      "keyPoints": [
+        {"text": "Topic: putting lectures online", "match": ["lecture", "online|record"]},
+        {"text": "Tom: recordings give flexibility (pause, rewind, own time)", "match": ["flexib|pause|rewind|own time|own pace|suit"]},
+        {"text": "Aisha: attendance fell; first-years need routine and contact", "match": ["attendance|routine|campus|social|meet"]},
+        {"text": "Ken: students with disabilities or long commutes depend on recordings", "match": ["disab|commut|access|distance"]},
+        {"text": "Outcome: keep recordings, make live sessions interactive", "match": ["interactive|discussion|activit|redesign|agree"]}
+      ],
+      "model": "The group discussed recording first-year lectures. Tom said recordings give students flexibility to pause, rewind and study at their own pace. Aisha agreed but noted that attendance fell by almost half, and first-year students need the routine and social contact of campus. Ken said recordings are essential for students with disabilities or long commutes. They all agreed to keep the recordings but make live sessions interactive, so that recordings become a revision tool rather than a replacement."
+    },
+    {
+      "id": "sgd-003",
+      "title": "Marking group projects",
+      "dialogue": [
+        {
+          "speaker": "Aisha",
+          "accent": "en-GB",
+          "text": "I think group projects should be marked individually. In our last project, two people did almost all the work, but everyone got the same grade."
+        },
+        {
+          "speaker": "Tom",
+          "accent": "en-US",
+          "text": "I see your point, but part of the skill being assessed is working as a team. If marks are individual, people might stop cooperating."
+        },
+        {
+          "speaker": "Mei",
+          "accent": "en-AU",
+          "text": "What about peer assessment? Each member could rate the others' contributions, and that could adjust the final mark."
+        },
+        {"speaker": "Aisha", "accent": "en-GB", "text": "That sounds fairer, although people might not want to give their friends low ratings."},
+        {
+          "speaker": "Tom",
+          "accent": "en-US",
+          "text": "Maybe the ratings could be anonymous and checked by the tutor, along with the group's meeting notes."
+        },
+        {"speaker": "Mei", "accent": "en-AU", "text": "So a shared group mark, adjusted by anonymous peer ratings. I think we all agree on that."}
+      ],
+      "keyPoints": [
+        {"text": "Topic: how group projects should be marked", "match": ["group|team", "mark|grade|assess"]},
+        {"text": "Aisha: individual marks, because some people do most of the work", "match": ["individual"]},
+        {"text": "Tom: teamwork is part of what is assessed", "match": ["teamwork|cooperat|working as a team|work together"]},
+        {"text": "Mei: peer assessment to adjust marks", "match": ["peer|rating"]},
+        {"text": "Agreement: a shared mark adjusted by anonymous peer ratings", "match": ["anonymous|agree|compromise|adjust"]}
+      ],
+      "model": "The students discussed how group projects should be marked. Aisha argued for individual marks because some members do most of the work. Tom felt that teamwork is part of what is assessed, so individual marks might reduce cooperation. Mei suggested peer assessment to adjust marks, and although Aisha worried about rating friends, Tom proposed anonymous ratings checked by the tutor. They agreed on a shared mark adjusted by anonymous peer ratings."
+    },
+    {
+      "id": "sgd-004",
+      "title": "Phones in school",
+      "dialogue": [
+        {
+          "speaker": "Raj",
+          "accent": "en-GB",
+          "text": "I'm in favour of banning phones in secondary schools. Students are constantly distracted by notifications, and there's evidence that bans can improve concentration."
+        },
+        {
+          "speaker": "Laura",
+          "accent": "en-US",
+          "text": "But phones can be useful learning tools. Students look things up, use language apps and take photos of the board. A total ban seems like a step backwards."
+        },
+        {
+          "speaker": "Ben",
+          "accent": "en-AU",
+          "text": "There's also the safety issue. Parents want to be able to contact their children, especially on the way to and from school."
+        },
+        {
+          "speaker": "Raj",
+          "accent": "en-GB",
+          "text": "Students could still bring phones. They'd just hand them in at the start of the day or keep them switched off in their bags."
+        },
+        {
+          "speaker": "Laura",
+          "accent": "en-US",
+          "text": "I could accept that for younger students, but older ones should learn to manage their phone use themselves."
+        },
+        {
+          "speaker": "Ben",
+          "accent": "en-AU",
+          "text": "So maybe stricter rules for younger students and more freedom for older ones, with teachers allowing phones for specific activities."
+        }
+      ],
+      "keyPoints": [
+        {"text": "Topic: whether to ban phones in schools", "match": ["phone|mobile", "ban|school"]},
+        {"text": "Raj: phones distract students; bans may help concentration", "match": ["distract|concentrat|notification"]},
+        {"text": "Laura: phones can be learning tools", "match": ["learning|tool|apps"]},
+        {"text": "Ben: safety, and parents contacting children", "match": ["safety|safe|parent"]},
+        {"text": "Outcome: stricter for younger students, more freedom for older ones", "match": ["younger|older|freedom|compromise"]}
+      ],
+      "model": "The speakers discussed whether phones should be banned in schools. Raj supported a ban because notifications distract students and bans can improve concentration. Laura argued that phones are useful learning tools, while Ben raised safety, as parents want to contact their children. Raj suggested students could hand in their phones during the day. They moved towards a compromise: stricter rules for younger students, more freedom for older ones, and phones allowed for specific activities."
+    },
+    {
+      "id": "sgd-005",
+      "title": "Meat-free days",
+      "dialogue": [
+        {
+          "speaker": "Hannah",
+          "accent": "en-GB",
+          "text": "The student union has proposed making the cafeteria meat-free two days a week to reduce the university's carbon footprint. I think it's a good idea."
+        },
+        {
+          "speaker": "Carlos",
+          "accent": "en-US",
+          "text": "I support the environmental goal, but I don't like the idea of removing choice. Students pay for their meals and should be able to decide what they eat."
+        },
+        {
+          "speaker": "Nisha",
+          "accent": "en-AU",
+          "text": "Maybe the answer is to make the vegetarian options better and cheaper, rather than banning meat. A lot of students would choose them if they were tastier."
+        },
+        {
+          "speaker": "Hannah",
+          "accent": "en-GB",
+          "text": "That would help, but research suggests that the default option has a big effect on what people choose."
+        },
+        {
+          "speaker": "Carlos",
+          "accent": "en-US",
+          "text": "Then what about making vegetarian meals the default on those days, while still offering meat if students ask for it?"
+        },
+        {
+          "speaker": "Nisha",
+          "accent": "en-AU",
+          "text": "I like that. It encourages change without forcing anyone. We could also show the carbon footprint of each meal on the menu."
+        }
+      ],
+      "keyPoints": [
+        {"text": "Topic: a proposal for meat-free days in the cafeteria", "match": ["meat", "cafeteria|canteen|day"]},
+        {"text": "Hannah: supports it to reduce carbon emissions", "match": ["carbon|environment|emission|footprint|climate"]},
+        {"text": "Carlos: students should have a choice", "match": ["choice|choose|decide|freedom"]},
+        {"text": "Nisha: make vegetarian food tastier and cheaper", "match": ["tast|cheap"]},
+        {"text": "Outcome: vegetarian by default, meat on request, carbon labels", "match": ["default|on request|label"]}
+      ],
+      "model": "The speakers discussed a proposal to make the university cafeteria meat-free two days a week. Hannah supported it to reduce carbon emissions. Carlos agreed with the goal but felt students should have a choice, and Nisha suggested making vegetarian options tastier and cheaper instead. Since defaults influence choices, Carlos proposed making vegetarian meals the default on those days with meat available on request, and Nisha added carbon labels on the menu."
+    },
+    {
+      "id": "sgd-006",
+      "title": "Exams or coursework?",
+      "dialogue": [
+        {
+          "speaker": "Oliver",
+          "accent": "en-GB",
+          "text": "I think final exams are the fairest way to assess students. Everyone answers the same questions under the same conditions, and there's no chance of someone else doing the work."
+        },
+        {
+          "speaker": "Fatima",
+          "accent": "en-AU",
+          "text": "But exams mostly test how well you perform under pressure on one day. Coursework shows what you can do over time, which is closer to real work."
+        },
+        {
+          "speaker": "Jake",
+          "accent": "en-US",
+          "text": "The problem with coursework is that it's harder to check for cheating, especially now that AI tools can write essays."
+        },
+        {
+          "speaker": "Fatima",
+          "accent": "en-AU",
+          "text": "That's true, but tutors can ask students to present their work or explain it in a short interview."
+        },
+        {
+          "speaker": "Oliver",
+          "accent": "en-GB",
+          "text": "That would take a lot of staff time, though. Maybe the best approach is a mix: exams for core knowledge and coursework for longer projects."
+        },
+        {
+          "speaker": "Jake",
+          "accent": "en-US",
+          "text": "I agree with a mix, as long as the coursework includes some checks, like presentations or drafts."
+        }
+      ],
+      "keyPoints": [
+        {"text": "Topic: exams versus coursework", "match": ["exam", "coursework|course work"]},
+        {"text": "Oliver: exams are fair and the same for everyone", "match": ["fair|same"]},
+        {"text": "Fatima: coursework shows ability over time, closer to real work", "match": ["over time|pressure|real work|one day"]},
+        {"text": "Jake: coursework is harder to check for cheating", "match": ["cheat|plagiar"]},
+        {"text": "Outcome: a mix of exams and coursework with checks", "match": ["mix|combination|both|balance"]}
+      ],
+      "model": "The students compared exams and coursework. Oliver felt exams are fairest because everyone faces the same conditions and no one else can do the work. Fatima argued that exams test performance under pressure on one day, while coursework shows ability over time and is closer to real work. Jake worried that coursework is harder to check for cheating with AI tools. They agreed on a mix: exams for core knowledge and coursework with checks such as presentations."
+    },
+    {
+      "id": "sgd-007",
+      "title": "A new stadium",
+      "dialogue": [
+        {
+          "speaker": "Grace",
+          "accent": "en-GB",
+          "text": "The city council wants to spend public money on a new football stadium. Supporters say it'll bring jobs and tourists."
+        },
+        {
+          "speaker": "Marcus",
+          "accent": "en-US",
+          "text": "I'm sceptical. Studies of stadiums in other cities suggest the economic benefits are usually much smaller than promised. People who spend money at matches would otherwise spend it elsewhere in the city."
+        },
+        {
+          "speaker": "Leo",
+          "accent": "en-AU",
+          "text": "There are other benefits, though. A stadium can be a source of local pride, and it could host concerts and community events too."
+        },
+        {
+          "speaker": "Grace",
+          "accent": "en-GB",
+          "text": "Pride is important, but the same money could build several sports centres in neighbourhoods where young people have nowhere to go."
+        },
+        {"speaker": "Marcus", "accent": "en-US", "text": "Exactly. If the club wants a stadium, it should pay most of the cost itself."},
+        {
+          "speaker": "Leo",
+          "accent": "en-AU",
+          "text": "Maybe the council could contribute a smaller amount, on condition that the stadium is used for community events and local sport."
+        }
+      ],
+      "keyPoints": [
+        {"text": "Topic: public money for a new stadium", "match": ["stadium"]},
+        {"text": "Supporters claim jobs and tourism", "match": ["job|tourist|tourism"]},
+        {"text": "Marcus: economic benefits are usually smaller than promised", "match": ["smaller|exaggerat|overestimat|elsewhere|studies"]},
+        {"text": "Leo: local pride and community events", "match": ["pride|concert|communit"]},
+        {"text": "Outcome: the club pays most; the council contributes with conditions", "match": ["club|condition|contribut"]}
+      ],
+      "model": "The speakers discussed whether the city should spend public money on a new stadium. Supporters claim it would bring jobs and tourists, but Marcus pointed to studies showing that the economic benefits are usually smaller than promised. Leo argued that a stadium brings local pride and could host community events. Grace felt the money could fund neighbourhood sports centres instead. They suggested the club pay most of the cost, with a smaller council contribution on condition of community use."
+    },
+    {
+      "id": "sgd-008",
+      "title": "Language-learning apps",
+      "dialogue": [
+        {
+          "speaker": "Sofia",
+          "accent": "en-US",
+          "text": "I've been using a language app every day for a year, and I think it's the best way to learn. It's cheap, flexible and it keeps me motivated with daily streaks."
+        },
+        {
+          "speaker": "Tariq",
+          "accent": "en-GB",
+          "text": "Apps are great for vocabulary, but I'm not sure they teach you to actually speak. After a year of using one, I still couldn't hold a conversation."
+        },
+        {
+          "speaker": "Emma",
+          "accent": "en-AU",
+          "text": "That's my experience too. You need real conversation practice, ideally with native speakers or a teacher who corrects your mistakes."
+        },
+        {
+          "speaker": "Sofia",
+          "accent": "en-US",
+          "text": "Fair enough, but not everyone can afford lessons. Some apps now include speaking practice with AI tutors."
+        },
+        {
+          "speaker": "Tariq",
+          "accent": "en-GB",
+          "text": "That might help, but it's not the same as talking to a real person and dealing with unexpected questions."
+        },
+        {
+          "speaker": "Emma",
+          "accent": "en-AU",
+          "text": "So perhaps the best approach is to combine them: use apps for daily vocabulary and grammar, and find conversation partners for speaking."
+        }
+      ],
+      "keyPoints": [
+        {"text": "Topic: learning languages with apps", "match": ["app"]},
+        {"text": "Sofia: apps are cheap, flexible and motivating", "match": ["cheap|flexible|motivat|streak"]},
+        {"text": "Tariq: apps help vocabulary but not speaking", "match": ["vocabular", "speak|conversation"]},
+        {"text": "Emma: real conversation practice with people is needed", "match": ["native|teacher|partner|real person"]},
+        {"text": "Outcome: combine apps with conversation practice", "match": ["combin|both|mix"]}
+      ],
+      "model": "The speakers discussed learning languages with apps. Sofia said apps are cheap, flexible and motivating because of daily streaks. Tariq felt apps help with vocabulary but do not teach people to speak, and Emma agreed that real conversation practice with native speakers or teachers is needed. Sofia noted that lessons are expensive and some apps offer AI speaking practice. They concluded that the best approach is to combine apps with real conversation partners."
+    },
+    {
+      "id": "sgd-009",
+      "title": "Paid internships",
+      "dialogue": [
+        {
+          "speaker": "Chloe",
+          "accent": "en-GB",
+          "text": "I think all internships should be paid. Unpaid internships mean that only students whose families can support them can afford to take them."
+        },
+        {
+          "speaker": "Ryan",
+          "accent": "en-US",
+          "text": "But some small organisations, like charities, can't afford to pay interns. If they had to, they might stop offering internships altogether."
+        },
+        {
+          "speaker": "Ahmed",
+          "accent": "en-AU",
+          "text": "That's a real risk. Still, an internship that lasts months is basically a job. If the intern is doing real work, they should get at least the minimum wage."
+        },
+        {"speaker": "Chloe", "accent": "en-GB", "text": "Exactly. And employers benefit from the work, so it's not just a favour to the student."},
+        {
+          "speaker": "Ryan",
+          "accent": "en-US",
+          "text": "Maybe there could be an exception for short placements that are part of a university course, where the main purpose is learning."
+        },
+        {"speaker": "Ahmed", "accent": "en-AU", "text": "I could agree to that, as long as longer internships are always paid."}
+      ],
+      "keyPoints": [
+        {"text": "Topic: whether internships should be paid", "match": ["internship|intern", "paid|pay|wage"]},
+        {"text": "Chloe: unpaid internships favour students from wealthier families", "match": ["afford|wealthy|rich|famil|unfair"]},
+        {"text": "Ryan: small organisations and charities may not be able to pay", "match": ["charit|small organisation|small organization"]},
+        {"text": "Ahmed: long internships are real work and deserve the minimum wage", "match": ["minimum wage|real work"]},
+        {"text": "Outcome: exception for short course placements; longer ones paid", "match": ["exception|placement"]}
+      ],
+      "model": "The speakers discussed whether internships should be paid. Chloe argued that unpaid internships are unfair because only students whose families can support them can afford them. Ryan worried that small organisations such as charities cannot afford to pay interns. Ahmed said that long internships are real work and deserve at least the minimum wage. They agreed that short placements that are part of a university course could be an exception, but longer internships should always be paid."
+    },
+    {
+      "id": "sgd-010",
+      "title": "Digital textbooks",
+      "dialogue": [
+        {
+          "speaker": "Isabel",
+          "accent": "en-GB",
+          "text": "The library is planning to stop buying printed textbooks and switch entirely to digital versions. I think it makes sense. Digital books are cheaper, and every student can access them at the same time."
+        },
+        {
+          "speaker": "Kenji",
+          "accent": "en-US",
+          "text": "But many students find it harder to concentrate when reading on a screen, especially for long, difficult chapters."
+        },
+        {
+          "speaker": "Zara",
+          "accent": "en-AU",
+          "text": "There's also the problem of access. Not every student has a laptop or a reliable internet connection at home."
+        },
+        {
+          "speaker": "Isabel",
+          "accent": "en-GB",
+          "text": "The university could lend laptops to students who need them. That would still be cheaper than buying hundreds of printed copies."
+        },
+        {
+          "speaker": "Kenji",
+          "accent": "en-US",
+          "text": "Maybe, but I'd still keep some printed copies of the core textbooks in the library for people who prefer paper."
+        },
+        {
+          "speaker": "Zara",
+          "accent": "en-AU",
+          "text": "That sounds like a good balance: mostly digital, with a few printed copies and laptop loans."
+        }
+      ],
+      "keyPoints": [
+        {"text": "Topic: replacing printed textbooks with digital ones", "match": ["digital|electronic|e-book|ebook", "print|paper|textbook"]},
+        {"text": "Isabel: digital books are cheaper and everyone can use them at once", "match": ["cheap|same time"]},
+        {"text": "Kenji: reading on screens can be harder", "match": ["screen|concentrat"]},
+        {"text": "Zara: not every student has a laptop or internet", "match": ["laptop|internet|connection"]},
+        {"text": "Outcome: mostly digital, some printed copies, laptop loans", "match": ["balance|mostly|lend|loan|compromise"]}
+      ],
+      "model": "The speakers discussed the library's plan to replace printed textbooks with digital versions. Isabel supported it because digital books are cheaper and every student can access them at the same time. Kenji argued that many students find it harder to concentrate on screens, and Zara pointed out that not all students have laptops or reliable internet. Isabel suggested lending laptops. They agreed on a balance: mostly digital books, some printed copies of core texts and laptop loans."
+    }
+  ]
+}

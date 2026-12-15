@@ -1,0 +1,141 @@
+{
+  "type": "swt",
+  "format": "passage (up to 300 words, blank line between paragraphs). keyPoints estimate content.",
+  "items": [
+    {
+      "id": "swt-001",
+      "title": "Urban farming",
+      "passage": "In many cities, vacant lots, rooftops and even abandoned warehouses are being turned into farms. Supporters of urban agriculture point to several benefits. Growing food close to where it is eaten reduces the distance it must be transported, which can cut fuel use and keep produce fresher. Community gardens also bring neighbours together, and in areas where supermarkets are scarce they can improve access to fresh vegetables.\n\nHowever, urban farming faces significant obstacles. Land in cities is expensive, and many gardens operate on temporary leases, so they can be removed when a developer offers a better price. Soil on former industrial sites may be contaminated with heavy metals, meaning it must be tested and sometimes replaced before anything can be grown safely. High-tech indoor farms, which grow crops under artificial light, avoid some of these problems but use large amounts of electricity, which can make their produce more expensive than food grown in fields.\n\nMost researchers therefore see urban agriculture not as a replacement for conventional farming, which will continue to supply most of what cities eat, but as a valuable addition that can strengthen communities and make local food systems more resilient.",
+      "keyPoints": [
+        {"text": "Topic: urban farming", "match": ["urban|city|cities", "farm|agricultur|garden|grow"]},
+        {"text": "Benefits: fresher food, less transport, stronger communities", "match": ["benefit|fresh|transport|communit|access|neighbour"]},
+        {
+          "text": "Obstacles: expensive land, contaminated soil, energy costs",
+          "match": ["land|expensive|cost|contaminat|soil|electricity|energy|obstacle|challenge|problem"]
+        },
+        {
+          "text": "Conclusion: an addition to conventional farming, not a replacement",
+          "match": ["not a replacement|not replace|addition|complement|supplement|alongside|rather than"]
+        }
+      ],
+      "model": "Although urban farming offers benefits such as fresher food, stronger communities and better access to vegetables, it faces obstacles including expensive land, contaminated soil and high energy costs, so it is best seen as a valuable addition to conventional farming rather than a replacement."
+    },
+    {
+      "id": "swt-002",
+      "title": "The four-day week",
+      "passage": "A growing number of companies have experimented with a four-day working week, in which employees work around 32 hours for the same pay. In several large trials, most participating firms reported that productivity stayed the same or improved, while staff reported lower stress, better sleep and fewer days off sick. Many companies also found it easier to recruit and keep workers, which reduced the costs of hiring and training.\n\nThe approach does not suit every organisation, however. Businesses that must provide services every day, such as hospitals, shops and call centres, cannot simply close for an extra day; they need to reorganise shifts or hire more people, which can increase costs. Critics also warn that some employees end up squeezing five days of work into four, leading to longer, more intense days that may cancel out the benefits.\n\nResearchers suggest that the success of a shorter week depends less on the number of days than on how work is organised. Firms that cut unnecessary meetings, reduced interruptions and set clear priorities were the most likely to maintain output. For this reason, many experts recommend that companies treat the four-day week as an opportunity to redesign work, rather than as a simple reduction in hours.",
+      "keyPoints": [
+        {"text": "Topic: the four-day working week", "match": ["four day|4 day|four-day|4-day|shorter week|shorter working"]},
+        {
+          "text": "Benefits: productivity kept, less stress, easier recruitment",
+          "match": ["productiv|stress|wellbeing|well-being|recruit|sick|health"]
+        },
+        {
+          "text": "Drawbacks: doesn't suit every organisation; longer, intense days",
+          "match": ["not suit|not every|poorly|hospital|shop|cost|intens|longer|squeez|drawback|challenge"]
+        },
+        {"text": "Conclusion: success depends on redesigning how work is organised", "match": ["organi|redesign|meeting|priorit|how work"]}
+      ],
+      "model": "Trials of a four-day week have often maintained productivity while reducing stress and helping recruitment, but because it suits some organisations poorly and can intensify workdays, its success depends mainly on redesigning how work is organised rather than simply cutting hours."
+    },
+    {
+      "id": "swt-003",
+      "title": "Electric scooters",
+      "passage": "Shared electric scooters have appeared in hundreds of cities around the world over the past decade. Users unlock them with a smartphone app, ride them for short journeys and leave them almost anywhere. Supporters argue that scooters offer a convenient way to cover the 'last mile' between public transport and a final destination, and that they could reduce car use in crowded city centres. Because they are electric, they produce no exhaust emissions while being ridden.\n\nHowever, the evidence on their environmental benefits is mixed. Studies have found that many scooter trips replace walking or public transport rather than car journeys. In addition, early scooters often broke down within months, and collecting and charging them with vans added further emissions. Scooters have also raised safety concerns, both for riders, who are often inexperienced and rarely wear helmets, and for pedestrians, who complain about scooters left blocking pavements.\n\nIn response, many cities have introduced rules, such as speed limits, designated parking areas and limits on the number of operators. Manufacturers have also developed more durable models with swappable batteries. Whether scooters become a lasting part of urban transport may depend on how well cities manage these problems.",
+      "keyPoints": [
+        {"text": "Topic: shared electric scooters", "match": ["scooter"]},
+        {"text": "Claimed benefits: convenient short trips, less car use", "match": ["convenien|last mile|short|reduce car|car use"]},
+        {"text": "Problems: mixed environmental benefits, safety, blocked pavements", "match": ["safety|walking|public transport|pavement|mixed"]},
+        {"text": "Responses: city rules and more durable designs", "match": ["rule|regulat|speed limit|parking|durable|manage"]}
+      ],
+      "model": "Although shared electric scooters offer convenient short trips and could reduce car use, their environmental benefits are mixed because they often replace walking or public transport, and they raise safety concerns, so their future depends on how well cities manage these problems through rules such as speed limits and designated parking."
+    },
+    {
+      "id": "swt-004",
+      "title": "Universal basic income",
+      "passage": "Universal basic income (UBI) is the idea that every adult should receive a regular payment from the government, regardless of whether they work. Supporters believe it could reduce poverty, simplify complex welfare systems and give people security in an economy where automation may make many jobs uncertain. Because the payment is unconditional, they argue, it would remove the stigma attached to claiming benefits and allow people to retrain, care for relatives or start businesses.\n\nCritics raise two main objections. The first is cost: paying a meaningful amount to every adult would require either very large tax increases or cuts to other public services. The second is the concern that some people might choose to stop working. Experiments in countries such as Finland and Kenya have provided some evidence on this question. In general, they found that recipients did not work significantly less, and many reported better mental health and less financial stress. However, these trials were limited in size and length, so they cannot show how a permanent, nationwide scheme would affect the economy.\n\nAs a result, many economists see UBI as an interesting idea that requires further testing before it could replace existing welfare systems.",
+      "keyPoints": [
+        {"text": "Topic: universal basic income, a regular payment to every adult", "match": ["basic income|ubi|payment"]},
+        {"text": "Benefits: less poverty, simpler welfare, security", "match": ["poverty|welfare|security|simplif"]},
+        {"text": "Concerns: high cost and people working less", "match": ["cost|tax|working less|work less|stop working|expensive"]},
+        {"text": "Trials were encouraging but limited, so more testing is needed", "match": ["trial|experiment|further testing|limited"]}
+      ],
+      "model": "Universal basic income, an unconditional regular payment to every adult, could reduce poverty and simplify welfare, but critics worry about its high cost and people working less, and although trials found little reduction in work and better wellbeing, they were too limited to show the effects of a permanent national scheme, so further testing is needed."
+    },
+    {
+      "id": "swt-005",
+      "title": "Ageing populations",
+      "passage": "In many countries, the population is getting older. People are living longer thanks to better healthcare, nutrition and living conditions, while birth rates have fallen as families choose to have fewer children. In Japan, for example, more than a quarter of the population is now aged 65 or over, and several European countries are following a similar path.\n\nThis shift creates significant challenges. As the proportion of older people rises, there are fewer working-age adults to pay the taxes that fund pensions and healthcare. Demand for medical and long-term care also increases, putting pressure on health systems and on families who care for elderly relatives. Some economists worry that slower growth in the workforce could also reduce economic growth.\n\nGovernments are responding in several ways. Many are gradually raising the age at which people can receive a state pension. Others are encouraging older people to remain in work by offering flexible or part-time roles, and some are using immigration to increase the number of working-age residents. Technology may also help, for example through robots that assist with care. An ageing population is not only a problem, however: older people contribute a great deal through volunteering, caring for grandchildren and passing on their experience.",
+      "keyPoints": [
+        {"text": "Topic: ageing populations, with longer lives and fewer births", "match": ["ageing|aging|older|elderly"]},
+        {"text": "Challenges: fewer workers, pressure on pensions and care", "match": ["pension|health|care|worker|tax"]},
+        {
+          "text": "Responses: higher pension age, working longer, immigration, technology",
+          "match": ["raising|retire|immigra|technolog|robot|keep working|flexible"]
+        },
+        {"text": "Older people also contribute", "match": ["contribut|volunteer|grandchild"]}
+      ],
+      "model": "Populations are ageing because people live longer and have fewer children, which leaves fewer workers to fund pensions and health care, so governments are raising the pension age, encouraging older people to keep working and using immigration and technology, although older people also contribute greatly through volunteering and caring for grandchildren."
+    },
+    {
+      "id": "swt-006",
+      "title": "Cultivated meat",
+      "passage": "Cultivated meat, sometimes called lab-grown meat, is produced by growing animal cells in large steel tanks rather than raising and slaughtering animals. A small sample of cells is taken from a living animal and fed with nutrients so that it multiplies into muscle and fat tissue. In 2020, Singapore became the first country to approve the sale of cultivated chicken, and a small number of other countries have since followed.\n\nSupporters believe cultivated meat could greatly reduce the environmental impact of food production. Livestock farming uses large areas of land and water and is a major source of greenhouse gas emissions. Growing meat from cells could, in theory, require far less land and avoid the welfare concerns associated with keeping animals in intensive conditions.\n\nHowever, major obstacles remain. Producing cultivated meat at large scale is still very expensive, and the nutrients used to grow the cells are costly. Its environmental benefits also depend heavily on the energy used to run the production facilities; if that energy comes from fossil fuels, the advantage over some conventional meat may be small. Finally, many consumers are uncertain about eating meat grown in a factory, and some governments have moved to restrict or ban its sale. Whether cultivated meat becomes a common food will depend on reducing costs and winning public trust.",
+      "keyPoints": [
+        {"text": "Topic: cultivated meat grown from animal cells", "match": ["cultivated|lab-grown|lab grown|cell"]},
+        {"text": "Benefits: less land, fewer emissions, better animal welfare", "match": ["land|emission|environment|welfare"]},
+        {"text": "Obstacles: high cost and energy use", "match": ["cost|expensive|energy"]},
+        {"text": "Consumer doubts: success depends on cost and trust", "match": ["consumer|trust|uncertain|public"]}
+      ],
+      "model": "Cultivated meat, grown from animal cells, could reduce the land use, emissions and welfare problems of livestock farming, but it remains expensive, its environmental benefits depend on the energy used, and many consumers are uncertain, so its success will depend on lowering costs and winning public trust."
+    },
+    {
+      "id": "swt-007",
+      "title": "Online learning in rural areas",
+      "passage": "For students in rural and remote areas, access to education has long been limited by distance. Schools may be far away, specialist teachers are often scarce, and universities may be hundreds of kilometres from home. Online learning has the potential to change this. With a reliable internet connection, a student in a small village can now attend live lessons, use digital libraries and even complete a university degree without moving to a city.\n\nYet the benefits have not been shared equally. Many rural areas still have slow or expensive internet, and some households cannot afford a suitable device. During school closures in recent years, these gaps became obvious: students without good connections often fell further behind. Online learning also requires a high degree of self-discipline, and younger students in particular may struggle without a teacher in the room.\n\nFor these reasons, experts argue that technology alone is not enough. Governments need to invest in broadband infrastructure and provide devices for students who need them. Schools can also combine online courses with local support, such as community learning centres where students study together with a tutor present. When these conditions are met, online learning can significantly widen educational opportunities for rural students.",
+      "keyPoints": [
+        {"text": "Topic: online learning for rural students", "match": ["rural|remote|village", "online|internet|digital"]},
+        {"text": "Potential: lessons and degrees without moving", "match": ["access|opportunit|without moving|degree|lesson"]},
+        {"text": "Problems: poor internet, no devices, self-discipline", "match": ["slow|poor internet|device|afford|gap|behind"]},
+        {"text": "Solutions: broadband, devices and local support", "match": ["broadband|invest|infrastructure|local support|tutor"]}
+      ],
+      "model": "Online learning can give rural students access to lessons and degrees without moving, but poor internet, a lack of devices and the need for self-discipline limit its benefits, so governments must invest in broadband and devices and combine online courses with local support."
+    },
+    {
+      "id": "swt-008",
+      "title": "Nuclear power",
+      "passage": "Nuclear power has been one of the most debated sources of energy for decades. Nuclear plants generate electricity by using the heat released when atoms are split, and they produce almost no greenhouse gas emissions while operating. Unlike wind and solar power, they can generate electricity at a steady rate regardless of the weather, which makes them useful for providing a stable base of supply.\n\nOpponents point to several drawbacks. Accidents, although rare, can have severe and long-lasting consequences, as the disasters at Chernobyl in 1986 and Fukushima in 2011 showed. Nuclear plants also produce radioactive waste that remains dangerous for thousands of years, and few countries have yet built permanent facilities to store it safely. In addition, new plants are extremely expensive and often take more than a decade to build, frequently running far over budget.\n\nSupporters respond that modern reactor designs are safer, and that, measured by deaths per unit of electricity produced, nuclear power is among the safest energy sources. Some engineers are developing smaller, factory-built reactors that they hope will be cheaper and quicker to construct. With many countries trying to cut emissions rapidly, a number of governments that had planned to phase out nuclear power are now reconsidering.",
+      "keyPoints": [
+        {"text": "Topic: nuclear power", "match": ["nuclear"]},
+        {"text": "Benefits: low emissions and a steady supply", "match": ["emission|steady|stable|reliab"]},
+        {"text": "Drawbacks: accidents, long-lasting waste, high cost", "match": ["accident|waste|cost|expensive|disaster"]},
+        {"text": "Safer, smaller designs; governments reconsidering", "match": ["safer|smaller|reconsider|modern"]}
+      ],
+      "model": "Nuclear power provides steady, low-emission electricity, but accidents, long-lasting radioactive waste and high construction costs have made it controversial, although supporters argue that modern and smaller reactors are safer and cheaper, which is why some governments are reconsidering it."
+    },
+    {
+      "id": "swt-009",
+      "title": "Gamification in education",
+      "passage": "Gamification means using elements of games, such as points, badges, levels and leaderboards, in activities that are not games. In education, it has become increasingly popular, particularly in language-learning apps and online courses. The idea is simple: if learning feels more like playing, students may be more motivated to practise regularly. Features such as daily streaks and instant rewards can encourage learners to return every day, and some studies have found that gamified courses lead to higher engagement than traditional ones.\n\nHowever, researchers warn that gamification has limits. Rewards can increase motivation in the short term, but some students may focus on collecting points rather than on understanding the material. When the rewards stop, their interest may fall. Leaderboards can motivate high achievers but discourage students who are always near the bottom. There is also a risk that designers measure success by how much time users spend in an app rather than by how much they actually learn.\n\nThe most effective approaches seem to be those that use game elements to support meaningful goals, for example by giving clear feedback, allowing students to see their progress and offering challenges that match their level. Used carefully, gamification can make learning more engaging; used carelessly, it can distract from learning itself.",
+      "keyPoints": [
+        {"text": "Topic: gamification, game elements in learning", "match": ["gamif|game"]},
+        {"text": "Benefits: more motivation and engagement", "match": ["motivat|engag"]},
+        {"text": "Risks: focus on points, discouraging leaderboards", "match": ["points|reward|leaderboard|distract"]},
+        {"text": "Works best when it supports meaningful goals, feedback and progress", "match": ["feedback|progress|meaningful|carefully"]}
+      ],
+      "model": "Gamification, which adds game elements such as points and badges to learning, can increase motivation and engagement, but students may focus on rewards rather than understanding and leaderboards can discourage weaker learners, so it works best when it supports meaningful goals through clear feedback and visible progress."
+    },
+    {
+      "id": "swt-010",
+      "title": "Self-driving cars",
+      "passage": "Self-driving cars have been described as one of the most important transport innovations since the invention of the car itself. Using cameras, radar and artificial intelligence, these vehicles aim to drive without human control. Supporters argue that they could greatly reduce road accidents, since most crashes are caused by human error, such as distraction, tiredness or speeding. They could also give independence to people who cannot drive, including many elderly and disabled people, and reduce congestion by communicating with each other.\n\nProgress, however, has been slower than many predicted. Although driverless taxis now operate in some cities, they usually work only in carefully mapped areas and in good weather. Unexpected situations, such as roadworks, unusual behaviour by pedestrians or heavy snow, remain difficult for the technology. There are also unresolved questions about responsibility: if a self-driving car causes an accident, it is not clear whether the owner, the manufacturer or the software developer should be held liable.\n\nSome experts also warn that cheap, convenient driverless cars could increase the total amount of driving, leading to more traffic rather than less unless they are shared. For these reasons, most analysts expect self-driving technology to spread gradually, beginning with specific uses such as taxis and delivery vehicles.",
+      "keyPoints": [
+        {"text": "Topic: self-driving cars", "match": ["self-driving|driverless|autonomous"]},
+        {"text": "Benefits: fewer accidents, independence, less congestion", "match": ["accident|independen|congestion"]},
+        {"text": "Problems: slow progress, unexpected situations, unclear responsibility", "match": ["slow|unexpected|responsib|liab"]},
+        {"text": "Expected to spread gradually, starting with taxis and deliveries", "match": ["gradual|taxi|deliver"]}
+      ],
+      "model": "Self-driving cars could reduce accidents and give independence to people who cannot drive, but progress has been slow because unexpected situations remain difficult and legal responsibility is unclear, so the technology is expected to spread gradually, beginning with taxis and delivery vehicles."
+    }
+  ]
+}

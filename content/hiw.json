@@ -1,0 +1,66 @@
+{
+  "type": "hiw",
+  "format": "In text, {shown|spoken} puts the first word in the transcript while the audio says the second. Students must click the shown words.",
+  "items": [
+    {
+      "id": "hiw-001",
+      "title": "The Amazon and oxygen",
+      "accent": "en-GB",
+      "text": "The Amazon rainforest produces a large share of the world's oxygen, or so it is often {claimed|said}. In reality, the forest uses almost as much oxygen as it {creates|produces}, because plants and microbes consume oxygen when they break down organic matter. The rainforest's true importance lies in the {vast|huge} amount of carbon it stores and its role in regulating rainfall across South {Africa|America}."
+    },
+    {
+      "id": "hiw-002",
+      "title": "Practising an instrument",
+      "accent": "en-US",
+      "text": "Learning to play a musical instrument {requires|involves} more than practice alone. Teachers often stress the importance of listening carefully to {famous|experienced} musicians and of setting specific goals for each session. Short, focused practice is usually more {enjoyable|effective} than long hours of {careless|unfocused} repetition."
+    },
+    {
+      "id": "hiw-003",
+      "title": "A new library",
+      "accent": "en-AU",
+      "text": "The city's new library opened last {Monday|month} and has already attracted thousands of visitors. Unlike the old building, it includes study rooms, a {cinema|café}, and a large section for children. Library staff say the most popular feature so far is the rooftop {garden|terrace}, which offers views across the {river|harbour}."
+    },
+    {
+      "id": "hiw-004",
+      "title": "Bamboo",
+      "accent": "en-GB",
+      "text": "Bamboo is one of the fastest-growing plants on Earth, and some species can grow almost a metre in a single {week|day}. Because it grows so quickly and regrows after being cut, it is often promoted as a {sustainable|renewable} building material. In many parts of Asia, bamboo has been used for centuries to build houses, bridges and even scaffolding for tall {towers|buildings}. However, turning it into flooring or fabric can involve {cheap|harsh} chemicals."
+    },
+    {
+      "id": "hiw-005",
+      "title": "A first aid course",
+      "accent": "en-AU",
+      "text": "Welcome to this introductory first aid course. Over the next two {weeks|days}, you'll learn how to respond to the most common emergencies, including burns, cuts and choking. Each session combines a short {lecture|presentation} with practical exercises, so please wear comfortable clothing. At the end of the course there's a brief {written|practical} assessment, and everyone who passes will receive a certificate that is valid for three {months|years}."
+    },
+    {
+      "id": "hiw-006",
+      "title": "Where chocolate comes from",
+      "accent": "en-US",
+      "text": "Chocolate comes from the seeds of the cacao tree, which is native to the tropical regions of Central and South {Africa|America}. The ancient peoples of the region prepared it as a bitter {food|drink}, often flavoured with chilli and spices. After it was brought to Europe in the sixteenth century, sugar was {removed|added} and it gradually became the sweet treat we know today. Most of the world's cacao is now grown in West {Asia|Africa}."
+    },
+    {
+      "id": "hiw-007",
+      "title": "Studying abroad",
+      "accent": "en-GB",
+      "text": "Studying abroad can be one of the most rewarding experiences of university life. Students who spend a semester overseas often return more {confident|independent} and with a better understanding of other cultures. Employers also tend to value the {skills|experience}, especially the ability to adapt to unfamiliar situations. The main obstacle for many students is {time|cost}, although grants and exchange programmes can help to reduce the financial {benefit|burden}."
+    },
+    {
+      "id": "hiw-008",
+      "title": "Wetlands",
+      "accent": "en-AU",
+      "text": "Wetlands such as marshes and swamps were once regarded as wasteland, and many were drained for farming or {industry|housing}. We now know they provide valuable services. They act like {filters|sponges}, soaking up water during heavy rain and releasing it slowly, which reduces flooding. They also remove {plastic|pollutants} from water and store large amounts of carbon. Protecting the wetlands that {survive|remain} is therefore a priority for many governments."
+    },
+    {
+      "id": "hiw-009",
+      "title": "Moving to a new office",
+      "accent": "en-US",
+      "text": "I'd like to update everyone on the move to our new office. The building work is almost finished, and we expect to move in at the {start|end} of next month. Each department will have its own meeting room, and there will be a shared kitchen on the {first|second} floor. Car parking will be limited, so we encourage staff to {walk|cycle} or take the train. More {information|details} will be sent by email next week."
+    },
+    {
+      "id": "hiw-010",
+      "title": "The Great Wall",
+      "accent": "en-GB",
+      "text": "The Great Wall of China is not a single wall but a series of fortifications built over many {decades|centuries}. Most of the sections visible today date from the Ming {empire|dynasty}. Contrary to a popular myth, the wall is very hard to see from space with the naked eye, because although it is extremely long, it is relatively {wide|narrow} and similar in colour to the {sky|landscape} around it."
+    }
+  ]
+}

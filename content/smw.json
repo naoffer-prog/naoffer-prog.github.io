@@ -1,0 +1,91 @@
+{
+  "type": "smw",
+  "format": "audioText is read aloud and followed by a beep in place of the missing words. answer is the index (counting from 0) of the correct option.",
+  "items": [
+    {
+      "id": "smw-001",
+      "title": "Starting a research paper",
+      "accent": "en-GB",
+      "audioText": "The first step in writing a research paper is to define a clear question. Without a focused question, it is easy to collect a great deal of information that turns out to be irrelevant. Once the question is clear, the next step is to review what other researchers have already discovered, so that your own work builds on existing",
+      "options": ["knowledge", "deadlines", "mistakes", "budgets"],
+      "answer": 0
+    },
+    {
+      "id": "smw-002",
+      "title": "Why ice floats",
+      "accent": "en-US",
+      "audioText": "Water expands when it freezes, which is unusual, since most substances contract as they become solid. This is why ice floats on water, and why pipes can burst in cold weather. For lakes and ponds, this property is extremely important, because the ice forms a layer on the surface that insulates the water below, allowing fish and other creatures to survive the",
+      "options": ["summer", "winter", "journey", "harvest"],
+      "answer": 1
+    },
+    {
+      "id": "smw-003",
+      "title": "Using credit cards wisely",
+      "accent": "en-AU",
+      "audioText": "Credit cards offer convenience and can help people build a credit history. However, they also carry risks. If the full balance isn't paid each month, interest is charged on the remaining amount, and high interest rates mean that a small debt can grow surprisingly quickly. For this reason, financial advisers generally recommend paying off the balance",
+      "options": [
+        "only when it is convenient",
+        "with another credit card",
+        "in full every month",
+        "once every few years"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "smw-004",
+      "title": "Giving a presentation",
+      "accent": "en-US",
+      "audioText": "A good presentation starts with a clear message that the audience can remember. Once you know your message, choose two or three main points that support it, and use simple slides that do not compete with what you are saying. The final step is to practise the talk several times, ideally in front of a friend, so that on the day you can speak confidently rather than reading from your",
+      "options": ["budget", "notes", "results", "window"],
+      "answer": 1
+    },
+    {
+      "id": "smw-005",
+      "title": "Coastal erosion",
+      "accent": "en-GB",
+      "audioText": "Along many coastlines, waves gradually wear away cliffs and beaches. Building sea walls can protect particular towns, but it often moves the problem further along the coast, because the sand that would have fed neighbouring beaches is trapped. For this reason, some authorities now prefer to let certain stretches of coast erode naturally and help residents to move to safer",
+      "options": ["prices", "music", "ground", "habits"],
+      "answer": 2
+    },
+    {
+      "id": "smw-006",
+      "title": "How vaccines work",
+      "accent": "en-AU",
+      "audioText": "A vaccine works by training the immune system to recognise a particular germ without causing the disease itself. It contains a weakened or inactive form of the germ, or simply part of it. If the vaccinated person later meets the real germ, their immune system recognises it and can respond much more",
+      "options": ["quickly", "politely", "rarely", "cheaply"],
+      "answer": 0
+    },
+    {
+      "id": "smw-007",
+      "title": "Compound interest",
+      "accent": "en-GB",
+      "audioText": "Compound interest means earning interest not only on your original savings but also on the interest you have already earned. Over short periods, the difference seems small, but over decades it becomes enormous. That is why financial advisers often say that the most important factor in saving for retirement is not how much you save, but how early you",
+      "options": ["retire", "borrow", "travel", "start"],
+      "answer": 3
+    },
+    {
+      "id": "smw-008",
+      "title": "Monarch butterflies",
+      "accent": "en-US",
+      "audioText": "Every autumn, millions of monarch butterflies travel from Canada and the United States to forests in central Mexico, a journey of thousands of kilometres. Remarkably, no single butterfly makes the round trip. The butterflies that fly north in spring lay eggs along the way, and the journey back is completed by their offspring over several",
+      "options": ["minutes", "generations", "kilometres", "countries"],
+      "answer": 1
+    },
+    {
+      "id": "smw-009",
+      "title": "Groupthink",
+      "accent": "en-AU",
+      "audioText": "When groups make decisions, members often keep quiet about their doubts to avoid conflict, a pattern known as groupthink. This can lead intelligent people to make poor choices together. One simple remedy is to ask a member of the group to argue deliberately against the preferred option, a role sometimes called the devil's",
+      "options": ["assistant", "audience", "architect", "advocate"],
+      "answer": 3
+    },
+    {
+      "id": "smw-010",
+      "title": "How fossils form",
+      "accent": "en-GB",
+      "audioText": "Only a tiny fraction of living things ever become fossils. For fossilisation to happen, an organism usually needs to be buried quickly, for example by mud or sand, before it decays or is eaten. Over millions of years, minerals gradually replace the original material. This is why hard parts such as bones, teeth and shells are far more likely to be preserved than soft",
+      "options": ["rock", "tissue", "water", "metal"],
+      "answer": 1
+    }
+  ]
+}

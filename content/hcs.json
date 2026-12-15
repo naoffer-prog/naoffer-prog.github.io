@@ -1,0 +1,146 @@
+{
+  "type": "hcs",
+  "format": "audioText is read aloud. answer is the index (counting from 0) of the correct summary.",
+  "items": [
+    {
+      "id": "hcs-001",
+      "title": "Where innovation comes from",
+      "accent": "en-GB",
+      "audioText": "When we think about innovation, we often picture a lone genius having a sudden flash of inspiration. But studies of major inventions tell a different story. Most breakthroughs build on a long series of smaller improvements made by many people, often working in different places and sharing ideas. The light bulb, for example, was developed over decades by numerous inventors before a commercially successful version appeared. Recognising this matters, because it suggests that encouraging collaboration and the free flow of information may do more for innovation than searching for individual geniuses.",
+      "options": [
+        "Innovation usually results from the gradual, shared work of many people, so supporting collaboration and the exchange of ideas is likely to encourage it.",
+        "Most important inventions come from sudden inspiration by exceptionally talented individuals, as the history of the light bulb shows.",
+        "The light bulb was invented by a single person after decades of failed attempts, which shows the value of persistence.",
+        "Because innovation depends on sharing information, inventors should not be allowed to protect their ideas with patents."
+      ],
+      "answer": 0,
+      "explanation": "B and C repeat the 'lone genius' picture the speaker rejects. Patents (D) are never mentioned."
+    },
+    {
+      "id": "hcs-002",
+      "title": "The cost of multitasking",
+      "accent": "en-US",
+      "audioText": "Many people believe that multitasking makes them more productive. However, research in psychology suggests that the brain cannot genuinely focus on two demanding tasks at the same time. Instead, it switches rapidly between them, and each switch carries a small cost in time and accuracy. Over a working day, these costs add up. People who regularly multitask also tend to be more easily distracted, even when they try to concentrate on a single activity. The practical advice is to group similar tasks together and to set aside uninterrupted periods for work that requires deep concentration.",
+      "options": [
+        "Multitasking allows the brain to handle demanding tasks at the same time, which is why it improves productivity over a working day.",
+        "Because switching between tasks costs time and accuracy and can make people more distractible, it is better to focus on one demanding task at a time.",
+        "Psychologists recommend multitasking for simple tasks but not for complex ones, because the brain finds switching easy.",
+        "People who multitask are generally less intelligent than those who focus on a single activity."
+      ],
+      "answer": 1,
+      "explanation": "Only B covers both the switching cost and the advice to set aside uninterrupted time. Intelligence (D) is never discussed."
+    },
+    {
+      "id": "hcs-003",
+      "title": "Solar power in deserts",
+      "accent": "en-AU",
+      "audioText": "Desert regions might seem like ideal places to build solar power plants: they receive strong sunlight almost every day and often have large areas of unused land. In practice, though, there are complications. Dust and sand settle on panels and can significantly reduce their output, so they must be cleaned regularly, which requires water, a scarce resource in deserts. Extreme heat also lowers the efficiency of many types of panels. And because deserts are often far from major cities, expensive transmission lines are needed to deliver the electricity. None of these problems is impossible to solve, but they do add to the cost.",
+      "options": [
+        "Deserts are the perfect location for solar power because they are sunny, empty and close to major cities.",
+        "Solar panels do not work in hot climates, so building them in deserts is a waste of money.",
+        "Although deserts offer strong sunlight and space, dust, heat and distance from cities create challenges that raise the cost of solar power there.",
+        "The main problem with desert solar plants is that they use too much water to cool the transmission lines."
+      ],
+      "answer": 2,
+      "explanation": "The speaker says deserts are far from cities (A is wrong) and that the problems can be solved (B overstates). Water is used to clean panels, not cool lines (D)."
+    },
+    {
+      "id": "hcs-004",
+      "title": "Fast fashion",
+      "accent": "en-GB",
+      "audioText": "The clothing industry has changed dramatically over the past twenty years. Brands now release new collections every few weeks, and clothes have become so cheap that many are worn only a handful of times before being thrown away. This 'fast fashion' model has a high environmental cost: producing textiles uses huge amounts of water and energy, and most discarded clothing ends up in landfill or is burned rather than recycled. Some brands now offer repair services and second-hand sales, but experts argue that the most effective change would be for consumers simply to buy fewer clothes and keep them for longer.",
+      "options": [
+        "Fast fashion has made clothing more affordable, and recycling programmes now deal with almost all discarded clothes.",
+        "Clothing brands release new collections less often than they did twenty years ago, mainly to reduce water use.",
+        "Fast fashion encourages people to buy cheap clothes that are soon thrown away, causing serious environmental damage, and the best solution is to buy less and keep clothes longer.",
+        "Repair services offered by brands have solved the environmental problems caused by the clothing industry."
+      ],
+      "answer": 2,
+      "explanation": "A contradicts the speaker (most clothing is not recycled), B reverses the trend, and D overstates the role of repair services."
+    },
+    {
+      "id": "hcs-005",
+      "title": "Forgetting names",
+      "accent": "en-US",
+      "audioText": "Many people find that they remember faces easily but forget names almost immediately. One reason is that a name is usually arbitrary: there's nothing about a person's appearance that tells you they're called Sarah rather than Emma. Faces, by contrast, carry lots of meaningful information. In addition, when we're introduced to someone, we're often busy thinking about what to say next, so we don't pay full attention to the name. Memory experts suggest repeating the name in conversation and linking it to something meaningful, such as a friend with the same name.",
+      "options": [
+        "People forget faces more easily than names because faces contain less meaningful information.",
+        "Memory experts recommend avoiding conversation when meeting new people so you can focus on their faces.",
+        "Names are hard to remember because they are arbitrary and we often don't pay attention when we hear them; repeating them and making meaningful links can help.",
+        "Names are forgotten because most people share the same few names, such as Sarah and Emma."
+      ],
+      "answer": 2,
+      "explanation": "A reverses the point about faces, B contradicts the advice to use the name in conversation, and D misunderstands the Sarah and Emma example."
+    },
+    {
+      "id": "hcs-006",
+      "title": "Life in the soil",
+      "accent": "en-AU",
+      "audioText": "A single handful of healthy soil contains billions of microorganisms, including bacteria and fungi. Far from being simply dirt, soil is a living system. These microbes break down dead plants and animals, releasing nutrients that new plants need to grow. Certain fungi form partnerships with plant roots, supplying water and minerals in exchange for sugars. Intensive ploughing and heavy use of chemicals can damage these communities, which is why many farmers are adopting practices such as reduced ploughing and cover crops to keep their soil biologically healthy.",
+      "options": [
+        "Soil is full of microorganisms that recycle nutrients and support plants, and farming methods that protect these organisms help to keep soil healthy.",
+        "Most of the microorganisms in soil are harmful to crops, so farmers use chemicals to remove them.",
+        "Fungi compete with plant roots for water, which reduces crop yields on intensive farms.",
+        "Ploughing increases the number of bacteria in soil, which is why it is recommended for healthy farms."
+      ],
+      "answer": 0,
+      "explanation": "B, C and D all contradict the talk: microbes help plants, fungi supply roots with water, and intensive ploughing damages soil life."
+    },
+    {
+      "id": "hcs-007",
+      "title": "The weekend",
+      "accent": "en-GB",
+      "audioText": "The two-day weekend is a surprisingly recent invention. For most of history, many working people had at most one day of rest a week, usually for religious reasons. During the industrial revolution, factory workers often worked six long days. Over the late nineteenth and early twentieth centuries, trade unions campaigned for shorter hours, and some employers discovered that rested workers were more productive. By the middle of the twentieth century, the five-day working week had become standard in many industrialised countries.",
+      "options": [
+        "The two-day weekend has existed since ancient times for religious reasons.",
+        "The two-day weekend developed relatively recently, as campaigns for shorter hours and evidence of higher productivity led to a five-day working week.",
+        "Factory owners introduced the weekend during the industrial revolution because workers refused to work on Sundays.",
+        "Trade unions opposed the five-day week because it reduced workers' pay."
+      ],
+      "answer": 1,
+      "explanation": "The speaker calls the weekend 'a surprisingly recent invention' and credits union campaigns and productivity. A, C and D contradict this."
+    },
+    {
+      "id": "hcs-008",
+      "title": "Learning from mistakes in aviation",
+      "accent": "en-US",
+      "audioText": "Commercial aviation has become one of the safest forms of transport, and one reason is the way the industry treats mistakes. When an accident or even a near miss occurs, it is investigated independently, the findings are published, and changes are made to procedures, training or aircraft design across the whole industry. Pilots are also encouraged to report their own errors without fear of punishment. Some experts argue that other fields, such as healthcare, could save many lives by adopting a similar culture, in which errors are treated as opportunities to learn rather than reasons to blame individuals.",
+      "options": [
+        "Aviation is safe mainly because pilots who make errors are quickly dismissed.",
+        "Healthcare has a better safety record than aviation because it learns from its mistakes.",
+        "Near misses in aviation are kept secret to protect airlines' reputations.",
+        "Aviation has become very safe partly because it investigates and openly learns from errors, and other fields could benefit from a similar approach."
+      ],
+      "answer": 3,
+      "explanation": "Pilots report errors 'without fear of punishment' (A), healthcare is the field that could learn (B), and findings are published, not kept secret (C)."
+    },
+    {
+      "id": "hcs-009",
+      "title": "Groundwater",
+      "accent": "en-AU",
+      "audioText": "When people think of fresh water, they usually picture rivers and lakes. Yet most of the world's liquid fresh water is actually stored underground, in layers of rock and sediment called aquifers. Groundwater supplies drinking water to billions of people and irrigates a large share of the world's crops. The problem is that in many regions it is being pumped out faster than rain can refill it. Because the damage happens out of sight, it is easy to ignore until wells run dry or the ground begins to sink.",
+      "options": [
+        "Rivers and lakes contain most of the world's fresh water, so groundwater is of little importance.",
+        "Groundwater is refilled by rain faster than it can be pumped out, so supplies are secure.",
+        "Groundwater is the largest store of liquid fresh water and is vital for drinking and farming, but it is being overused in many areas, often without people noticing.",
+        "Land sinking is the main reason wells run dry in most regions."
+      ],
+      "answer": 2,
+      "explanation": "A and B contradict the talk. D confuses cause and effect: sinking ground and dry wells are both results of overuse."
+    },
+    {
+      "id": "hcs-010",
+      "title": "The value of boredom",
+      "accent": "en-GB",
+      "audioText": "Boredom is usually seen as something to avoid, and smartphones make it easier than ever to fill every spare moment. However, some psychologists argue that boredom has a useful function. It signals that what we're doing isn't satisfying, pushing us to look for new goals. In one study, people who first completed a dull task, such as copying numbers from a phone book, then came up with more creative ideas than those who hadn't been bored. So occasionally allowing ourselves to be bored, rather than reaching for a screen, may help us think more creatively.",
+      "options": [
+        "Boredom may be useful because it motivates us to look for new goals and can boost creativity, so we should not always avoid it.",
+        "Smartphones make people more creative by filling their spare moments.",
+        "Boredom has no useful purpose and should be avoided whenever possible.",
+        "Copying numbers from a phone book is an effective way to improve memory."
+      ],
+      "answer": 0,
+      "explanation": "B and C contradict the speaker's argument, and D misreads the study, which was about creativity, not memory."
+    }
+  ]
+}

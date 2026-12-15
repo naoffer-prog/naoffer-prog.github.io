@@ -1,0 +1,106 @@
+{
+  "type": "wfd",
+  "format": "sentence is read aloud once; students type it.",
+  "items": [
+    {
+      "id": "wfd-001",
+      "accent": "en-GB",
+      "sentence": "The library will be closed for maintenance during the first week of the semester."
+    },
+    {
+      "id": "wfd-002",
+      "accent": "en-US",
+      "sentence": "Students must submit their assignments through the online portal before the deadline."
+    },
+    {
+      "id": "wfd-003",
+      "accent": "en-AU",
+      "sentence": "Climate scientists rely on long-term data to identify meaningful trends."
+    },
+    {
+      "id": "wfd-004",
+      "accent": "en-GB",
+      "sentence": "Most of the participants completed the survey within twenty minutes."
+    },
+    {
+      "id": "wfd-005",
+      "accent": "en-US",
+      "sentence": "The lecture has been moved to the main hall because of high demand."
+    },
+    {
+      "id": "wfd-006",
+      "accent": "en-US",
+      "sentence": "The university offers free workshops on academic writing every Wednesday afternoon."
+    },
+    {
+      "id": "wfd-007",
+      "accent": "en-AU",
+      "sentence": "Researchers collected data from more than two thousand participants across five countries."
+    },
+    {
+      "id": "wfd-008",
+      "accent": "en-GB",
+      "sentence": "Please read the assigned chapters before attending next week's seminar."
+    },
+    {
+      "id": "wfd-009",
+      "accent": "en-US",
+      "sentence": "The new policy aims to reduce energy consumption in public buildings."
+    },
+    {
+      "id": "wfd-010",
+      "accent": "en-AU",
+      "sentence": "Students are encouraged to discuss their research topics with a supervisor."
+    },
+    {
+      "id": "wfd-011",
+      "accent": "en-GB",
+      "sentence": "Renewable energy sources are becoming increasingly affordable for most households."
+    },
+    {
+      "id": "wfd-012",
+      "accent": "en-US",
+      "sentence": "The results of the survey will be published at the end of the term."
+    },
+    {
+      "id": "wfd-013",
+      "accent": "en-AU",
+      "sentence": "Access to clean water remains a major challenge in many regions."
+    },
+    {
+      "id": "wfd-014",
+      "accent": "en-GB",
+      "sentence": "Late submissions will not be accepted without a valid medical certificate."
+    },
+    {
+      "id": "wfd-015",
+      "accent": "en-US",
+      "sentence": "The history department has organised a field trip to the national museum."
+    },
+    {
+      "id": "wfd-016",
+      "accent": "en-AU",
+      "sentence": "Effective communication is an essential skill in almost every profession."
+    },
+    {
+      "id": "wfd-017",
+      "accent": "en-GB",
+      "sentence": "Several factors contributed to the rapid growth of the city's population."
+    },
+    {
+      "id": "wfd-018",
+      "accent": "en-US",
+      "sentence": "The library provides quiet study areas on every floor of the building."
+    },
+    {
+      "id": "wfd-019",
+      "accent": "en-AU",
+      "sentence": "Climate change is expected to affect agricultural production in the coming decades."
+    },
+    {
+      "id": "wfd-020",
+      "accent": "en-GB",
+      "sentence": "All laboratory equipment must be cleaned and returned after each session."
+    }
+  ]
+}
