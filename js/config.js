@@ -49,7 +49,7 @@ export const config = {
   // AI suggestions after each practice question, from Google Gemini's free plan.
   // Set to true after the database, the ai-feedback function and the Gemini
   // key are in place (README.md, "AI suggestions"). Students must be 18+.
-  aiSuggestions: false,
+  aiSuggestions: true,
 
   // Your WhatsApp number, with the country code and digits only, e.g.
   // '919876543210'. Students see a "Message us on WhatsApp" button that opens
