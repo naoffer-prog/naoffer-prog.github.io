@@ -80,6 +80,29 @@ export function scoreDictation(sentence, typed) {
   return { score: detail.filter((d) => d.correct).length, max: detail.length, detail };
 }
 
+export function totalTraits(traits) {
+  const scored = traits.filter((t) => t.score !== null);
+  return { score: scored.reduce((s, t) => s + t.score, 0), max: scored.reduce((s, t) => s + t.max, 0) };
+}
+
+/**
+ * Puts AI scores ({ content: 2, grammar: 1, ... }) into a speaking or writing
+ * result and works out the new total. As in the real test, an answer whose
+ * content scores 0 scores 0 for everything.
+ */
+export function withAiScores(result, scores) {
+  const has = (key) => Number.isFinite(scores?.[key]);
+  const zero = has('content') && scores.content <= 0;
+  const traits = result.traits.map((t) => {
+    if (t.key === 'pronunciation') return t;
+    if (has(t.key)) return { ...t, score: zero ? 0 : Math.max(0, Math.min(t.max, Math.round(scores[t.key]))), note: 'Scored by AI' };
+    if (zero) return t.score === null && !(t.key in (result.measured ?? {})) ? t : { ...t, score: 0, note: 'No credit when content scores 0' };
+    const own = result.measured?.[t.key]; // form and fluency, before any "content scored 0" rule
+    return own ? { ...t, ...own } : t;
+  });
+  return { ...result, ...totalTraits(traits), traits, zeroReason: zero ? 'Content scored 0, so the response scores 0.' : '' };
+}
+
 export function percent(score, max) {
   return max > 0 ? Math.round((score / max) * 100) : 0;
 }

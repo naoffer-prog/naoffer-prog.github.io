@@ -482,16 +482,10 @@ textarea.dictation { min-height: 5rem; resize: vertical; }
 .result details { margin-top: 0.75rem; }
 .result summary { cursor: pointer; font-weight: 600; }
 
-/* AI suggestions under a result */
+/* AI scoring under a result */
 .ai-card { margin-top: 1rem; border-left: 4px solid var(--brand); }
-.ai-card h3 { font-size: 1rem; margin: 1rem 0 0.3rem; }
 .ai-title { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.6rem; font-size: 1.2rem; }
 .ai-mark { font-size: 0.75rem; font-weight: 700; color: #fff; background: var(--brand); border-radius: 6px; padding: 0.15rem 0.4rem; }
-.ai-fixes { margin: 0; padding-left: 1.3rem; display: grid; gap: 0.6rem; }
-.ai-fixes span { display: block; }
-.ai-fix { color: var(--good-ink); }
-.ai-fix::before { content: '→ '; }
-.ai-better { background: var(--surface-2); border-radius: 8px; padding: 0.7rem 0.9rem; white-space: pre-line; }
 .ai-traits { list-style: none; padding: 0; margin: 0 0 0.5rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .ai-traits li { background: var(--brand-soft); border-radius: 999px; padding: 0.2rem 0.7rem; font-size: 0.9rem; }
 .ai-agree { display: flex; gap: 0.6rem; align-items: flex-start; margin: 0.75rem 0; cursor: pointer; }

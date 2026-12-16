@@ -3,6 +3,7 @@
 import { html, mount } from '../ui.js';
 import { config, accountsEnabled } from '../config.js';
 import { whatsappButton, mocksLocked, mocksComingSoon } from '../mocks.js';
+import { aiOn } from '../ai.js';
 import { practiceLimit, practiceButtonLabel } from '../practice-access.js';
 
 export default function help(main) {
@@ -14,7 +15,7 @@ export default function help(main) {
       ? 'Yes. Every practice question and template is free, and the mock tests will be too when they arrive. There are no paid plans.'
       : limit || mocksLocked() ? 'Yes. There are no paid plans. Message us on WhatsApp and we unlock the questions and mock tests for you, at no cost.'
         : 'Yes. Every practice question, template and mock test is free. There are no paid plans.'],
-    ['How are my answers scored?', html`Reading and listening answers are marked instantly with PTE’s rules, including partial credit and minus marks where the real test uses them. Speaking and writing get a practice estimate from what can be measured in the browser: content, length, form and fluency. Each question type’s page explains its scoring.`],
+    ['How are my answers scored?', html`Reading and listening answers are marked instantly with PTE’s rules, including partial credit and minus marks where the real test uses them. Speaking and writing get a practice estimate from what can be measured in the browser: content, length, form and fluency.${aiOn() ? ' If you turn on AI scoring, AI also scores your writing, and the content of longer speaking answers.' : ''} Each question type’s page explains its scoring.`],
     ['How does the 10–90 estimate work?', 'It turns your average score in the question types that feed each skill into a number on the 10–90 scale. Pearson doesn’t publish its own conversion, so use it as a guide to your progress, not a prediction of your test result.'],
     ['My microphone isn’t working', html`Open <a href="#/mic">Microphone Check</a>. Allow the microphone when your browser asks. If you said no by mistake, click the padlock or settings icon in the address bar and allow the microphone for this site. Chrome or Edge on a computer works best for speaking questions.`],
     ['Speaking answers say my words weren’t recognised', 'Speak clearly at a normal pace, close to the microphone, in a quiet room. Speech recognition needs an internet connection and works best in Chrome or Edge.'],

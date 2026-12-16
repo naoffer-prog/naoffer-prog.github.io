@@ -422,23 +422,42 @@ test('key points of sample answers are covered', () => {
   }
 });
 
-// ---------- AI suggestions ----------
-const { answerText, feedbackView } = await import('../js/ai.js');
+// ---------- AI scoring ----------
+const { answerText, scoresView } = await import('../js/ai.js');
+const { withAiScores } = await import('../js/scoring.js');
 const typeOf = (id) => TYPES.find((t) => t.id === id);
-test('answers are turned into text for the AI', () => {
-  eq(answerText(typeOf('ra'), {}, { transcript: ' hello there ' }), 'hello there');
-  eq(answerText(typeOf('ra'), {}, { transcript: '' }), '');
-  eq(answerText(typeOf('r-mcm'), { options: ['one', 'two', 'three'] }, [0, 2]), 'A. one\nC. three');
-  eq(answerText(typeOf('r-mcs'), { options: ['one'] }, []), '');
-  eq(answerText(typeOf('rw-fib'), {}, ['big', '']), 'Gap 1: big\nGap 2: (left empty)');
-  eq(answerText(typeOf('l-fib'), {}, ['', ' ']), '');
-  eq(answerText(typeOf('ro'), { paragraphs: ['a', 'b'] }, [1, 0]), '1. b\n2. a');
-  eq(answerText(typeOf('hiw'), { text: 'I {found|seen} it' }, [1]), 'Words clicked: found');
-  eq(answerText(typeOf('wfd'), {}, 'The bus is late.'), 'The bus is late.');
+test('the AI gets the answer as plain text', () => {
+  eq(answerText(typeOf('di'), { transcript: ' hello there ' }), 'hello there');
+  eq(answerText(typeOf('di'), { transcript: '' }), '');
+  eq(answerText(typeOf('swt'), ' One sentence. '), 'One sentence.');
 });
-test('AI text can never add HTML to the page', () => {
-  const out = String(feedbackView({ summary: '<img src=x>', strengths: ['<b>x</b>'], fixes: [{ issue: '<i>', fix: '<u>' }], better: '<script>', tip: '<a>' }, 3, typeOf('ra')));
-  ok(!/<(img|b|i|u|script)[ >]/.test(out) && out.includes('&lt;img'), out);
+const traitsOf = (id, own) => typeOf(id).traits.map((t) => ({ ...t, score: own[t.key] ?? null, note: '' }));
+test('AI scores join the total', () => {
+  const r = withAiScores({ traits: traitsOf('swt', { content: 1, form: 1 }), measured: { form: { score: 1, note: 'ok' } } }, { content: 2, grammar: 1, vocabulary: 2 });
+  eq([r.score, r.max], [6, 7]);
+  eq(r.traits.map((t) => t.score), [2, 1, 1, 2]);
+});
+test('AI content 0 makes the whole answer 0', () => {
+  const r = withAiScores({ traits: traitsOf('swt', { content: 2, form: 1 }), measured: { form: { score: 1, note: 'ok' } } }, { content: 0, grammar: 2, vocabulary: 2 });
+  eq([r.score, r.max], [0, 7]);
+  ok(r.zeroReason);
+});
+test('AI can give back marks the key-word check missed', () => {
+  const r = withAiScores({ traits: traitsOf('swt', { content: 0, form: 0 }), measured: { form: { score: 1, note: 'ok' } }, zeroReason: 'x' }, { content: 1, grammar: 2, vocabulary: 2 });
+  eq([r.score, r.max, r.zeroReason], [6, 7, '']);
+});
+test('AI never scores pronunciation, and keeps the fluency estimate', () => {
+  const r = withAiScores({ traits: traitsOf('rl', { content: 0, fluency: 0 }), measured: { fluency: { score: 4, note: 'pace' } } }, { content: 3, pronunciation: 5 });
+  eq(r.traits.map((t) => t.score), [3, 4, null]);
+  eq([r.score, r.max], [7, 10]);
+});
+test('AI scores outside the scale are limited', () => {
+  const r = withAiScores({ traits: traitsOf('swt', { content: 1, form: 1 }), measured: {} }, { content: 99, grammar: -3, vocabulary: 1.6 });
+  eq(r.traits.map((t) => t.score), [2, 1, 0, 2]);
+});
+test('the AI card shows scores only', () => {
+  const out = String(scoresView(typeOf('swt'), { content: 2, grammar: 1, vocabulary: 2, summary: '<img src=x>' }, 7));
+  ok(out.includes('Grammar') && out.includes('1/2') && !out.includes('img') && !/suggest|What to fix|better version/i.test(out), out);
 });
 
 // ---------- Report ----------

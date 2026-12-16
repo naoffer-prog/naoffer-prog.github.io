@@ -28,8 +28,8 @@ export default function privacy(main) {
     <h2>Speech recognition</h2>
     <p>To estimate speaking scores, the site uses your browser’s built-in speech recognition. In some browsers, such as Chrome and Edge, this sends your audio to the browser maker’s speech service (Google or Microsoft) to turn it into text. If you’d rather not, use a browser without speech recognition and mark your answers yourself, or skip the speaking questions.</p>
 
-    ${aiOn() ? html`<h2>AI suggestions</h2>
-    <p>AI suggestions are optional and off until you turn them on. When they’re on, the text of your practice answer and the question are sent to Google Gemini, an AI service run by Google. For speaking, that’s the recognised words, not your voice. We don’t send your name, email address or mobile number. We use Google’s free service, so Google may use this text to improve its products, and people may read it. Please don’t put personal details in your answers. We store only that you agreed and when you used a suggestion, to keep within the daily limits. You must be 18 or over, and not live in the European Economic Area, the UK or Switzerland. You can turn suggestions off at any time, using the link under any suggestion.</p>` : ''}
+    ${aiOn() ? html`<h2>AI scoring</h2>
+    <p>AI scoring is optional and off until you turn it on. When it’s on, the text of your writing answers and some speaking answers, and the question, are sent to Google Gemini, an AI service run by Google. For speaking, that’s the recognised words, not your voice. We don’t send your name, email address or mobile number. We use Google’s free service, so Google may use this text to improve its products, and people may read it. Please don’t put personal details in your answers. We store your scores with your practice history, that you agreed, and when you used AI scoring, to keep within the daily limits. You must be 18 or over, and not live in the European Economic Area, the UK or Switzerland. You can turn AI scoring off at any time, using the link under any AI score.</p>` : ''}
 
     <h2>What we don’t do</h2>
     <ul>

@@ -35,13 +35,43 @@ export function practisedHere() {
   return [...read(PENDING_KEY).filter((a) => !a.mock).reverse(), ...(recentUser === auth.user.id ? recent : [])];
 }
 
-/** attempt: { item_id, item_type, score, max_score, duration_ms, response, mock } */
-export async function recordAttempt(attempt) {
+function newRow(attempt) {
   const row = { ...attempt, mock: Boolean(attempt.mock), created_at: new Date().toISOString() };
   if (auth.user && !row.mock) {
     if (recentUser !== auth.user.id) { recentUser = auth.user.id; recent = []; }
     recent.push({ item_id: row.item_id, item_type: row.item_type });
   }
+  return row;
+}
+
+/**
+ * For answers waiting for an AI score. Keeps the attempt in this browser, so it
+ * is sent on the next visit if the page closes, and returns finish(changes),
+ * which sends it once with the final score.
+ */
+export function holdAttempt(attempt) {
+  const row = newRow(attempt);
+  const user = auth.user?.id;
+  const same = (a) => a.item_id === row.item_id && a.created_at === row.created_at;
+  write(PENDING_KEY, [row, ...read(PENDING_KEY)].slice(0, GUEST_LIMIT));
+  if (remote) remote.unshift(row);
+  return async (changes) => {
+    const waiting = read(PENDING_KEY);
+    if (auth.user?.id !== user || !waiting.some(same)) return; // signed out, or already sent by another tab
+    Object.assign(row, changes);
+    write(PENDING_KEY, waiting.map((a) => (same(a) ? row : a)));
+    try {
+      await rest('attempts', { method: 'POST', body: forServer([row]), prefer: 'return=minimal' });
+      write(PENDING_KEY, read(PENDING_KEY).filter((a) => !same(a)));
+    } catch (e) {
+      console.warn('Saving attempt failed; will retry', e);
+    }
+  };
+}
+
+/** attempt: { item_id, item_type, score, max_score, duration_ms, response, mock } */
+export async function recordAttempt(attempt) {
+  const row = newRow(attempt);
   if (!auth.user) {
     write(GUEST_KEY, [row, ...read(GUEST_KEY)].slice(0, GUEST_LIMIT));
     return;

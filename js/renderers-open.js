@@ -1,22 +1,21 @@
 // Speaking and writing questions. Same controller shape as renderers.js, plus:
 //   finish()  -> async; stops a recording or timer in progress before scoring
 // Scores here are practice estimates. Traits that need AI marking (pronunciation,
-// grammar, vocabulary, spelling, structure) are listed but not scored yet.
+// grammar, vocabulary, spelling, structure) are listed without a score. In practice,
+// ai.js scores all but pronunciation and rescore() shows the new numbers.
 
 import { html, mount, paragraphs, formatDuration } from './ui.js';
 import { createAudio } from './audio.js';
 import { createRecorder } from './recorder.js';
 import { renderChart } from './chart.js';
 import { spokenText } from './parse.js';
-import { config } from './config.js';
+import { aiScored } from './ai.js';
 import {
   words, readAloudContent, repeatContent, shortAnswerContent, keyPointCoverage, contentFromCoverage,
-  fluencyEstimate, writingForm, writingChecks,
+  fluencyEstimate, writingForm, writingChecks, totalTraits,
 } from './scoring.js';
 
 const AI_LATER = 'Needs AI marking (coming soon)';
-// With AI suggestions on, writing traits get an AI estimate in the suggestions card.
-const WRITING_AI = config.aiSuggestions ? 'See the AI suggestions below' : AI_LATER;
 
 export function traitTable(traits) {
   return html`<div class="table-wrap"><table class="data traits">
@@ -29,9 +28,15 @@ export function traitTable(traits) {
   </table></div>`;
 }
 
-function total(traits) {
-  const scored = traits.filter((t) => t.score !== null);
-  return { score: scored.reduce((s, t) => s + t.score, 0), max: scored.reduce((s, t) => s + t.max, 0) };
+const zeroNote = (why) => html`<div class="notice error zero-note"><p>${why}</p></div>`;
+
+/** Shows new scores without touching the rest, such as a recording being played. */
+function swapTraits(root, result) {
+  const old = root.querySelector('table.traits')?.closest('.table-wrap');
+  if (!old) return;
+  const box = document.createElement('div');
+  mount(box, traitTable(result.traits));
+  old.replaceWith(box.firstElementChild);
 }
 
 function keyPointList(keyPoints, coverage) {
@@ -189,6 +194,7 @@ export function speaking(type) {
         }
         const traits = [{ key: 'content', name: 'Content', score: content, max: contentMax, note: contentNote }];
         let fluencyNotes = [];
+        const measured = {};
         if (type.id !== 'asq') {
           let fluency = null;
           let note = 'Not measured (no recording)';
@@ -198,11 +204,12 @@ export function speaking(type) {
             fluencyNotes = f.notes;
             note = 'Estimate from pace and pauses';
           }
+          if (fluency !== null) measured.fluency = { score: fluency, note };
           if (content === 0 && fluency !== null) { fluency = 0; note = 'No credit when content scores 0'; }
           traits.push({ key: 'fluency', name: 'Oral fluency', score: fluency, max: 5, note });
           traits.push({ key: 'pronunciation', name: 'Pronunciation', score: null, max: 5, note: AI_LATER });
         }
-        return { ...total(traits), traits, coverage, fluencyNotes };
+        return { ...totalTraits(traits), traits, coverage, fluencyNotes, measured };
       },
       reveal(result, r) {
         el.querySelectorAll('.self-slot input').forEach((x) => { x.disabled = true; });
@@ -218,6 +225,7 @@ export function speaking(type) {
           ${item.model ? html`<details><summary>Sample answer</summary><p class="transcript">${item.model}</p></details>` : ''}
         `);
       },
+      rescore(result) { swapTraits(el, result); },
     };
   };
 }
@@ -281,6 +289,7 @@ export function writing(type) {
       startTimer();
     }
 
+    const after = document.createElement('div');
     return {
       transcript: type.audio ? item.audioText : null,
       async finish() { clearInterval(timer); box.readOnly = true; },
@@ -296,21 +305,30 @@ export function writing(type) {
         const traits = type.traits.map((t) => {
           if (t.key === 'content') return { ...t, score: content, note: `Estimate: ${coverage.count} of ${coverage.total} key points` };
           if (t.key === 'form') return { ...t, score: zero ? 0 : form.form, note: form.reason };
-          return { ...t, score: null, note: zero ? 'Not scored: the response scores 0' : WRITING_AI };
+          return { ...t, score: null, note: zero ? 'Not scored: the response scores 0' : aiScored(type) ? 'Needs AI scoring (see below)' : AI_LATER };
         });
-        return { ...total(traits), traits, coverage, zeroReason: why, checks: writingChecks(type.id, text) };
+        return { ...totalTraits(traits), traits, coverage, zeroReason: why, formZero: form.zeroAll, measured: { form: { score: form.form, note: form.reason } }, checks: writingChecks(type.id, text) };
       },
       reveal(result) {
         box.readOnly = true;
-        const after = document.createElement('div');
         mount(after, html`
-          ${result.zeroReason ? html`<div class="notice error"><p>${result.zeroReason}</p></div>` : ''}
+          ${result.zeroReason ? zeroNote(result.zeroReason) : ''}
           ${traitTable(result.traits)}
           ${result.checks.length ? html`<p class="question">Writing checks</p><ul class="checks">${result.checks.map((c) => html`<li class="${c.ok ? 'kp-hit' : 'kp-miss'}">${c.ok ? '✓' : '!'} ${c.text}</li>`)}</ul>` : ''}
           ${keyPointList(item.keyPoints, result.coverage)}
           ${item.model ? html`<details><summary>Sample answer</summary><p class="transcript">${item.model}</p></details>` : ''}
         `);
         el.append(after);
+      },
+      rescore(result) {
+        swapTraits(after, result);
+        const notice = after.querySelector('.zero-note');
+        if (!result.zeroReason) notice?.remove();
+        else if (!notice) {
+          const box = document.createElement('div');
+          mount(box, zeroNote(result.zeroReason));
+          after.prepend(box.firstElementChild);
+        }
       },
     };
   };

@@ -2,13 +2,13 @@ import { html, raw, mount, formatDuration } from '../ui.js';
 import { getType, skillList, ZONES, zoneOf } from '../types.js';
 import { loadItems } from '../content.js';
 import { renderers } from '../renderers.js';
-import { recordAttempt, getAttempts } from '../store.js';
+import { recordAttempt, holdAttempt, getAttempts } from '../store.js';
 import { itemTitle, difficulties, bookmarks, toggleBookmark, bookmarkIcon } from '../item-meta.js';
-import { percent } from '../scoring.js';
+import { percent, withAiScores } from '../scoring.js';
 import { auth } from '../auth.js';
 import { accountsEnabled } from '../config.js';
 import { myPractice, canPractise, practiceNote, practiceLockCard, practiceButton } from '../practice-access.js';
-import { aiOn, aiSuggestions } from '../ai.js';
+import { aiScored, aiScoring } from '../ai.js';
 import notFound from './not-found.js';
 
 const EXAM_KEY = 'op.testConditions';
@@ -49,7 +49,7 @@ export default async function practice(main, ctx, typeId, number) {
   // Each try gets its own cleanup list so "Try again" stops the old audio and microphone.
   let tryCleanups = [];
   let timer = null;
-  let tryNumber = 0; // so AI suggestions for an earlier try don't appear on a new one
+  let tryNumber = 0; // so AI scores for an earlier try don't appear on a new one
   ctx.onCleanup(() => { tryCleanups.forEach((f) => f()); clearInterval(timer); });
 
   function start() {
@@ -155,24 +155,35 @@ export default async function practice(main, ctx, typeId, number) {
       const triesEl = main.querySelector('[data-tries]');
       if (triesEl) triesEl.textContent = `Attempted ${tries}×`;
       main.querySelector('#result').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      const saving = recordAttempt({
-        item_id: item.id,
-        item_type: type.id,
-        score: result.score,
-        max_score: result.max || 1,
-        duration_ms: Date.now() - startedAt,
+      const scoreOf = (r) => ({
+        score: r.score,
+        max_score: r.max || 1,
         response: type.kind === 'speaking'
-          ? { transcript: response.transcript, traits: result.traits.map((t) => [t.key, t.score]) }
-          : type.kind === 'writing' ? { words: response.trim().split(/\s+/).filter(Boolean).length, traits: result.traits.map((t) => [t.key, t.score]) }
+          ? { transcript: response.transcript, traits: r.traits.map((t) => [t.key, t.score]) }
+          : type.kind === 'writing' ? { words: response.trim().split(/\s+/).filter(Boolean).length, traits: r.traits.map((t) => [t.key, t.score]) }
             : response,
       });
+      const attempt = { item_id: item.id, item_type: type.id, duration_ms: Date.now() - startedAt, ...scoreOf(result) };
+      // Wrong length scores 0 whatever the AI thinks, so don't use one up on it.
+      if (!aiScored(type) || result.formZero || !auth.user) {
+        const saving = recordAttempt(attempt);
+        if (!result.formZero) aiScoring(main.querySelector('#ai-scoring'), { type, item, response, isCurrent: () => ctx.alive });
+        await Promise.all([saving, countFree()]);
+        return;
+      }
+      const finish = holdAttempt(attempt);
       const thisTry = tryNumber;
-      const ai = aiSuggestions(main.querySelector('#ai-suggestions'), {
-        type, item, response: type.kind === 'speaking' ? { transcript: response.transcript } : response,
-        fullMarks: type.kind === 'objective' && result.score === result.max,
+      const scoring = aiScoring(main.querySelector('#ai-scoring'), {
+        type, item, response,
         isCurrent: () => ctx.alive && tryNumber === thisTry,
-      }).catch((e) => console.warn('AI suggestions failed', e));
-      await Promise.all([saving, countFree(), ai]);
+        onScores: (scores) => {
+          const scored = withAiScores(result, scores);
+          controller.rescore(scored, response);
+          mount(main.querySelector('#score-head'), scoreHead(scored, true));
+        },
+      }).catch((e) => { console.warn('AI scoring failed', e); return null; })
+        .then((scores) => finish(scores ? scoreOf(withAiScores(result, scores)) : {}));
+      await Promise.all([countFree(), scoring]);
     }
 
     const qctx = { exam, onCleanup: (fn) => tryCleanups.push(fn), autoSubmit: () => submit() };
@@ -198,26 +209,34 @@ export default async function practice(main, ctx, typeId, number) {
     </div>`);
   }
 
-  function showResult(result, controller) {
+  function scoreHead(result, byAi) {
     const pct = percent(result.score, result.max);
     const verdict = result.max === 0 ? 'Not scored'
       : result.score === result.max ? 'Full marks' : result.score === 0 ? 'No marks this time' : 'Partly right';
     const estimate = type.kind !== 'objective';
+    const note = !estimate ? type.scoring
+      : byAi ? `Scored by AI and by what we can measure in your browser.${type.kind === 'speaking' ? ' Pronunciation isn’t scored yet.' : ''}`
+        : `Scored on the traits we can measure in your browser.${aiScored(type) ? '' : ' Traits marked “coming soon” will be added with AI marking.'}`;
+    return html`
+        <div class="result-head">
+          <span class="result-score">${result.score}/${result.max}</span>
+          <span class="result-label">${verdict} · ${pct}%${estimate ? ' · practice estimate' : ''}</span>
+        </div>
+        <p class="small muted">${note}</p>`;
+  }
+
+  function showResult(result, controller) {
     const guestNote = !auth.user && accountsEnabled
       ? html`<p class="small muted">Saved in this browser. <a href="#/login">Create a free account</a> to keep your progress on any device.</p>`
       : '';
     mount(main.querySelector('#result'), html`
       <div class="card result">
-        <div class="result-head">
-          <span class="result-score">${result.score}/${result.max}</span>
-          <span class="result-label">${verdict} · ${pct}%${estimate ? ' · practice estimate' : ''}</span>
-        </div>
-        ${estimate ? html`<p class="small muted">Scored on the traits we can measure in your browser.${aiOn() ? '' : ' Traits marked “coming soon” will be added with AI marking.'}</p>` : html`<p class="small muted">${type.scoring}</p>`}
+        <div id="score-head">${scoreHead(result, false)}</div>
         ${item.explanation ? html`<p><strong>Why:</strong> ${item.explanation}</p>` : ''}
         ${controller.transcript ? html`<details><summary>Show transcript</summary><p class="transcript">${controller.transcript}</p></details>` : ''}
         ${guestNote}
       </div>
-      <div id="ai-suggestions"></div>
+      <div id="ai-scoring"></div>
       <div id="free-left"></div>
     `);
   }
