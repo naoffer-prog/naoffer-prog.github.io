@@ -164,25 +164,25 @@ export default async function practice(main, ctx, typeId, number) {
             : response,
       });
       const attempt = { item_id: item.id, item_type: type.id, duration_ms: Date.now() - startedAt, ...scoreOf(result) };
-      // Wrong length scores 0 whatever the AI thinks, so don't use one up on it.
-      if (!aiScored(type) || result.formZero || !auth.user) {
+      // Some answers score 0 whatever the AI thinks (wrong length, say), so don't use one up on them.
+      if (!aiScored(type) || result.skipAi || !auth.user) {
         const saving = recordAttempt(attempt);
-        if (!result.formZero) aiScoring(main.querySelector('#ai-scoring'), { type, item, response, isCurrent: () => ctx.alive });
+        if (!result.skipAi) aiScoring(main.querySelector('#ai-scoring'), { answers: [{ type, item, response }], isCurrent: () => ctx.alive });
         await Promise.all([saving, countFree()]);
         return;
       }
       const finish = holdAttempt(attempt);
       const thisTry = tryNumber;
       const scoring = aiScoring(main.querySelector('#ai-scoring'), {
-        type, item, response,
+        answers: [{ type, item, response }],
         isCurrent: () => ctx.alive && tryNumber === thisTry,
-        onScores: (scores) => {
+        onScores: ([scores]) => {
           const scored = withAiScores(result, scores);
           controller.rescore(scored, response);
           mount(main.querySelector('#score-head'), scoreHead(scored, true));
         },
       }).catch((e) => { console.warn('AI scoring failed', e); return null; })
-        .then((scores) => finish(scores ? scoreOf(withAiScores(result, scores)) : {}));
+        .then((list) => finish(list?.[0] ? scoreOf(withAiScores(result, list[0])) : {}));
       await Promise.all([countFree(), scoring]);
     }
 
@@ -215,7 +215,7 @@ export default async function practice(main, ctx, typeId, number) {
       : result.score === result.max ? 'Full marks' : result.score === 0 ? 'No marks this time' : 'Partly right';
     const estimate = type.kind !== 'objective';
     const note = !estimate ? type.scoring
-      : byAi ? `Scored by AI and by what we can measure in your browser.${type.kind === 'speaking' ? ' Pronunciation isn’t scored yet.' : ''}`
+      : byAi ? 'Scored by AI and by what we can measure in your browser.'
         : `Scored on the traits we can measure in your browser.${aiScored(type) ? '' : ' Traits marked “coming soon” will be added with AI marking.'}`;
     return html`
         <div class="result-head">

@@ -423,7 +423,7 @@ test('key points of sample answers are covered', () => {
 });
 
 // ---------- AI scoring ----------
-const { answerText, scoresView } = await import('../js/ai.js');
+const { answerText, scoresView, aiTraits } = await import('../js/ai.js');
 const { withAiScores } = await import('../js/scoring.js');
 const typeOf = (id) => TYPES.find((t) => t.id === id);
 test('the AI gets the answer as plain text', () => {
@@ -446,14 +446,23 @@ test('AI can give back marks the key-word check missed', () => {
   const r = withAiScores({ traits: traitsOf('swt', { content: 0, form: 0 }), measured: { form: { score: 1, note: 'ok' } }, zeroReason: 'x' }, { content: 1, grammar: 2, vocabulary: 2 });
   eq([r.score, r.max, r.zeroReason], [6, 7, '']);
 });
-test('AI never scores pronunciation, and keeps the fluency estimate', () => {
+test('AI scores pronunciation, and keeps the fluency estimate', () => {
   const r = withAiScores({ traits: traitsOf('rl', { content: 0, fluency: 0 }), measured: { fluency: { score: 4, note: 'pace' } } }, { content: 3, pronunciation: 5 });
-  eq(r.traits.map((t) => t.score), [3, 4, null]);
-  eq([r.score, r.max], [7, 10]);
+  eq(r.traits.map((t) => t.score), [3, 4, 5]);
+  eq([r.score, r.max], [12, 15]);
 });
 test('AI scores outside the scale are limited', () => {
   const r = withAiScores({ traits: traitsOf('swt', { content: 1, form: 1 }), measured: {} }, { content: 99, grammar: -3, vocabulary: 1.6 });
   eq(r.traits.map((t) => t.score), [2, 1, 0, 2]);
+});
+test('Read Aloud keeps its own content score', () => {
+  const r = withAiScores({ traits: traitsOf('ra', { content: 4, fluency: 3 }), measured: { fluency: { score: 3, note: 'pace' } } }, { pronunciation: 4 });
+  eq(r.traits.map((t) => t.score), [4, 3, 4]);
+});
+test('AI scores every speaking and writing trait it should', () => {
+  const list = Object.fromEntries(TYPES.filter((t) => aiTraits(t).length).map((t) => [t.id, aiTraits(t).map((x) => x.key).join(' ')]));
+  eq(Object.keys(list).sort(), ['di', 'essay', 'ra', 'rl', 'rs', 'rts', 'sgd', 'sst', 'swt']);
+  eq([list.ra, list.di, list.swt], ['pronunciation', 'content pronunciation', 'content grammar vocabulary']);
 });
 test('the AI card shows scores only', () => {
   const out = String(scoresView(typeOf('swt'), { content: 2, grammar: 1, vocabulary: 2, summary: '<img src=x>' }, 7));

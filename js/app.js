@@ -15,6 +15,7 @@ import account from './views/account.js';
 import admin from './views/admin.js';
 import privacy from './views/privacy.js';
 import mock, { mockResults } from './views/mock.js';
+import { flushMockResults } from './mocks.js';
 import templates from './views/templates.js';
 import daily from './views/daily.js';
 import help from './views/help.js';
@@ -206,6 +207,7 @@ async function boot() {
     history.replaceState(null, '', `${location.pathname}${location.search}${next}`);
   } else if (auth.user) {
     store.flushPending();
+    flushMockResults();
     // Refresh name, phone and admin status in the background; the saved copy is used meanwhile.
     const before = profileIncomplete();
     loadProfile()

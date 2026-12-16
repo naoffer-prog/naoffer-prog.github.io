@@ -36,7 +36,7 @@ function tone(ms = 350) {
 
 /**
  * createRecorder(slot, { prep, answer, lang, exam, onDone })
- * onDone({ audioUrl, transcript, recognition: 'ok'|'unsupported'|'failed', metrics, blocked })
+ * onDone({ audioUrl, transcript, confidence (0-1 or null), recognition: 'ok'|'unsupported'|'failed', metrics, blocked })
  * Call start() to begin the preparation countdown.
  */
 export function createRecorder(slot, { prep = 0, answer = 40, lang = 'en-US', exam = false, onDone }) {
@@ -55,6 +55,8 @@ export function createRecorder(slot, { prep = 0, answer = 40, lang = 'en-US', ex
   let ticker = null;
   let committed = [];
   let sessionText = '';
+  let sessionSure = []; // [confidence, words] for each finished phrase, where the browser gives it
+  let sure = [];
   let recognition = recognitionSupported() ? 'ok' : 'unsupported';
 
   // Loudness tracking
@@ -203,6 +205,8 @@ export function createRecorder(slot, { prep = 0, answer = 40, lang = 'en-US', ex
         let text = '';
         for (let i = 0; i < e.results.length; i += 1) text += `${e.results[i][0].transcript} `;
         sessionText = text.trim();
+        sessionSure = [...e.results].filter((r) => r.isFinal && r[0].confidence > 0)
+          .map((r) => [r[0].confidence, r[0].transcript.trim().split(/\s+/).length]);
       };
       recog.onerror = (e) => {
         if (['not-allowed', 'service-not-allowed', 'network', 'audio-capture', 'language-not-supported'].includes(e.error)) recognition = 'failed';
@@ -210,6 +214,8 @@ export function createRecorder(slot, { prep = 0, answer = 40, lang = 'en-US', ex
       recog.onend = () => {
         if (sessionText) committed.push(sessionText);
         sessionText = '';
+        sure.push(...sessionSure);
+        sessionSure = [];
         if (state === 'recording' && recognition === 'ok') {
           try { recog.start(); } catch { /* already started */ }
         }
@@ -270,9 +276,12 @@ export function createRecorder(slot, { prep = 0, answer = 40, lang = 'en-US', ex
     if (destroyed) return;
     state = 'done';
     const transcript = [...committed, sessionText].filter(Boolean).join(' ').trim();
+    const heard = [...sure, ...sessionSure];
+    const heardWords = heard.reduce((n, [, w]) => n + w, 0);
+    const confidence = heardWords ? Math.min(1, Math.round((heard.reduce((n, [c, w]) => n + c * w, 0) / heardWords) * 100) / 100) : null;
     const audioUrl = blob ? URL.createObjectURL(blob) : null;
     view(m.speechMs ? 'Recording complete' : 'No speech detected');
-    onDone?.({ audioUrl, transcript, recognition, metrics: m, blocked: false });
+    onDone?.({ audioUrl, transcript, confidence, recognition, metrics: m, blocked: false });
   }
 
   function releaseMic() {

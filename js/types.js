@@ -201,7 +201,7 @@ export const TYPES = [
 ];
 
 export const COMING_SOON = [
-  { name: 'AI marking for speaking', note: 'Pronunciation scoring' },
+  { name: 'AI marking for speaking', note: 'Content and pronunciation', live: true },
   { name: 'AI marking for writing', note: 'Grammar, vocabulary, spelling and structure', live: true }, // live: hidden while config.aiScoring is on
 ];
 

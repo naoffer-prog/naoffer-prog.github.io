@@ -98,6 +98,40 @@ export async function saveMockResult(result) {
   }
 }
 
+const forServer = ({ created_at: _at, user: _user, ...row }) => row;
+const sameRow = (a, b) => a.mock_id === b.mock_id && a.created_at === b.created_at;
+const dropLocal = (row) => {
+  try { localStorage.setItem(RESULTS_KEY, JSON.stringify(localResults().filter((r) => !sameRow(r, row)))); } catch { /* ignore */ }
+};
+
+/**
+ * For a report waiting for AI scores. Keeps the result in this browser (sent on
+ * the next visit if the page closes) and returns finish(result), which saves it once.
+ */
+export function holdMockResult(result) {
+  const held = { ...result, created_at: new Date().toISOString(), user: auth.user?.id };
+  keepLocal(held);
+  return async (final) => {
+    if (auth.user?.id !== held.user || !localResults().some((r) => sameRow(r, held))) return; // signed out, or already sent
+    dropLocal(held);
+    const row = { ...held, ...final };
+    keepLocal(row);
+    await sendHeld(row);
+  };
+}
+
+async function sendHeld(row) {
+  try {
+    await rest('mock_results', { method: 'POST', body: [forServer(row)], prefer: 'return=minimal' });
+    dropLocal(row);
+  } catch (e) { console.warn('Could not save the mock test result; will retry on the next visit', e); }
+}
+
+/** Sends results that were still waiting when the page closed. */
+export async function flushMockResults() {
+  for (const row of localResults()) if (auth.user && row.user === auth.user.id) await sendHeld(row);
+}
+
 /** Finished mock tests, newest first. */
 export async function getMockResults() {
   if (!auth.user) return localResults();

@@ -787,3 +787,6 @@ details.faq p { margin: 0.5rem 0 0; color: var(--ink-2); }
   .plan-form { grid-template-columns: 1fr; }
   .topbar-user .btn.small:not(.primary) { display: none; }
 }
+
+/* Mock test report: space between the AI card and the estimate */
+#mock-estimate { margin-top: 16px; }

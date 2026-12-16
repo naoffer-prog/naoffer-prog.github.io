@@ -6,13 +6,14 @@
 import { html, mount, formatDuration } from '../ui.js';
 import { TYPES, sectionName } from '../types.js';
 import { renderers } from '../renderers.js';
-import { recordAttempt } from '../store.js';
-import { skillEstimates, percent } from '../scoring.js';
+import { recordAttempt, holdAttempt } from '../store.js';
+import { skillEstimates, percent, withAiScores } from '../scoring.js';
+import { aiScored, aiScoring } from '../ai.js';
 import { auth, friendlyError } from '../auth.js';
 import { skillPanel } from './dashboard.js';
 import {
   MOCK_KINDS, mockCounts, mockPlan, mockId, myMockAccess, canTake, whatsappButton, unlockSteps,
-  saveMockResult, getMockResults, parseMockId, mockTitle, mocksComingSoon, lockIcon,
+  saveMockResult, holdMockResult, getMockResults, parseMockId, mockTitle, mocksComingSoon, lockIcon,
 } from '../mocks.js';
 
 /** Shown instead of the mock test pages while accounts are off. */
@@ -227,11 +228,12 @@ export default async function mock(main, ctx) {
         if (!ctx.alive) return;
         const response = controller.response();
         const result = controller.score(response);
-        results.push({ type, item, result });
-        recordAttempt({
-          item_id: item.id, item_type: type.id, score: result.score, max_score: result.max || 1, duration_ms: null, mock: true,
-          response: type.kind === 'objective' ? response : { mock: true, traits: result.traits?.map((t) => [t.key, t.score]) },
-        });
+        const entry = { type, item, result, response };
+        results.push(entry);
+        const attempt = { item_id: item.id, item_type: type.id, duration_ms: null, mock: true, ...scoreOf(entry) };
+        // Speaking and writing wait for the AI, which scores them together at the end.
+        if (auth.user && aiScored(type) && !result.skipAi) entry.finish = holdAttempt(attempt);
+        else recordAttempt(attempt);
         step += 1;
         if (step < plan.length) showStep(); else report();
       });
@@ -240,40 +242,60 @@ export default async function mock(main, ctx) {
       });
     }
 
+    function scoreOf({ type, result, response }) {
+      return {
+        score: result.score,
+        max_score: result.max || 1,
+        response: type.kind === 'objective' ? response : { mock: true, traits: result.traits?.map((t) => [t.key, t.score]) },
+      };
+    }
+
+    const estimates = () => skillEstimates(results.map((r) => ({ item_type: r.type.id, score: r.result.score, max_score: r.result.max || 1 })), TYPES, 1);
+    const scoresRow = () => {
+      const est = estimates();
+      return { scores: Object.fromEntries(['overall', 'speaking', 'writing', 'reading', 'listening'].map((s) => [s, est[s].estimate ?? null])) };
+    };
+
+    /** Saves the test now if nothing is waiting for AI, or else once the AI has scored it or the student leaves. */
+    function saveTest(took) {
+      const row = { mock_id: mockId(kind.id, number), answered: results.length, total: plan.length, duration_ms: took, ...scoresRow() };
+      const note = () => lastResult.set(row.mock_id, { ...row, ...scoresRow(), created_at: new Date().toISOString() });
+      note();
+      const waiting = results.filter((r) => r.finish);
+      if (!waiting.length) { saveMockResult(row); return null; }
+      const finishRow = holdMockResult(row);
+      let saved = false;
+      const save = () => {
+        if (saved) return;
+        saved = true;
+        waiting.forEach((r) => r.finish(scoreOf(r)));
+        finishRow(scoresRow());
+        note();
+      };
+      ctx.onCleanup(save);
+      return { waiting, save };
+    }
+
     let reported = false;
     function report() {
       cleanups.forEach((f) => f());
       cleanups = [];
       clearInterval(clock);
-      const attempts = results.map((r) => ({ item_type: r.type.id, score: r.result.score, max_score: r.result.max || 1 }));
-      const est = skillEstimates(attempts, TYPES, 1);
-      if (!reported && results.length) {
-        reported = true;
-        const row = {
-          mock_id: mockId(kind.id, number),
-          answered: results.length,
-          total: plan.length,
-          duration_ms: Date.now() - startedAt,
-          scores: Object.fromEntries(['overall', 'speaking', 'writing', 'reading', 'listening'].map((s) => [s, est[s].estimate ?? null])),
-        };
-        saveMockResult(row);
-        lastResult.set(row.mock_id, { ...row, created_at: new Date().toISOString() });
-      }
+      if (reported) return;
+      reported = true;
+      const took = Date.now() - startedAt;
+      const ai = results.length ? saveTest(took) : null;
       mount(main, html`
         <div class="wrap">
           <h1>Your mock test report</h1>
-          <p class="instructions">${title} · ${results.length} of ${plan.length} questions answered · ${formatDuration(Date.now() - startedAt)}</p>
-          ${skillPanel(est, { title: 'Mock test estimate' })}
+          <p class="instructions">${title} · ${results.length} of ${plan.length} questions answered · ${formatDuration(took)}</p>
+          <div id="ai-scoring"></div>
+          <div id="mock-estimate"></div>
           <section class="card">
             <h2>Question by question</h2>
             <div class="table-wrap"><table class="data">
               <thead><tr><th>Question type</th><th class="num">Score</th><th class="num">%</th><th></th></tr></thead>
-              <tbody>${results.map((r) => html`<tr>
-                <td>${r.type.name}</td>
-                <td class="num">${r.result.score}/${r.result.max}</td>
-                <td class="num">${percent(r.result.score, r.result.max)}%</td>
-                <td><a class="small" href="#/practice/${r.type.id}">Practise</a></td>
-              </tr>`)}</tbody>
+              <tbody id="mock-rows"></tbody>
             </table></div>
           </section>
           <div class="q-actions">
@@ -282,8 +304,34 @@ export default async function mock(main, ctx) {
           </div>
         </div>
       `);
-      main.querySelector('[data-act="again"]').addEventListener('click', showList);
+      const showScores = () => {
+        mount(main.querySelector('#mock-estimate'), skillPanel(estimates(), { title: 'Mock test estimate' }));
+        mount(main.querySelector('#mock-rows'), html`${results.map((r) => html`<tr>
+          <td>${r.type.name}${r.byAi ? html` <span class="ai-mark" title="Scored with AI">AI</span>` : ''}</td>
+          <td class="num">${r.result.score}/${r.result.max}</td>
+          <td class="num">${percent(r.result.score, r.result.max)}%</td>
+          <td><a class="small" href="#/practice/${r.type.id}">Practise</a></td>
+        </tr>`)}`);
+      };
+      showScores();
+      main.querySelector('[data-act="again"]').addEventListener('click', () => { ai?.save(); showList(); });
       window.scrollTo(0, 0);
+      if (!ai) return;
+      const card = main.querySelector('#ai-scoring');
+      aiScoring(card, {
+        answers: ai.waiting,
+        mock: true,
+        isCurrent: () => ctx.alive && card.isConnected,
+        onScores: (list) => {
+          ai.waiting.forEach((r, i) => {
+            if (!list[i]) return;
+            r.result = withAiScores(r.result, list[i]);
+            r.byAi = true;
+          });
+          showScores();
+          ai.save();
+        },
+      }).catch((e) => console.warn('AI scoring failed', e));
     }
 
     if (!plan.length) {

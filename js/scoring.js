@@ -94,8 +94,7 @@ export function withAiScores(result, scores) {
   const has = (key) => Number.isFinite(scores?.[key]);
   const zero = has('content') && scores.content <= 0;
   const traits = result.traits.map((t) => {
-    if (t.key === 'pronunciation') return t;
-    if (has(t.key)) return { ...t, score: zero ? 0 : Math.max(0, Math.min(t.max, Math.round(scores[t.key]))), note: 'Scored by AI' };
+    if (has(t.key)) return { ...t, score: zero ? 0 : Math.max(0, Math.min(t.max, Math.round(scores[t.key]))), note: t.key === 'pronunciation' ? 'AI estimate: how clearly your words were understood' : 'Scored by AI' };
     if (zero) return t.score === null && !(t.key in (result.measured ?? {})) ? t : { ...t, score: 0, note: 'No credit when content scores 0' };
     const own = result.measured?.[t.key]; // form and fluency, before any "content scored 0" rule
     return own ? { ...t, ...own } : t;

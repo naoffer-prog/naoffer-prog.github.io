@@ -1,8 +1,8 @@
 // Speaking and writing questions. Same controller shape as renderers.js, plus:
 //   finish()  -> async; stops a recording or timer in progress before scoring
 // Scores here are practice estimates. Traits that need AI marking (pronunciation,
-// grammar, vocabulary, spelling, structure) are listed without a score. In practice,
-// ai.js scores all but pronunciation and rescore() shows the new numbers.
+// grammar, vocabulary, spelling, structure) are listed without a score. ai.js gets
+// AI scores for them, and rescore() shows the new numbers.
 
 import { html, mount, paragraphs, formatDuration } from './ui.js';
 import { createAudio } from './audio.js';
@@ -160,6 +160,7 @@ export function speaking(type) {
       },
       response: () => ({
         transcript: outcome?.transcript ?? '',
+        confidence: outcome?.confidence ?? null,
         recognition: outcome?.recognition ?? null,
         metrics: outcome?.metrics ?? null,
         blocked: Boolean(outcome?.blocked),
@@ -195,6 +196,8 @@ export function speaking(type) {
         const traits = [{ key: 'content', name: 'Content', score: content, max: contentMax, note: contentNote }];
         let fluencyNotes = [];
         const measured = {};
+        // Read Aloud and Repeat Sentence: no words right scores 0, so there's nothing for the AI to add.
+        const skipAi = ['ra', 'rs'].includes(type.id) && Boolean(r.transcript) && content === 0;
         if (type.id !== 'asq') {
           let fluency = null;
           let note = 'Not measured (no recording)';
@@ -207,9 +210,9 @@ export function speaking(type) {
           if (fluency !== null) measured.fluency = { score: fluency, note };
           if (content === 0 && fluency !== null) { fluency = 0; note = 'No credit when content scores 0'; }
           traits.push({ key: 'fluency', name: 'Oral fluency', score: fluency, max: 5, note });
-          traits.push({ key: 'pronunciation', name: 'Pronunciation', score: null, max: 5, note: AI_LATER });
+          traits.push({ key: 'pronunciation', name: 'Pronunciation', score: null, max: 5, note: !aiScored(type) ? AI_LATER : skipAi ? 'Not scored: the response scores 0' : r.transcript ? 'Needs AI scoring (see below)' : 'Needs recognised words to score' });
         }
-        return { ...totalTraits(traits), traits, coverage, fluencyNotes, measured };
+        return { ...totalTraits(traits), traits, coverage, fluencyNotes, measured, skipAi };
       },
       reveal(result, r) {
         el.querySelectorAll('.self-slot input').forEach((x) => { x.disabled = true; });
@@ -307,7 +310,7 @@ export function writing(type) {
           if (t.key === 'form') return { ...t, score: zero ? 0 : form.form, note: form.reason };
           return { ...t, score: null, note: zero ? 'Not scored: the response scores 0' : aiScored(type) ? 'Needs AI scoring (see below)' : AI_LATER };
         });
-        return { ...totalTraits(traits), traits, coverage, zeroReason: why, formZero: form.zeroAll, measured: { form: { score: form.form, note: form.reason } }, checks: writingChecks(type.id, text) };
+        return { ...totalTraits(traits), traits, coverage, zeroReason: why, skipAi: form.zeroAll, measured: { form: { score: form.form, note: form.reason } }, checks: writingChecks(type.id, text) };
       },
       reveal(result) {
         box.readOnly = true;
