@@ -8,6 +8,7 @@ import { percent } from '../scoring.js';
 import { auth } from '../auth.js';
 import { accountsEnabled } from '../config.js';
 import { myPractice, canPractise, practiceNote, practiceLockCard, practiceButton } from '../practice-access.js';
+import { aiOn, aiSuggestions } from '../ai.js';
 import notFound from './not-found.js';
 
 const EXAM_KEY = 'op.testConditions';
@@ -48,9 +49,11 @@ export default async function practice(main, ctx, typeId, number) {
   // Each try gets its own cleanup list so "Try again" stops the old audio and microphone.
   let tryCleanups = [];
   let timer = null;
+  let tryNumber = 0; // so AI suggestions for an earlier try don't appear on a new one
   ctx.onCleanup(() => { tryCleanups.forEach((f) => f()); clearInterval(timer); });
 
   function start() {
+    tryNumber += 1;
     tryCleanups.forEach((f) => f());
     tryCleanups = [];
     clearInterval(timer);
@@ -163,7 +166,13 @@ export default async function practice(main, ctx, typeId, number) {
           : type.kind === 'writing' ? { words: response.trim().split(/\s+/).filter(Boolean).length, traits: result.traits.map((t) => [t.key, t.score]) }
             : response,
       });
-      await Promise.all([saving, countFree()]);
+      const thisTry = tryNumber;
+      const ai = aiSuggestions(main.querySelector('#ai-suggestions'), {
+        type, item, response: type.kind === 'speaking' ? { transcript: response.transcript } : response,
+        fullMarks: type.kind === 'objective' && result.score === result.max,
+        isCurrent: () => ctx.alive && tryNumber === thisTry,
+      }).catch((e) => console.warn('AI suggestions failed', e));
+      await Promise.all([saving, countFree(), ai]);
     }
 
     const qctx = { exam, onCleanup: (fn) => tryCleanups.push(fn), autoSubmit: () => submit() };
@@ -203,11 +212,12 @@ export default async function practice(main, ctx, typeId, number) {
           <span class="result-score">${result.score}/${result.max}</span>
           <span class="result-label">${verdict} · ${pct}%${estimate ? ' · practice estimate' : ''}</span>
         </div>
-        ${estimate ? html`<p class="small muted">Scored on the traits we can measure in your browser. Traits marked “coming soon” will be added with AI marking.</p>` : html`<p class="small muted">${type.scoring}</p>`}
+        ${estimate ? html`<p class="small muted">Scored on the traits we can measure in your browser.${aiOn() ? '' : ' Traits marked “coming soon” will be added with AI marking.'}</p>` : html`<p class="small muted">${type.scoring}</p>`}
         ${item.explanation ? html`<p><strong>Why:</strong> ${item.explanation}</p>` : ''}
         ${controller.transcript ? html`<details><summary>Show transcript</summary><p class="transcript">${controller.transcript}</p></details>` : ''}
         ${guestNote}
       </div>
+      <div id="ai-suggestions"></div>
       <div id="free-left"></div>
     `);
   }

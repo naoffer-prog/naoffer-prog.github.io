@@ -245,6 +245,18 @@ export function profileIncomplete() {
 // ---------- Database ----------
 
 /** PostgREST call as the signed-in student. Row-level security limits what they can reach. */
+/** Calls a Supabase Edge Function as the signed-in student. Returns { status, data }. */
+export async function callFunction(name, body) {
+  const token = await getAccessToken();
+  if (!token) return { status: 401, data: { error: 'signed_out' } };
+  const res = await fetch(`${base()}/functions/v1/${name}`, {
+    method: 'POST',
+    headers: { apikey: config.supabaseKey, Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  return { status: res.status, data: await res.json().catch(() => null) };
+}
+
 export async function rest(path, { method = 'GET', body, prefer } = {}, retried = false) {
   const token = await getAccessToken();
   if (!token) throw new Error('Not signed in');

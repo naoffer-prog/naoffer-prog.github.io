@@ -1,4 +1,5 @@
 import { html, mount, meter } from '../ui.js';
+import { aiOn } from '../ai.js';
 import { SECTIONS, TYPES, COMING_SOON, SKILLS, SKILL_NAMES } from '../types.js';
 import { loadCounts } from '../content.js';
 import { getAttempts, summarize } from '../store.js';
@@ -98,7 +99,7 @@ export default async function home(main, ctx) {
 
       <section class="section" aria-labelledby="sec-soon">
         <div class="section-head"><h2 id="sec-soon">Coming next</h2></div>
-        <div class="type-grid">${COMING_SOON.map((c) => html`
+        <div class="type-grid">${COMING_SOON.filter((c) => !(aiOn() && c.live)).map((c) => html`
           <div class="type-card soon"><span class="tc-title">${c.name}</span><span class="small">${c.note}</span></div>`)}
         </div>
       </section>

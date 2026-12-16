@@ -21,7 +21,7 @@ export const config = {
   requireSignIn: true,
 
   // Set to true after enabling Google in Supabase -> Authentication -> Providers.
-  googleSignIn: false,
+  googleSignIn: true,
 
   // true: students can also sign up with an email address and a password.
   // false: Google sign-in only. Nothing to set up for email, and no passwords
@@ -45,6 +45,11 @@ export const config = {
   // unlock the rest on the admin page (open a student -> "Practice access").
   // 0 = no limit: all practice questions are open to every signed-in student.
   freePracticeLimit: 5,
+
+  // AI suggestions after each practice question, from Google Gemini's free plan.
+  // Set to true after the database, the ai-feedback function and the Gemini
+  // key are in place (README.md, "AI suggestions"). Students must be 18+.
+  aiSuggestions: false,
 
   // Your WhatsApp number, with the country code and digits only, e.g.
   // '919876543210'. Students see a "Message us on WhatsApp" button that opens

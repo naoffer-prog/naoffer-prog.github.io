@@ -8,12 +8,15 @@ import { createAudio } from './audio.js';
 import { createRecorder } from './recorder.js';
 import { renderChart } from './chart.js';
 import { spokenText } from './parse.js';
+import { config } from './config.js';
 import {
   words, readAloudContent, repeatContent, shortAnswerContent, keyPointCoverage, contentFromCoverage,
   fluencyEstimate, writingForm, writingChecks,
 } from './scoring.js';
 
 const AI_LATER = 'Needs AI marking (coming soon)';
+// With AI suggestions on, writing traits get an AI estimate in the suggestions card.
+const WRITING_AI = config.aiSuggestions ? 'See the AI suggestions below' : AI_LATER;
 
 export function traitTable(traits) {
   return html`<div class="table-wrap"><table class="data traits">
@@ -293,7 +296,7 @@ export function writing(type) {
         const traits = type.traits.map((t) => {
           if (t.key === 'content') return { ...t, score: content, note: `Estimate: ${coverage.count} of ${coverage.total} key points` };
           if (t.key === 'form') return { ...t, score: zero ? 0 : form.form, note: form.reason };
-          return { ...t, score: null, note: zero ? 'Not scored: the response scores 0' : AI_LATER };
+          return { ...t, score: null, note: zero ? 'Not scored: the response scores 0' : WRITING_AI };
         });
         return { ...total(traits), traits, coverage, zeroReason: why, checks: writingChecks(type.id, text) };
       },

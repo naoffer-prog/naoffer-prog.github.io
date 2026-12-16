@@ -422,6 +422,25 @@ test('key points of sample answers are covered', () => {
   }
 });
 
+// ---------- AI suggestions ----------
+const { answerText, feedbackView } = await import('../js/ai.js');
+const typeOf = (id) => TYPES.find((t) => t.id === id);
+test('answers are turned into text for the AI', () => {
+  eq(answerText(typeOf('ra'), {}, { transcript: ' hello there ' }), 'hello there');
+  eq(answerText(typeOf('ra'), {}, { transcript: '' }), '');
+  eq(answerText(typeOf('r-mcm'), { options: ['one', 'two', 'three'] }, [0, 2]), 'A. one\nC. three');
+  eq(answerText(typeOf('r-mcs'), { options: ['one'] }, []), '');
+  eq(answerText(typeOf('rw-fib'), {}, ['big', '']), 'Gap 1: big\nGap 2: (left empty)');
+  eq(answerText(typeOf('l-fib'), {}, ['', ' ']), '');
+  eq(answerText(typeOf('ro'), { paragraphs: ['a', 'b'] }, [1, 0]), '1. b\n2. a');
+  eq(answerText(typeOf('hiw'), { text: 'I {found|seen} it' }, [1]), 'Words clicked: found');
+  eq(answerText(typeOf('wfd'), {}, 'The bus is late.'), 'The bus is late.');
+});
+test('AI text can never add HTML to the page', () => {
+  const out = String(feedbackView({ summary: '<img src=x>', strengths: ['<b>x</b>'], fixes: [{ issue: '<i>', fix: '<u>' }], better: '<script>', tip: '<a>' }, 3, typeOf('ra')));
+  ok(!/<(img|b|i|u|script)[ >]/.test(out) && out.includes('&lt;img'), out);
+});
+
 // ---------- Report ----------
 const failed = results.filter((r) => !r.ok);
 const summary = document.getElementById('summary');

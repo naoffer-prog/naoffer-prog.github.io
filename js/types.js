@@ -202,7 +202,7 @@ export const TYPES = [
 
 export const COMING_SOON = [
   { name: 'AI marking for speaking', note: 'Pronunciation and full content scoring' },
-  { name: 'AI marking for writing', note: 'Grammar, vocabulary, spelling and structure' },
+  { name: 'AI marking for writing', note: 'Grammar, vocabulary, spelling and structure', live: true }, // live: covered by AI suggestions
 ];
 
 export function getType(id) {
