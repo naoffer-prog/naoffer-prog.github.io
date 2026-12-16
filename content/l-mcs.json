@@ -151,6 +151,606 @@
       ],
       "answer": 2,
       "explanation": "The talk contrasts early losses in lower-income countries with household waste in richer ones and concludes that 'the solutions need to be different'."
+    },
+    {
+      "id": "l-mcs-011",
+      "title": "Changing the seminar room",
+      "accent": "en-US",
+      "audioText": "Good morning. Just a quick announcement before we start. Next week's seminar won't be in this room, because the heating is being repaired. We'll meet in room twelve on the ground floor of the library building instead. The time is the same, ten o'clock, and you should still bring your draft essays with you, as we agreed last week. The week after that, we'll be back here as usual.",
+      "question": "What will be different about next week's seminar?",
+      "options": [
+        "It will be replaced by a library tour.",
+        "It will start later than usual.",
+        "It will take place in another building.",
+        "Students will not need their draft essays."
+      ],
+      "answer": 2,
+      "explanation": "Only the place changes: room twelve in the library building. The time and the essays stay the same."
+    },
+    {
+      "id": "l-mcs-012",
+      "title": "Why bread goes stale",
+      "accent": "en-AU",
+      "audioText": "Most people think that bread goes stale because it dries out. That's only part of the story. Even in a sealed bag, bread becomes hard after a few days. What happens is that the starch, which softened in the oven, slowly returns to a firm, crystal-like form. Strangely enough, this process is fastest at the temperature of a refrigerator. So if you can't finish a loaf, slice it and freeze it, or simply keep it in a cupboard.",
+      "question": "What does the speaker advise against?",
+      "options": [
+        "Freezing sliced bread",
+        "Putting bread in a sealed bag",
+        "Keeping bread in the refrigerator",
+        "Storing bread in a cupboard"
+      ],
+      "answer": 2,
+      "explanation": "The starch hardens fastest at refrigerator temperature, so the fridge is the worst place."
+    },
+    {
+      "id": "l-mcs-013",
+      "title": "An ancient computer",
+      "accent": "en-GB",
+      "audioText": "In 1901, divers exploring a shipwreck near a Greek island brought up a lump of green metal. It looked like a piece of rock with a wheel in it, and for years nobody paid much attention. X-rays later revealed more than thirty bronze gears inside. We now know that the device could show the positions of the Sun and the Moon and predict eclipses. Nothing as complex appeared again for more than a thousand years, which makes us wonder what else has been lost.",
+      "question": "Why does the speaker find the device remarkable?",
+      "options": [
+        "It was far more advanced than anything made for centuries afterwards.",
+        "It was the first metal object ever found in a shipwreck.",
+        "It had survived under water without any damage.",
+        "It proves that the ancient Greeks used electricity."
+      ],
+      "answer": 0,
+      "explanation": "\"Nothing as complex appeared again for more than a thousand years.\""
+    },
+    {
+      "id": "l-mcs-014",
+      "title": "Choosing a research topic",
+      "accent": "en-US",
+      "audioText": "Students often come to me with a topic like climate change or social media. Those aren't topics. They're entire libraries. A good topic is one that you can actually answer in four thousand words and with the time you have. Instead of social media, ask how first-year students at this university use one particular app to find friends. It sounds modest, but you'll be able to say something new, and that's worth far more than repeating what everybody knows.",
+      "question": "What is the speaker's main advice?",
+      "options": [
+        "Choose a topic that has been studied by many people.",
+        "Choose a narrow question that can be answered properly.",
+        "Avoid topics that are connected with technology.",
+        "Write about problems that affect the whole world."
+      ],
+      "answer": 1,
+      "explanation": "The speaker calls broad topics \"entire libraries\" and recommends a modest, specific question."
+    },
+    {
+      "id": "l-mcs-015",
+      "title": "Electric ferries",
+      "accent": "en-AU",
+      "audioText": "Norway has thousands of kilometres of coastline and a great many ferries, most of which used to run on diesel. In 2015, it introduced the first large battery-powered car ferry. It charges for about ten minutes while the cars are driving on and off. Ferries are actually well suited to batteries, because they follow short, fixed routes and always return to the same place. That's not true of cargo ships crossing the ocean, so don't expect them to follow soon.",
+      "question": "Why are ferries suitable for battery power?",
+      "options": [
+        "They can charge while they are crossing.",
+        "They carry fewer passengers than before.",
+        "They are lighter than other ships.",
+        "Their journeys are short and predictable."
+      ],
+      "answer": 3,
+      "explanation": "They follow \"short, fixed routes\" and return to the same place, unlike ocean cargo ships."
+    },
+    {
+      "id": "l-mcs-016",
+      "title": "The doorway effect",
+      "accent": "en-GB",
+      "audioText": "Have you ever walked into a room and forgotten why you went there? You're not alone, and it isn't a sign of old age. Psychologists have found that simply walking through a doorway makes people more likely to forget. The brain seems to treat a new room as the beginning of a new scene, and it puts away the information that belonged to the last one. That's why going back to where you started so often brings the thought back.",
+      "question": "According to the speaker, why do people forget things when they enter a room?",
+      "options": [
+        "Their memory becomes weaker as they grow older.",
+        "They are distracted by the objects in the room.",
+        "They are usually thinking about several things at once.",
+        "The brain treats the new room as a new situation."
+      ],
+      "answer": 3,
+      "explanation": "A doorway starts \"a new scene\", so earlier information is put away."
+    },
+    {
+      "id": "l-mcs-017",
+      "title": "Renting a photocopier",
+      "accent": "en-US",
+      "audioText": "I'm calling about the photocopier that we rent from your company. It broke down again this morning, for the third time this month. Your engineer was very helpful on both previous visits, and I've no complaint about him. But every time it stops, our whole office comes to a standstill. I don't want another repair. What I'd like is a different machine, and I'd like it before our busy period starts next Monday.",
+      "question": "What does the caller want?",
+      "options": [
+        "A refund for the last three months",
+        "An apology for the poor service",
+        "A replacement machine",
+        "A visit from a different engineer"
+      ],
+      "answer": 2,
+      "explanation": "\"I don't want another repair. What I'd like is a different machine.\""
+    },
+    {
+      "id": "l-mcs-018",
+      "title": "Chocolate and altitude",
+      "accent": "en-AU",
+      "audioText": "People often complain that food on aeroplanes has no taste. It's easy to blame the cook, but the real problem is the cabin. The air is extremely dry and the pressure is low, and together these reduce our ability to taste salt and sugar by as much as a third. Savoury flavours, like those of tomatoes and mushrooms, are hardly affected. That may be why so many passengers who never drink tomato juice at home ask for it on a flight.",
+      "question": "What is the main reason why food tastes different on an aeroplane?",
+      "options": [
+        "The meals are prepared many hours before the flight.",
+        "Conditions in the cabin weaken the sense of taste.",
+        "Airlines use less salt and sugar than restaurants do.",
+        "Passengers are too nervous to enjoy their meals."
+      ],
+      "answer": 1,
+      "explanation": "Dry air and low pressure reduce the ability to taste salt and sugar."
+    },
+    {
+      "id": "l-mcs-019",
+      "title": "The price of free trials",
+      "accent": "en-GB",
+      "audioText": "Free trials look generous. You get a month at no cost, and you can cancel at any time. Companies offer them because they know something about us: cancelling takes effort, and we tend to put it off. Many people go on paying for months for something that they never use. The solution is simple. Put a reminder in your calendar on the day you sign up, two days before the trial ends, and decide then whether it's worth the money.",
+      "question": "Why do companies offer free trials, according to the speaker?",
+      "options": [
+        "They want to find out which products are popular.",
+        "They hope that customers will recommend them to friends.",
+        "They are required to do so by consumer law.",
+        "They expect many customers to forget or delay cancelling."
+      ],
+      "answer": 3,
+      "explanation": "The speaker says that companies rely on our habit of putting off the effort of cancelling."
+    },
+    {
+      "id": "l-mcs-020",
+      "title": "Trams return",
+      "accent": "en-US",
+      "audioText": "In the 1950s, many cities tore up their tram lines, because trams were seen as old-fashioned and got in the way of cars. Now some of the same cities are spending a fortune to put them back. A tram carries far more people than a bus and runs on electricity. But planners will tell you that the biggest advantage is something else. Rails in the ground are a promise. Shops and businesses invest along a tram line, because they know that it won't be moved next year.",
+      "question": "What do planners see as the greatest advantage of trams?",
+      "options": [
+        "They carry more passengers than buses.",
+        "They do not produce any noise or pollution.",
+        "They are cheaper to build than new roads.",
+        "They encourage long-term investment along the route."
+      ],
+      "answer": 3,
+      "explanation": "The \"biggest advantage\" is that rails are a promise, so businesses invest along the line."
+    },
+    {
+      "id": "l-mcs-021",
+      "title": "Penguins and guards",
+      "accent": "en-AU",
+      "audioText": "In a remote part of southern Australia, foxes had almost destroyed a colony of small penguins. Fences and poison didn't work. Then a local farmer, who used large white dogs to protect his chickens, suggested trying them on the penguins. The dogs weren't trained to hunt foxes. They simply lived on the island and barked, and that was enough. Since they arrived, not a single penguin has been killed by a fox while the dogs were there, and the colony has recovered.",
+      "question": "How did the dogs protect the penguins?",
+      "options": [
+        "They hunted and killed the foxes.",
+        "They led the penguins to a safer place.",
+        "They warned the farmer when foxes were near.",
+        "Their presence kept the foxes away."
+      ],
+      "answer": 3,
+      "explanation": "They \"simply lived on the island and barked\"; they were not trained to hunt."
+    },
+    {
+      "id": "l-mcs-022",
+      "title": "The wrong kind of practice",
+      "accent": "en-GB",
+      "audioText": "Two students spend an hour a day practising the piano. One plays the pieces that she already knows from beginning to end. The other stops at every mistake and repeats the difficult bars slowly until they're right. After a year, the second student is far ahead, although the first enjoyed herself more. The number of hours matters much less than people believe. Improvement comes from working at the edge of what you can do, and that's rarely comfortable.",
+      "question": "What point does the speaker make about practice?",
+      "options": [
+        "It should last for at least one hour every day.",
+        "It is less important than natural talent.",
+        "It works best when the student enjoys it.",
+        "It must focus on weaknesses in order to be effective."
+      ],
+      "answer": 3,
+      "explanation": "The student who worked on difficult bars improved most; hours and enjoyment matter less."
+    },
+    {
+      "id": "l-mcs-023",
+      "title": "Bamboo scaffolding",
+      "accent": "en-US",
+      "audioText": "Visitors to Hong Kong are often amazed to see modern towers surrounded by scaffolding made of bamboo. It looks dangerous, but bamboo has a great deal in its favour. It's light, it's cheap, and it can be put up several times faster than steel. Skilled workers tie the poles together with nylon strips, without a single screw. The method does have a weakness: it depends completely on those workers, and fewer and fewer young people are learning the trade.",
+      "question": "What problem with bamboo scaffolding does the speaker mention?",
+      "options": [
+        "It takes longer to put up than steel scaffolding.",
+        "It is not strong enough for modern towers.",
+        "There may not be enough skilled workers in future.",
+        "The price of bamboo has been rising."
+      ],
+      "answer": 2,
+      "explanation": "The weakness is its dependence on skilled workers, whose numbers are falling."
+    },
+    {
+      "id": "l-mcs-024",
+      "title": "A new recycling system",
+      "accent": "en-AU",
+      "audioText": "From the first of May, the way we collect rubbish in the halls of residence is going to change. At the moment, each kitchen has one bin for everything that can be recycled. In future there'll be two, a blue one for paper and a green one for glass and metal. Food waste still goes into the small brown bin. If items are in the wrong bin, the whole bag has to be thrown away, so please read the poster on your kitchen door.",
+      "question": "What is changing on the first of May?",
+      "options": [
+        "Food waste will no longer be collected.",
+        "Each student will receive a personal recycling bin.",
+        "Paper will be collected separately from glass and metal.",
+        "Students will have to take their rubbish to a collection point."
+      ],
+      "answer": 2,
+      "explanation": "One recycling bin becomes two: blue for paper, green for glass and metal. Food waste stays the same."
+    },
+    {
+      "id": "l-mcs-025",
+      "title": "Sleep in two parts",
+      "accent": "en-GB",
+      "audioText": "When we wake up at three in the morning, we worry that something is wrong. Historians can offer some comfort. In many documents from before the industrial age, people mention a first sleep and a second sleep, with an hour or so in between. They used the time to pray, to talk or even to visit neighbours. Sleeping in one block may be a fairly recent habit, linked to artificial light. So waking in the night isn't necessarily a problem. Worrying about it may be.",
+      "question": "What is the speaker's purpose?",
+      "options": [
+        "To reassure people who wake up during the night",
+        "To criticise the sleeping habits of modern workers",
+        "To explain how artificial light improves sleep",
+        "To recommend sleeping less than eight hours"
+      ],
+      "answer": 0,
+      "explanation": "\"Historians can offer some comfort\": waking at night used to be normal."
+    },
+    {
+      "id": "l-mcs-026",
+      "title": "Asking for a discount",
+      "accent": "en-US",
+      "audioText": "You'd be surprised how often a discount is available simply to those who ask for it. Phone companies, gyms and even hotels would rather earn a little less than lose a customer. The key is to be polite and to have a real alternative. Don't threaten. Just say that you've seen a better offer and ask whether they can match it. And if the first person says no, thank them and call again another day. You may well get a different answer.",
+      "question": "What does the speaker say is essential when asking for a discount?",
+      "options": [
+        "Being a customer of the company for many years",
+        "Asking in person rather than by phone",
+        "Being courteous and knowing about another offer",
+        "Threatening to complain to the manager"
+      ],
+      "answer": 2,
+      "explanation": "\"The key is to be polite and to have a real alternative.\""
+    },
+    {
+      "id": "l-mcs-027",
+      "title": "Ice roads",
+      "accent": "en-AU",
+      "audioText": "In northern Canada, many small communities can't be reached by road for most of the year. In winter, though, lakes and rivers freeze, and trucks drive straight across the ice, carrying fuel, food and building materials. An ice road has to be at least a metre thick for the heaviest loads. The season used to last about ten weeks. It's getting shorter, and when the ice is too thin, everything has to come by plane, which makes a litre of milk extremely expensive.",
+      "question": "What concern does the speaker express about ice roads?",
+      "options": [
+        "They cost more to maintain than ordinary roads.",
+        "They can be used for a shorter time than before.",
+        "They are too narrow for modern trucks.",
+        "They pollute the lakes that they cross."
+      ],
+      "answer": 1,
+      "explanation": "The season \"is getting shorter\", and goods must then come by expensive air transport."
+    },
+    {
+      "id": "l-mcs-028",
+      "title": "Invisible translators",
+      "accent": "en-GB",
+      "audioText": "When a translation is good, nobody mentions the translator. The reviewer praises the author's beautiful style, forgetting that every word was chosen by someone else. I think this is unfair, and I also think it's bad for readers. Two translations of the same novel can feel like two different books. If the translator's name were printed on the cover, readers would begin to notice whose work they enjoyed, and publishers would have a reason to pay for quality.",
+      "question": "What does the speaker propose?",
+      "options": [
+        "Paying reviewers to discuss translated books",
+        "Publishing two translations of every novel",
+        "Asking authors to check the translations of their work",
+        "Putting translators' names on the covers of books"
+      ],
+      "answer": 3,
+      "explanation": "The final sentence describes the benefits of printing the translator's name on the cover."
+    },
+    {
+      "id": "l-mcs-029",
+      "title": "Heat from computers",
+      "accent": "en-US",
+      "audioText": "A data centre is, in effect, a giant heater that happens to process information. Every computer inside it gives off warmth, and keeping the building cool uses a huge amount of electricity. In some Nordic cities, engineers looked at this waste and saw an opportunity. The warm water from the cooling system is now sent through pipes to nearby homes. The data centre saves money on cooling, and several thousand flats have a new source of heating.",
+      "question": "What is the talk mainly about?",
+      "options": [
+        "Making use of the heat produced by data centres",
+        "Designing computers that do not become warm",
+        "Reducing the number of data centres in northern countries",
+        "Replacing electricity with other sources of energy"
+      ],
+      "answer": 0,
+      "explanation": "The main idea is turning waste heat from computers into heating for homes."
+    },
+    {
+      "id": "l-mcs-030",
+      "title": "How this course is assessed",
+      "accent": "en-AU",
+      "audioText": "Let me say a word about how you'll be assessed. There's no final examination in this course. Instead, you'll write three short reports, each worth twenty per cent, and give a group presentation that counts for the remaining forty. Attendance isn't marked, but I can tell you from experience that the people who miss the practical sessions are the same people who struggle with the reports. The dates are all on the course page, so please check them today.",
+      "question": "What does the speaker imply about the practical sessions?",
+      "options": [
+        "They can be replaced by a presentation.",
+        "They help students to do well in the reports.",
+        "They count towards the final mark.",
+        "They are too difficult for some students."
+      ],
+      "answer": 1,
+      "explanation": "Attendance isn't marked, but students who miss the sessions struggle with the reports."
+    },
+    {
+      "id": "l-mcs-031",
+      "title": "Moss",
+      "accent": "en-GB",
+      "audioText": "Moss is usually something that gardeners try to get rid of. In Japan, it's the star of some of the most famous gardens in the world. It needs no soil, only moisture and shade, and it survives long dry periods by shutting down almost completely. Add a little water and it's green again within minutes. Designers are now using it on walls in cities, because it captures dust from the air and needs far less care than other plants.",
+      "question": "Which quality of moss is mentioned as useful in cities?",
+      "options": [
+        "It produces more oxygen than trees do.",
+        "It grows well in direct sunlight.",
+        "It traps dust and requires little maintenance.",
+        "It protects walls from rain damage."
+      ],
+      "answer": 2,
+      "explanation": "Designers use it because \"it captures dust from the air and needs far less care\"."
+    },
+    {
+      "id": "l-mcs-032",
+      "title": "The first day in a new job",
+      "accent": "en-US",
+      "audioText": "On your first day in a new job, you'll probably want to show how much you know. My advice is to resist. Nobody expects you to have the answers yet, and you'll never again have such a good excuse for asking simple questions. Ask why things are done in a certain way, and write down the answers. After three months you'll stop noticing what's strange about the place. Those early notes may turn out to be your most useful contribution.",
+      "question": "What does the speaker recommend?",
+      "options": [
+        "Showing colleagues how much you know",
+        "Asking questions and recording the answers",
+        "Waiting three months before asking questions",
+        "Suggesting improvements on the first day"
+      ],
+      "answer": 1,
+      "explanation": "The speaker advises new employees to ask simple questions and write down the answers."
+    },
+    {
+      "id": "l-mcs-033",
+      "title": "The weight of a cloud",
+      "accent": "en-AU",
+      "audioText": "Clouds look as light as cotton. In fact, an ordinary white summer cloud contains several hundred tonnes of water. So why doesn't it fall on our heads? The water is in the form of droplets so small that a million of them make a single raindrop. They do fall, but very slowly, and warm air rising from the ground is enough to hold them up. It's only when the droplets join together and grow heavier that it begins to rain.",
+      "question": "Why do clouds stay in the air, according to the speaker?",
+      "options": [
+        "Their droplets are constantly turning into gas.",
+        "They contain very little water.",
+        "Rising air supports their tiny droplets.",
+        "They are lighter than cotton."
+      ],
+      "answer": 2,
+      "explanation": "The droplets fall very slowly, and \"warm air rising from the ground is enough to hold them up\"."
+    },
+    {
+      "id": "l-mcs-034",
+      "title": "A short history of the tin can",
+      "accent": "en-GB",
+      "audioText": "The tin can was invented in 1810, and it was a great success with armies and explorers. There was just one difficulty. The first cans were made of thick iron and carried the instruction to cut round the top with a hammer and chisel. It took almost fifty years before someone patented a practical can opener, by which time the cans themselves had become thinner. It's a nice example of how inventors can solve half of a problem and leave the rest to others.",
+      "question": "What was the difficulty with the first cans?",
+      "options": [
+        "They were too heavy to transport.",
+        "They were too expensive for armies to buy.",
+        "The food inside did not stay fresh.",
+        "There was no easy way to open them."
+      ],
+      "answer": 3,
+      "explanation": "Cans had to be opened with a hammer and chisel until openers were patented decades later."
+    },
+    {
+      "id": "l-mcs-035",
+      "title": "Why we tickle",
+      "accent": "en-US",
+      "audioText": "Try to tickle yourself and you'll find that it's impossible. Scientists have taken this odd fact quite seriously, because it tells us something about the brain. Whenever we move, the brain predicts what we're about to feel and turns down the sensation. That leaves it free to concentrate on things that we didn't cause, like an insect on the skin or a hand on the shoulder. In other words, the brain pays most attention to surprises.",
+      "question": "What does the example of tickling show about the brain?",
+      "options": [
+        "It enjoys being surprised by other people.",
+        "It reduces sensations that it can predict.",
+        "It reacts more slowly to touch than to sound.",
+        "It cannot control the movement of the hands."
+      ],
+      "answer": 1,
+      "explanation": "The brain predicts the result of our own movements and \"turns down the sensation\"."
+    },
+    {
+      "id": "l-mcs-036",
+      "title": "Buying a used bicycle",
+      "accent": "en-AU",
+      "audioText": "If you're looking for a used bicycle, don't be fooled by shiny paint. Anyone can clean a frame. Look at the parts that wear out: the chain, the brakes and the tyres. Replacing all three could cost you as much as the bike itself. Turn the wheels and see whether they're straight. And ask for the original receipt. If the seller can't tell you where the bicycle came from, walk away, however good the price is.",
+      "question": "When does the speaker say you should not buy a bicycle?",
+      "options": [
+        "When the paint has been damaged",
+        "When the seller cannot explain its origin",
+        "When the tyres have to be replaced",
+        "When the price seems too high"
+      ],
+      "answer": 1,
+      "explanation": "\"If the seller can't tell you where the bicycle came from, walk away.\""
+    },
+    {
+      "id": "l-mcs-037",
+      "title": "Music in shops",
+      "accent": "en-GB",
+      "audioText": "The music in a shop is rarely chosen by the staff because they like it. In one study, a supermarket played slow music on some days and fast music on others. On the slow days, customers moved more slowly and spent considerably more. Restaurants use the opposite trick at lunchtime, when they need the tables. Fast music makes people eat faster. Most customers, when asked, said that they hadn't noticed any music at all.",
+      "question": "What does the speaker suggest about music in shops?",
+      "options": [
+        "It influences customers without their being aware of it.",
+        "It should be chosen by the people who work there.",
+        "It annoys most customers, whether it is fast or slow.",
+        "It has a stronger effect in restaurants than in shops."
+      ],
+      "answer": 0,
+      "explanation": "Music changed speed and spending, yet most customers hadn't noticed it."
+    },
+    {
+      "id": "l-mcs-038",
+      "title": "Rebuilding after a flood",
+      "accent": "en-US",
+      "audioText": "When a flood destroys a street, the natural reaction is to rebuild everything exactly as it was. It's understandable, but it can be a mistake. In one town that I studied, the same houses had been rebuilt three times in forty years, each time with public money. After the last flood, the council did something different. It offered the owners new land on higher ground and turned the old street into a park. The river still floods, but now only the grass gets wet.",
+      "question": "What did the council do after the last flood?",
+      "options": [
+        "It paid for the houses to be rebuilt more strongly.",
+        "It asked the owners to buy flood insurance.",
+        "It built a wall between the houses and the river.",
+        "It moved the residents to a safer place."
+      ],
+      "answer": 3,
+      "explanation": "Owners received land on higher ground, and the old street became a park."
+    },
+    {
+      "id": "l-mcs-039",
+      "title": "The colour of carrots",
+      "accent": "en-AU",
+      "audioText": "Carrots weren't always orange. The ones first grown in Central Asia were mostly purple or yellow. Orange carrots became common in the Netherlands in the seventeenth century. There's a popular story that Dutch farmers developed them in honour of their royal family, whose colour is orange. It's a lovely tale, but there's very little evidence for it. It's more likely that farmers simply preferred them because they tasted sweeter and didn't turn the soup an ugly brown.",
+      "question": "What does the speaker think of the story about the royal family?",
+      "options": [
+        "It explains why carrots became popular.",
+        "It is probably not true.",
+        "It was invented by Central Asian farmers.",
+        "It has been confirmed by historians."
+      ],
+      "answer": 1,
+      "explanation": "\"It's a lovely tale, but there's very little evidence for it.\""
+    },
+    {
+      "id": "l-mcs-040",
+      "title": "Cancelling a gym membership",
+      "accent": "en-GB",
+      "audioText": "Thanks for coming in. I understand that you'd like to cancel your membership because you're moving away. That's no problem, but the contract asks for one month's notice. Since today is the tenth of June, your last payment will be on the first of July, and you can go on using the gym until the end of that month. If you're moving to a city where we have another branch, I could transfer your membership instead, and you wouldn't pay a joining fee.",
+      "question": "What alternative does the speaker offer?",
+      "options": [
+        "Stopping the membership for one month",
+        "Using a branch in another city",
+        "Cancelling without giving notice",
+        "Paying a lower monthly fee"
+      ],
+      "answer": 1,
+      "explanation": "The membership could be transferred to another branch without a joining fee."
+    },
+    {
+      "id": "l-mcs-041",
+      "title": "Maps of the ocean floor",
+      "accent": "en-US",
+      "audioText": "It's often said that we know more about the surface of Mars than about the bottom of our own oceans, and it's roughly true. Satellites can photograph Mars, but light doesn't pass through deep water. Ships have to send down sound waves and wait for the echo, and they can only cover a narrow strip at a time. An international project is now collecting data from fishing boats, cable companies and even private yachts in order to complete the map.",
+      "question": "Why is the ocean floor difficult to map?",
+      "options": [
+        "Ships are not allowed to enter some areas.",
+        "It is constantly changing its shape.",
+        "Sound waves do not travel through deep water.",
+        "It cannot be photographed from above."
+      ],
+      "answer": 3,
+      "explanation": "Light doesn't pass through deep water, so satellites cannot photograph it and ships must use sound."
+    },
+    {
+      "id": "l-mcs-042",
+      "title": "The unexpected success of sticky notes",
+      "accent": "en-AU",
+      "audioText": "In 1968, a chemist at an American company was trying to develop an extremely strong glue. What he produced was the opposite: a weak one that stuck to things but could be peeled off again. For years, nobody knew what to do with it. Then a colleague, who sang in a choir, got tired of losing the paper markers in his song book. He remembered the failed glue, and the sticky note was born. Failure, it seems, is sometimes just an answer waiting for a question.",
+      "question": "What lesson does the speaker draw from the story?",
+      "options": [
+        "Good inventions are usually planned in advance.",
+        "Companies should let their chemists sing at work.",
+        "A failed result may turn out to be useful for something else.",
+        "Strong glue is more difficult to produce than weak glue."
+      ],
+      "answer": 2,
+      "explanation": "\"Failure is sometimes just an answer waiting for a question.\""
+    },
+    {
+      "id": "l-mcs-043",
+      "title": "Too many choices",
+      "accent": "en-GB",
+      "audioText": "Imagine a shop that offers twenty-four kinds of jam. In a famous experiment, such a display attracted more people than one with six kinds, but far fewer of them actually bought anything. Later studies haven't always found the same result, and that's interesting in itself. Choice seems to be a problem mainly when we don't know what we want, or when the options are hard to compare. If you walk in looking for strawberry, twenty-four kinds won't trouble you at all.",
+      "question": "According to the speaker, when is a large choice a problem?",
+      "options": [
+        "When people are in a hurry",
+        "When the display is unattractive",
+        "When the products are expensive",
+        "When people have no clear preference"
+      ],
+      "answer": 3,
+      "explanation": "Choice is a problem \"mainly when we don't know what we want\" or can't compare the options."
+    },
+    {
+      "id": "l-mcs-044",
+      "title": "The museum at night",
+      "accent": "en-US",
+      "audioText": "Once a month, the natural history museum stays open until midnight. It began as an experiment to attract visitors between twenty and thirty, a group that hardly ever came. There's music, there are talks, and you can look at the dinosaurs with a drink in your hand. Some of the older staff were horrified. But the figures speak for themselves. Two thirds of those who come at night had never been to the museum before, and many return during the day.",
+      "question": "Why did the museum start opening at night?",
+      "options": [
+        "To give its staff more flexible hours",
+        "To reduce the crowds during the day",
+        "To earn more money from selling drinks",
+        "To attract a younger group of visitors"
+      ],
+      "answer": 3,
+      "explanation": "It was \"an experiment to attract visitors between twenty and thirty\"."
+    },
+    {
+      "id": "l-mcs-045",
+      "title": "Seaweed",
+      "accent": "en-AU",
+      "audioText": "Seaweed has been eaten in East Asia for thousands of years, and the rest of the world is starting to catch up. It grows quickly, and it needs no land, no fresh water and no fertiliser. Some companies are turning it into packaging that dissolves after use. I'd add a note of caution. Large seaweed farms could block the light and change conditions for other marine life. We should learn from the mistakes that were made on land and expand slowly.",
+      "question": "What is the speaker's attitude to seaweed farming?",
+      "options": [
+        "It should replace farming on land as soon as possible.",
+        "It causes more harm than traditional farming.",
+        "It is unlikely to be popular outside East Asia.",
+        "It is promising but should be developed with care."
+      ],
+      "answer": 3,
+      "explanation": "After listing the benefits, the speaker adds \"a note of caution\" and recommends expanding slowly."
+    },
+    {
+      "id": "l-mcs-046",
+      "title": "Interview questions",
+      "accent": "en-GB",
+      "audioText": "In interviews, applicants are sometimes asked how many golf balls would fit into a bus. For years, such puzzles were popular with technology companies, which believed that they revealed creative minds. Then one of the largest of those companies compared the interview scores with how well people later did in their jobs. There was no connection at all. The puzzles, one manager admitted, did only one thing well: they made the interviewer feel clever.",
+      "question": "What did the company discover about the puzzles?",
+      "options": [
+        "They did not predict how well people would work.",
+        "They were too difficult for most applicants.",
+        "They made applicants feel more relaxed.",
+        "They helped to identify creative employees."
+      ],
+      "answer": 0,
+      "explanation": "There was \"no connection at all\" between puzzle scores and later performance."
+    },
+    {
+      "id": "l-mcs-047",
+      "title": "Lost rivers",
+      "accent": "en-US",
+      "audioText": "Under the streets of many old cities, rivers are still flowing in the dark. They were covered in the nineteenth century, because they smelled and because the land above them was valuable. Some cities are now opening them up again. In the South Korean capital, Seoul, a raised motorway was demolished to uncover a stream. People feared traffic chaos, but it never came. Instead, the area became several degrees cooler in summer, and it's now one of the most popular places in the city.",
+      "question": "What happened after the stream in Seoul was uncovered?",
+      "options": [
+        "The smell of the water forced people to leave.",
+        "Traffic in the city became much worse.",
+        "The value of the land around it fell.",
+        "The area became cooler and more popular."
+      ],
+      "answer": 3,
+      "explanation": "The expected traffic chaos \"never came\"; the area became cooler and popular."
+    },
+    {
+      "id": "l-mcs-048",
+      "title": "Why cats purr",
+      "accent": "en-AU",
+      "audioText": "It's natural to assume that a cat purrs because it's happy. Often it does. But cats also purr when they're injured, frightened or giving birth, so happiness can't be the whole explanation. One theory is that purring calms the animal. Another is more surprising: the sound has a frequency that, in other studies, seems to help bones to heal. Nobody has proved that cats cure themselves in this way, but it would explain a good deal.",
+      "question": "Why does the speaker say that happiness is not the whole explanation?",
+      "options": [
+        "Cats also purr in difficult situations.",
+        "Purring is too quiet for other cats to hear.",
+        "Only young cats purr when they are happy.",
+        "Some cats never purr at all."
+      ],
+      "answer": 0,
+      "explanation": "Cats purr \"when they're injured, frightened or giving birth\" as well."
+    },
+    {
+      "id": "l-mcs-049",
+      "title": "Working in silence",
+      "accent": "en-GB",
+      "audioText": "We ran a small experiment in our department this spring. On Tuesday and Thursday mornings, there were no meetings, no calls and no messages. People were nervous about it at first, since they thought that urgent matters would be missed. In three months, that happened twice. Meanwhile, staff said that they finished work that had been waiting for weeks. We've decided to continue, with one change: there will always be one person who can be reached in an emergency.",
+      "question": "What will be different when the scheme continues?",
+      "options": [
+        "The quiet mornings will be moved to other days.",
+        "The scheme will be used in all departments.",
+        "Staff will be allowed to send short messages.",
+        "One person will be available for urgent matters."
+      ],
+      "answer": 3,
+      "explanation": "The \"one change\" is that somebody can always be reached in an emergency."
+    },
+    {
+      "id": "l-mcs-050",
+      "title": "The shape of manhole covers",
+      "accent": "en-US",
+      "audioText": "Why are most manhole covers round? There are several good reasons, but the best one is safety. A square cover can be turned and dropped through its own opening, because the diagonal of a square is longer than its side. A round one can't fall in, whichever way you hold it. It's also easier to roll along the street than to carry, and a worker doesn't have to turn it in order to fit it into place.",
+      "question": "What is the most important advantage of round covers, according to the speaker?",
+      "options": [
+        "They can be rolled along the street.",
+        "They cannot fall through the hole.",
+        "They are cheaper to produce than square ones.",
+        "They fit without having to be turned."
+      ],
+      "answer": 1,
+      "explanation": "\"The best one is safety\": a round cover can't drop through its own opening."
     }
   ]
 }

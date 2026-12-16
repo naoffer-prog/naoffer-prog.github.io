@@ -7,7 +7,12 @@
       "title": "Starting a research paper",
       "accent": "en-GB",
       "audioText": "The first step in writing a research paper is to define a clear question. Without a focused question, it is easy to collect a great deal of information that turns out to be irrelevant. Once the question is clear, the next step is to review what other researchers have already discovered, so that your own work builds on existing",
-      "options": ["knowledge", "deadlines", "mistakes", "budgets"],
+      "options": [
+        "knowledge",
+        "deadlines",
+        "mistakes",
+        "budgets"
+      ],
       "answer": 0
     },
     {
@@ -15,7 +20,12 @@
       "title": "Why ice floats",
       "accent": "en-US",
       "audioText": "Water expands when it freezes, which is unusual, since most substances contract as they become solid. This is why ice floats on water, and why pipes can burst in cold weather. For lakes and ponds, this property is extremely important, because the ice forms a layer on the surface that insulates the water below, allowing fish and other creatures to survive the",
-      "options": ["summer", "winter", "journey", "harvest"],
+      "options": [
+        "summer",
+        "winter",
+        "journey",
+        "harvest"
+      ],
       "answer": 1
     },
     {
@@ -36,7 +46,12 @@
       "title": "Giving a presentation",
       "accent": "en-US",
       "audioText": "A good presentation starts with a clear message that the audience can remember. Once you know your message, choose two or three main points that support it, and use simple slides that do not compete with what you are saying. The final step is to practise the talk several times, ideally in front of a friend, so that on the day you can speak confidently rather than reading from your",
-      "options": ["budget", "notes", "results", "window"],
+      "options": [
+        "budget",
+        "notes",
+        "results",
+        "window"
+      ],
       "answer": 1
     },
     {
@@ -44,7 +59,12 @@
       "title": "Coastal erosion",
       "accent": "en-GB",
       "audioText": "Along many coastlines, waves gradually wear away cliffs and beaches. Building sea walls can protect particular towns, but it often moves the problem further along the coast, because the sand that would have fed neighbouring beaches is trapped. For this reason, some authorities now prefer to let certain stretches of coast erode naturally and help residents to move to safer",
-      "options": ["prices", "music", "ground", "habits"],
+      "options": [
+        "prices",
+        "music",
+        "ground",
+        "habits"
+      ],
       "answer": 2
     },
     {
@@ -52,7 +72,12 @@
       "title": "How vaccines work",
       "accent": "en-AU",
       "audioText": "A vaccine works by training the immune system to recognise a particular germ without causing the disease itself. It contains a weakened or inactive form of the germ, or simply part of it. If the vaccinated person later meets the real germ, their immune system recognises it and can respond much more",
-      "options": ["quickly", "politely", "rarely", "cheaply"],
+      "options": [
+        "quickly",
+        "politely",
+        "rarely",
+        "cheaply"
+      ],
       "answer": 0
     },
     {
@@ -60,7 +85,12 @@
       "title": "Compound interest",
       "accent": "en-GB",
       "audioText": "Compound interest means earning interest not only on your original savings but also on the interest you have already earned. Over short periods, the difference seems small, but over decades it becomes enormous. That is why financial advisers often say that the most important factor in saving for retirement is not how much you save, but how early you",
-      "options": ["retire", "borrow", "travel", "start"],
+      "options": [
+        "retire",
+        "borrow",
+        "travel",
+        "start"
+      ],
       "answer": 3
     },
     {
@@ -68,7 +98,12 @@
       "title": "Monarch butterflies",
       "accent": "en-US",
       "audioText": "Every autumn, millions of monarch butterflies travel from Canada and the United States to forests in central Mexico, a journey of thousands of kilometres. Remarkably, no single butterfly makes the round trip. The butterflies that fly north in spring lay eggs along the way, and the journey back is completed by their offspring over several",
-      "options": ["minutes", "generations", "kilometres", "countries"],
+      "options": [
+        "minutes",
+        "generations",
+        "kilometres",
+        "countries"
+      ],
       "answer": 1
     },
     {
@@ -76,7 +111,12 @@
       "title": "Groupthink",
       "accent": "en-AU",
       "audioText": "When groups make decisions, members often keep quiet about their doubts to avoid conflict, a pattern known as groupthink. This can lead intelligent people to make poor choices together. One simple remedy is to ask a member of the group to argue deliberately against the preferred option, a role sometimes called the devil's",
-      "options": ["assistant", "audience", "architect", "advocate"],
+      "options": [
+        "assistant",
+        "audience",
+        "architect",
+        "advocate"
+      ],
       "answer": 3
     },
     {
@@ -84,7 +124,532 @@
       "title": "How fossils form",
       "accent": "en-GB",
       "audioText": "Only a tiny fraction of living things ever become fossils. For fossilisation to happen, an organism usually needs to be buried quickly, for example by mud or sand, before it decays or is eaten. Over millions of years, minerals gradually replace the original material. This is why hard parts such as bones, teeth and shells are far more likely to be preserved than soft",
-      "options": ["rock", "tissue", "water", "metal"],
+      "options": [
+        "rock",
+        "tissue",
+        "water",
+        "metal"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "smw-011",
+      "title": "Reading before a lecture",
+      "accent": "en-US",
+      "audioText": "Students often arrive at a lecture without knowing anything about the topic. Reading even a short summary beforehand makes a real difference. When key terms are already familiar, the brain can focus on how ideas fit together instead of struggling with new words. So next time, spend ten minutes preparing, and you will probably find the lecture much easier to",
+      "options": [
+        "cancel",
+        "record",
+        "schedule",
+        "understand"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-012",
+      "title": "Why leaves change colour",
+      "accent": "en-AU",
+      "audioText": "In summer, leaves look green because they contain large amounts of chlorophyll, the pigment that captures sunlight. As the days become shorter, trees stop producing it, and the green slowly fades. Yellow and orange pigments, which were there all along, finally become visible. In other words, the autumn colours were not created but",
+      "options": [
+        "painted",
+        "borrowed",
+        "destroyed",
+        "revealed"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-013",
+      "title": "Saving for emergencies",
+      "accent": "en-GB",
+      "audioText": "Financial advisers often suggest keeping enough money to cover three months of basic expenses. This is not meant for holidays or new furniture. It is there for events nobody plans, such as losing a job or repairing a broken heating system. Without such savings, an unexpected bill can quickly push a family into",
+      "options": [
+        "luxury",
+        "retirement",
+        "debt",
+        "education"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "smw-014",
+      "title": "Testing a bridge",
+      "accent": "en-US",
+      "audioText": "Before a new bridge opens, engineers carry out load tests. Heavy trucks are driven slowly onto the bridge and left there while sensors measure how much the structure bends. A small amount of movement is normal and expected. What engineers are looking for is anything that suggests the bridge might not be",
+      "options": [
+        "cheap",
+        "popular",
+        "safe",
+        "attractive"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "smw-015",
+      "title": "The spread of the potato",
+      "accent": "en-AU",
+      "audioText": "When the potato first reached Europe from South America, many people refused to eat it. Some thought that it caused disease, while others simply found it strange. Over time, however, farmers noticed that it produced a great deal of food from a small piece of land. By the nineteenth century, it had become a basic food for",
+      "options": [
+        "tourists",
+        "animals",
+        "millions",
+        "nobody"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "smw-016",
+      "title": "Desert plants",
+      "accent": "en-GB",
+      "audioText": "Plants that live in deserts face a constant problem: how to hold on to water. A cactus has no ordinary leaves, because leaves lose moisture through tiny openings. Instead it has spines, and it stores water in its thick stem. Every part of the plant, in fact, seems designed to prevent water from being",
+      "options": [
+        "frozen",
+        "heated",
+        "coloured",
+        "lost"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-017",
+      "title": "Writing a good email",
+      "accent": "en-US",
+      "audioText": "A professional email should be easy to act on. Put the purpose in the subject line, so the reader knows what to expect. Keep paragraphs short, and state clearly what you need and by when. If the reader has to search the message to find your request, there is a good chance that it will be",
+      "options": [
+        "translated",
+        "rewarded",
+        "printed",
+        "ignored"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-018",
+      "title": "How bees make honey",
+      "accent": "en-AU",
+      "audioText": "Honeybees collect nectar, which is mostly water with some sugar. Back in the hive, worker bees pass the nectar from mouth to mouth and spread it across the honeycomb. They then fan it with their wings so that the water evaporates. The result is a thick, sweet liquid that can be stored for a very long",
+      "options": [
+        "line",
+        "distance",
+        "word",
+        "time"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-019",
+      "title": "Learning names",
+      "accent": "en-GB",
+      "audioText": "Remembering names is a skill that can be improved. When you meet someone, repeat the name aloud and connect it with something about the person. Most people forget a name not because their memory is poor, but because they never really listened in the first place. The secret, then, is simply to pay",
+      "options": [
+        "compliments",
+        "money",
+        "rent",
+        "attention"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-020",
+      "title": "Wind patterns",
+      "accent": "en-US",
+      "audioText": "Near the coast, the wind often changes direction during the day. Land heats up faster than water, so in the afternoon warm air rises over the land and cooler air moves in from the sea. At night the process is reversed, because the land cools down more quickly. The breeze then blows from the land towards the",
+      "options": [
+        "city",
+        "forest",
+        "mountain",
+        "sea"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-021",
+      "title": "Feedback at work",
+      "accent": "en-AU",
+      "audioText": "Many managers wait for the annual review to tell employees how they are doing. Research on motivation suggests that this is a mistake. Comments are most useful when they come soon after the event, while the details are still fresh. Instead of one long meeting a year, managers should therefore give feedback more",
+      "options": [
+        "secretly",
+        "formally",
+        "often",
+        "loudly"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "smw-022",
+      "title": "Medieval maps",
+      "accent": "en-GB",
+      "audioText": "Medieval European maps of the world were rarely intended to help travellers find their way. Many of them placed Jerusalem at the centre and filled empty areas with religious scenes and strange creatures. They showed how people believed the world was organised, not how it actually looked. To a modern traveller, they would be almost completely",
+      "options": [
+        "useless",
+        "expensive",
+        "familiar",
+        "accurate"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "smw-023",
+      "title": "Caffeine and sleep",
+      "accent": "en-US",
+      "audioText": "Caffeine blocks a chemical in the brain that makes us feel tired. Its effects last longer than most people realise. Several hours after a cup of coffee, about half of the caffeine may still be in the body. That is why doctors advise people who have trouble sleeping to avoid coffee in the late",
+      "options": [
+        "kitchen",
+        "spring",
+        "century",
+        "afternoon"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-024",
+      "title": "Choosing a sample",
+      "accent": "en-AU",
+      "audioText": "Suppose you want to know what students think about the campus cafeteria. If you only ask people who are eating there, you will miss everyone who has already decided not to go. The results will look positive, but they will be misleading. A good survey needs a sample that represents the whole",
+      "options": [
+        "menu",
+        "year",
+        "population",
+        "building"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "smw-025",
+      "title": "The invention of the pencil",
+      "accent": "en-GB",
+      "audioText": "In the sixteenth century, a large deposit of graphite was discovered in the north of England. Local people found that it left a dark mark and used it for marking sheep. Because graphite is soft and breaks easily, it was later placed inside a wooden case. That simple idea gave us the modern",
+      "options": [
+        "mine",
+        "printer",
+        "pencil",
+        "farm"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "smw-026",
+      "title": "Whales and sound",
+      "accent": "en-US",
+      "audioText": "Light does not travel far under water, so eyes are of limited use to a whale. Sound, on the other hand, travels faster and further in water than in air. Some whales produce low calls that can be heard across enormous distances. For these animals, hearing is far more important than",
+      "options": [
+        "food",
+        "sight",
+        "speed",
+        "size"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "smw-027",
+      "title": "Opening a small café",
+      "accent": "en-AU",
+      "audioText": "People who dream of opening a café usually think about coffee, music and comfortable chairs. Those things matter, but most cafés that fail do so for a different reason. The rent is too high for the number of customers who walk past. Experienced owners will tell you that the most important decision is the",
+      "options": [
+        "menu",
+        "colour",
+        "location",
+        "name"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "smw-028",
+      "title": "Vitamins",
+      "accent": "en-GB",
+      "audioText": "The human body needs vitamins only in very small amounts, yet it cannot work properly without them. Sailors on long voyages once suffered from scurvy, a disease caused by a lack of vitamin C. When lemons and oranges were added to their diet, the disease disappeared. It was one of the first proofs that illness can be caused by poor",
+      "options": [
+        "discipline",
+        "weather",
+        "navigation",
+        "nutrition"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-029",
+      "title": "Reading to children",
+      "accent": "en-US",
+      "audioText": "Reading to young children has benefits that go well beyond the story itself. They hear words that rarely appear in everyday conversation, and they learn how sentences are built. Children who are read to regularly tend to start school with a much larger",
+      "options": [
+        "vocabulary",
+        "appetite",
+        "family",
+        "classroom"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "smw-030",
+      "title": "Roads and rainfall",
+      "accent": "en-AU",
+      "audioText": "In a forest, most rain soaks slowly into the ground. In a city, much of the surface is covered with concrete and asphalt, so the water has nowhere to go. It runs quickly along the streets and into the drains, and when the drains are full, the result is a",
+      "options": [
+        "harvest",
+        "drought",
+        "festival",
+        "flood"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-031",
+      "title": "Sports and pressure",
+      "accent": "en-GB",
+      "audioText": "Professional athletes spend thousands of hours practising the same movements. The aim is to make those movements automatic, so they do not need to think about them. Under pressure, however, some players start to pay close attention to every detail again. Strangely, thinking too much often makes their performance",
+      "options": [
+        "worse",
+        "longer",
+        "richer",
+        "clearer"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "smw-032",
+      "title": "The purpose of an abstract",
+      "accent": "en-US",
+      "audioText": "An abstract is a short summary at the beginning of a research paper. It tells the reader what question was asked, how it was studied and what was found. Because researchers have so many papers to choose from, most of them read only the abstract before deciding whether the rest is worth",
+      "options": [
+        "reading",
+        "hiding",
+        "building",
+        "selling"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "smw-033",
+      "title": "Coral and algae",
+      "accent": "en-AU",
+      "audioText": "Corals are animals, but they depend on tiny algae that live inside their bodies. The algae use sunlight to make food and share it with the coral. When the water becomes too warm, the coral pushes the algae out and turns white. If the temperature does not fall, the coral may eventually",
+      "options": [
+        "swim",
+        "sing",
+        "die",
+        "multiply"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "smw-034",
+      "title": "Why prices end in ninety-nine",
+      "accent": "en-GB",
+      "audioText": "Shops often charge nine dollars and ninety-nine cents instead of ten dollars. The difference is only a single cent, but shoppers tend to focus on the first number they see. A price that begins with nine feels noticeably lower than one that begins with ten. As a result, customers are more likely to",
+      "options": [
+        "leave",
+        "buy",
+        "borrow",
+        "complain"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "smw-035",
+      "title": "Old photographs",
+      "accent": "en-US",
+      "audioText": "Early cameras needed a great deal of light, so people had to sit completely still for many seconds while a picture was taken. A smile is difficult to hold for that long, and any movement would make the image unclear. This may be one reason why people in very old photographs look so",
+      "options": [
+        "wealthy",
+        "modern",
+        "young",
+        "serious"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-036",
+      "title": "Crossing time zones",
+      "accent": "en-AU",
+      "audioText": "Our bodies follow an internal clock that tells us when to eat and when to sleep. When we fly across several time zones, this clock still follows the time at home. It usually adjusts by about an hour a day, helped by natural light. So after a long flight east, travellers may need several days to",
+      "options": [
+        "complain",
+        "unpack",
+        "recover",
+        "return"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "smw-037",
+      "title": "Recycling glass",
+      "accent": "en-GB",
+      "audioText": "Glass can be melted down and reshaped again and again without losing its quality. Plastic is different, because it often becomes weaker each time it is processed. From this point of view, a glass bottle has a clear advantage. It can, at least in theory, be recycled",
+      "options": [
+        "once",
+        "slowly",
+        "accidentally",
+        "forever"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-038",
+      "title": "Understanding contracts",
+      "accent": "en-US",
+      "audioText": "Before you sign a rental contract, read every page, including the small print. Check how much notice you must give before leaving and who pays for repairs. Once you have signed, it is very difficult to change the terms. If there is something you don't understand, ask about it",
+      "options": [
+        "later",
+        "seldom",
+        "first",
+        "twice"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "smw-039",
+      "title": "Elephants and memory",
+      "accent": "en-AU",
+      "audioText": "Older female elephants usually lead the herd, and their memory can make the difference between life and death. During a severe drought, a leader may remember a water source that she visited many years earlier. Groups led by older females therefore have a better chance of",
+      "options": [
+        "hunting",
+        "growth",
+        "survival",
+        "victory"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "smw-040",
+      "title": "Open-plan offices",
+      "accent": "en-GB",
+      "audioText": "Open-plan offices were meant to encourage conversation and teamwork. In practice, many employees put on headphones to block the noise and send messages to colleagues sitting a few metres away. Some studies have even found that when the walls came down, face-to-face conversation actually",
+      "options": [
+        "decreased",
+        "lasted",
+        "improved",
+        "began"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "smw-041",
+      "title": "Yeast and bread",
+      "accent": "en-US",
+      "audioText": "Bread rises because of yeast, a living organism that feeds on the sugar in flour. As it feeds, it releases carbon dioxide, and the gas is trapped in the dough as small bubbles. If the oven is turned on too early, the yeast dies before enough gas has formed, and the bread stays",
+      "options": [
+        "flat",
+        "warm",
+        "fresh",
+        "sweet"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "smw-042",
+      "title": "Street lighting",
+      "accent": "en-AU",
+      "audioText": "Many cities are replacing their old street lamps with LED lights. The new lights use much less electricity, and they last several times longer, so workers do not have to change them so often. Although the new lamps cost more to buy, over ten years they save the city a considerable amount of",
+      "options": [
+        "traffic",
+        "space",
+        "darkness",
+        "money"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-043",
+      "title": "The value of sleep for learning",
+      "accent": "en-GB",
+      "audioText": "Students sometimes study through the night before an exam. This feels productive, but it is usually a poor strategy. During sleep, the brain strengthens the memories formed during the day. If you skip that stage, much of what you studied will simply be",
+      "options": [
+        "forgotten",
+        "examined",
+        "published",
+        "repeated"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "smw-044",
+      "title": "Early aviation",
+      "accent": "en-US",
+      "audioText": "The first powered flight in 1903 lasted only twelve seconds and covered less distance than the length of a modern passenger jet. Few newspapers took any notice. Yet within about sixty years, human beings had walked on the moon. Rarely has a technology developed so",
+      "options": [
+        "carefully",
+        "cheaply",
+        "quietly",
+        "quickly"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "smw-045",
+      "title": "Asking open questions",
+      "accent": "en-AU",
+      "audioText": "In an interview, the way a question is asked affects the answer. A question that can be answered with yes or no gives you very little information. A question that begins with how or why encourages the other person to explain. Good interviewers therefore speak less and",
+      "options": [
+        "travel",
+        "listen",
+        "write",
+        "argue"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "smw-046",
+      "title": "Mountain weather",
+      "accent": "en-GB",
+      "audioText": "Walkers are often surprised by how quickly conditions change in the mountains. The sky can be clear in the morning and full of storm clouds by the early afternoon. For this reason, guides recommend starting early, carrying warm clothes and never being too proud to turn",
+      "options": [
+        "heads",
+        "back",
+        "pages",
+        "green"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "smw-047",
+      "title": "Translating humour",
+      "accent": "en-US",
+      "audioText": "Jokes are among the hardest things to translate. Many depend on words that sound alike or on knowledge shared by people in one culture. A translator who keeps the exact words may produce a sentence that is perfectly correct and not at all",
+      "options": [
+        "funny",
+        "foreign",
+        "long",
+        "polite"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "smw-048",
+      "title": "Trees on city streets",
+      "accent": "en-AU",
+      "audioText": "Planting a tree takes a few minutes, but keeping it alive takes years. Young trees in cities need regular watering, especially during their first summers, and protection from cars and bicycles. Cities that plant thousands of trees without planning for their care often find that many of them have soon",
+      "options": [
+        "grown",
+        "died",
+        "moved",
+        "flowered"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "smw-049",
+      "title": "Public libraries today",
+      "accent": "en-GB",
+      "audioText": "Some people predicted that the internet would make public libraries unnecessary. Instead, many libraries have found new roles. They offer computer access, language classes and a warm place to sit at no cost. Far from disappearing, in many towns they are busier than",
+      "options": [
+        "ever",
+        "never",
+        "before long",
+        "usual places"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "smw-050",
+      "title": "Measuring happiness",
+      "accent": "en-US",
+      "audioText": "Economists used to assume that richer countries were automatically happier ones. Surveys show that income does matter, particularly for people who have very little. Beyond a certain level, though, extra money makes less and less difference. Good relationships and good health then become more",
+      "options": [
+        "technical",
+        "important",
+        "expensive",
+        "unusual"
+      ],
       "answer": 1
     }
   ]

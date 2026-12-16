@@ -10,6 +10,7 @@ import { auth, signInWithPassword, signUp, signInWithGoogle, sendResetEmail, fri
 import { finishSignIn, rememberNext } from '../signin.js';
 import { phoneField, readPhone } from '../phone.js';
 import { mocksLocked, whatsappButton, whatsappLink } from '../mocks.js';
+import { practiceLimit } from '../practice-access.js';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 export const MIN_PASSWORD = 8;
@@ -179,7 +180,9 @@ export default async function login(main, ctx, mode = 'login') {
   const heading = forAdmin ? 'Admin login' : { login: 'Welcome back', signup: 'Create your free account', forgot: adminReset ? 'Forgot your password?' : 'Reset your password' }[mode];
   const lead = forAdmin ? 'Sign in with your admin account to open the Admin Panel.' : {
     login: 'Sign in to carry on practising.',
-    signup: 'It takes a minute. Then practise every question type for free.',
+    signup: practiceLimit()
+      ? `It takes a minute. Try any ${practiceLimit()} questions straight away, then message us on WhatsApp to unlock the rest for free.`
+      : 'It takes a minute. Then practise every question type for free.',
     forgot: '',
   }[mode];
 
@@ -285,8 +288,8 @@ export default async function login(main, ctx, mode = 'login') {
           } else if (dest.startsWith('#/admin') && !auth.isAdmin) {
             dest = '#/dashboard';
           }
-          if (mode === 'signup' && dest !== '#/welcome' && mocksLocked() && !auth.isAdmin) {
-            // New account: show how to unlock mock tests, then carry on to where they were going.
+          if (mode === 'signup' && dest !== '#/welcome' && (mocksLocked() || practiceLimit()) && !auth.isAdmin) {
+            // New account: show how to unlock everything, then carry on to where they were going.
             rememberNext(dest.slice(1));
             location.hash = '#/access';
           } else {

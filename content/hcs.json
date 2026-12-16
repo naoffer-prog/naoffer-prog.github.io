@@ -141,6 +141,566 @@
       ],
       "answer": 0,
       "explanation": "B and C contradict the speaker's argument, and D misreads the study, which was about creativity, not memory."
+    },
+    {
+      "id": "hcs-011",
+      "title": "Why we overpack",
+      "accent": "en-US",
+      "audioText": "People going on holiday almost always take more than they need. Asked why, they usually say that they want to be prepared for anything. But when researchers looked at what travellers actually used, around half of the clothes had never left the suitcase. The trouble is that we imagine every possible situation instead of the most likely ones. A better approach is to pack for an ordinary day and to remember that almost anything can be bought at the destination.",
+      "options": [
+        "Travellers should take more clothes than they expect to use, since situations on holiday are difficult to predict.",
+        "Most travellers leave half of their clothes at home and have to buy new ones when they arrive.",
+        "Research shows that suitcases are often too small for the clothes that people need on holiday.",
+        "Travellers pack too much because they plan for every possibility, when it would be wiser to prepare for a normal day."
+      ],
+      "answer": 3,
+      "explanation": "The speaker blames planning for \"every possible situation\" and recommends packing for an ordinary day."
+    },
+    {
+      "id": "hcs-012",
+      "title": "Ants without a boss",
+      "accent": "en-AU",
+      "audioText": "An ant colony looks like a well-organised company, yet nobody is in charge. The queen lays eggs, but she gives no orders. Each worker follows a few simple rules, such as following a scent trail when she meets one. Because thousands of ants are doing this at once, the colony as a whole finds food and builds complex nests. Engineers have borrowed the idea, using similar rules to plan delivery routes and to manage traffic on computer networks.",
+      "options": [
+        "The queen directs the work of an ant colony in the same way as a manager directs a company.",
+        "Engineers have studied ants in order to design robots that can find food and build nests.",
+        "Ant colonies often fail to find food because no individual is responsible for making decisions.",
+        "Ant colonies achieve complex results through many individuals following simple rules, an idea that engineers now use."
+      ],
+      "answer": 3,
+      "explanation": "The colony has no leader; simple rules followed by thousands of ants produce the result, and engineers copied this."
+    },
+    {
+      "id": "hcs-013",
+      "title": "Learning to like vegetables",
+      "accent": "en-GB",
+      "audioText": "Many parents give up when a child refuses a new vegetable two or three times. That is usually too soon. Studies show that some children need to taste an unfamiliar food ten times or more before they accept it. Pressure and rewards don't help much, and promising ice cream can even make the vegetable seem worse. What does work is to offer a small amount again and again, calmly, and to let the child see adults enjoying it.",
+      "options": [
+        "Children are more likely to accept a new vegetable if it is offered repeatedly, without pressure, by adults who eat it too.",
+        "Children who refuse a vegetable two or three times will probably never learn to like it.",
+        "Parents should reward children with ice cream for trying a new vegetable at least ten times.",
+        "Adults can make children eat vegetables by explaining firmly why they are important for health."
+      ],
+      "answer": 0,
+      "explanation": "Repeated, calm offers and adult example work; rewards such as ice cream can make things worse."
+    },
+    {
+      "id": "hcs-014",
+      "title": "The real cost of cheap flights",
+      "accent": "en-US",
+      "audioText": "Low-cost airlines have changed the way people travel. A weekend in another country, once a luxury, can now cost less than a train ticket at home. But the ticket price doesn't tell the whole story. Passengers often pay extra for luggage, seats and transport from distant airports, and the environmental cost isn't included at all. I'm not saying that we should stop flying. I am saying that we ought to compare the full cost before we decide how to travel.",
+      "options": [
+        "Low-cost airlines should be banned because they damage the environment and mislead their passengers.",
+        "Trains are a cheaper and more comfortable way to travel than low-cost airlines.",
+        "Cheap flights have made travel easier, but travellers should consider all the costs, including the environmental one, before choosing.",
+        "Low-cost airlines have become successful because their tickets include luggage and transport to the city."
+      ],
+      "answer": 2,
+      "explanation": "The speaker explicitly does not want to stop flying, only to compare the full cost."
+    },
+    {
+      "id": "hcs-015",
+      "title": "A language without numbers",
+      "accent": "en-AU",
+      "audioText": "The Pirahã people of the Amazon have a language with no exact words for numbers. They have expressions that mean something like a few and many. When researchers asked them to match a row of objects, they did well with two or three but made mistakes with larger groups. This doesn't mean that they're less intelligent. It suggests that counting isn't something that we're simply born with, but a tool that a culture invents when it needs one.",
+      "options": [
+        "All human beings are born with the ability to count, although some languages express numbers differently.",
+        "Researchers taught the Pirahã to use numbers so that they could match rows of objects correctly.",
+        "The example of the Pirahã suggests that exact counting is a cultural invention rather than an ability that everyone is born with.",
+        "The Pirahã cannot count large groups of objects because they have not received a proper education."
+      ],
+      "answer": 2,
+      "explanation": "The conclusion is that counting is \"a tool that a culture invents\", not something we are born with."
+    },
+    {
+      "id": "hcs-016",
+      "title": "Trees in the workplace",
+      "accent": "en-GB",
+      "audioText": "Office plants are often said to clean the air. The claim comes from an experiment that was carried out in small, sealed containers. In a real office, air moves in and out all the time, and you would need a small jungle to notice any difference. Still, that's no reason to throw your plants away. Several studies have found that people working near greenery feel calmer and are more satisfied with their jobs. So the benefit is real. It's just not the one on the label.",
+      "options": [
+        "Companies should remove plants from offices because their benefits have been exaggerated.",
+        "Office plants clean the air effectively as long as there are enough of them in each room.",
+        "Experiments in sealed containers prove that plants make employees calmer and more satisfied.",
+        "Office plants do little to clean the air, but they do seem to improve how people feel at work."
+      ],
+      "answer": 3,
+      "explanation": "The air-cleaning claim fails in real offices; the benefit to mood and satisfaction is real."
+    },
+    {
+      "id": "hcs-017",
+      "title": "Reading the small print",
+      "accent": "en-US",
+      "audioText": "Nearly everyone has ticked a box to say that they have read the terms and conditions, and nearly everyone was lying. One study estimated that reading every policy we agree to in a year would take several weeks of full-time work. It's easy to blame users for being careless. But a system that only works if people do something impossible is badly designed. Companies should be made to put the most important points on a single page, in plain language.",
+      "options": [
+        "People should spend several weeks a year reading the terms and conditions that they agree to.",
+        "Because nobody can realistically read all the conditions they accept, companies should have to present the key points simply.",
+        "Companies make their conditions long because the law requires them to include every detail.",
+        "Users who agree to conditions without reading them are careless and should accept the consequences."
+      ],
+      "answer": 1,
+      "explanation": "The speaker blames the design of the system, not the users, and calls for a one-page summary."
+    },
+    {
+      "id": "hcs-018",
+      "title": "Dark roofs, light roofs",
+      "accent": "en-AU",
+      "audioText": "If you've ever walked across a car park in summer, you know how hot a dark surface can get. The same thing happens on roofs. A black roof can become thirty degrees hotter than a white one under the same sun, and that heat passes into the rooms below. Painting roofs white is a cheap way to cool both buildings and whole neighbourhoods. In cold countries the advantage is smaller, since a dark roof provides some free heating in winter.",
+      "options": [
+        "White roofs should be used in every country, because they save heating costs in winter.",
+        "Car parks are the main reason why cities become much hotter than the countryside in summer.",
+        "Dark roofs are cheaper than white ones and provide free heating throughout the year.",
+        "Light-coloured roofs are an inexpensive way to keep buildings and cities cool, particularly in places with hot weather."
+      ],
+      "answer": 3,
+      "explanation": "White roofs cool cheaply, but the speaker notes that the benefit is smaller in cold countries."
+    },
+    {
+      "id": "hcs-019",
+      "title": "The myth of the left brain",
+      "accent": "en-GB",
+      "audioText": "You may have read that creative people use the right side of their brain and logical people use the left. It's a neat idea, and it sells a lot of books. It's true that some functions, such as language, depend more on one side. However, brain scans of more than a thousand people found no evidence that individuals have a stronger left or right side. Whether you're solving an equation or painting a picture, both halves are working together.",
+      "options": [
+        "Brain scans show that creative people use the right side of their brain more than logical people do.",
+        "Although some functions depend more on one side of the brain, there is no evidence that people are left-brained or right-brained.",
+        "Language depends equally on both sides of the brain, whereas painting uses only the right side.",
+        "People can become more creative by training the weaker side of their brain."
+      ],
+      "answer": 1,
+      "explanation": "The scans found no stronger side in individuals; both halves work together."
+    },
+    {
+      "id": "hcs-020",
+      "title": "Tipping",
+      "accent": "en-US",
+      "audioText": "Visitors to the United States are often confused by tipping. In many countries, leaving extra money is a way to say thank you for excellent service. In American restaurants, it's a large part of the waiter's income, because the basic wage can legally be very low. Some restaurants have tried to abolish tips and raise their prices instead. Most of them soon gave up. Customers compared the menus and, without thinking about the missing tip, decided that the food was too expensive.",
+      "options": [
+        "Customers in the United States prefer higher prices to the confusion caused by tipping.",
+        "American restaurants pay high wages, so visitors should leave a tip only for excellent service.",
+        "American waiters rely on tips, and attempts to replace them with higher prices have mostly failed because customers disliked the prices.",
+        "Most American restaurants have successfully abolished tipping and now charge higher prices."
+      ],
+      "answer": 2,
+      "explanation": "Low wages make tips essential, and restaurants that raised prices \"soon gave up\"."
+    },
+    {
+      "id": "hcs-021",
+      "title": "Frozen or fresh?",
+      "accent": "en-AU",
+      "audioText": "Shoppers often assume that fresh vegetables must be healthier than frozen ones. It depends on what you mean by fresh. Vegetables begin to lose vitamins as soon as they're picked, and the ones in the supermarket may have travelled for a week. Frozen vegetables, on the other hand, are usually processed within hours of the harvest, which locks most of the vitamins in. If you can buy from a farm down the road, do so. Otherwise, the freezer is nothing to be ashamed of.",
+      "options": [
+        "Frozen vegetables can be as nutritious as, or even better than, fresh ones that have spent days in transport.",
+        "Fresh vegetables are always healthier than frozen ones, wherever they are bought.",
+        "Freezing destroys most of the vitamins in vegetables, so they should be eaten within a week.",
+        "Supermarkets should sell only vegetables that have been grown on local farms."
+      ],
+      "answer": 0,
+      "explanation": "Freezing soon after harvest keeps vitamins that \"fresh\" vegetables lose during transport."
+    },
+    {
+      "id": "hcs-022",
+      "title": "The quiet revolution of the washing machine",
+      "accent": "en-GB",
+      "audioText": "When people list the great inventions of the twentieth century, they mention the computer and the aeroplane. Few of them think of the washing machine. Yet washing clothes by hand once took a full day every week, and it was almost always done by women. Electric machines, together with running water, gave those hours back. Many historians believe that this did more to allow women to study and to take paid work than inventions that are far more celebrated.",
+      "options": [
+        "The washing machine is an underrated invention that saved women time and helped them to enter education and paid work.",
+        "The washing machine was less important than the computer and the aeroplane, according to most historians.",
+        "Inventions of the twentieth century had little effect on the kind of work that women did.",
+        "Women continued to wash clothes by hand because the first electric machines were too expensive."
+      ],
+      "answer": 0,
+      "explanation": "The speaker says the machine did more for women's study and work than more famous inventions."
+    },
+    {
+      "id": "hcs-023",
+      "title": "Fire and early humans",
+      "accent": "en-US",
+      "audioText": "Learning to control fire changed more than the temperature of the cave. Cooking makes food softer and releases more of its energy, so early humans no longer had to spend hours chewing. Some scientists think that this extra energy helped to feed a growing brain. Fire also lengthened the day. After sunset, people could sit together, share food and talk. It's possible that the first stories were told around a fire.",
+      "options": [
+        "Control of fire gave early humans more energy from their food and extra hours for social life, which may have shaped our development.",
+        "Scientists have proved that storytelling caused the human brain to grow.",
+        "Fire made early humans spend more time preparing and chewing their food than before.",
+        "Early humans used fire mainly to keep warm, and only much later learned to cook with it."
+      ],
+      "answer": 0,
+      "explanation": "Both main effects, energy from cooked food and a longer social day, must appear in the summary."
+    },
+    {
+      "id": "hcs-024",
+      "title": "Paying by card",
+      "accent": "en-AU",
+      "audioText": "Paying with a card or a phone is quick and convenient. Perhaps it's too convenient. In a number of experiments, people spent more when they used a card than when they used cash, even for the same products. Handing over banknotes is slightly painful, and that small pain makes us think. With a card, we hardly notice. So if you're trying to save money, one old-fashioned solution is to leave the card at home and take a fixed amount of cash.",
+      "options": [
+        "Cards are a safer way to pay than cash, although they are slightly less convenient.",
+        "Experiments show that people buy better products when they pay by card or phone.",
+        "People who carry cash spend more, because they do not keep a record of what they buy.",
+        "People tend to spend more with cards than with cash because paying feels less painful, so using cash can help them to save."
+      ],
+      "answer": 3,
+      "explanation": "The \"small pain\" of cash makes us think, which is why cash helps people to save."
+    },
+    {
+      "id": "hcs-025",
+      "title": "Predicting earthquakes",
+      "accent": "en-GB",
+      "audioText": "After every major earthquake, someone claims to have predicted it. The sad truth is that nobody can say exactly when and where the next one will strike. What scientists can do is estimate the probability that a region will be hit in the next thirty or fifty years. That may sound disappointing, but it's extremely useful. It tells governments where to enforce strict building rules, and it's collapsing buildings, not the shaking itself, that kill most people.",
+      "options": [
+        "Estimates covering thirty or fifty years are of little use because people need exact dates.",
+        "Scientists cannot predict the exact time of an earthquake, but long-term estimates help governments to make buildings safer.",
+        "Most victims of earthquakes are killed by the shaking rather than by falling buildings.",
+        "Scientists can now predict major earthquakes, but governments rarely listen to their warnings."
+      ],
+      "answer": 1,
+      "explanation": "Long-term probabilities are \"extremely useful\" because they show where building rules matter."
+    },
+    {
+      "id": "hcs-026",
+      "title": "Second careers",
+      "accent": "en-US",
+      "audioText": "Not long ago, most people chose one occupation and stayed in it until they retired. That pattern is disappearing. We live longer, and many jobs that exist today won't exist in thirty years. Starting again at forty-five can be frightening, but older students have real advantages. They know why they're studying, and they bring experience that a twenty-year-old can't have. Universities that still design every course for school leavers are missing a growing group of students.",
+      "options": [
+        "As more people change career in middle age, universities should do more to serve older students, who have strengths of their own.",
+        "Universities have replaced most of their courses for school leavers with courses for older students.",
+        "People should choose one occupation carefully, because changing career at forty-five is too frightening.",
+        "Older students find university difficult because they lack the experience of younger ones."
+      ],
+      "answer": 0,
+      "explanation": "The speaker describes the advantages of older students and criticises universities that ignore them."
+    },
+    {
+      "id": "hcs-027",
+      "title": "Shared memories",
+      "accent": "en-AU",
+      "audioText": "Ask two sisters to describe the same childhood holiday, and you may hear two different stories. Neither of them is lying. Each time we remember something, we rebuild it, adding details that we've heard from other people or seen in photographs. After enough family dinners, a story that happened to one person can even be remembered by another. Memory, in other words, isn't a recording. It's more like a play that is performed slightly differently every night.",
+      "options": [
+        "Family members often lie about the past in order to make their stories more interesting.",
+        "Memories are rebuilt every time we recall them, so people can honestly remember the same event in different ways.",
+        "Childhood memories are more accurate when they are discussed regularly at family dinners.",
+        "Photographs help people to remember childhood events exactly as they happened."
+      ],
+      "answer": 1,
+      "explanation": "\"Memory isn't a recording\": it is rebuilt each time, so the sisters differ without lying."
+    },
+    {
+      "id": "hcs-028",
+      "title": "Water in your jeans",
+      "accent": "en-GB",
+      "audioText": "It takes thousands of litres of water to produce a single pair of jeans. Most of that is used long before the factory, in growing the cotton, often in regions where water is already scarce. Manufacturers have found ways to dye and wash the cloth with less water, and that's welcome. But the simplest solution is in the hands of the customer. A pair of jeans that's worn for six years instead of three halves the water used for every year of wear.",
+      "options": [
+        "Since most of the water in jeans goes into growing cotton, wearing them for longer is the simplest way to reduce the impact.",
+        "Factories that dye and wash cloth are responsible for most of the water used to make jeans.",
+        "Cotton should be grown only in regions where there is plenty of water.",
+        "Customers should avoid cotton and buy jeans that are made from other materials."
+      ],
+      "answer": 0,
+      "explanation": "The speaker calls longer use by the customer \"the simplest solution\"."
+    },
+    {
+      "id": "hcs-029",
+      "title": "Coral nurseries",
+      "accent": "en-US",
+      "audioText": "Around the world, coral reefs are dying as the oceans grow warmer. In several places, divers have started underwater nurseries, where small pieces of coral are grown on ropes and later attached to damaged reefs. The method works, and some reefs look healthy again after a few years. But it's slow, expensive work, and it can only cover tiny areas. Most researchers see the nurseries as a way to buy time, while the world deals with the real problem, which is the rising temperature.",
+      "options": [
+        "Researchers believe that money spent on coral nurseries is completely wasted.",
+        "Coral nurseries can repair small areas of reef, but they are no substitute for tackling the rise in ocean temperature.",
+        "Coral grown in nurseries is too weak to survive when it is attached to damaged reefs.",
+        "Coral nurseries have solved the problem of dying reefs in most parts of the world."
+      ],
+      "answer": 1,
+      "explanation": "The nurseries work on a small scale and \"buy time\"; the real problem is the temperature."
+    },
+    {
+      "id": "hcs-030",
+      "title": "Why museums lend",
+      "accent": "en-AU",
+      "audioText": "A large museum may own a million objects and have room to display only a small fraction of them. The rest are kept in storage. That's why museums lend works to one another. The museum that receives a famous painting attracts visitors, while the owner gains goodwill and may borrow something in return. Moving a fragile object is risky, and insurance is costly. Even so, most directors believe that an object that nobody ever sees isn't really doing its job.",
+      "options": [
+        "Museums lend mainly the objects that they no longer want in their collections.",
+        "Although lending objects is risky and expensive, museums do it because both sides benefit and more people can see their collections.",
+        "Museums avoid lending objects because transport and insurance are too expensive.",
+        "A museum should sell the objects that it does not have enough space to display."
+      ],
+      "answer": 1,
+      "explanation": "Lending helps both museums and the public, in spite of the risks and the insurance."
+    },
+    {
+      "id": "hcs-031",
+      "title": "The trouble with averages",
+      "accent": "en-GB",
+      "audioText": "If nine people in a room earn thirty thousand dollars a year and the tenth earns ten million, the average income in the room is more than a million. That figure is correct, and it describes nobody. Averages are useful when most values lie close together. When a few are extreme, the median, the value in the middle, gives a much truer picture. So whenever you read about an average salary or an average house price, ask how it was calculated.",
+      "options": [
+        "Averages are always wrong, so newspapers should stop using them to describe incomes.",
+        "The average income in most countries is far higher than official figures suggest.",
+        "The median should be used only when most of the values lie close together.",
+        "An average can be misleading when there are extreme values, in which case the median is a better guide."
+      ],
+      "answer": 3,
+      "explanation": "The room example shows the effect of one extreme value; the speaker then recommends the median."
+    },
+    {
+      "id": "hcs-032",
+      "title": "Dogs that smell disease",
+      "accent": "en-US",
+      "audioText": "A dog's nose is many thousands of times more sensitive than ours. Researchers have trained dogs to recognise the smell of certain diseases, including some kinds of cancer and malaria, from a sample of breath or clothing. The results are impressive in the laboratory, but dogs get tired, and training each one takes months. So the long-term goal isn't to have a dog in every hospital. It's to find out exactly what they're smelling and build a machine that can detect it.",
+      "options": [
+        "Hospitals are planning to replace their testing machines with specially trained dogs.",
+        "Dogs can recognise diseases only after they have worked in a hospital for several months.",
+        "Dogs can detect some diseases by smell, and researchers hope to use this knowledge to develop a device that does the same.",
+        "Scientists have built a machine that is far more sensitive than a dog's nose."
+      ],
+      "answer": 2,
+      "explanation": "The goal is not dogs in hospitals but a machine based on what they smell."
+    },
+    {
+      "id": "hcs-033",
+      "title": "Village schools",
+      "accent": "en-AU",
+      "audioText": "When a village has only a dozen children left, closing the school looks like an obvious way to save money. The children can take a bus to the next town. But the school is often the last public building in the village. Once it goes, young families stop moving in, the shop loses customers, and the village grows old. The money that's saved on teachers may be spent several times over on the consequences. At the very least, those costs ought to be part of the calculation.",
+      "options": [
+        "Before closing a small village school, decision makers should consider the wider costs for the community and not just the savings.",
+        "Small village schools should be closed, because children receive a better education in town.",
+        "Closing village schools has no effect on the shops and families that remain.",
+        "Villages decline mainly because the bus service to the nearest town is too expensive."
+      ],
+      "answer": 0,
+      "explanation": "The speaker wants the consequences for the village to be \"part of the calculation\"."
+    },
+    {
+      "id": "hcs-034",
+      "title": "Sunlight and short sight",
+      "accent": "en-GB",
+      "audioText": "The number of children who are short-sighted has risen sharply, especially in East Asian cities. For years, people blamed books and screens. Close work may play a part, but the strongest evidence now points to something else: daylight. Children who spend more time outdoors are less likely to become short-sighted, even if they read a lot. Bright light seems to help the eye to grow to the right length. Some schools have therefore added an extra outdoor break to the day.",
+      "options": [
+        "Children in East Asian cities should read less in order to protect their eyes.",
+        "Lack of daylight appears to be a major reason for the rise in short sight, so time outdoors may help to protect children's eyes.",
+        "Reading books and looking at screens have been shown to be the only causes of short sight.",
+        "Bright light outdoors damages children's eyes and makes them short-sighted."
+      ],
+      "answer": 1,
+      "explanation": "\"The strongest evidence\" points to daylight, which is why schools added outdoor breaks."
+    },
+    {
+      "id": "hcs-035",
+      "title": "Bees in the city",
+      "accent": "en-US",
+      "audioText": "You might expect a city to be a terrible place for bees. In fact, city hives often produce more honey than those in the countryside. The reason is variety. Modern farmland may offer a single crop that flowers for two weeks, while parks, balconies and gardens provide something from early spring to late autumn. City beekeeping has become so fashionable, however, that in some places there are now too many hives, and wild bees are struggling to find enough food.",
+      "options": [
+        "Honeybees do badly in cities because parks and balconies flower for only two weeks a year.",
+        "Farmers should move their hives to cities in order to produce more honey.",
+        "Cities can be good for honeybees because of their many different flowers, but too many hives may leave wild bees without enough food.",
+        "Wild bees have disappeared from cities because there are not enough gardens."
+      ],
+      "answer": 2,
+      "explanation": "Both halves matter: variety helps honeybees, while too many hives harm wild bees."
+    },
+    {
+      "id": "hcs-036",
+      "title": "Praise",
+      "accent": "en-AU",
+      "audioText": "Telling children that they're clever seems harmless, even kind. Psychologists who compared different types of praise found something surprising, though. Children who were told that they were clever tended to avoid difficult tasks afterwards, perhaps because they didn't want to lose the label. Those who were praised for their effort chose harder problems and kept trying for longer. The results aren't identical in every study, but the advice is sensible: praise what children do, not what they are.",
+      "options": [
+        "Children who are told that they are clever work harder than those who are praised for effort.",
+        "Praising children's effort, rather than their intelligence, seems to encourage them to take on and continue with difficult tasks.",
+        "Psychologists agree that intelligence is the most important factor in a child's success.",
+        "Children should not be praised at all, because praise makes them avoid difficult tasks."
+      ],
+      "answer": 1,
+      "explanation": "The speaker's advice is to praise what children do, not what they are."
+    },
+    {
+      "id": "hcs-037",
+      "title": "Night trains",
+      "accent": "en-GB",
+      "audioText": "Night trains almost vanished from Europe when cheap flights arrived. Now they're coming back. Travellers who are concerned about the climate like them, and others have noticed that they save the price of a hotel room. Running them isn't easy. The carriages are used only once a day, and operators have to pay to use the tracks of every country they cross. Unless governments lower those charges, night trains may remain popular without ever becoming profitable.",
+      "options": [
+        "Governments have lowered the charges for using railway tracks in order to support night trains.",
+        "Night trains disappeared because passengers preferred to spend the night in a hotel.",
+        "Night trains are attracting passengers again, but high operating costs mean that they may need help from governments to make a profit.",
+        "Night trains have become highly profitable because travellers no longer wish to fly."
+      ],
+      "answer": 2,
+      "explanation": "Demand is returning, but track charges and low use of carriages make a profit difficult."
+    },
+    {
+      "id": "hcs-038",
+      "title": "Trust in experts",
+      "accent": "en-US",
+      "audioText": "Surveys sometimes suggest that people no longer trust experts. Look at the details, and the picture is more encouraging. Most people still trust doctors, engineers and scientists. What they distrust is experts who speak with complete certainty and later turn out to be wrong. Several studies have found that admitting uncertainty, by giving a range instead of a single figure, does little to damage trust. People, it seems, can cope with the words we don't know yet.",
+      "options": [
+        "Experts should avoid admitting uncertainty, since it seriously damages public trust.",
+        "People generally still trust experts, and experts who are honest about uncertainty do not lose much of that trust.",
+        "People no longer trust doctors, engineers and scientists, because their predictions are often wrong.",
+        "Surveys prove that the public prefers experts who give a single, certain figure."
+      ],
+      "answer": 1,
+      "explanation": "Trust remains high, and giving a range \"does little to damage trust\"."
+    },
+    {
+      "id": "hcs-039",
+      "title": "How cities got their smell back",
+      "accent": "en-AU",
+      "audioText": "In the nineteenth century, the River Thames in London was little more than an open sewer. In the hot summer of 1858, the smell became so terrible that members of parliament could hardly work in their own building. Within weeks, they'd voted the money for an enormous system of underground sewers. Much of it is still used today. The engineers had asked for it for years. It took the discomfort of the decision makers themselves to get it built.",
+      "options": [
+        "The sewers built in London after 1858 were badly designed and had to be replaced.",
+        "London's engineers refused to build sewers until the smell of the river became unbearable.",
+        "Members of parliament moved to another building because of the smell of the river.",
+        "London's sewer system was finally approved when politicians were personally affected by the smell of the polluted river."
+      ],
+      "answer": 3,
+      "explanation": "The last sentence gives the main point: the decision makers had to suffer before they acted."
+    },
+    {
+      "id": "hcs-040",
+      "title": "The benefits of a messy desk",
+      "accent": "en-GB",
+      "audioText": "Tidy desks are usually praised, and for some tasks they deserve it. When accuracy matters, an orderly space helps people to follow the rules. But in one experiment, volunteers in an untidy room came up with more original ideas than those in a neat one. Disorder, it seems, encourages us to break with routine. One experiment doesn't prove very much, of course. Still, before you criticise a colleague's desk, you might ask what kind of work is being done on it.",
+      "options": [
+        "Experiments show that people in neat rooms are unable to follow rules.",
+        "Tidy surroundings may suit careful work, but some evidence suggests that a little disorder can encourage original thinking.",
+        "Untidy desks have been proved to make employees more accurate and more creative.",
+        "Employees should tidy their desks before they start work that requires new ideas."
+      ],
+      "answer": 1,
+      "explanation": "The summary must keep the balance: order for accuracy, disorder perhaps for ideas, with limited evidence."
+    },
+    {
+      "id": "hcs-041",
+      "title": "Repair cafés",
+      "accent": "en-US",
+      "audioText": "When a toaster stops working, most people buy a new one, because a repair would cost more than the toaster. Repair cafés offer another choice. Volunteers with the right tools help visitors to mend their own things, at no charge. The amount of waste they prevent is small compared with what a city throws away. The organisers know that. Their real aim, they say, is to change attitudes, so that people begin to demand products that can be repaired in the first place.",
+      "options": [
+        "Volunteers at repair cafés mend products for customers who cannot do it themselves.",
+        "Repair cafés have greatly reduced the amount of waste that cities throw away.",
+        "Repair cafés are popular because they sell cheap toasters and other second-hand goods.",
+        "Repair cafés reduce only a little waste directly, but they aim to change how people think about products and repairs."
+      ],
+      "answer": 3,
+      "explanation": "The organisers' \"real aim\" is to change attitudes, not the small amount of waste saved."
+    },
+    {
+      "id": "hcs-042",
+      "title": "Fake paintings",
+      "accent": "en-AU",
+      "audioText": "Experts used to judge a painting mainly by its style. A skilled forger could fool them, and some did so for decades. Today, laboratories can analyse the paint itself. If a picture that is supposed to come from 1650 contains a pigment that was invented in 1930, the question is settled. Science can prove that a painting is false, then, but it's much harder to prove that one is genuine. For that, we still need historians and their knowledge of the artist.",
+      "options": [
+        "Scientific tests have made historians unnecessary, because they can prove that a painting is genuine.",
+        "Forgers have become so skilled that laboratories can no longer recognise false paintings.",
+        "Scientific tests can expose forged paintings, but proving that a work is genuine still depends on the knowledge of experts.",
+        "Paintings from the seventeenth century often contain pigments that were invented later."
+      ],
+      "answer": 2,
+      "explanation": "Science can show that a painting is false; genuineness still requires historians."
+    },
+    {
+      "id": "hcs-043",
+      "title": "Walking and thinking",
+      "accent": "en-GB",
+      "audioText": "Many famous thinkers, from Charles Darwin to Beethoven, took a long walk every day. It's tempting to see this as a charming habit and nothing more. Yet experiments suggest that they were on to something. Students who walked, even on a treadmill facing a blank wall, produced more ideas than those who sat down. The effect continued for a short time afterwards. Walking doesn't help with every task. Problems with one correct answer were solved slightly better sitting down.",
+      "options": [
+        "Walking outdoors helps people to find the correct answer to difficult problems.",
+        "Famous thinkers walked every day because they had no comfortable place to work.",
+        "Walking seems to help people to produce ideas, although it is less useful for problems that have a single correct answer.",
+        "Students who walked on a treadmill produced fewer ideas than those who sat down."
+      ],
+      "answer": 2,
+      "explanation": "Walking raised the number of ideas, but problems with one answer were solved better sitting."
+    },
+    {
+      "id": "hcs-044",
+      "title": "Rice and culture",
+      "accent": "en-US",
+      "audioText": "In southern China, farmers have traditionally grown rice, while in the north they've grown wheat. Rice fields have to be flooded, and neighbours must agree on when to share the water. Wheat needs far less cooperation. Some psychologists believe that this difference has left its mark. In tests, people from rice-growing regions were more likely to think in terms of groups and relationships. The theory is debated, but it's a reminder that everyday work can shape the way that a society thinks.",
+      "options": [
+        "People in northern China cooperate more than those in the south because wheat needs a lot of water.",
+        "Psychologists have proved that the food that people eat determines their intelligence.",
+        "Some researchers argue that the cooperation needed to grow rice has influenced how people in those regions think.",
+        "Farmers in southern China gave up growing rice because neighbours could not agree on water."
+      ],
+      "answer": 2,
+      "explanation": "The link is between the work of growing rice (cooperation) and thinking in terms of groups."
+    },
+    {
+      "id": "hcs-045",
+      "title": "The end of the landline",
+      "accent": "en-AU",
+      "audioText": "In many homes, the telephone on the wall has disappeared, and few people miss it. But the old network had one quality that we took for granted: it worked when the electricity failed, because the telephone line carried its own power. Mobile networks depend on masts whose batteries last only a few hours. During recent storms, whole regions have found themselves unable to call for help. Replacing the old system makes sense, as long as we replace its reliability too.",
+      "options": [
+        "Mobile networks are more reliable than landlines when the electricity fails.",
+        "Landlines should be kept in every home, because mobile phones are too expensive for emergencies.",
+        "Most people regret that the traditional telephone has disappeared from their homes.",
+        "As landlines disappear, mobile networks need to be made equally reliable so that people can call for help during power cuts."
+      ],
+      "answer": 3,
+      "explanation": "The speaker accepts the change but insists that the reliability of the old system must be replaced."
+    },
+    {
+      "id": "hcs-046",
+      "title": "Sports and fair play",
+      "accent": "en-GB",
+      "audioText": "Video technology was introduced in football to remove obvious mistakes by referees. In a narrow sense, it has worked: more decisions are now correct. Yet many fans are unhappy. Matches are interrupted, goals can't be celebrated at once, and people still argue, because many rules depend on opinion. The lesson goes beyond sport. A technology may solve the problem that it was designed for and still create new ones that nobody had thought about.",
+      "options": [
+        "Video technology has made refereeing more accurate, but it has also caused new problems, as technical solutions often do.",
+        "Fans are pleased with video technology because it has ended arguments about decisions.",
+        "Video technology has failed, because referees make as many mistakes as they did before.",
+        "The rules of football should be changed so that referees no longer have to give an opinion."
+      ],
+      "answer": 0,
+      "explanation": "The wider lesson, that a technology can solve one problem and create others, is the main point."
+    },
+    {
+      "id": "hcs-047",
+      "title": "The value of small talk",
+      "accent": "en-US",
+      "audioText": "Many people dislike small talk. Chatting about the weather with a stranger in a lift seems pointless. But when researchers asked commuters either to talk to a stranger or to sit in silence, those who talked reported a more pleasant journey, although they'd expected the opposite. These brief contacts don't replace close friendships. They do seem to give us a sense of belonging. The next time you're tempted to take out your phone, you could try saying good morning instead.",
+      "options": [
+        "People should use their phones to keep in touch with friends while they are travelling.",
+        "Small talk with strangers can take the place of close friendships for busy people.",
+        "Commuters prefer to sit in silence, because talking to strangers makes a journey unpleasant.",
+        "Brief conversations with strangers are more enjoyable than people expect and can give them a feeling of belonging."
+      ],
+      "answer": 3,
+      "explanation": "The commuters enjoyed talking more than they expected; small talk adds to friendships but doesn't replace them."
+    },
+    {
+      "id": "hcs-048",
+      "title": "Saving seeds, saving flavours",
+      "accent": "en-AU",
+      "audioText": "A hundred years ago, farmers grew thousands of varieties of tomato. Today, supermarkets sell only a handful, chosen because they travel well and look perfect. Flavour came second. Now gardeners and small growers are bringing back older varieties. Taste is the obvious reason, but there's a more serious one. The old types contain genes that might protect future crops from new diseases or from drought. Once a variety has gone, those genes have gone with it.",
+      "options": [
+        "Older varieties of tomato travel better and look more attractive than modern ones.",
+        "Modern tomatoes contain genes that protect them from disease and drought.",
+        "Keeping old varieties of plants alive matters not only for their taste but also because their genes could protect future crops.",
+        "Supermarkets have started to sell thousands of old tomato varieties because customers prefer their flavour."
+      ],
+      "answer": 2,
+      "explanation": "The speaker calls the genetic reason \"a more serious one\" than flavour."
+    },
+    {
+      "id": "hcs-049",
+      "title": "Deadlines we set ourselves",
+      "accent": "en-GB",
+      "audioText": "In one well-known study, students had to write three papers. One class was given fixed dates, spread across the term. Another could choose its own deadlines, and a third had to hand in everything on the last day. The class with fixed dates did best, and the one with a single final deadline did worst. Students who set their own early deadlines did better than those who chose the last possible day. We put things off, in other words, but we can protect ourselves against it.",
+      "options": [
+        "Deadlines that are spread out improve results, and people who set early ones for themselves can partly overcome their habit of delaying.",
+        "Teachers should avoid deadlines, because they put students under unnecessary pressure.",
+        "Students who choose their own deadlines always do better than those who are given fixed dates.",
+        "Students produce their best work when they can hand in everything on the last day of term."
+      ],
+      "answer": 0,
+      "explanation": "Fixed, spread-out dates worked best; self-set early deadlines were the next best protection."
+    },
+    {
+      "id": "hcs-050",
+      "title": "Islands of rubbish",
+      "accent": "en-US",
+      "audioText": "People talk about an island of plastic in the Pacific, and they imagine something you could walk on. There's no such island. Most of the plastic consists of tiny pieces, spread over an enormous area and often floating below the surface. You could sail through it without noticing. That isn't good news. It's far easier to pick up a bottle than a billion fragments. So the most effective place to deal with the problem is on land, before the plastic reaches the sea.",
+      "options": [
+        "The amount of plastic in the ocean has been exaggerated, so the problem is less serious than people think.",
+        "There is an island of plastic bottles in the Pacific that is large enough to walk on.",
+        "The plastic in the Pacific is mostly tiny, scattered pieces that are hard to collect, so it is best to stop plastic before it reaches the sea.",
+        "Ships should be used to collect the plastic that floats on the surface of the Pacific."
+      ],
+      "answer": 2,
+      "explanation": "The image of an island is wrong, but the speaker says that this makes cleaning up harder, not less necessary."
     }
   ]
 }

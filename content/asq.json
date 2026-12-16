@@ -6,121 +6,457 @@
       "id": "asq-001",
       "accent": "en-GB",
       "audioText": "What do we call a period of ten years?",
-      "answers": ["decade"]
+      "answers": [
+        "decade"
+      ]
     },
     {
       "id": "asq-002",
       "accent": "en-US",
       "audioText": "Which organ in the human body pumps blood?",
-      "answers": ["heart"]
+      "answers": [
+        "heart"
+      ]
     },
     {
       "id": "asq-003",
       "accent": "en-AU",
       "audioText": "What is the opposite of ancient?",
-      "answers": ["modern", "new", "recent"]
+      "answers": [
+        "modern",
+        "new",
+        "recent"
+      ]
     },
     {
       "id": "asq-004",
       "accent": "en-GB",
       "audioText": "At the airport, what document do you show with your passport to get on the plane?",
-      "answers": ["boarding pass", "boarding card", "ticket"]
+      "answers": [
+        "boarding pass",
+        "boarding card",
+        "ticket"
+      ]
     },
     {
       "id": "asq-005",
       "accent": "en-US",
       "audioText": "What instrument do scientists use to look at very small things, such as cells?",
-      "answers": ["microscope"]
+      "answers": [
+        "microscope"
+      ]
     },
     {
       "id": "asq-006",
       "accent": "en-US",
       "audioText": "What do we call a person who writes books for a living?",
-      "answers": ["author", "writer", "novelist"]
+      "answers": [
+        "author",
+        "writer",
+        "novelist"
+      ]
     },
     {
       "id": "asq-007",
       "accent": "en-GB",
       "audioText": "Which season comes after summer?",
-      "answers": ["autumn", "fall"]
+      "answers": [
+        "autumn",
+        "fall"
+      ]
     },
     {
       "id": "asq-008",
       "accent": "en-AU",
       "audioText": "What is frozen water called?",
-      "answers": ["ice"]
+      "answers": [
+        "ice"
+      ]
     },
     {
       "id": "asq-009",
       "accent": "en-US",
       "audioText": "How many sides does a triangle have?",
-      "answers": ["three", "3"]
+      "answers": [
+        "three",
+        "3"
+      ]
     },
     {
       "id": "asq-010",
       "accent": "en-GB",
       "audioText": "What do you call the person who leads an orchestra?",
-      "answers": ["conductor"]
+      "answers": [
+        "conductor"
+      ]
     },
     {
       "id": "asq-011",
       "accent": "en-AU",
       "audioText": "Which planet is known as the Red Planet?",
-      "answers": ["mars"]
+      "answers": [
+        "mars"
+      ]
     },
     {
       "id": "asq-012",
       "accent": "en-US",
       "audioText": "What do people wear on their wrist to tell the time?",
-      "answers": ["watch", "wristwatch", "smartwatch"]
+      "answers": [
+        "watch",
+        "wristwatch",
+        "smartwatch"
+      ]
     },
     {
       "id": "asq-013",
       "accent": "en-GB",
       "audioText": "If an event happens once every twelve months, how often does it happen?",
-      "answers": ["annually", "yearly", "once a year", "every year"]
+      "answers": [
+        "annually",
+        "yearly",
+        "once a year",
+        "every year"
+      ]
     },
     {
       "id": "asq-014",
       "accent": "en-AU",
       "audioText": "What do we call a doctor who looks after people's teeth?",
-      "answers": ["dentist"]
+      "answers": [
+        "dentist"
+      ]
     },
     {
       "id": "asq-015",
       "accent": "en-US",
       "audioText": "What is the opposite of increase?",
-      "answers": ["decrease", "reduce", "reduction", "decline", "fall", "drop"]
+      "answers": [
+        "decrease",
+        "reduce",
+        "reduction",
+        "decline",
+        "fall",
+        "drop"
+      ]
     },
     {
       "id": "asq-016",
       "accent": "en-GB",
       "audioText": "Where do students usually go to borrow books?",
-      "answers": ["library"]
+      "answers": [
+        "library"
+      ]
     },
     {
       "id": "asq-017",
       "accent": "en-AU",
       "audioText": "Which part of a plant takes in water from the soil?",
-      "answers": ["root", "roots"]
+      "answers": [
+        "root",
+        "roots"
+      ]
     },
     {
       "id": "asq-018",
       "accent": "en-US",
       "audioText": "What do we call a drawing of an area that shows roads, rivers and towns?",
-      "answers": ["map"]
+      "answers": [
+        "map"
+      ]
     },
     {
       "id": "asq-019",
       "accent": "en-GB",
       "audioText": "How many minutes are there in an hour?",
-      "answers": ["sixty", "60"]
+      "answers": [
+        "sixty",
+        "60"
+      ]
     },
     {
       "id": "asq-020",
       "accent": "en-AU",
       "audioText": "What is the money called that you pay each month to live in a flat you don't own?",
-      "answers": ["rent"]
+      "answers": [
+        "rent"
+      ]
+    },
+    {
+      "id": "asq-021",
+      "accent": "en-AU",
+      "audioText": "What do we call the meal that people usually eat in the middle of the day?",
+      "answers": [
+        "lunch",
+        "luncheon"
+      ]
+    },
+    {
+      "id": "asq-022",
+      "accent": "en-GB",
+      "audioText": "Which season comes after spring?",
+      "answers": [
+        "summer",
+        "summertime"
+      ]
+    },
+    {
+      "id": "asq-023",
+      "accent": "en-US",
+      "audioText": "What do we call a person who writes plays for the theatre?",
+      "answers": [
+        "playwright",
+        "dramatist"
+      ]
+    },
+    {
+      "id": "asq-024",
+      "accent": "en-AU",
+      "audioText": "How many days are there in a fortnight?",
+      "answers": [
+        "fourteen",
+        "14"
+      ]
+    },
+    {
+      "id": "asq-025",
+      "accent": "en-GB",
+      "audioText": "Which organs do we use to breathe?",
+      "answers": [
+        "lungs",
+        "lung"
+      ]
+    },
+    {
+      "id": "asq-026",
+      "accent": "en-US",
+      "audioText": "What do you call the place where planes take off and land?",
+      "answers": [
+        "airport",
+        "an airport",
+        "runway"
+      ]
+    },
+    {
+      "id": "asq-027",
+      "accent": "en-AU",
+      "audioText": "What instrument is used to measure temperature?",
+      "answers": [
+        "thermometer",
+        "a thermometer"
+      ]
+    },
+    {
+      "id": "asq-028",
+      "accent": "en-GB",
+      "audioText": "In which direction does the sun rise?",
+      "answers": [
+        "east",
+        "the east",
+        "eastern"
+      ]
+    },
+    {
+      "id": "asq-029",
+      "accent": "en-US",
+      "audioText": "What do we call the scientific study of living things?",
+      "answers": [
+        "biology"
+      ]
+    },
+    {
+      "id": "asq-030",
+      "accent": "en-AU",
+      "audioText": "Which meal is usually eaten in the morning?",
+      "answers": [
+        "breakfast"
+      ]
+    },
+    {
+      "id": "asq-031",
+      "accent": "en-GB",
+      "audioText": "What is the name of the largest ocean on Earth?",
+      "answers": [
+        "pacific",
+        "the pacific",
+        "pacific ocean"
+      ]
+    },
+    {
+      "id": "asq-032",
+      "accent": "en-US",
+      "audioText": "What do we call a person who looks after sick people in a hospital and is not a doctor?",
+      "answers": [
+        "nurse",
+        "a nurse"
+      ]
+    },
+    {
+      "id": "asq-033",
+      "accent": "en-AU",
+      "audioText": "How many months are there in half a year?",
+      "answers": [
+        "six",
+        "6"
+      ]
+    },
+    {
+      "id": "asq-034",
+      "accent": "en-GB",
+      "audioText": "What do you call a book that lists words and their meanings?",
+      "answers": [
+        "dictionary",
+        "a dictionary"
+      ]
+    },
+    {
+      "id": "asq-035",
+      "accent": "en-US",
+      "audioText": "What gas do humans need to breathe in to stay alive?",
+      "answers": [
+        "oxygen"
+      ]
+    },
+    {
+      "id": "asq-036",
+      "accent": "en-AU",
+      "audioText": "What do we call a scientist who studies the stars and planets?",
+      "answers": [
+        "astronomer",
+        "an astronomer"
+      ]
+    },
+    {
+      "id": "asq-037",
+      "accent": "en-GB",
+      "audioText": "What do we call a shape with four equal sides and four right angles?",
+      "answers": [
+        "square",
+        "a square"
+      ]
+    },
+    {
+      "id": "asq-038",
+      "accent": "en-US",
+      "audioText": "What do astronomers use to look at distant stars?",
+      "answers": [
+        "telescope",
+        "a telescope",
+        "telescopes"
+      ]
+    },
+    {
+      "id": "asq-039",
+      "accent": "en-AU",
+      "audioText": "What do we call a person who designs buildings?",
+      "answers": [
+        "architect",
+        "an architect"
+      ]
+    },
+    {
+      "id": "asq-040",
+      "accent": "en-GB",
+      "audioText": "What sweet food do bees make from the nectar of flowers?",
+      "answers": [
+        "honey"
+      ]
+    },
+    {
+      "id": "asq-041",
+      "accent": "en-US",
+      "audioText": "What do we call the line of people waiting for a service?",
+      "answers": [
+        "queue",
+        "a queue",
+        "line"
+      ]
+    },
+    {
+      "id": "asq-042",
+      "accent": "en-AU",
+      "audioText": "What metal is attracted to a magnet and rusts in the rain?",
+      "answers": [
+        "iron",
+        "steel"
+      ]
+    },
+    {
+      "id": "asq-043",
+      "accent": "en-GB",
+      "audioText": "Which word describes a person who can speak two languages?",
+      "answers": [
+        "bilingual"
+      ]
+    },
+    {
+      "id": "asq-044",
+      "accent": "en-US",
+      "audioText": "What do we call a story of someone's life written by that same person?",
+      "answers": [
+        "autobiography",
+        "memoir"
+      ]
+    },
+    {
+      "id": "asq-045",
+      "accent": "en-AU",
+      "audioText": "What is the name of the star at the centre of our solar system?",
+      "answers": [
+        "sun",
+        "the sun"
+      ]
+    },
+    {
+      "id": "asq-046",
+      "accent": "en-GB",
+      "audioText": "What document do you need in order to travel to another country?",
+      "answers": [
+        "passport",
+        "a passport",
+        "visa"
+      ]
+    },
+    {
+      "id": "asq-047",
+      "accent": "en-US",
+      "audioText": "Which sense do we use when we listen to music?",
+      "answers": [
+        "hearing",
+        "the sense of hearing",
+        "sound"
+      ]
+    },
+    {
+      "id": "asq-048",
+      "accent": "en-AU",
+      "audioText": "What do we call a period of one hundred years?",
+      "answers": [
+        "century",
+        "a century"
+      ]
+    },
+    {
+      "id": "asq-049",
+      "accent": "en-GB",
+      "audioText": "What do we call the money paid to an employee each month?",
+      "answers": [
+        "salary",
+        "wage",
+        "wages",
+        "pay"
+      ]
+    },
+    {
+      "id": "asq-050",
+      "accent": "en-US",
+      "audioText": "If a lecture starts at ten and lasts ninety minutes, when does it finish?",
+      "answers": [
+        "half past eleven",
+        "eleven thirty",
+        "11 30",
+        "11:30"
+      ]
     }
   ]
 }

@@ -6,6 +6,7 @@ import { auth, saveProfile, profileIncomplete, loadProfile, signOut, friendlyErr
 import { phoneField, readPhone } from '../phone.js';
 import { takeNext } from '../signin.js';
 import { mocksLocked } from '../mocks.js';
+import { practiceLimit } from '../practice-access.js';
 
 export default async function profile(main, ctx, mode = 'profile') {
   if (!auth.user) { location.hash = '#/login'; return; }
@@ -54,7 +55,7 @@ export default async function profile(main, ctx, mode = 'profile') {
       // New students see how to unlock mock tests next; that page then carries on
       // to where they were going.
       if (!welcome) location.hash = '#/account';
-      else location.hash = mocksLocked() && !auth.isAdmin ? '#/access' : `#${takeNext() ?? '/dashboard'}`;
+      else location.hash = (mocksLocked() || practiceLimit()) && !auth.isAdmin ? '#/access' : `#${takeNext() ?? '/dashboard'}`;
     } catch (err) {
       say('error', friendlyError(err));
     } finally {

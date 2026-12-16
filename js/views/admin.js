@@ -11,12 +11,29 @@ import { summarize, streak } from '../store.js';
 import { percent, skillEstimates } from '../scoring.js';
 import { skillPanel } from './dashboard.js';
 import { MOCK_KINDS, mockCounts, mockId, mockTitle, mocksLocked, whatsappChat } from '../mocks.js';
+import { practiceLimit } from '../practice-access.js';
 
 /** A random password that's easy to read out: no 0/O, 1/l/I. */
 export function suggestPassword(length = 10) {
   const chars = 'abcdefghjkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789';
   const bytes = crypto.getRandomValues(new Uint8Array(length));
   return Array.from(bytes, (b) => chars[b % chars.length]).join('');
+}
+
+/** The "Practice access" card on a student's page. */
+function practiceAccessCard(s) {
+  const limit = practiceLimit();
+  if (!limit || s.is_admin) return '';
+  const used = Math.min(Number(s.practice_used ?? 0), limit);
+  const open = Boolean(s.practice_open);
+  return html`<section class="card section" id="practice-card" aria-labelledby="prac-h">
+    <div class="section-head"><h2 id="prac-h">Practice access</h2>
+      <span class="badge ${open ? 'ok' : 'warn'}" id="practice-badge">${open ? 'Unlocked' : used >= limit ? 'Locked: free questions used' : `${used} of ${limit} free questions used`}</span></div>
+    <p class="small muted">${open
+      ? 'This student can do every practice question. If you lock it again, they keep their free questions.'
+      : `Without this, a student can do ${limit} different practice questions. Unlock it when they send you their mail ID on WhatsApp.`}</p>
+    <button type="button" class="btn ${open ? '' : 'primary'}" data-act="practice" data-allow="${open ? '0' : '1'}">${open ? 'Lock practice again' : 'Unlock all practice'}</button>
+  </section>`;
 }
 
 /** The "Mock test access" card on a student's page. */
@@ -36,7 +53,7 @@ function mockAccessCard(s, counts) {
             const id = mockId(k.id, i + 1);
             return html`<label class="num-chip" title="${k.short} ${i + 1}"><input type="checkbox" name="mock" value="${id}" ${unlocked.has(id) ? html`checked` : ''}><span>${i + 1}</span></label>`;
           })}</div>
-          <span class="row-actions"><button type="button" class="btn link" data-all="${k.id}" aria-label="Tick all ${k.short} tests">All</button><button type="button" class="btn link" data-none="${k.id}" aria-label="Untick all ${k.short} tests">None</button></span>
+          <span class="row-actions"><button type="button" class="btn link" data-next="${k.id}" aria-label="Tick the next 5 ${k.short} tests">Next 5</button><button type="button" class="btn link" data-all="${k.id}" aria-label="Tick all ${k.short} tests">All</button><button type="button" class="btn link" data-none="${k.id}" aria-label="Untick all ${k.short} tests">None</button></span>
         </fieldset>`)}
         <div class="q-actions">
           <span class="row-actions"><button type="button" class="btn" data-act="unlock-all">Tick every test</button><button type="button" class="btn" data-act="lock-all">Untick all</button></span>
@@ -68,6 +85,7 @@ function mockResultsCard(results) {
 const PAGE = 50;
 const SEGMENTS = [
   ['all', 'All students'],
+  ['practice', 'Waiting for practice'],
   ['waiting', 'Waiting for mock access'],
   ['new', 'New this week'],
   ['inactive', 'Never practised'],
@@ -86,9 +104,9 @@ function csvCell(v) {
 }
 
 function downloadCsv(rows) {
-  const head = ['Name', 'Email', 'Phone', 'Signs in with', 'Joined', 'Last sign-in', 'Answers', 'Last answer', 'Mock tests unlocked'];
+  const head = ['Name', 'Email', 'Phone', 'Signs in with', 'Joined', 'Last sign-in', 'Answers', 'Last answer', 'Practice', 'Free questions used', 'Mock tests unlocked'];
   const lines = [head, ...rows.map((r) => [
-    r.full_name, r.email, r.phone, r.provider, r.created_at, r.last_sign_in_at, r.answers, r.last_answer, r.is_admin ? 'all' : r.mocks,
+    r.full_name, r.email, r.phone, r.provider, r.created_at, r.last_sign_in_at, r.answers, r.last_answer, r.is_admin || r.practice_open ? 'unlocked' : 'limited', r.practice_used, r.is_admin ? 'all' : r.mocks,
   ])].map((row) => row.map(csvCell).join(','));
   const blob = new Blob([`﻿${lines.join('\r\n')}\r\n`], { type: 'text/csv;charset=utf-8' });
   const a = document.createElement('a');
@@ -207,7 +225,7 @@ export default async function admin(main, ctx, studentId) {
     <section class="card" aria-labelledby="list-h">
       <h2 id="list-h" class="sr-only">Student list</h2>
       <div class="chips" role="group" aria-label="Show">
-        ${SEGMENTS.filter(([id]) => id !== 'waiting' || mocksLocked()).map(([id, label]) => html`<button type="button" class="chip-btn ${listState.segment === id ? 'active' : ''}" data-segment="${id}" aria-pressed="${listState.segment === id}">${label}</button>`)}
+        ${SEGMENTS.filter(([id]) => (id !== 'waiting' || mocksLocked()) && (id !== 'practice' || practiceLimit())).map(([id, label]) => html`<button type="button" class="chip-btn ${listState.segment === id ? 'active' : ''}" data-segment="${id}" aria-pressed="${listState.segment === id}">${label}</button>`)}
       </div>
       <form id="admin-search" class="search-row" role="search">
         <label for="q" class="sr-only">Search students</label>
@@ -228,13 +246,14 @@ export default async function admin(main, ctx, studentId) {
 
   async function loadStats() {
     try {
-      const s = await rest('rpc/admin_stats', { method: 'POST', body: {} });
+      const s = await rest('rpc/admin_stats', { method: 'POST', body: { practice_limit: practiceLimit() || 5 } });
       if (!ctx.alive) return;
       const tile = (label, value, note = '') => html`<div class="stat"><div class="stat-label">${label}</div><div class="stat-value">${Number(value).toLocaleString()}</div>${note ? html`<div class="stat-note">${note}</div>` : ''}</div>`;
       mount(statsBox, html`
         ${tile('Students', s.students)}
         ${tile('New this week', s.new_7d)}
         ${tile('Practised this week', s.active_7d, `${Number(s.answers_7d).toLocaleString()} answer${Number(s.answers_7d) === 1 ? '' : 's'}`)}
+        ${practiceLimit() ? tile('Waiting for practice', s.waiting_practice ?? 0, 'used their free questions') : ''}
         ${mocksLocked() ? tile('Waiting for mock access', s.waiting_access ?? 0, 'no mock tests unlocked yet') : tile('Missing a phone number', s.phone_missing)}`);
     } catch (e) {
       mount(statsBox, '');
@@ -257,7 +276,7 @@ export default async function admin(main, ctx, studentId) {
   }
 
   const fetchPage = (page, size = PAGE) => rest('rpc/admin_students', {
-    method: 'POST', body: { search: listState.search, page_size: size, page_number: page, segment: listState.segment },
+    method: 'POST', body: { search: listState.search, page_size: size, page_number: page, segment: listState.segment, practice_limit: practiceLimit() || 5 },
   });
 
   function renderList() {
@@ -274,7 +293,7 @@ export default async function admin(main, ctx, studentId) {
       <p class="small muted">${total === 1 ? '1 student' : `${first}–${last} of ${total.toLocaleString()} students`}</p>
       <div class="table-scroll">
         <table class="admin-table">
-          <thead><tr><th scope="col">Student</th><th scope="col">Phone</th><th scope="col">Signs in with</th><th scope="col">Joined</th><th scope="col">Last active</th><th scope="col" class="num">Answers</th><th scope="col">Mock tests</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead>
+          <thead><tr><th scope="col">Student</th><th scope="col">Phone</th><th scope="col">Signs in with</th><th scope="col">Joined</th><th scope="col">Last active</th><th scope="col" class="num">Answers</th>${practiceLimit() ? html`<th scope="col">Practice</th>` : ''}<th scope="col">Mock tests</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead>
           <tbody>${rows.map((r) => html`<tr>
             <td><a class="who" href="#/admin/student/${r.id}">${r.full_name || 'No name yet'}</a>${r.is_admin ? html` <span class="badge">Admin</span>` : ''}<div class="small muted">${r.email}</div></td>
             <td>${r.phone ? html`<span class="nowrap">${formatPhone(r.phone)}</span>` : html`<span class="muted">None</span>`}</td>
@@ -282,8 +301,9 @@ export default async function admin(main, ctx, studentId) {
             <td class="nowrap">${shortDate(r.created_at)}</td>
             <td class="nowrap">${r.last_answer || r.last_sign_in_at ? formatDate(r.last_answer || r.last_sign_in_at) : html`<span class="muted">Never</span>`}</td>
             <td class="num">${r.answers}</td>
+            ${practiceLimit() ? html`<td class="nowrap">${r.is_admin ? html`<span class="muted small">All</span>` : r.practice_open ? html`<span class="badge ok">Unlocked</span>` : Number(r.practice_used) >= practiceLimit() ? html`<span class="badge warn">Locked</span>` : html`<span class="small">${r.practice_used ?? 0} of ${practiceLimit()} used</span>`}</td>` : ''}
             <td class="nowrap">${r.is_admin || !mocksLocked() ? html`<span class="muted small">All</span>` : Number(r.mocks) ? html`<span class="badge ok">${r.mocks} unlocked</span>` : html`<span class="badge warn">Locked</span>`}</td>
-            <td class="nowrap"><a class="btn small" href="#/admin/student/${r.id}">${!r.is_admin && mocksLocked() && !Number(r.mocks) ? 'Unlock' : 'Open'}</a></td>
+            <td class="nowrap"><a class="btn small" href="#/admin/student/${r.id}">${!r.is_admin && ((mocksLocked() && !Number(r.mocks)) || (practiceLimit() && !r.practice_open && Number(r.practice_used) >= practiceLimit())) ? 'Unlock' : 'Open'}</a></td>
           </tr>`)}</tbody>
         </table>
       </div>
@@ -408,6 +428,7 @@ async function student(main, ctx, id) {
       </form>
       <div id="pw-status" aria-live="polite"></div>
     </section>`}
+    ${s.practice_open ? '' : practiceAccessCard(s)}
     ${mocksLocked() && !s.is_admin && !(s.mocks ?? []).length ? mockAccessCard(s, counts) : ''}
 
     <div class="two-col">
@@ -441,6 +462,7 @@ async function student(main, ctx, id) {
         </dl>
       </section>
     </div>
+    ${s.practice_open ? practiceAccessCard(s) : ''}
     ${mocksLocked() && !s.is_admin && !(s.mocks ?? []).length ? '' : mockAccessCard(s, counts)}
     ${mockResultsCard(s.mock_results)}
 
@@ -567,12 +589,34 @@ async function student(main, ctx, id) {
     });
   }
 
+  main.querySelector('[data-act="practice"]')?.addEventListener('click', async (e) => {
+    const btn = e.currentTarget;
+    const allowed = btn.dataset.allow === '1';
+    btn.disabled = true;
+    try {
+      await rest('rpc/admin_set_practice_access', { method: 'POST', body: { target: s.id, allowed } });
+      await student(main, ctx, id);
+      const box = main.querySelector('#student-status');
+      if (box) {
+        mount(box, html`<div class="notice ok" role="status"><p>${allowed
+          ? `Practice unlocked. ${s.full_name || s.email} can now do every practice question.`
+          : `Practice locked. ${s.full_name || s.email} can only do their free questions.`}</p></div>`);
+        box.scrollIntoView({ block: 'nearest' });
+      }
+    } catch (err) {
+      btn.disabled = false;
+      mount(status, errorBox(err));
+    }
+  });
+
   const mockForm = main.querySelector('#mock-form');
   if (mockForm) {
     const boxes = (kindId) => [...mockForm.querySelectorAll('input[name="mock"]')].filter((b) => !kindId || b.value.startsWith(`${kindId}-`) && /^\d+$/.test(b.value.slice(kindId.length + 1)));
     mockForm.addEventListener('click', (e) => {
       const all = e.target.closest('[data-all]');
       const none = e.target.closest('[data-none]');
+      const next = e.target.closest('[data-next]');
+      if (next) boxes(next.dataset.next).filter((b) => !b.checked).slice(0, 5).forEach((b) => { b.checked = true; });
       if (all) boxes(all.dataset.all).forEach((b) => { b.checked = true; });
       if (none) boxes(none.dataset.none).forEach((b) => { b.checked = false; });
       if (e.target.closest('[data-act="unlock-all"]')) boxes().forEach((b) => { b.checked = true; });

@@ -14,7 +14,11 @@
         "They are found mainly on large, intensively managed farms.",
         "A greater variety of them is linked to higher fruit production."
       ],
-      "answer": [0, 2, 4],
+      "answer": [
+        0,
+        2,
+        4
+      ],
       "explanation": "B contradicts the passage (fruit increased even when honeybees were plentiful). D is the opposite of the last sentence: intensive farming removes their habitat."
     },
     {
@@ -29,7 +33,11 @@
         "Local high streets in outer neighbourhoods have gained customers.",
         "Planners believe city centres should remain purely commercial."
       ],
-      "answer": [0, 1, 3],
+      "answer": [
+        0,
+        1,
+        3
+      ],
       "explanation": "C is never claimed. E is the opposite of the final sentence, which describes city centres becoming places to live."
     },
     {
@@ -44,7 +52,10 @@
         "Classroom learning provides more input than everyday interaction.",
         "Children learn grammar rules more consciously than adults."
       ],
-      "answer": [0, 1],
+      "answer": [
+        0,
+        1
+      ],
       "explanation": "C is directly rejected in the last sentence. D and E reverse what the passage says about input and conscious strategies."
     },
     {
@@ -60,7 +71,11 @@
         "Fewer people may vote in local elections.",
         "Search engines become less accurate."
       ],
-      "answer": [0, 2, 4],
+      "answer": [
+        0,
+        2,
+        4
+      ],
       "explanation": "B is the cause of the closures, not a consequence. D is contradicted: new newsrooms cover only a fraction of communities. F is never mentioned."
     },
     {
@@ -76,7 +91,11 @@
         "Effects on plankton could reach fish and people.",
         "Adult shellfish are more sensitive than young ones."
       ],
-      "answer": [0, 1, 4],
+      "answer": [
+        0,
+        1,
+        4
+      ],
       "explanation": "C contradicts the passage, which calls plankton vulnerable. D overstates it: only some species appear able to adapt. F reverses the point about young shellfish."
     },
     {
@@ -92,7 +111,11 @@
         "Students may avoid self-testing because it feels difficult.",
         "Highlighting is more effective than answering practice questions."
       ],
-      "answer": [0, 2, 4],
+      "answer": [
+        0,
+        2,
+        4
+      ],
       "explanation": "B is contradicted: recall helps even when unsuccessful, if the answer is checked. D is the opposite of the surveys. F reverses the passage's main claim."
     },
     {
@@ -108,7 +131,11 @@
         "Very careful mixing that removed all lumps",
         "A thin protective layer of paint"
       ],
-      "answer": [0, 1, 3],
+      "answer": [
+        0,
+        1,
+        3
+      ],
       "explanation": "Steel and paint (C, F) are never mentioned. E is the opposite of the finding: the lumps were once seen as careless mixing but turned out to be useful."
     },
     {
@@ -124,7 +151,11 @@
         "No pension contributions",
         "Having to work for a single employer"
       ],
-      "answer": [0, 2, 4],
+      "answer": [
+        0,
+        2,
+        4
+      ],
       "explanation": "B contradicts the passage: flexibility over hours is the main attraction. D is the platforms' argument about customers, not a disadvantage for workers. F is not mentioned."
     },
     {
@@ -140,7 +171,11 @@
         "Fish stop migrating along lit coastlines.",
         "Plants grow faster near street lamps."
       ],
-      "answer": [0, 1, 2],
+      "answer": [
+        0,
+        1,
+        2
+      ],
       "explanation": "The passage describes turtles, birds and insects. Bats, fish and plants (D, E, F) are never mentioned."
     },
     {
@@ -156,8 +191,743 @@
         "The number of animals living in Antarctica",
         "How quickly glaciers moved across Europe"
       ],
-      "answer": [0, 1, 3],
+      "answer": [
+        0,
+        1,
+        3
+      ],
       "explanation": "Air bubbles record carbon dioxide, the chemistry of the ice records temperature, and ash layers record eruptions. Ice cores show the past, not the future (C), and animals and European glaciers (E, F) are not mentioned."
+    },
+    {
+      "id": "r-mcm-011",
+      "title": "The secret of sharp knives",
+      "passage": "Archaeologists were puzzled for a long time by the sharpness of stone tools from the volcanic regions of Mexico. The Aztecs made blades from obsidian, a natural glass that forms when lava cools quickly. Under the microscope, the edge of such a blade is only a few millionths of a millimetre thick, much thinner than that of a steel knife, which looks like a saw by comparison. A few surgeons have experimented with obsidian, and some report that the wounds heal with smaller scars. Nevertheless, hospitals have not adopted it. The material is brittle, so a tiny piece may break off if the blade is turned sideways, and each knife has to be made by hand. What was an excellent solution for the Aztecs, who could simply strike a new blade from the stone, is not practical in a modern operating theatre.",
+      "question": "Why is obsidian not generally used by surgeons?",
+      "options": [
+        "It can break during an operation.",
+        "It can be found only in Mexico.",
+        "It leaves larger scars than steel.",
+        "It is not as sharp as steel.",
+        "The blades cannot be produced by machine."
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation": "Obsidian is sharper than steel and may leave smaller scars, but it is brittle and \"each knife has to be made by hand\"."
+    },
+    {
+      "id": "r-mcm-012",
+      "title": "The decline of vultures",
+      "passage": "In the 1990s, the vultures of India began to die in enormous numbers. Within about fifteen years, some species had lost more than ninety-five per cent of their population. The cause was eventually traced to a common painkiller given to cattle, which destroyed the kidneys of birds that fed on the dead animals. The consequences reached far beyond the birds. Without vultures to clear away dead cattle, packs of wild dogs multiplied, and with them the risk of rabies. The government banned the drug for animal use in 2006, and a safe alternative is now available. Numbers have since become more stable in some areas, but vultures raise only one chick a year, so any recovery will be slow.",
+      "question": "According to the passage, which of the following are true?",
+      "options": [
+        "The loss of vultures led to an increase in wild dogs.",
+        "A medicine given to farm animals poisoned the vultures.",
+        "The drug was banned before its effects were understood.",
+        "Vultures reproduce slowly.",
+        "Vultures spread rabies among cattle."
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "The drug was banned after the cause had been found, and the passage links rabies with dogs, not with vultures."
+    },
+    {
+      "id": "r-mcm-013",
+      "title": "Learning in cold classrooms",
+      "passage": "Schools usually think about teachers, books and computers when they want to improve results. Fewer consider the thermostat. Researchers who compared exam results with classroom temperatures found that pupils learned less in years with many hot days, and that the effect almost vanished in schools with air conditioning. Cold is less of a problem, because pupils can put on another layer. Poor ventilation has a similar effect to heat: as carbon dioxide builds up, pupils become sleepy and make more mistakes. Opening a window for a few minutes between lessons helps, although noise and traffic fumes make this difficult in some cities.",
+      "question": "What does the passage say about conditions in classrooms?",
+      "options": [
+        "Open windows are the best solution in every city.",
+        "High temperatures can reduce learning.",
+        "A lack of fresh air makes pupils less attentive.",
+        "Cold classrooms are more harmful than hot ones.",
+        "Air conditioning has no influence on results."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "Cold is \"less of a problem\", air conditioning almost removed the effect of heat, and open windows are difficult in some cities."
+    },
+    {
+      "id": "r-mcm-014",
+      "title": "The business of sleep",
+      "passage": "A generation ago, people who wanted to sleep better bought a new pillow. Today they can choose from a wide range of apps, watches and special lamps. Some of these products are useful. A device that records when we go to bed may reveal habits that we had not noticed. Its claims about deep sleep, however, should be treated with caution, because a watch measures movement and heart rate, not brain activity. Doctors have even described patients who sleep badly because they are so anxious about their sleep data. For most people, the old advice still applies: regular hours, a dark room and no coffee in the evening.",
+      "question": "Which statements agree with the writer's view of sleep technology?",
+      "options": [
+        "It can help people to become aware of their habits.",
+        "It should be used only by patients with serious problems.",
+        "It has made the traditional advice unnecessary.",
+        "It may create worries that make sleep worse.",
+        "It cannot measure the stages of sleep precisely."
+      ],
+      "answer": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "The writer says that \"the old advice still applies\", and the limits of the devices are explained by what they actually measure."
+    },
+    {
+      "id": "r-mcm-015",
+      "title": "Fishing with poison",
+      "passage": "On some coral reefs in South-East Asia, divers catch fish for restaurants and aquariums by squirting cyanide into the water. The poison stuns the fish, which can then be collected by hand. Many die later, and those that survive are weakened. The coral itself, which takes decades to grow, is killed wherever the poison touches it. The practice is illegal almost everywhere, but inspectors are few and a live fish is worth several times as much as a dead one. Programmes that teach divers to use nets have been successful where buyers were willing to pay a little more. Where they were not, many divers returned to the poison.",
+      "question": "What does the passage tell us about fishing with cyanide?",
+      "options": [
+        "Training in the use of nets has always ended the practice.",
+        "It is allowed in most countries of the region.",
+        "It continues partly because live fish bring in more money.",
+        "It damages the reef as well as the fish.",
+        "All the fish die within a few minutes."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "The practice is illegal, some fish survive, and training worked only where buyers paid more."
+    },
+    {
+      "id": "r-mcm-016",
+      "title": "How Iceland's teenagers changed",
+      "passage": "In the 1990s, Icelandic teenagers were among the heaviest drinkers in Europe. Twenty years later, they were among the most sober. The change was based on yearly surveys in every school, which showed what protected young people: taking part in organised activities, spending time with their parents and not being out late at night. Towns gave families vouchers to pay for sport and music lessons. Parents signed agreements about evening hours, and the sale of alcohol and tobacco to young people was restricted. Other countries have tried to copy the model, with mixed success. Its supporters warn that the surveys are as important as the sports halls, because every community has to understand its own problems first.",
+      "question": "Which of the following formed part of the Icelandic approach?",
+      "options": [
+        "Collecting information from schools every year",
+        "Sending teenagers to special schools",
+        "Employing more police officers at night",
+        "Helping families to pay for leisure activities",
+        "Limiting young people's access to alcohol"
+      ],
+      "answer": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "Surveys, vouchers and sales restrictions are named. Police and special schools don't appear in the text."
+    },
+    {
+      "id": "r-mcm-017",
+      "title": "The weight of words in court",
+      "passage": "In court, small changes in wording can alter what a witness remembers. In a famous experiment, people watched a film of a car accident and were asked how fast the cars were going. Those who were asked about the speed when the cars \"smashed into\" each other gave higher figures than those who heard the word \"hit\". A week later, they were also more likely to remember broken glass, although there had been none. Such findings have changed police practice in several countries. Officers are now trained to ask open questions, to avoid suggesting answers and to record the interview from the beginning.",
+      "question": "What can be concluded from the passage?",
+      "options": [
+        "The way a question is asked can affect memory.",
+        "Witnesses usually lie about the speed of cars.",
+        "Research has influenced the work of the police.",
+        "People may remember things that they never saw.",
+        "Films should not be shown in court."
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The witnesses' figures changed with the question, they remembered glass that had never been there, and police training was changed as a result. Lying isn't mentioned."
+    },
+    {
+      "id": "r-mcm-018",
+      "title": "Cotton's hidden traveller",
+      "passage": "A simple cotton T-shirt may have travelled further than its owner ever will. The cotton might be grown in Texas, spun into thread in Indonesia, woven and sewn in Bangladesh and sold in Germany. Each step takes place where it is cheapest. Surprisingly, transport accounts for only a small part of the shirt's effect on the environment, because large ships are very efficient. Growing the cotton and dyeing the cloth matter far more. So does what happens at home: over its lifetime, washing and drying a shirt in hot machines can use more energy than making it. Washing at a low temperature and drying in the open air are therefore worth more than buying a shirt that was made nearby.",
+      "question": "According to the passage, what reduces the environmental impact of a T-shirt most effectively?",
+      "options": [
+        "Letting it dry outside",
+        "Replacing it regularly with a new one",
+        "Buying one that was produced in the same country",
+        "Washing it in cooler water",
+        "Transporting it by plane instead of by ship"
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "Transport is only a small part; hot washing and drying can use more energy than making the shirt."
+    },
+    {
+      "id": "r-mcm-019",
+      "title": "Surviving a heatwave",
+      "passage": "When a heatwave hits a city, the victims are not spread evenly. Older people who live alone on the top floors of badly insulated buildings are in the greatest danger. Deaths rise most sharply when the nights stay hot, because the body has no chance to recover. After a disastrous summer in 2003, France introduced a warning system in four stages. Towns keep a list of vulnerable residents, who are telephoned or visited during hot periods, and cooled rooms are opened to the public. Later heatwaves of similar strength caused considerably fewer deaths. The experts add that the measures work only when neighbours also take an interest in one another.",
+      "question": "Which factors increase the danger of a heatwave, according to the passage?",
+      "options": [
+        "Poorly insulated homes",
+        "Cool rooms in public buildings",
+        "Living alone at an advanced age",
+        "Too many visits from neighbours",
+        "High temperatures during the night"
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Old age and living alone, badly insulated buildings and hot nights are named as risks. Cooled rooms and neighbours' visits are part of the protection."
+    },
+    {
+      "id": "r-mcm-020",
+      "title": "Why some songs get stuck",
+      "passage": "Almost everyone has had a song stuck in their head. Researchers who collected thousands of examples found that such songs have certain features in common. They tend to be fairly fast, with a simple melody that rises and falls like a nursery rhyme, but they also contain something unusual, such as a sudden jump between notes. Familiarity matters too, since the songs are often ones that have been heard recently and many times. The experience is usually harmless, and trying to suppress the song tends to make it worse. Two things seem to help: listening to the whole song from beginning to end, or chewing gum, which disturbs the muscles we use when we sing silently.",
+      "question": "What advice could be based on the passage?",
+      "options": [
+        "Try hard not to think about the song.",
+        "See a doctor if the song does not disappear.",
+        "Play the song in full if it bothers you.",
+        "Chew something while the song is in your head.",
+        "Listen only to songs with slow melodies."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "Listening to the whole song and chewing gum help; suppressing it \"tends to make it worse\", and it is harmless."
+    },
+    {
+      "id": "r-mcm-021",
+      "title": "Wind power for cargo ships",
+      "passage": "Sailing ships disappeared from world trade about a hundred years ago, but the wind may be coming back. Several cargo ships have been fitted with tall metal cylinders that spin on the deck. When the wind blows across them, it creates a force that pulls the ship forward, just as a spinning ball curves through the air. Others use giant kites or folding sails made of steel. None of these systems replaces the engine. They reduce fuel consumption by between five and twenty per cent, depending on the route. Because they can be added to existing ships, they offer a quick improvement while cleaner fuels are still being developed.",
+      "question": "Which of the following are true of the new wind systems?",
+      "options": [
+        "Their effect depends on where the ship sails.",
+        "They all work in the same way as traditional sails.",
+        "They were first used about a hundred years ago.",
+        "They allow ships to sail without an engine.",
+        "They can be installed on ships that are already in use."
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation": "They only support the engine, they include cylinders and kites, and it was the old sailing ships that disappeared a century ago."
+    },
+    {
+      "id": "r-mcm-022",
+      "title": "Reading aloud in company",
+      "passage": "Silent reading seems natural to us, but for much of history it was unusual. In the ancient world, texts were often written without spaces between the words, so it was easier to understand them when they were spoken aloud. Spaces were introduced by Irish monks in the early Middle Ages, probably because Latin was a foreign language for them. Silent reading spread slowly after that, first in monasteries and later in universities. Libraries became quiet places only towards the end of this process. Reading aloud did not disappear, however. Until the nineteenth century, a newspaper or a novel was frequently read to a whole family or workshop, since not everybody could read and lamps were expensive.",
+      "question": "What does the passage say about the history of reading?",
+      "options": [
+        "Irish monks read aloud because their libraries were noisy.",
+        "Spaces between words made silent reading easier.",
+        "Silent reading began in the workshops of the nineteenth century.",
+        "Ancient texts contained more spaces than modern ones.",
+        "Reading aloud allowed people who could not read to enjoy texts."
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Ancient texts had no spaces; silent reading spread from monasteries; and reading to groups served those who couldn't read."
+    },
+    {
+      "id": "r-mcm-023",
+      "title": "Robots on the farm",
+      "passage": "Strawberries are difficult to harvest by machine. They ripen at different times, hide under leaves and bruise at the slightest pressure. Farmers have always depended on seasonal workers, who are becoming harder to find. Several companies have now developed robots that use cameras to judge colour and soft grippers to pick the fruit. They can work at night, when strawberries are cooler and stay fresh for longer. At present they are slower than an experienced person and miss some of the berries. Nor are they cheap. Most growers who have tested them see the robots as an addition to human pickers and not as a replacement, at least for the next few years.",
+      "question": "What disadvantages of the robots are mentioned?",
+      "options": [
+        "They can be used only during the day.",
+        "They do not find all the fruit.",
+        "They damage the leaves of the plants.",
+        "They are expensive.",
+        "They need more time than skilled workers."
+      ],
+      "answer": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "Working at night is an advantage of the robots, and damage to the leaves isn't mentioned."
+    },
+    {
+      "id": "r-mcm-024",
+      "title": "The ship that sank twice",
+      "passage": "The Swedish warship Vasa sank in 1628 on her first voyage, less than two kilometres from the shore. The king had demanded more and heavier guns, which made the ship too tall and narrow for her weight. A test before the voyage, in which thirty sailors ran from side to side, had to be stopped because she rolled so dangerously, but no one dared to tell the king. The ship lay in the cold, dark water of the harbour for 333 years. Because the shipworm that normally destroys wood cannot live in the Baltic Sea, she was almost complete when she was raised in 1961. Her greatest enemy today is the air, which slowly breaks down the wood.",
+      "question": "Which factors contributed to the sinking of the Vasa?",
+      "options": [
+        "The weight and number of her guns",
+        "A storm far from the coast",
+        "People's fear of speaking openly to the king",
+        "The shape of the ship",
+        "Damage caused by the shipworm"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "The worm can't live in the Baltic, and the ship sank near the shore; no storm is mentioned."
+    },
+    {
+      "id": "r-mcm-025",
+      "title": "Exercise as medicine",
+      "passage": "Doctors in several countries can now prescribe exercise in the same way as tablets. Patients with mild depression, diabetes or back pain receive a certain number of sessions in a gym or a walking group, paid for by the health service. The results are encouraging, and there are fewer side effects than with most medicines. The weak point is what happens afterwards. About half of the patients stop before the course is finished, and many of the others return to their old habits within a year. Schemes that include a personal adviser and regular groups have kept more people involved, which suggests that company matters as much as the exercise itself.",
+      "question": "What does the passage say about exercise on prescription?",
+      "options": [
+        "Patients have to pay for the sessions themselves.",
+        "Many patients do not complete the programme.",
+        "It causes more side effects than medicines do.",
+        "It is suitable only for patients with severe depression.",
+        "Social contact makes patients more likely to continue."
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "It is for mild depression, has fewer side effects and is paid for by the health service."
+    },
+    {
+      "id": "r-mcm-026",
+      "title": "Deserts that bloom",
+      "passage": "Every few years, parts of the Atacama Desert in Chile turn purple, yellow and white. Seeds and bulbs that have been lying in the ground, sometimes for more than a decade, begin to grow after an unusual amount of rain. Insects, birds and lizards appear within days to make use of the short season. So do thousands of tourists, and this has created a problem. Visitors who leave the paths crush the plants before they can produce new seeds, and some even take the flowers home. In 2023, the government turned part of the area into a national park in the hope of protecting the very thing that people come to see.",
+      "question": "What can be learned from the passage?",
+      "options": [
+        "Insects prevent the plants from producing seeds.",
+        "The desert flowers at the same time every year.",
+        "The national park was created to bring more rain.",
+        "Some seeds can survive in dry soil for many years.",
+        "Tourists can damage the plants they come to admire."
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation": "Flowering happens only \"every few years\" after unusual rain, and it is careless visitors who prevent new seeds."
+    },
+    {
+      "id": "r-mcm-027",
+      "title": "Grandmothers and evolution",
+      "passage": "In most mammals, females can have young until shortly before they die. Human women are different, for they commonly live for several decades after they have had their last child. One explanation is the so-called grandmother hypothesis. In societies that live by hunting and gathering, older women collect a surprising share of the food and look after young children, which allows their daughters to have the next baby sooner. Families with a helpful grandmother would therefore have left more descendants. Studies of old church records in Finland support the idea: children were more likely to survive if their grandmother lived nearby. Among other animals, only a few species of whales show a similar pattern.",
+      "question": "Which statements are supported by the passage?",
+      "options": [
+        "Finnish grandmothers usually lived far from their families.",
+        "A long life after the last birth is rare among mammals.",
+        "Older women do little work in hunting and gathering societies.",
+        "Whales have more young than human beings do.",
+        "Grandmothers may have helped their grandchildren to survive."
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Older women collect \"a surprising share of the food\", and the pattern is found only in humans and a few whales."
+    },
+    {
+      "id": "r-mcm-028",
+      "title": "A museum without walls",
+      "passage": "The streets of the Wynwood district in Miami were once lined with empty warehouses. In 2009, a property developer invited street artists to paint the walls, and within a few years the area was attracting millions of visitors. Galleries, restaurants and shops followed. So did higher rents, and many of the artists and small businesses that had given Wynwood its character were forced to leave. The same story has been repeated in many cities. Some have begun to experiment with rules that reserve a number of studios for artists at fixed prices. Without such protection, it is argued, art merely prepares the ground for those who can pay more.",
+      "question": "What effects did the street art have on the district?",
+      "options": [
+        "It became more expensive to live and work there.",
+        "The number of visitors fell after a few years.",
+        "More businesses opened there.",
+        "The warehouses were pulled down by the city.",
+        "Some of the artists had to move away."
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "Visitors came in their millions and the warehouse walls were painted, not demolished."
+    },
+    {
+      "id": "r-mcm-029",
+      "title": "The dog whistle",
+      "passage": "Dogs can hear much higher sounds than people can. In the nineteenth century, the scientist Francis Galton made use of this fact when he designed a small whistle whose pitch could be changed. He was interested in testing human hearing, and he found that older people lost the ability to hear high notes first. Out of curiosity, he also walked through the zoo and the streets of London blowing his whistle near animals to see which of them reacted. Cats turned out to hear the highest sounds of all. Today the whistle is used mainly by dog trainers, who value it because it carries a long way without disturbing the neighbours.",
+      "question": "What does the passage say about Galton's whistle?",
+      "options": [
+        "It was originally designed to study the hearing of people.",
+        "It was invented in order to train dogs.",
+        "It showed that dogs hear higher sounds than cats.",
+        "It can be heard most clearly by older people.",
+        "Its sound could be made higher or lower."
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation": "Cats heard the highest sounds, dog training came later, and older people lose high notes first."
+    },
+    {
+      "id": "r-mcm-030",
+      "title": "Small homes, big ideas",
+      "passage": "In cities where land is scarce, architects are learning to do more with less. A flat of thirty square metres can feel generous if the ceiling is high, the bed folds into the wall and the windows are large. Shared spaces are equally important. Residents of some new buildings have small private rooms but use a common kitchen, a laundry and a roof garden. Such projects suit young people who have just arrived in a city and want to meet others. Critics fear that developers use fashionable words to sell flats that are simply too small. They point out that a home has to work on a rainy Sunday with two children as well as in a photograph.",
+      "question": "Which features can make a small flat more comfortable, according to the passage?",
+      "options": [
+        "Low ceilings that keep the heat in",
+        "Access to rooms shared with others",
+        "Plenty of daylight",
+        "A location outside the city",
+        "Furniture that can be put away"
+      ],
+      "answer": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "Folding beds, large windows and shared spaces are recommended. High, not low, ceilings help."
+    },
+    {
+      "id": "r-mcm-031",
+      "title": "The long life of plastic bricks",
+      "passage": "Plastic toy bricks are made so precisely that a brick from 1958 still fits one produced today. This is a commercial strength, since new sets can be added to old ones and children's collections are passed on rather than thrown away. It is also a challenge. The plastic has to hold its shape for decades, survive sunlight and the mouths of small children, and come in exact colours. The manufacturer has tested hundreds of materials made from plants or recycled bottles, and most of them failed, because the bricks became loose or could not be pulled apart. Softer pieces, such as trees and leaves, are already made from sugar cane.",
+      "question": "Why is it difficult to find a new material for the bricks?",
+      "options": [
+        "Plant-based materials are not allowed in toys.",
+        "The factories cannot produce different colours.",
+        "The material must last for a very long time.",
+        "The bricks have to fit together exactly.",
+        "Children prefer bricks that cannot be pulled apart."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "Precision and long life are the requirements. Plant-based plastic is already used for some softer pieces."
+    },
+    {
+      "id": "r-mcm-032",
+      "title": "When rivers have rights",
+      "passage": "In 2017, New Zealand's parliament declared the Whanganui River to be a legal person. Two guardians, one appointed by the government and one by the local Maori people, speak on its behalf. For the Maori, who had fought for more than a century to have their relationship with the river recognised, the law put an old belief into modern words: the river is an ancestor, not a possession. Elsewhere, courts and parliaments have taken similar steps, with different results. A right on paper does not clean the water. Its value depends on guardians who have enough money and authority to act when the river is harmed.",
+      "question": "Which statements about the river's legal status are correct?",
+      "options": [
+        "Two people represent the interests of the river.",
+        "It was introduced against the wishes of the Maori.",
+        "It allows the government to sell the river.",
+        "It guarantees that the water will remain clean.",
+        "It reflects the way the Maori have always seen the river."
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation": "The Maori had fought for recognition, and \"a right on paper does not clean the water\"."
+    },
+    {
+      "id": "r-mcm-033",
+      "title": "The science of queues",
+      "passage": "Danish telephone engineer Agner Erlang had a practical problem in 1909. If a village had too few telephone lines, callers would have to wait; if it had too many, the company would waste money. The mathematics he developed became the foundation of queueing theory, which is used today in hospitals, airports and computer networks. One of its results surprises most people. As a service approaches full capacity, waiting times do not grow steadily but explode. A clinic whose doctors are busy ninety-five per cent of the time will have far longer queues than one in which they are busy eighty per cent of the time. A little spare capacity is therefore not a sign of waste.",
+      "question": "What does the passage tell us about queueing theory?",
+      "options": [
+        "It recommends that doctors should be busy all the time.",
+        "It proves that waiting times grow at a steady rate.",
+        "It is no longer needed in computer networks.",
+        "It shows that some unused capacity is valuable.",
+        "It was first developed to solve a problem with telephones."
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation": "Waiting times \"explode\" near full capacity, which is why spare capacity is useful."
+    },
+    {
+      "id": "r-mcm-034",
+      "title": "Chalk and memory",
+      "passage": "Japanese teachers are often praised for the way they use the blackboard. During a lesson, nothing is erased. Problems, pupils' answers and even mistakes are added from left to right, so that by the end the board tells the story of the whole lesson. Pupils who lose the thread can look back and find their place. Teachers plan the layout of the board in advance and photograph it afterwards in order to discuss it with colleagues. Slides, by contrast, disappear one after another. This does not mean that technology has no place in the classroom, but it suggests that what remains visible may matter more than what looks modern.",
+      "question": "Why is the Japanese use of the blackboard considered effective?",
+      "options": [
+        "Mistakes are removed before pupils can copy them.",
+        "It is faster than using slides.",
+        "Teachers can use the result to improve their work together.",
+        "Pupils can see the development of the whole lesson.",
+        "It requires no preparation by the teacher."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "Nothing is erased, the layout is planned in advance, and speed isn't mentioned."
+    },
+    {
+      "id": "r-mcm-035",
+      "title": "Saving the sound of cities",
+      "passage": "Photographers have recorded the appearance of cities for almost two hundred years, but hardly anyone thought of recording their sounds. Street sellers, factory whistles and steam trains have fallen silent, and we can only guess what a busy market sounded like in 1850. Several archives are now trying to prevent the same loss today. Volunteers upload recordings of buses, ticket machines and school playgrounds to an online map. The collections have turned out to be useful to more than historians. Film makers use them, town planners study them to understand noise, and nurses have played familiar sounds to patients with memory loss.",
+      "question": "Who has made use of the sound collections, according to the passage?",
+      "options": [
+        "People who sell goods in the street",
+        "People who repair ticket machines",
+        "People who care for the sick",
+        "People who design towns",
+        "People who make films"
+      ],
+      "answer": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "Film makers, nurses and town planners are named as users. Street sellers are an example of lost sounds."
+    },
+    {
+      "id": "r-mcm-036",
+      "title": "The pepper that conquered the world",
+      "passage": "It is hard to imagine Indian, Thai or Hungarian cooking without chilli peppers, yet none of these countries knew them before 1500. The plant comes from Central and South America, where it had been grown for thousands of years. Portuguese traders carried it to Africa and Asia, and it spread with astonishing speed. Unlike black pepper, which needs a tropical climate and was expensive, chillies would grow in almost any warm garden. Poor families could suddenly afford a spice that brought life to a simple meal. Within a few generations, the plant was so common in India that some European botanists believed that it was native to the country.",
+      "question": "Why did chilli peppers spread so quickly?",
+      "options": [
+        "They were cheaper than other spices.",
+        "They were easier to transport than black pepper.",
+        "They were native to both America and India.",
+        "They could be grown in many different places.",
+        "European cooks preferred them to other spices."
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "They grew \"in almost any warm garden\" and poor families could afford them. European botanists only believed that they were native to India."
+    },
+    {
+      "id": "r-mcm-037",
+      "title": "The hidden cost of free shipping",
+      "passage": "Online shops have taught their customers to expect free delivery and free returns. Neither is really free. The cost is included in the price, so that customers who send nothing back pay for those who order five pairs of shoes and keep one. Returned goods create a further difficulty. Each item has to be checked, cleaned and packed again, and if this costs more than the item is worth, it may simply be destroyed. A few large companies have started to charge for returns. They expected protests, but most customers appear to have accepted the change, and they have begun to choose more carefully.",
+      "question": "What does the writer say about free returns?",
+      "options": [
+        "Customers refused to accept an end to them.",
+        "They are offered mainly by small shops.",
+        "They are paid for by all customers.",
+        "They encourage customers to choose carefully.",
+        "They can lead to products being thrown away."
+      ],
+      "answer": [
+        2,
+        4
+      ],
+      "explanation": "It was the charge for returns that made customers choose more carefully, and most of them accepted it."
+    },
+    {
+      "id": "r-mcm-038",
+      "title": "What owls teach engineers",
+      "passage": "An owl can fly over a field without a sound. Its wings are large in relation to its weight, so it can glide slowly, and its feathers have a comb-like front edge and a soft fringe at the back. Together they break up the air into tiny streams that make very little noise. Engineers have copied the fringe on the blades of wind turbines and fans. The results are quieter machines that can turn faster without annoying the people who live near them. Full silence is out of reach, since a turbine blade is far larger and moves far more quickly than any bird.",
+      "question": "Which features help owls to fly silently?",
+      "options": [
+        "The size of their wings compared with their weight",
+        "The height at which they fly",
+        "The hardness of their feathers",
+        "The speed at which they move their wings",
+        "The special edges of their feathers"
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation": "Large wings and the comb-like and soft edges are the reasons. Owls glide slowly, and the fringe is soft."
+    },
+    {
+      "id": "r-mcm-039",
+      "title": "The trouble with perfect translations",
+      "passage": "Computer translation has improved so much that travellers can point a phone at a menu and read it in their own language. For simple messages, that is often enough. Professional translators have not disappeared, but their work has changed. Many now correct texts that a machine has produced, usually for less money than before. The errors are harder to find than they used to be, because the sentences sound natural even when the meaning is wrong. In a contract or a medical report, such a mistake may have serious consequences. The better the machine becomes, the more attention is needed to notice the moment when it fails.",
+      "question": "What problems connected with computer translation does the writer mention?",
+      "options": [
+        "Travellers can no longer understand menus.",
+        "Mistakes may be hidden in natural-sounding sentences.",
+        "Machines cannot translate medical reports at all.",
+        "The sentences sound more unnatural than before.",
+        "Translators are often paid less for their work."
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "The sentences sound natural, which hides the errors; machines do translate reports, but mistakes there can be serious."
+    },
+    {
+      "id": "r-mcm-040",
+      "title": "Gardens in the sky",
+      "passage": "Roofs make up about a fifth of the surface of many cities, and most of them do nothing except keep out the rain. Covering them with soil and plants brings several benefits at once. The plants cool the building in summer, the soil holds back rainwater that would otherwise overload the drains, and insects find food where there was none. A green roof is heavier and costs more to build than an ordinary one, although it protects the waterproof layer beneath from sun and frost, so that it lasts about twice as long. In cities such as Basel, flat roofs on new buildings must now be planted by law.",
+      "question": "Which advantages of green roofs are mentioned in the passage?",
+      "options": [
+        "They are cheaper to build.",
+        "They reduce the amount of water in the drains.",
+        "They are lighter than ordinary roofs.",
+        "They support insects.",
+        "They extend the life of the roof."
+      ],
+      "answer": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "Green roofs are heavier and cost more to build, but they last longer and bring the other benefits."
+    },
+    {
+      "id": "r-mcm-041",
+      "title": "Borrowed words",
+      "passage": "English is famous for borrowing words, and it rarely gives them back. \"Shampoo\" comes from Hindi, \"ketchup\" probably from a Chinese dialect and \"robot\" from Czech. Such loans often tell a story. The words \"beef\" and \"pork\" came from the French-speaking nobles who ruled England after 1066 and ate the meat, while \"cow\" and \"pig\" are the older English words used by the farmers who raised the animals. Some countries have tried to protect their languages by replacing foreign words with their own inventions. Speakers, however, tend to use whichever word is shorter and more familiar, whatever the official list may say.",
+      "question": "Which points does the writer make about borrowed words?",
+      "options": [
+        "They can reveal social differences in the past.",
+        "They should be avoided by careful speakers.",
+        "Official attempts to replace them often fail.",
+        "The word for pig was introduced by French nobles.",
+        "They have made English more difficult to learn."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "\"Beef\" and \"cow\" show the gap between nobles and farmers, and speakers ignore official lists."
+    },
+    {
+      "id": "r-mcm-042",
+      "title": "How trees survive the winter",
+      "passage": "Trees in cold countries do not die in winter, although they look lifeless. As the days grow shorter, they stop growing, drop their leaves and move water out of their cells so that ice crystals cannot destroy them. Short days are the signal to begin, but they do not wake up simply because the weather turns warm. They must first experience a certain number of cold hours, which prevents them from opening their buds during a mild week in January. Warmer winters disturb this system. Fruit growers in particular have noticed that trees which have not had enough cold flower late and unevenly, and produce a smaller harvest.",
+      "question": "According to the passage, what is true of trees in cold countries?",
+      "options": [
+        "They begin their winter rest when it starts to snow.",
+        "They open their buds during any warm week.",
+        "They protect their cells from damage by ice.",
+        "They need a period of cold before they can grow again.",
+        "They produce more fruit after a mild winter."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "The length of the day is the signal, and too little cold leads to a smaller harvest."
+    },
+    {
+      "id": "r-mcm-043",
+      "title": "Trust and the sharing economy",
+      "passage": "Who would let a stranger sleep in their spare room? Twenty years ago, hardly anyone; today, millions of people do. The companies that organise such services did not change human nature. They built systems that make strangers appear less strange: photographs, identity checks and, above all, ratings given by both sides. The ratings work, but not perfectly. Because both the guest and the host want good marks, they are reluctant to give bad ones, and almost everybody ends up with a score close to the maximum. Researchers have also shown that people with foreign-sounding names are sometimes refused more often, a problem that an average score cannot reveal.",
+      "question": "What weaknesses of ratings does the writer describe?",
+      "options": [
+        "They discourage people from using the service.",
+        "Most users receive very high scores.",
+        "They are given only by the guests.",
+        "They do not show that some people are treated unfairly.",
+        "They contain too many negative comments."
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Both sides give ratings and avoid bad ones, so scores are close to the maximum and hide discrimination."
+    },
+    {
+      "id": "r-mcm-044",
+      "title": "The cleverest plant in the swamp",
+      "passage": "The Venus flytrap grows in poor, wet soil in a small area on the east coast of the United States. Because the ground offers few nutrients, the plant gets them from insects. Closing a trap costs a great deal of energy, so it must not be wasted on raindrops. The plant has solved the problem by counting. Each trap has tiny hairs on its surface, and it closes only if two of them are touched within about twenty seconds. After that, it waits for further movements before it starts to produce the juices that digest the prey. If nothing more happens, it opens again the following day.",
+      "question": "What does the passage say about the Venus flytrap?",
+      "options": [
+        "It grows in swamps all over the world.",
+        "It catches insects because its soil contains few nutrients.",
+        "A single touch is not enough to close the trap.",
+        "It is unable to open a trap that has closed.",
+        "It digests its prey as soon as the trap closes."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "It grows in a small area, waits for more movement before digesting, and reopens if nothing happens."
+    },
+    {
+      "id": "r-mcm-045",
+      "title": "Money for nothing?",
+      "passage": "When the first lottery winners were studied in the 1970s, researchers reported that they were no happier than anybody else. The claim became famous, but the study was very small. Larger and more recent research from Sweden paints a different picture. Winners of big prizes were more satisfied with their lives even ten years later, mainly because they no longer worried about money. Few of them spent wildly, and most continued to work, although a little less than before. Day-to-day mood, on the other hand, hardly changed. A large sum can remove certain problems, it appears, without turning life into a permanent holiday.",
+      "question": "What did the Swedish research find out about lottery winners?",
+      "options": [
+        "They were no happier than other people.",
+        "They were still more satisfied with life after a decade.",
+        "They quickly spent most of the money.",
+        "They were in a much better mood every day.",
+        "Most of them did not stop working."
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Few spent wildly and daily mood hardly changed; the \"no happier\" claim comes from the small older study."
+    },
+    {
+      "id": "r-mcm-046",
+      "title": "The tunnel of Samos",
+      "passage": "In the sixth century BC, the rulers of the Greek island of Samos wanted to bring water to their city through a mountain. The engineer Eupalinos decided to dig a tunnel more than a kilometre long from both ends at the same time, which halved the working time but doubled the risk: two teams digging in the dark might never meet. To make sure that they did, he used geometry, and near the middle he changed the direction of both tunnels slightly so that they were bound to cross. They met with only a small error. The tunnel supplied the city for about a thousand years and can still be visited.",
+      "question": "Which statements about the tunnel are true?",
+      "options": [
+        "It was used for many centuries.",
+        "Two teams dug towards each other.",
+        "It was built to protect the city from attack.",
+        "It took twice as long as a normal tunnel.",
+        "The two halves met without any error at all."
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "It was built for water, the working time was halved, and there was a small error."
+    },
+    {
+      "id": "r-mcm-047",
+      "title": "Shy foxes, friendly foxes",
+      "passage": "In 1959, a Russian geneticist began to breed foxes with one aim in mind. In every generation, he allowed only the friendliest animals to have young. After just a few decades, his foxes wagged their tails and looked for human company. More surprisingly, their bodies had changed as well. Some had spotted fur, floppy ears and curly tails, features that are common in dogs but not in wild animals. Nobody had selected them for their appearance. The experiment suggests that such features may come along with tameness, and that early humans need not have planned to create the dog. They may simply have tolerated the wolves that were least afraid.",
+      "question": "What does the experiment suggest?",
+      "options": [
+        "Early humans selected wolves with floppy ears.",
+        "Foxes with spotted fur are more dangerous than others.",
+        "Foxes can be tamed within a single generation.",
+        "Dogs may have developed without a deliberate plan.",
+        "Changes in behaviour can be accompanied by changes in appearance."
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation": "It took decades, and only friendliness was selected. The other features appeared by themselves."
+    },
+    {
+      "id": "r-mcm-048",
+      "title": "Old houses behind new fronts",
+      "passage": "In 1962, after decades of rumours, an ordinary-looking house in the city of York was examined before being demolished. Behind a modern shopfront, builders found the wooden frame of a medieval home. Discoveries of this kind are common in old towns, because it was cheaper to hide an old building behind a new front than to replace it. Owners followed the fashion of the street and left the rest as it was. For historians, the roof is often the most valuable part. Few people ever went up there to modernise it, and the timbers can be dated by their rings, sometimes to the exact winter in which the trees were cut.",
+      "question": "Why are the roofs of old houses useful to historians?",
+      "options": [
+        "They contain documents about former owners.",
+        "They were replaced more often than the walls.",
+        "They follow the fashion of the street.",
+        "They have usually been changed less than other parts.",
+        "Their wood can be dated very precisely."
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation": "Few people modernised the roof, and tree rings give the date. Fashion affected the front of the house."
+    },
+    {
+      "id": "r-mcm-049",
+      "title": "Coffee grounds and concrete",
+      "passage": "The world produces around ten million tonnes of coffee waste every year, most of which is buried and releases methane. Australian engineers have suggested an unusual use for it. They heat the grounds to about 350 degrees without oxygen, which turns them into a kind of charcoal, and then use this to replace some of the sand in concrete. In laboratory tests, replacing fifteen per cent of the sand made the concrete almost a third stronger. The charcoal seems to hold water and release it slowly while the concrete hardens. Whether the material will last for decades outdoors still has to be tested, and coffee alone could never replace more than a tiny share of the sand that builders use.",
+      "question": "What limits or open questions does the writer mention?",
+      "options": [
+        "Coffee grounds cannot be heated without oxygen.",
+        "The method releases more methane than before.",
+        "The new concrete is weaker than ordinary concrete.",
+        "It is not yet known how durable the concrete is.",
+        "There is not enough coffee waste to replace most of the sand."
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation": "The concrete was stronger; what remains open is how long it lasts and how much sand coffee could replace."
+    },
+    {
+      "id": "r-mcm-050",
+      "title": "The quiet power of the index",
+      "passage": "Before alphabetical order became common, a reader who wanted to find something in a book had to remember roughly where it was. Arranging words by their first letter seems obvious now, but medieval scholars disliked it. To them, a list that put \"angel\" after \"anchor\" ignored the natural order of the world, in which God and heaven came first. The index won in the end because it was useful. Preachers needed to find passages quickly, and the new universities were full of students in a hurry. Some critics complained that people would stop reading whole books. The same complaint, almost word for word, has been made about search engines.",
+      "question": "What does the passage say about the early index?",
+      "options": [
+        "It was invented by students at the first universities.",
+        "It placed God and heaven at the top of the list.",
+        "It encouraged people to read books from beginning to end.",
+        "It became popular because people needed to find information quickly.",
+        "It was first opposed because it ignored the importance of things."
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation": "Scholars objected to an order without meaning, preachers and students wanted speed, and critics feared that people would stop reading whole books."
     }
   ]
 }

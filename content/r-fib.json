@@ -6,61 +6,551 @@
       "id": "r-fib-001",
       "title": "Coffee's journey",
       "text": "Coffee is believed to have {originated} in the highlands of Ethiopia, and by the fifteenth century it was being grown in Yemen. From there it {spread} to the rest of the Middle East and, eventually, to Europe, where coffee houses became popular places for conversation and the {exchange} of news. Today, coffee is one of the most widely traded agricultural {products} in the world.",
-      "distractors": ["generated", "flowed", "trade", "producers"]
+      "distractors": [
+        "generated",
+        "flowed",
+        "trade",
+        "producers"
+      ]
     },
     {
       "id": "r-fib-002",
       "title": "Antibiotic resistance",
       "text": "Antibiotics have saved millions of lives since they first became widely {available} in the 1940s. However, every time these drugs are used, there is a chance that some bacteria will {survive} and pass on their resistance. The problem is made worse when antibiotics are prescribed for viral infections, against which they have no {effect}. Health agencies therefore {encourage} doctors to prescribe them only when they are genuinely needed.",
-      "distractors": ["affect", "survival", "discourage", "availability"]
+      "distractors": [
+        "affect",
+        "survival",
+        "discourage",
+        "availability"
+      ]
     },
     {
       "id": "r-fib-003",
       "title": "Museums online",
       "text": "Many museums have {digitised} large parts of their collections, allowing people anywhere in the world to view objects that were once {accessible} only to visitors. Some critics worry that online images will {replace} the experience of seeing the real thing. Evidence so far suggests the opposite: people who explore a collection online are often more {likely} to visit in person.",
-      "distractors": ["digital", "access", "replacing", "probable"]
+      "distractors": [
+        "digital",
+        "access",
+        "replacing",
+        "probable"
+      ]
     },
     {
       "id": "r-fib-004",
       "title": "Living near volcanoes",
       "text": "Although volcanic eruptions can be {devastating}, the land around many volcanoes is among the most {fertile} in the world. Volcanic ash breaks down into soil that is rich in minerals, which is why farmers have {settled} on the slopes of volcanoes for thousands of years despite the obvious {risks}.",
-      "distractors": ["fertilise", "settlement", "risky", "devastation"]
+      "distractors": [
+        "fertilise",
+        "settlement",
+        "risky",
+        "devastation"
+      ]
     },
     {
       "id": "r-fib-005",
       "title": "Paper or screen?",
       "text": "Studies comparing reading on paper with reading on screens have produced {mixed} results. For short texts, there is little difference in how much readers {understand}. For longer, more complex texts, however, readers on paper tend to perform slightly better, perhaps because people {skim} more on screens. Researchers suggest that the {medium} matters less than the reading habits people bring to it.",
-      "distractors": ["mixture", "understanding", "skimming", "mediums"]
+      "distractors": [
+        "mixture",
+        "understanding",
+        "skimming",
+        "mediums"
+      ]
     },
     {
       "id": "r-fib-006",
       "title": "Smart meters",
       "text": "Smart meters record how much electricity a household uses and send the data {automatically} to the energy supplier. Because customers can see their {consumption} in real time, many reduce their use, for example by switching off devices left on standby. Smart meters also allow suppliers to {charge} different prices at different times of day, encouraging people to use appliances when {demand} is low.",
-      "distractors": ["automatic", "consumer", "charging", "demanding"]
+      "distractors": [
+        "automatic",
+        "consumer",
+        "charging",
+        "demanding"
+      ]
     },
     {
       "id": "r-fib-007",
       "title": "The Rosetta Stone",
       "text": "The Rosetta Stone, found by French soldiers in Egypt in 1799, {contains} the same official decree written in three scripts: hieroglyphs, demotic and ancient Greek. Because scholars could already read Greek, the stone offered a {key} to understanding the other two. Even so, it took more than twenty years of work before Jean-François Champollion {announced} in 1822 that he had {deciphered} the hieroglyphic system.",
-      "distractors": ["container", "lock", "denounced", "decided"]
+      "distractors": [
+        "container",
+        "lock",
+        "denounced",
+        "decided"
+      ]
     },
     {
       "id": "r-fib-008",
       "title": "Wind farms at sea",
       "text": "Offshore wind farms have several {advantages} over those built on land. Winds at sea are generally stronger and more {consistent}, so each turbine can generate more electricity. Turbines placed far from the coast also cause fewer {complaints} about noise and views. The main drawback is cost, since building and {maintaining} equipment in rough seas is difficult.",
-      "distractors": ["advances", "consisting", "compliments", "maintained"]
+      "distractors": [
+        "advances",
+        "consisting",
+        "compliments",
+        "maintained"
+      ]
     },
     {
       "id": "r-fib-009",
       "title": "Why we yawn",
       "text": "Despite being one of the most common human behaviours, yawning is still not fully {understood}. A popular belief is that we yawn to take in more oxygen, but experiments have found little {evidence} for this. One alternative theory is that yawning helps to cool the brain. Yawning is also {contagious}: simply seeing or even reading about someone yawning can {trigger} a yawn.",
-      "distractors": ["understanding", "evident", "contiguous", "trickle"]
+      "distractors": [
+        "understanding",
+        "evident",
+        "contiguous",
+        "trickle"
+      ]
     },
     {
       "id": "r-fib-010",
       "title": "The first universities",
       "text": "Some of the oldest universities still in {operation} were founded in North Africa and Europe more than eight hundred years ago. Early universities were {communities} of teachers and students rather than collections of buildings, and lectures were often held in rented rooms or churches. Students usually {studied} subjects such as law, medicine and theology, and in much of Europe teaching was {conducted} in Latin.",
-      "distractors": ["operator", "commodities", "studious", "conducting"]
+      "distractors": [
+        "operator",
+        "commodities",
+        "studious",
+        "conducting"
+      ]
+    },
+    {
+      "id": "r-fib-011",
+      "title": "Earthworms",
+      "text": "Earthworms are sometimes described as nature's engineers. As they {move} through the soil, they create small tunnels that allow air and water to reach the {roots} of plants. They also feed on dead leaves and {turn} them into nutrients. Farmers therefore regard a large number of worms as a {sign} of healthy soil.",
+      "distractors": [
+        "growth",
+        "return",
+        "signature",
+        "moving"
+      ]
+    },
+    {
+      "id": "r-fib-012",
+      "title": "The Olympic flame",
+      "text": "The modern Olympic flame is {lit} several months before the Games in the ancient city of Olympia. Actors {dressed} as priestesses use a curved mirror to focus the sun's {rays} and start the fire. The flame is then {carried} by thousands of runners to the host city.",
+      "distractors": [
+        "light",
+        "wearing",
+        "shadows",
+        "caught"
+      ]
+    },
+    {
+      "id": "r-fib-013",
+      "title": "Fireflies",
+      "text": "Fireflies produce light through a chemical {reaction} inside their bodies. Almost no energy is wasted as {heat}, which makes the process remarkably efficient. Each species flashes in its own {pattern}, so that males and females can {recognise} each other in the dark.",
+      "distractors": [
+        "behaviour",
+        "hot",
+        "example",
+        "admit"
+      ]
+    },
+    {
+      "id": "r-fib-014",
+      "title": "Renting bicycles",
+      "text": "Bicycle-sharing schemes allow people to {pick} up a bicycle in one place and leave it in another. They work best when there are enough stations {within} walking distance of homes and offices. If stations are too far {apart}, most people will simply {choose} another form of transport.",
+      "distractors": [
+        "put",
+        "between",
+        "separate",
+        "chosen"
+      ]
+    },
+    {
+      "id": "r-fib-015",
+      "title": "Honey as medicine",
+      "text": "Honey has been used to treat wounds {since} ancient times. Its high sugar content {prevents} many bacteria from growing, and it forms a protective {layer} over the skin. Modern hospitals sometimes use a specially {prepared} form of honey on wounds that are slow to heal.",
+      "distractors": [
+        "for",
+        "avoids",
+        "level",
+        "preparing"
+      ]
+    },
+    {
+      "id": "r-fib-016",
+      "title": "The decimal system",
+      "text": "Most people count in tens, probably {because} we have ten fingers. Other systems have {existed}, however. The Babylonians used a system {based} on the number sixty, and we still follow their example when we {divide} an hour into minutes.",
+      "distractors": [
+        "due",
+        "happened",
+        "standing",
+        "join"
+      ]
+    },
+    {
+      "id": "r-fib-017",
+      "title": "Lighthouses",
+      "text": "For centuries, lighthouses {warned} sailors of dangerous rocks and helped them to find the {entrance} to a harbour. Most were operated by keepers who lived on the {site}, often in complete isolation. Today, almost all lighthouses are automatic, and many have been {converted} into museums or hotels.",
+      "distractors": [
+        "threatened",
+        "admission",
+        "scene",
+        "exchanged"
+      ]
+    },
+    {
+      "id": "r-fib-018",
+      "title": "Learning to swim",
+      "text": "Drowning is one of the {leading} causes of accidental death among children. Swimming lessons can {reduce} the risk, but they are not enough on their {own}. Children near water must always be {supervised} by an adult who is paying full attention.",
+      "distractors": [
+        "winning",
+        "shorten",
+        "self",
+        "overlooked"
+      ]
+    },
+    {
+      "id": "r-fib-019",
+      "title": "The first computers",
+      "text": "Early computers were so large that they {filled} entire rooms, and they {required} teams of people to operate them. Programs were often {entered} by means of punched cards. A single mistake in one card could {cause} the whole program to fail.",
+      "distractors": [
+        "contained",
+        "insisted",
+        "arrived",
+        "make"
+      ]
+    },
+    {
+      "id": "r-fib-020",
+      "title": "Vertical gardens",
+      "text": "Walls {covered} with plants are becoming a common sight in modern cities. They improve air quality, reduce noise and {keep} buildings cooler in summer. However, they need regular watering and can be {costly} to maintain, so designers must choose plants that {suit} the local climate.",
+      "distractors": [
+        "grown",
+        "stay",
+        "valuable",
+        "agree"
+      ]
+    },
+    {
+      "id": "r-fib-021",
+      "title": "Dinosaurs and birds",
+      "text": "Most scientists now {agree} that birds are the direct descendants of small meat-eating dinosaurs. Fossils found in China show {clear} traces of feathers, which probably {evolved} to keep the animals warm long before they were used for {flight}.",
+      "distractors": [
+        "allow",
+        "empty",
+        "invented",
+        "flown"
+      ]
+    },
+    {
+      "id": "r-fib-022",
+      "title": "Working in a team",
+      "text": "Teams often {perform} better when their members have different skills and experience. Differences of opinion can be uncomfortable, but they help a group to {avoid} obvious mistakes. The key is to make sure that everyone feels {free} to speak and that decisions are {made} on the basis of evidence.",
+      "distractors": [
+        "result",
+        "deny",
+        "careful",
+        "done"
+      ]
+    },
+    {
+      "id": "r-fib-023",
+      "title": "Chess",
+      "text": "Chess probably {began} in northern India around the sixth century and reached Europe through Persia and the Arab world. The rules {changed} along the way, and the queen did not {become} the most powerful piece until the {end} of the fifteenth century.",
+      "distractors": [
+        "opened",
+        "exchanged",
+        "turn",
+        "final"
+      ]
+    },
+    {
+      "id": "r-fib-024",
+      "title": "Hand washing",
+      "text": "In the 1840s, a Hungarian doctor named Ignaz Semmelweis noticed that {fewer} mothers died when doctors washed their hands. His colleagues {refused} to believe him, partly because he could not {explain} why it worked. The theory of germs was not widely {accepted} until decades later.",
+      "distractors": [
+        "less",
+        "denied",
+        "inform",
+        "expected"
+      ]
+    },
+    {
+      "id": "r-fib-025",
+      "title": "Rivers and borders",
+      "text": "Rivers have often been {used} to mark the borders between countries, because they are easy to see and to {defend}. The problem is that rivers move. After a flood, a piece of land may suddenly find itself on the {opposite} bank, and the two countries must decide who {owns} it.",
+      "distractors": [
+        "done",
+        "protest",
+        "contrary",
+        "belongs"
+      ]
+    },
+    {
+      "id": "r-fib-026",
+      "title": "Advertising slogans",
+      "text": "A good slogan is short, easy to {remember} and closely connected with the product. Rhyme and repetition {help} it to stay in the mind. The best slogans are so {successful} that people continue to repeat them {long} after the advertisement has disappeared.",
+      "distractors": [
+        "remind",
+        "let",
+        "success",
+        "far"
+      ]
+    },
+    {
+      "id": "r-fib-027",
+      "title": "Camels",
+      "text": "Camels are well {adapted} to life in the desert. Their humps store fat, not water, which {provides} energy when food is scarce. They can lose a large {amount} of body water without harm, and when they reach a well they can drink more than one hundred litres in a very {short} time.",
+      "distractors": [
+        "adopted",
+        "wastes",
+        "number",
+        "small"
+      ]
+    },
+    {
+      "id": "r-fib-028",
+      "title": "Sleep in space",
+      "text": "Astronauts on the International Space Station see about sixteen sunrises every day, which makes it {difficult} to keep a normal routine. They sleep in small cabins, in sleeping bags {attached} to the wall so that they do not float {away}. Special lights {imitate} the pattern of day and night on Earth.",
+      "distractors": [
+        "hardly",
+        "attended",
+        "aside",
+        "pretend"
+      ]
+    },
+    {
+      "id": "r-fib-029",
+      "title": "Local dialects",
+      "text": "A dialect is sometimes thought of as an {incorrect} form of a language. In fact, every dialect has its own {consistent} rules. The version that becomes the standard is usually the one spoken by people with power or wealth, {rather} than the one that is most logical or {expressive}.",
+      "distractors": [
+        "instead",
+        "impressed",
+        "consisting",
+        "mistake"
+      ]
+    },
+    {
+      "id": "r-fib-030",
+      "title": "Solar eclipses",
+      "text": "A solar eclipse {occurs} when the Moon passes directly between the Earth and the Sun. By a remarkable {coincidence}, the Sun is about four hundred times wider than the Moon but also about four hundred times further away. The two therefore {appear} to be almost exactly the same {size} in the sky.",
+      "distractors": [
+        "takes",
+        "accidental",
+        "watch",
+        "high"
+      ]
+    },
+    {
+      "id": "r-fib-031",
+      "title": "The sandwich course",
+      "text": "A sandwich course {combines} academic study with a year of work in industry. Students {gain} practical experience and often earn a salary. Many employers {offer} permanent jobs to the students they have {trained}, so the extra year can be an excellent investment.",
+      "distractors": [
+        "contains",
+        "win",
+        "let",
+        "learned"
+      ]
+    },
+    {
+      "id": "r-fib-032",
+      "title": "Growing rice",
+      "text": "Rice is the main food for {more} than half of the world's population. It is usually grown in flooded fields, where the water {prevents} most weeds from growing. Flooding has a disadvantage, {though}: the wet soil releases methane, a gas that {contributes} to climate change.",
+      "distractors": [
+        "most",
+        "refuses",
+        "although",
+        "distributes"
+      ]
+    },
+    {
+      "id": "r-fib-033",
+      "title": "Colour in marketing",
+      "text": "Companies think carefully about the colours they use. Red {attracts} attention and is common in sales, while blue is often {associated} with trust and is popular with banks. These meanings are not {universal}, however. A colour that {suggests} celebration in one country may be linked with sadness in another.",
+      "distractors": [
+        "pulls",
+        "accompanied",
+        "whole",
+        "advises"
+      ]
+    },
+    {
+      "id": "r-fib-034",
+      "title": "The telephone",
+      "text": "When the telephone was first demonstrated, some business leaders {dismissed} it as an interesting toy. They could not imagine why anyone would {need} one when messages could be sent by telegraph. Within a few decades, the telephone had {completely} changed the way companies were {run}.",
+      "distractors": [
+        "missed",
+        "must",
+        "complete",
+        "walked"
+      ]
+    },
+    {
+      "id": "r-fib-035",
+      "title": "Antarctica",
+      "text": "Antarctica is the coldest, driest and windiest continent on Earth. No country {owns} it. Under a treaty {signed} in 1959, the continent is {reserved} for peaceful purposes and scientific research, and military activity is {banned}.",
+      "distractors": [
+        "belongs",
+        "signalled",
+        "deserved",
+        "refused"
+      ]
+    },
+    {
+      "id": "r-fib-036",
+      "title": "Second-hand clothes",
+      "text": "The market for second-hand clothes has {grown} rapidly in recent years. Younger shoppers in particular see it as a way to save money and {reduce} waste. Critics point out, however, that cheap second-hand items can {encourage} people to buy more than they {need}.",
+      "distractors": [
+        "raised",
+        "fall",
+        "courage",
+        "must"
+      ]
+    },
+    {
+      "id": "r-fib-037",
+      "title": "Memory palaces",
+      "text": "The memory palace is an ancient {technique} for remembering long lists. You imagine a {familiar} building and place each item in a different room. To {recall} the list, you simply walk through the building in your mind. The method works because the brain is especially good at remembering {places}.",
+      "distractors": [
+        "technical",
+        "similar",
+        "remind",
+        "placing"
+      ]
+    },
+    {
+      "id": "r-fib-038",
+      "title": "Bananas",
+      "text": "Most of the bananas sold in supermarkets {belong} to a single variety. Because the plants are genetically almost {identical}, a disease that kills one can kill them all. This has happened {before}: in the 1950s, the most popular variety of the time was {wiped} out by a fungus.",
+      "distractors": [
+        "own",
+        "equally",
+        "ago",
+        "washed"
+      ]
+    },
+    {
+      "id": "r-fib-039",
+      "title": "Waiting in line",
+      "text": "People do not judge a queue only by how long it lasts. They also care about whether it is {fair} and whether they are kept {informed}. A ten-minute wait with no explanation can {feel} longer than a twenty-minute wait with a clear sign. Managers can {improve} the experience without reducing the time at all.",
+      "distractors": [
+        "justice",
+        "information",
+        "touch",
+        "rise"
+      ]
+    },
+    {
+      "id": "r-fib-040",
+      "title": "Sign languages",
+      "text": "Sign languages are complete languages with their own grammar and {vocabulary}. They are not {based} on the spoken language of the same country. British and American Sign Language, for example, are so {different} that users of one cannot easily {understand} the other.",
+      "distractors": [
+        "talk",
+        "placed",
+        "differ",
+        "stand"
+      ]
+    },
+    {
+      "id": "r-fib-041",
+      "title": "The great fire",
+      "text": "In 1666, a fire that started in a bakery {destroyed} a large part of London. Most of the houses were {built} of wood and stood very close {together}. Afterwards, new rules required buildings to be made of brick or stone, which {made} the city safer.",
+      "distractors": [
+        "disturbed",
+        "building",
+        "besides",
+        "did"
+      ]
+    },
+    {
+      "id": "r-fib-042",
+      "title": "Glaciers on the move",
+      "text": "Glaciers look still, but they are constantly {moving}. The weight of the ice {forces} them slowly downhill, and they pick up rocks of every size along the {way}. When the ice finally melts, these rocks are left {behind}, sometimes hundreds of kilometres from where they began.",
+      "distractors": [
+        "moved",
+        "powers",
+        "street",
+        "backwards"
+      ]
+    },
+    {
+      "id": "r-fib-043",
+      "title": "Learning to code",
+      "text": "Learning to write computer programs teaches more than technical {skills}. Students must break a large problem into smaller {parts}, test each one and correct their own {mistakes}. Teachers report that pupils who learn this way become more {patient} when they face difficulties in other subjects.",
+      "distractors": [
+        "skilled",
+        "part",
+        "wrongs",
+        "patience"
+      ]
+    },
+    {
+      "id": "r-fib-044",
+      "title": "The price of oil",
+      "text": "The price of oil {affects} almost every part of the economy. When it rises, transport becomes more expensive, and companies {pass} the extra cost on to their customers. Food prices also {increase}, since modern farming {depends} on fuel and fertiliser.",
+      "distractors": [
+        "effects",
+        "spend",
+        "raise",
+        "trusts"
+      ]
+    },
+    {
+      "id": "r-fib-045",
+      "title": "Octopuses",
+      "text": "An octopus has three hearts and blue blood, and most of its nerve cells are {located} in its arms. Each arm can {taste} what it touches and solve simple problems by {itself}. This makes the animal's intelligence very hard to {compare} with our own.",
+      "distractors": [
+        "local",
+        "smells",
+        "themselves",
+        "equal"
+      ]
+    },
+    {
+      "id": "r-fib-046",
+      "title": "The weekend job",
+      "text": "Many students take a part-time job to {cover} their living expenses. Working a few hours a week does not {seem} to harm their results, and it can teach useful habits. Beyond about fifteen hours, however, their marks {tend} to fall, because there is less time {left} for study and rest.",
+      "distractors": [
+        "hide",
+        "look",
+        "lean",
+        "leave"
+      ]
+    },
+    {
+      "id": "r-fib-047",
+      "title": "Echo location",
+      "text": "Bats find their way in the dark by {producing} high sounds and listening to the echoes. The time an echo takes to return {tells} the bat how far away an object is. The system is so {accurate} that a bat can {catch} a tiny insect in complete darkness.",
+      "distractors": [
+        "production",
+        "says",
+        "exactly",
+        "caught"
+      ]
+    },
+    {
+      "id": "r-fib-048",
+      "title": "City maps and tourists",
+      "text": "Tourist maps often {exaggerate} the size of famous monuments and leave out ordinary streets. This makes the city look {simpler} than it really is. Visitors are sometimes surprised to {discover} how far they have to walk between two places that seemed to be next to {each} other.",
+      "distractors": [
+        "excite",
+        "simply",
+        "invent",
+        "every"
+      ]
+    },
+    {
+      "id": "r-fib-049",
+      "title": "Batteries",
+      "text": "A battery stores energy in chemical {form} and releases it as electricity. Every time it is charged and discharged, its {capacity} falls slightly. Extreme temperatures {speed} up this process, which is why manufacturers advise users not to {leave} a phone in a hot car.",
+      "distractors": [
+        "from",
+        "able",
+        "quick",
+        "let"
+      ]
+    },
+    {
+      "id": "r-fib-050",
+      "title": "The role of the editor",
+      "text": "An editor does much more than {correct} spelling mistakes. A good editor asks whether the argument is clear, {points} out gaps and suggests what could be removed. Writers do not always {enjoy} the process, but most of them {admit} that the final version is better.",
+      "distractors": [
+        "right",
+        "marks",
+        "pleasure",
+        "permit"
+      ]
     }
   ]
 }

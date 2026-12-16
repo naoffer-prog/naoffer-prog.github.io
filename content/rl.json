@@ -8,15 +8,42 @@
       "accent": "en-GB",
       "audioText": "Today I'd like to talk about the placebo effect. A placebo is a treatment with no active ingredient, such as a sugar pill. Remarkably, patients who receive a placebo often report real improvements, particularly for symptoms like pain, nausea and tiredness. Researchers believe this happens partly because expecting to feel better changes how the brain processes signals from the body. Interestingly, the effect can be influenced by details that seem irrelevant: larger pills, more expensive pills and even injections tend to produce stronger placebo responses than small, cheap tablets. However, it's important to understand the limits. Placebos do not shrink tumours or cure infections. So the lesson for medicine is not that placebos should replace real treatment, but that the way care is delivered, including the doctor's manner and the patient's expectations, can affect how people feel.",
       "keyPoints": [
-        {"text": "Topic: the placebo effect", "match": ["placebo"]},
-        {"text": "Patients often feel better without an active ingredient", "match": ["improv|better|benefit|relief|help"]},
-        {"text": "Expectations change how the brain processes signals", "match": ["expect|brain|belie|mind"]},
-        {"text": "Details like pill size, price or injections matter", "match": ["larger|size|expensive|price|injection|cost"]},
+        {
+          "text": "Topic: the placebo effect",
+          "match": [
+            "placebo"
+          ]
+        },
+        {
+          "text": "Patients often feel better without an active ingredient",
+          "match": [
+            "improv|better|benefit|relief|help"
+          ]
+        },
+        {
+          "text": "Expectations change how the brain processes signals",
+          "match": [
+            "expect|brain|belie|mind"
+          ]
+        },
+        {
+          "text": "Details like pill size, price or injections matter",
+          "match": [
+            "larger|size|expensive|price|injection|cost"
+          ]
+        },
         {
           "text": "Limits: placebos don't cure diseases",
-          "match": ["not cure|cannot cure|can't cure|don't cure|doesn't cure|limit|tumour|tumor|infection"]
+          "match": [
+            "not cure|cannot cure|can't cure|don't cure|doesn't cure|limit|tumour|tumor|infection"
+          ]
         },
-        {"text": "Conclusion: how care is delivered affects how people feel", "match": ["care|doctor|deliver|manner"]}
+        {
+          "text": "Conclusion: how care is delivered affects how people feel",
+          "match": [
+            "care|doctor|deliver|manner"
+          ]
+        }
       ],
       "model": "The lecture was about the placebo effect, where patients feel better after a treatment with no active ingredient. The speaker explained that expectations change how the brain processes signals, and that details such as larger or more expensive pills make the effect stronger. However, placebos cannot cure diseases like infections. The main conclusion was that the way care is delivered, including the doctor's manner, affects how patients feel."
     },
@@ -26,12 +53,43 @@
       "accent": "en-US",
       "audioText": "Let's look at one of the most important inventions of the twentieth century, one most people never think about: the shipping container. Before the 1950s, cargo was loaded onto ships piece by piece, in sacks, barrels and crates, all handled by teams of dock workers. Loading a single ship could take a week or more, and goods were often damaged or stolen. The idea of the standard container was simple: pack goods into large steel boxes of the same size that could be moved directly between ships, trains and trucks without being opened. Once international standards were agreed, the cost of shipping fell dramatically. Ports that adopted containers became busier, while some traditional ports declined. Many economists argue that the container did as much to drive globalisation as trade agreements did, because it made it cheap to manufacture goods in one country and sell them in another.",
       "keyPoints": [
-        {"text": "Topic: the shipping container", "match": ["container"]},
-        {"text": "Before: cargo was loaded by hand, slowly", "match": ["hand|piece by piece|slow|week|dock worker|manual"]},
-        {"text": "Standard steel boxes moved between ships, trains and trucks", "match": ["standard|same size|train|truck|steel box"]},
-        {"text": "Shipping costs fell sharply", "match": ["cost|cheap|price|expens", "fell|fall|lower|reduc|drop|cheaper|decreas"]},
-        {"text": "Some ports grew and others declined", "match": ["port"]},
-        {"text": "Conclusion: containers helped drive globalisation", "match": ["global|international trade|world trade"]}
+        {
+          "text": "Topic: the shipping container",
+          "match": [
+            "container"
+          ]
+        },
+        {
+          "text": "Before: cargo was loaded by hand, slowly",
+          "match": [
+            "hand|piece by piece|slow|week|dock worker|manual"
+          ]
+        },
+        {
+          "text": "Standard steel boxes moved between ships, trains and trucks",
+          "match": [
+            "standard|same size|train|truck|steel box"
+          ]
+        },
+        {
+          "text": "Shipping costs fell sharply",
+          "match": [
+            "cost|cheap|price|expens",
+            "fell|fall|lower|reduc|drop|cheaper|decreas"
+          ]
+        },
+        {
+          "text": "Some ports grew and others declined",
+          "match": [
+            "port"
+          ]
+        },
+        {
+          "text": "Conclusion: containers helped drive globalisation",
+          "match": [
+            "global|international trade|world trade"
+          ]
+        }
       ],
       "model": "The speaker described the shipping container as a hugely important but overlooked invention. Before the 1950s, cargo was loaded by hand, which was slow and led to damage and theft. Standard steel boxes could be moved directly between ships, trains and trucks, so shipping costs fell dramatically and container ports grew. The speaker concluded that containers drove globalisation as much as trade agreements did."
     },
@@ -41,15 +99,43 @@
       "accent": "en-AU",
       "audioText": "Teenagers are often described as lazy because they find it hard to get up in the morning. But research suggests that biology plays a big role. During adolescence, the body releases the sleep hormone melatonin later in the evening, which shifts the natural sleep cycle by up to two hours. So a teenager who can't fall asleep until eleven o'clock still needs around eight to ten hours of sleep, but school often starts at eight or earlier. Several school districts have experimented with later start times. In many cases, students slept longer, attendance improved and there were fewer car accidents involving teenage drivers. The challenges are practical: later start times can affect bus schedules, after-school sports and parents' working hours. Even so, a number of health organisations now recommend that secondary schools start no earlier than eight thirty.",
       "keyPoints": [
-        {"text": "Topic: teenagers' sleep", "match": ["teen|adolescen", "sleep"]},
-        {"text": "Biology: melatonin is released later, shifting the sleep cycle", "match": ["melatonin|hormone|biolog|body clock"]},
-        {"text": "Teens need 8–10 hours but school starts early", "match": ["early|school start|start early|eight|8"]},
+        {
+          "text": "Topic: teenagers' sleep",
+          "match": [
+            "teen|adolescen",
+            "sleep"
+          ]
+        },
+        {
+          "text": "Biology: melatonin is released later, shifting the sleep cycle",
+          "match": [
+            "melatonin|hormone|biolog|body clock"
+          ]
+        },
+        {
+          "text": "Teens need 8–10 hours but school starts early",
+          "match": [
+            "early|school start|start early|eight|8"
+          ]
+        },
         {
           "text": "Later starts: more sleep, better attendance, fewer accidents",
-          "match": ["attendance|accident|crash|slept longer|sleep longer|more sleep"]
+          "match": [
+            "attendance|accident|crash|slept longer|sleep longer|more sleep"
+          ]
         },
-        {"text": "Practical challenges: buses, sport, parents' hours", "match": ["bus|sport|parent|challeng|difficult|practical"]},
-        {"text": "Recommendation: start no earlier than 8:30", "match": ["8:30|830|eight thirty|half past eight|recommend"]}
+        {
+          "text": "Practical challenges: buses, sport, parents' hours",
+          "match": [
+            "bus|sport|parent|challeng|difficult|practical"
+          ]
+        },
+        {
+          "text": "Recommendation: start no earlier than 8:30",
+          "match": [
+            "8:30|830|eight thirty|half past eight|recommend"
+          ]
+        }
       ],
       "model": "The lecture explained that teenagers struggle to wake up early mainly because of biology: melatonin is released later in adolescence, shifting their sleep cycle by up to two hours. When schools started later, students slept longer, attended more and had fewer car accidents. Although later starts create practical problems with buses, sport and parents' schedules, health organisations recommend secondary schools start no earlier than 8:30."
     },
@@ -59,11 +145,36 @@
       "accent": "en-US",
       "audioText": "Today's topic is biomimicry, which means solving human problems by copying designs found in nature. Living things have had millions of years of evolution to develop efficient solutions, so engineers increasingly study them for ideas. A famous example is Velcro, which was invented after an engineer noticed how burrs from a plant stuck to his dog's fur. Another is the nose of Japan's high-speed trains, which was redesigned to resemble the beak of a kingfisher. This reduced the loud boom the trains made when leaving tunnels and also cut their energy use. Researchers are also studying termite mounds, which stay cool in hot climates without air conditioning, to design more energy-efficient buildings. The key lesson is that nature can be a valuable source of tested, sustainable designs.",
       "keyPoints": [
-        {"text": "Topic: biomimicry, copying designs from nature", "match": ["biomimic|nature|natural"]},
-        {"text": "Evolution has produced efficient solutions", "match": ["evolution|evolv|million|efficient"]},
-        {"text": "Example: Velcro, inspired by plant burrs", "match": ["velcro|burr"]},
-        {"text": "Example: train nose modelled on a kingfisher's beak", "match": ["train|kingfisher|beak"]},
-        {"text": "Example: termite mounds for cooler buildings", "match": ["termite|building|cool"]}
+        {
+          "text": "Topic: biomimicry, copying designs from nature",
+          "match": [
+            "biomimic|nature|natural"
+          ]
+        },
+        {
+          "text": "Evolution has produced efficient solutions",
+          "match": [
+            "evolution|evolv|million|efficient"
+          ]
+        },
+        {
+          "text": "Example: Velcro, inspired by plant burrs",
+          "match": [
+            "velcro|burr"
+          ]
+        },
+        {
+          "text": "Example: train nose modelled on a kingfisher's beak",
+          "match": [
+            "train|kingfisher|beak"
+          ]
+        },
+        {
+          "text": "Example: termite mounds for cooler buildings",
+          "match": [
+            "termite|building|cool"
+          ]
+        }
       ],
       "model": "The lecture is about biomimicry, which means copying designs from nature to solve human problems, since evolution has produced efficient solutions. For example, Velcro was inspired by plant burrs, and Japanese high-speed trains were redesigned to resemble a kingfisher's beak, reducing noise and energy use. Termite mounds are also being studied to design cooler buildings. The speaker concludes that nature is a valuable source of sustainable designs."
     },
@@ -73,11 +184,36 @@
       "accent": "en-GB",
       "audioText": "Economists use the term 'public goods' for things that everyone can benefit from, whether or not they pay for them. A classic example is a lighthouse. Once it's built, every ship that passes can see its light, and it's impossible to stop a ship from benefiting just because it hasn't paid. This creates what's called the free-rider problem: if people can benefit without paying, many won't pay, and private companies have little reason to provide the service. That's why public goods such as national defence, street lighting and basic scientific research are usually funded through taxes. However, technology can change the picture. For example, television broadcasts were once public goods, but encryption allowed companies to charge subscribers, turning them into private products.",
       "keyPoints": [
-        {"text": "Topic: public goods benefit everyone, whether or not they pay", "match": ["public good"]},
-        {"text": "Example: a lighthouse", "match": ["lighthouse|ship"]},
-        {"text": "The free-rider problem", "match": ["free rider|free-rider|without paying|won't pay"]},
-        {"text": "So public goods are usually funded by taxes", "match": ["tax|government"]},
-        {"text": "Technology can turn them into private goods (TV encryption)", "match": ["technolog|television|encrypt|subscri"]}
+        {
+          "text": "Topic: public goods benefit everyone, whether or not they pay",
+          "match": [
+            "public good"
+          ]
+        },
+        {
+          "text": "Example: a lighthouse",
+          "match": [
+            "lighthouse|ship"
+          ]
+        },
+        {
+          "text": "The free-rider problem",
+          "match": [
+            "free rider|free-rider|without paying|won't pay"
+          ]
+        },
+        {
+          "text": "So public goods are usually funded by taxes",
+          "match": [
+            "tax|government"
+          ]
+        },
+        {
+          "text": "Technology can turn them into private goods (TV encryption)",
+          "match": [
+            "technolog|television|encrypt|subscri"
+          ]
+        }
       ],
       "model": "The speaker explains public goods, which everyone can benefit from whether or not they pay, using the example of a lighthouse that every passing ship can see. This causes the free-rider problem: many people won't pay, so private companies have little reason to provide them. Therefore, goods like defence and street lighting are funded through taxes. However, technology can change this, as encryption allowed television companies to charge subscribers."
     },
@@ -87,11 +223,37 @@
       "accent": "en-AU",
       "audioText": "Courts have traditionally placed great trust in eyewitnesses, but research over the past fifty years has shown that memory is far less reliable than we assume. Memory doesn't work like a video recording. Each time we recall an event, we reconstruct it, and details can change in the process. In classic experiments, people who watched a film of a car accident gave higher estimates of the cars' speed when asked how fast they were going when they 'smashed' into each other, rather than 'hit' each other. Some even remembered broken glass that wasn't there. Studies of wrongful convictions have found that mistaken eyewitness identification was a factor in many cases. As a result, police in many countries have changed their procedures, for example by making sure the officer running an identity parade doesn't know who the suspect is.",
       "keyPoints": [
-        {"text": "Topic: eyewitness memory is unreliable", "match": ["eyewitness|witness", "memor|reliab"]},
-        {"text": "Memory is reconstructed, not recorded like a video", "match": ["reconstruct|video"]},
-        {"text": "Experiment: 'smashed' versus 'hit' changed speed estimates", "match": ["smash|hit|speed|wording|glass"]},
-        {"text": "Mistaken identification led to wrongful convictions", "match": ["wrongful|convict|innocent|mistaken"]},
-        {"text": "Police have changed their procedures", "match": ["police|procedure|identity parade|line-up|lineup"]}
+        {
+          "text": "Topic: eyewitness memory is unreliable",
+          "match": [
+            "eyewitness|witness",
+            "memor|reliab"
+          ]
+        },
+        {
+          "text": "Memory is reconstructed, not recorded like a video",
+          "match": [
+            "reconstruct|video"
+          ]
+        },
+        {
+          "text": "Experiment: 'smashed' versus 'hit' changed speed estimates",
+          "match": [
+            "smash|hit|speed|wording|glass"
+          ]
+        },
+        {
+          "text": "Mistaken identification led to wrongful convictions",
+          "match": [
+            "wrongful|convict|innocent|mistaken"
+          ]
+        },
+        {
+          "text": "Police have changed their procedures",
+          "match": [
+            "police|procedure|identity parade|line-up|lineup"
+          ]
+        }
       ],
       "model": "The lecture explains that eyewitness memory is much less reliable than courts have assumed. Memory does not work like a video recording; we reconstruct events each time we recall them. In one experiment, people who heard the word 'smashed' rather than 'hit' estimated higher speeds and even remembered broken glass. Mistaken identification has contributed to many wrongful convictions, so police have changed their procedures, for example for identity parades."
     },
@@ -101,11 +263,37 @@
       "accent": "en-GB",
       "audioText": "In recent years, many urban planners have promoted the idea of the fifteen-minute city. The aim is for residents to be able to reach most of their daily needs, such as shops, schools, doctors, parks and workplaces, within a fifteen-minute walk or bike ride from home. Supporters argue this would reduce traffic and pollution, improve health by encouraging walking and cycling, and strengthen local communities. Paris is often cited as an example, having expanded its cycle lanes and turned some streets into spaces for pedestrians. Critics, however, worry that the idea is easier to achieve in dense, wealthy city centres than in suburbs, and that improving neighbourhoods can push up housing costs. So the challenge is to make these benefits available to everyone, not just to people who can already afford central locations.",
       "keyPoints": [
-        {"text": "Topic: the fifteen-minute city", "match": ["fifteen|15", "minute|city"]},
-        {"text": "Daily needs within a short walk or bike ride", "match": ["walk|bike|cycl|shop|school"]},
-        {"text": "Benefits: less traffic and pollution, better health, community", "match": ["traffic|pollution|health|communit"]},
-        {"text": "Example: Paris", "match": ["paris"]},
-        {"text": "Criticisms: harder in suburbs, rising housing costs", "match": ["suburb|housing|wealthy|critic"]}
+        {
+          "text": "Topic: the fifteen-minute city",
+          "match": [
+            "fifteen|15",
+            "minute|city"
+          ]
+        },
+        {
+          "text": "Daily needs within a short walk or bike ride",
+          "match": [
+            "walk|bike|cycl|shop|school"
+          ]
+        },
+        {
+          "text": "Benefits: less traffic and pollution, better health, community",
+          "match": [
+            "traffic|pollution|health|communit"
+          ]
+        },
+        {
+          "text": "Example: Paris",
+          "match": [
+            "paris"
+          ]
+        },
+        {
+          "text": "Criticisms: harder in suburbs, rising housing costs",
+          "match": [
+            "suburb|housing|wealthy|critic"
+          ]
+        }
       ],
       "model": "The speaker describes the fifteen-minute city, in which residents can reach shops, schools, doctors and workplaces within a short walk or bike ride. Supporters say it reduces traffic and pollution, improves health and strengthens communities, and Paris is a well-known example. However, critics argue it is easier in wealthy city centres than in suburbs and may raise housing costs, so the benefits must reach everyone."
     },
@@ -115,11 +303,37 @@
       "accent": "en-US",
       "audioText": "The Black Death, which swept across Europe in the mid-fourteenth century, killed somewhere between a third and a half of the population. Beyond the terrible human cost, it had lasting economic effects. With so many workers dead, labour suddenly became scarce, and the survivors found themselves in a much stronger bargaining position. In many regions, wages for farm workers and craftsmen rose significantly, and landowners struggled to find people to work their fields. Some rulers tried to fix wages at their old levels by law, but these laws were difficult to enforce and caused resentment, contributing to revolts such as the English Peasants' Revolt of 1381. Some historians argue that, over the long term, these changes helped to weaken the feudal system in western Europe.",
       "keyPoints": [
-        {"text": "The Black Death killed a third to a half of Europe's population", "match": ["black death|plague", "third|half|population"]},
-        {"text": "Labour became scarce", "match": ["labour|labor|worker|scarce|shortage"]},
-        {"text": "Wages rose", "match": ["wage|pay"]},
-        {"text": "Laws fixing wages caused resentment and revolts", "match": ["law|revolt|resentment|rebellion|peasant"]},
-        {"text": "The feudal system was weakened", "match": ["feudal"]}
+        {
+          "text": "The Black Death killed a third to a half of Europe's population",
+          "match": [
+            "black death|plague",
+            "third|half|population"
+          ]
+        },
+        {
+          "text": "Labour became scarce",
+          "match": [
+            "labour|labor|worker|scarce|shortage"
+          ]
+        },
+        {
+          "text": "Wages rose",
+          "match": [
+            "wage|pay"
+          ]
+        },
+        {
+          "text": "Laws fixing wages caused resentment and revolts",
+          "match": [
+            "law|revolt|resentment|rebellion|peasant"
+          ]
+        },
+        {
+          "text": "The feudal system was weakened",
+          "match": [
+            "feudal"
+          ]
+        }
       ],
       "model": "The lecture explains that the Black Death killed between a third and a half of Europe's population in the fourteenth century. As a result, labour became scarce and surviving workers could demand higher wages. Some rulers passed laws to keep wages low, but these were hard to enforce and led to resentment and revolts such as the Peasants' Revolt of 1381. In the long term, these changes helped weaken the feudal system."
     },
@@ -129,11 +343,38 @@
       "accent": "en-AU",
       "audioText": "Each of us carries trillions of microbes in our digestive system, a community known as the gut microbiome. For a long time, these bacteria were seen mainly as passengers, but we now know they play an active role in our health. They help to digest fibre that our own bodies can't break down, producing substances that nourish the cells lining the gut. They also train the immune system and help to protect us from harmful bacteria. Researchers have found links between the microbiome and conditions ranging from obesity to allergies, although it's often unclear which is the cause and which is the effect. Diet appears to be one of the strongest influences. People who eat a wide variety of plant foods tend to have a more diverse microbiome, which is generally considered healthier.",
       "keyPoints": [
-        {"text": "Topic: the gut microbiome, trillions of microbes", "match": ["microbiome|microb|bacteria", "gut|digest"]},
-        {"text": "They digest fibre", "match": ["fibre|fiber"]},
-        {"text": "They train the immune system and protect against harmful bacteria", "match": ["immun|protect"]},
-        {"text": "Linked to obesity and allergies, but cause and effect unclear", "match": ["obesity|allerg|unclear"]},
-        {"text": "A varied plant-based diet increases diversity", "match": ["diet|plant", "divers|variety|varied|different"]}
+        {
+          "text": "Topic: the gut microbiome, trillions of microbes",
+          "match": [
+            "microbiome|microb|bacteria",
+            "gut|digest"
+          ]
+        },
+        {
+          "text": "They digest fibre",
+          "match": [
+            "fibre|fiber"
+          ]
+        },
+        {
+          "text": "They train the immune system and protect against harmful bacteria",
+          "match": [
+            "immun|protect"
+          ]
+        },
+        {
+          "text": "Linked to obesity and allergies, but cause and effect unclear",
+          "match": [
+            "obesity|allerg|unclear"
+          ]
+        },
+        {
+          "text": "A varied plant-based diet increases diversity",
+          "match": [
+            "diet|plant",
+            "divers|variety|varied|different"
+          ]
+        }
       ],
       "model": "The lecture describes the gut microbiome, the trillions of microbes in our digestive system. Rather than being passengers, these bacteria help digest fibre, train the immune system and protect us from harmful bacteria. They have been linked to conditions such as obesity and allergies, although cause and effect are unclear. Diet is a major influence, and eating many different plant foods leads to a more diverse, healthier microbiome."
     },
@@ -143,13 +384,1894 @@
       "accent": "en-GB",
       "audioText": "It may seem natural that clocks across a whole country show the same time, but this is a fairly recent development. Until the nineteenth century, most towns kept their own local time, based on the position of the sun, so noon in one town might be several minutes different from noon in the next. This didn't matter much when travel was slow. The arrival of the railways changed everything. Train timetables became confusing when every station used a different time, so railway companies began to adopt a single standard time. In 1884, an international conference agreed to use Greenwich in London as the prime meridian, which laid the foundation for the system of time zones used around the world today.",
       "keyPoints": [
-        {"text": "Towns once kept their own local time, based on the sun", "match": ["local|town", "sun|noon"]},
-        {"text": "Railways made this confusing", "match": ["railway|train|timetable"]},
-        {"text": "Railway companies adopted a standard time", "match": ["standard|single"]},
-        {"text": "An 1884 conference chose Greenwich as the prime meridian", "match": ["1884|greenwich|meridian"]},
-        {"text": "This led to today's time zones", "match": ["time zone|zones"]}
+        {
+          "text": "Towns once kept their own local time, based on the sun",
+          "match": [
+            "local|town",
+            "sun|noon"
+          ]
+        },
+        {
+          "text": "Railways made this confusing",
+          "match": [
+            "railway|train|timetable"
+          ]
+        },
+        {
+          "text": "Railway companies adopted a standard time",
+          "match": [
+            "standard|single"
+          ]
+        },
+        {
+          "text": "An 1884 conference chose Greenwich as the prime meridian",
+          "match": [
+            "1884|greenwich|meridian"
+          ]
+        },
+        {
+          "text": "This led to today's time zones",
+          "match": [
+            "time zone|zones"
+          ]
+        }
       ],
       "model": "The speaker explains that standard time is a recent development. Until the nineteenth century, towns kept their own local time based on the sun. The arrival of railways made this confusing for timetables, so railway companies adopted a single standard time. In 1884, an international conference chose Greenwich as the prime meridian, which laid the foundation for today's system of time zones."
+    },
+    {
+      "id": "rl-011",
+      "title": "Why cities flood",
+      "accent": "en-US",
+      "audioText": "When a city floods, we usually blame the rain. But the same amount of rain that causes a disaster in a city may do nothing at all in a forest. The difference is the ground. In a forest, about half of the water sinks into the soil. In a city centre, where everything is covered with asphalt and concrete, it's often less than fifteen per cent. The rest runs into the drains, and when they're full, it runs into the streets. For a hundred years, engineers answered by building bigger pipes. Now several cities in China and Europe are trying something else. They want to become sponges. They replace asphalt with materials that let water through, they plant roofs, and they build parks that are allowed to turn into ponds after a storm. It's not enough for an extreme storm, as some of these cities have discovered. But for ordinary heavy rain it works, and the water can be used again later.",
+      "keyPoints": [
+        {
+          "text": "Topic: why cities flood",
+          "match": [
+            "flood",
+            "cit"
+          ]
+        },
+        {
+          "text": "In forests, water sinks into the soil",
+          "match": [
+            "forest|soil|sink|ground"
+          ]
+        },
+        {
+          "text": "In cities, asphalt and concrete stop it",
+          "match": [
+            "asphalt|concrete|covered"
+          ]
+        },
+        {
+          "text": "Bigger pipes were the traditional answer",
+          "match": [
+            "pipe|drain"
+          ]
+        },
+        {
+          "text": "Sponge cities use open surfaces, green roofs and parks",
+          "match": [
+            "sponge|roof|park"
+          ]
+        },
+        {
+          "text": "It works for normal storms but not extreme ones",
+          "match": [
+            "extreme|ordinary|not enough|normal"
+          ]
+        }
+      ],
+      "model": "The lecture explained why cities flood. In a forest, half of the rain sinks into the soil, but in cities, asphalt and concrete prevent this, so the water fills the drains and then the streets. Engineers used to build bigger pipes. Now some cities want to work like sponges, with open surfaces, green roofs and parks that can hold water. This isn't enough for extreme storms, but it works for ordinary heavy rain."
+    },
+    {
+      "id": "rl-012",
+      "title": "The story of the barcode",
+      "accent": "en-AU",
+      "audioText": "On the twenty-sixth of June 1974, a supermarket cashier in Ohio moved a packet of chewing gum across a scanner, and the first product with a barcode was sold. The idea was much older. Its inventor, Joseph Woodland, had been sitting on a beach in 1949, thinking about Morse code. He drew dots and dashes in the sand and then pulled his fingers downwards, so that they became thick and thin lines. He was twenty-five years too early, because the computers and lasers that could read them didn't exist yet. When they did, shops hesitated. The equipment was expensive, and customers feared that they'd be cheated without prices on the products. What convinced the shops wasn't speed at the till. It was information. For the first time, they knew exactly what had been sold, at what time and in which shop. Today, around ten billion barcodes are scanned every day, and the small supplier lives or dies by what they say.",
+      "keyPoints": [
+        {
+          "text": "Topic: the history of the barcode",
+          "match": [
+            "barcode|bar code"
+          ]
+        },
+        {
+          "text": "First used in 1974 in a supermarket",
+          "match": [
+            "1974|supermarket|chewing gum|ohio"
+          ]
+        },
+        {
+          "text": "Woodland had the idea on a beach, based on Morse code",
+          "match": [
+            "beach|morse|sand|woodland"
+          ]
+        },
+        {
+          "text": "The technology to read it did not exist yet",
+          "match": [
+            "computer|laser|too early|technology|not exist"
+          ]
+        },
+        {
+          "text": "Shops and customers hesitated",
+          "match": [
+            "hesitat|expensive|fear|price"
+          ]
+        },
+        {
+          "text": "The real advantage was information about sales",
+          "match": [
+            "information|sold|data|know"
+          ]
+        }
+      ],
+      "model": "The speaker told the history of the barcode. It was first used in an American supermarket in 1974, but Joseph Woodland had the idea in 1949, when he drew Morse code in the sand on a beach. The computers and lasers needed to read it didn't exist yet. Shops hesitated because the equipment was expensive, and customers were afraid of being cheated. The real advantage was information, because shops knew exactly what had been sold."
+    },
+    {
+      "id": "rl-013",
+      "title": "The invention of the pencil",
+      "accent": "en-GB",
+      "audioText": "Today I'd like to talk about an object that you probably have in your bag: the pencil. Around the year 1560, a huge deposit of very pure graphite was found in the north of England. Local farmers used it to mark their sheep, and people soon noticed that it was excellent for writing and drawing. Because it looked like lead, it was called black lead, and we still speak of the lead in a pencil, although there isn't any. For a long time, England controlled the supply. During the wars of the 1790s, France was cut off, so an officer called Conté found a solution. He mixed poor graphite powder with clay and baked it. By changing the amount of clay, he could make the pencil harder or softer. That's still how pencils are made today.",
+      "keyPoints": [
+        {
+          "text": "Topic: the history of the pencil",
+          "match": [
+            "pencil"
+          ]
+        },
+        {
+          "text": "Pure graphite was found in England in the 16th century",
+          "match": [
+            "graphite",
+            "england|english|found|discover"
+          ]
+        },
+        {
+          "text": "It was mistaken for lead",
+          "match": [
+            "lead"
+          ]
+        },
+        {
+          "text": "France was cut off during war",
+          "match": [
+            "france|french",
+            "war|cut off|supply"
+          ]
+        },
+        {
+          "text": "Conté mixed graphite with clay",
+          "match": [
+            "clay",
+            "mix|graphite|bake"
+          ]
+        },
+        {
+          "text": "The amount of clay makes it harder or softer; still used today",
+          "match": [
+            "hard|soft|still|today"
+          ]
+        }
+      ],
+      "model": "The lecture was about the history of the pencil. Pure graphite was discovered in England around 1560 and was used to mark sheep. People confused it with lead, which explains the name we still use. When France was cut off from the supply during a war, Conté mixed graphite powder with clay and baked it. The amount of clay makes a pencil harder or softer, and this method is still used today."
+    },
+    {
+      "id": "rl-014",
+      "title": "Deserts are growing",
+      "accent": "en-US",
+      "audioText": "When we hear the word desertification, we imagine sand dunes slowly covering villages. That does happen, but it's the exception. In most cases, land turns into desert from the inside, in patches, because it's been used too heavily. Farmers keep too many animals, or they cut down trees for firewood, or they stop letting fields rest between harvests. The soil loses its cover, and wind and rain carry it away. Drought makes things worse, but it's rarely the only cause. The good news is that the process can often be reversed. In Niger, farmers have protected the shoots that grow naturally from old tree roots, instead of planting new trees. In twenty years, they've brought back around two hundred million trees. The harvests have improved, and it has cost almost nothing. Sometimes the cheapest method is the best one.",
+      "keyPoints": [
+        {
+          "text": "Topic: desertification",
+          "match": [
+            "desert"
+          ]
+        },
+        {
+          "text": "It is mostly caused by overuse, not moving sand",
+          "match": [
+            "overus|too heavily|too many|animals|heavy use|human"
+          ]
+        },
+        {
+          "text": "Trees are cut and the soil is lost",
+          "match": [
+            "soil|trees",
+            "lost|lose|cut|wind|rain|carried"
+          ]
+        },
+        {
+          "text": "Drought makes it worse",
+          "match": [
+            "drought|dry"
+          ]
+        },
+        {
+          "text": "Niger: farmers protected natural shoots",
+          "match": [
+            "niger|farmers",
+            "protect|shoots|roots|trees"
+          ]
+        },
+        {
+          "text": "Conclusion: it can be reversed cheaply",
+          "match": [
+            "revers|cheap|almost nothing|low cost|inexpensive"
+          ]
+        }
+      ],
+      "model": "The speaker explained desertification. Most land doesn't turn into desert because of moving sand, but because it's used too heavily. Too many animals and the cutting of trees leave the soil without cover, so wind and rain carry it away, and drought makes this worse. However, the process can be reversed. In Niger, farmers protected shoots from old tree roots and brought back about two hundred million trees very cheaply."
+    },
+    {
+      "id": "rl-015",
+      "title": "Why we yawn",
+      "accent": "en-AU",
+      "audioText": "Why do we yawn? For a long time, the textbook answer was that yawning brings more oxygen to the brain. It sounds convincing, but experiments in the 1980s showed that it's wrong. People who breathed air with extra oxygen yawned just as much as everybody else. A newer idea is that yawning cools the brain. When you take a deep breath and stretch your jaw, blood flow increases and cooler air enters. In one study, people who held a cold pack against their forehead hardly yawned at all. Then there's the question of why it's contagious. Seeing, hearing or even reading about a yawn can start one. This seems to be linked to social connection, since we catch yawns more easily from family and friends than from strangers. So if you're yawning now, please don't worry. I'll take it as a compliment.",
+      "keyPoints": [
+        {
+          "text": "Topic: why people yawn",
+          "match": [
+            "yawn"
+          ]
+        },
+        {
+          "text": "The oxygen theory was shown to be wrong",
+          "match": [
+            "oxygen",
+            "wrong|not|disprov|false|reject"
+          ]
+        },
+        {
+          "text": "A newer theory: yawning cools the brain",
+          "match": [
+            "cool",
+            "brain"
+          ]
+        },
+        {
+          "text": "Evidence: a cold pack reduced yawning",
+          "match": [
+            "cold pack|cold|forehead"
+          ]
+        },
+        {
+          "text": "Yawning is contagious",
+          "match": [
+            "contagious|catch|spread|copy|seeing"
+          ]
+        },
+        {
+          "text": "We catch it more from people close to us",
+          "match": [
+            "family|friend|social|close"
+          ]
+        }
+      ],
+      "model": "The lecture discussed why people yawn. The old theory said that yawning brings oxygen to the brain, but experiments showed that this is wrong. A newer theory suggests that it cools the brain, and people with a cold pack on their forehead hardly yawned. Yawning is also contagious. We catch it more easily from family and friends than from strangers, so it seems to be linked to social connection."
+    },
+    {
+      "id": "rl-016",
+      "title": "The economics of queues for new products",
+      "accent": "en-GB",
+      "audioText": "Every year, when a new phone is released, people queue outside the shops all night. Economists find this puzzling. The company could simply raise the price until the queue disappeared, and earn more money. Why doesn't it? One reason is publicity. A long queue appears on the news, and that's free advertising. A second reason is fairness. Customers accept waiting, but they get angry when a company raises prices because demand is high. They remember it, and they may not come back. There's a third explanation. The people in the queue aren't only buying a phone. They're buying an experience, and a story that they can tell. What looks like bad planning may therefore be very clever. Next time you see a queue, ask yourself who's benefiting from it. It's usually not just the people at the front.",
+      "keyPoints": [
+        {
+          "text": "Topic: why companies allow queues for new products",
+          "match": [
+            "queue|line|wait",
+            "product|phone|compan"
+          ]
+        },
+        {
+          "text": "They could raise the price instead",
+          "match": [
+            "price",
+            "rais|higher|increas"
+          ]
+        },
+        {
+          "text": "Queues bring free publicity",
+          "match": [
+            "publicity|advertis|news"
+          ]
+        },
+        {
+          "text": "Customers see high prices as unfair",
+          "match": [
+            "unfair|fair|angry"
+          ]
+        },
+        {
+          "text": "Waiting is an experience for buyers",
+          "match": [
+            "experience|story"
+          ]
+        },
+        {
+          "text": "Conclusion: queues may be deliberate and clever",
+          "match": [
+            "clever|deliberate|benefit|plan"
+          ]
+        }
+      ],
+      "model": "The speaker asked why companies allow long queues when a new phone is released, although they could raise the price. First, queues bring free publicity on the news. Second, customers accept waiting but think that higher prices are unfair, and they may not come back. Third, the queue is an experience that people like to talk about. Therefore, what looks like bad planning may be clever and benefits the company."
+    },
+    {
+      "id": "rl-017",
+      "title": "The language of bees",
+      "accent": "en-US",
+      "audioText": "In the 1940s, the Austrian scientist Karl von Frisch made a remarkable claim. He said that honeybees could tell each other where to find food, and that they did it by dancing. When a bee finds a good source of nectar, she returns to the hive and runs in a straight line while shaking her body. Then she circles back and repeats it. The angle of the line shows the direction of the food in relation to the sun. The length of the run shows the distance. Other bees follow her closely in the dark, and then they fly straight to the flowers. Many scientists didn't believe it at first. It was finally confirmed with tiny radar devices attached to the bees. Von Frisch shared the Nobel Prize in 1973. It was a lesson for all of us, that complex communication doesn't require a large brain.",
+      "keyPoints": [
+        {
+          "text": "Topic: how bees communicate by dancing",
+          "match": [
+            "bee",
+            "danc"
+          ]
+        },
+        {
+          "text": "They tell others where food is",
+          "match": [
+            "food|nectar|flowers"
+          ]
+        },
+        {
+          "text": "The angle shows the direction relative to the sun",
+          "match": [
+            "direction|angle|sun"
+          ]
+        },
+        {
+          "text": "The length of the run shows the distance",
+          "match": [
+            "distance|length|how far"
+          ]
+        },
+        {
+          "text": "Other scientists doubted it until it was confirmed",
+          "match": [
+            "doubt|confirm|radar|proved|didn't believe"
+          ]
+        },
+        {
+          "text": "Conclusion: complex communication without a large brain",
+          "match": [
+            "brain|complex|small"
+          ]
+        }
+      ],
+      "model": "The lecture described how honeybees communicate. Karl von Frisch discovered that a bee that has found food dances in the hive. The angle of her dance shows the direction in relation to the sun, and the length of the run shows the distance. Many scientists doubted this until it was confirmed with radar, and von Frisch won the Nobel Prize. It shows that complex communication doesn't require a large brain."
+    },
+    {
+      "id": "rl-018",
+      "title": "Green spaces and health",
+      "accent": "en-AU",
+      "audioText": "Doctors have suspected for a long time that green spaces are good for us, but proving it isn't easy. People who live near parks are often richer, and richer people tend to be healthier anyway. One famous study avoided this problem. In the 1980s, Roger Ulrich compared hospital patients who'd had the same operation. Some had a window facing trees, and others faced a brick wall. The patients with a view of trees went home earlier and needed less pain medicine. Since then, larger studies have taken income into account, and they still find benefits, especially for mental health. It's not completely clear why. Trees clean the air a little, and parks invite us to walk and to meet people. Perhaps it's simply that nature gives a tired mind a rest. Whatever the reason, city planners should treat parks as a health service and not as decoration.",
+      "keyPoints": [
+        {
+          "text": "Topic: green spaces and health",
+          "match": [
+            "green|park|nature|trees",
+            "health"
+          ]
+        },
+        {
+          "text": "Proof is difficult because richer people live near parks",
+          "match": [
+            "rich|income|wealth|difficult|proof|prove"
+          ]
+        },
+        {
+          "text": "Hospital study: patients with a view of trees recovered faster",
+          "match": [
+            "hospital|patient",
+            "tree|view|window|faster|earlier"
+          ]
+        },
+        {
+          "text": "Larger studies confirm benefits for mental health",
+          "match": [
+            "mental|larger|stud"
+          ]
+        },
+        {
+          "text": "Possible reasons: air, walking, meeting people, rest",
+          "match": [
+            "air|walk|meet|rest|reason"
+          ]
+        },
+        {
+          "text": "Conclusion: planners should treat parks as a health service",
+          "match": [
+            "planner|city|service|important"
+          ]
+        }
+      ],
+      "model": "The speaker talked about green spaces and health. Proof is difficult, because people near parks are often richer. However, a hospital study found that patients with a view of trees recovered faster and needed less medicine than those facing a wall. Larger studies confirm the benefits, especially for mental health. Possible reasons are cleaner air, walking and meeting people. City planners should therefore treat parks as a health service."
+    },
+    {
+      "id": "rl-019",
+      "title": "The rise of the bicycle",
+      "accent": "en-GB",
+      "audioText": "In the 1890s, the bicycle changed everyday life in ways that nobody had expected. Earlier models had an enormous front wheel, and they were dangerous and expensive. Then came the so-called safety bicycle, with two wheels of the same size, a chain and air-filled tyres. It was comfortable, and after a few years ordinary workers could afford it. Suddenly people could live further from the factory, or find a partner in another village. For women, the effect was even greater. A bicycle allowed them to travel alone, and long, heavy skirts gave way to more practical clothes. One American campaigner said that it had done more for women than anything else in the world. Cyclists also demanded better roads, long before there were cars. So when the first motorists appeared, the smooth roads that they enjoyed had been won by cyclists.",
+      "keyPoints": [
+        {
+          "text": "Topic: the social effect of the bicycle",
+          "match": [
+            "bicycle|bike|cycl"
+          ]
+        },
+        {
+          "text": "Early models were dangerous and expensive",
+          "match": [
+            "dangerous|expensive|large|front wheel"
+          ]
+        },
+        {
+          "text": "The safety bicycle was comfortable and affordable",
+          "match": [
+            "safety|afford|comfortable|cheap"
+          ]
+        },
+        {
+          "text": "Workers could live further away",
+          "match": [
+            "worker|travel|further|village|factory"
+          ]
+        },
+        {
+          "text": "Women gained freedom",
+          "match": [
+            "women",
+            "free|alone|independen|clothes|travel"
+          ]
+        },
+        {
+          "text": "Cyclists fought for better roads",
+          "match": [
+            "road"
+          ]
+        }
+      ],
+      "model": "The lecture was about how the bicycle changed society. Early bicycles were dangerous and expensive, but the safety bicycle of the 1890s was comfortable and became affordable. Workers could live further from their factory, and women gained freedom because they could travel alone and wear more practical clothes. Cyclists also demanded better roads, so the first car drivers benefited from something that cyclists had achieved."
+    },
+    {
+      "id": "rl-020",
+      "title": "Antibiotic resistance",
+      "accent": "en-US",
+      "audioText": "Antibiotics are among the greatest successes of medicine, but they're losing their power. Every time we use an antibiotic, most of the bacteria die, but a few that happen to be resistant may survive and multiply. It's evolution, happening within days. We've made the problem worse in two ways. People take antibiotics for colds, which are caused by viruses, so the medicine can't help. And in many countries, they're given to healthy farm animals. Meanwhile, very few new antibiotics are being developed. The reason is economic. A company earns little from a drug that patients take for one week and that doctors try to use as rarely as possible. Some governments are now testing a new idea. They pay companies a fixed sum every year, like a subscription, however much of the drug is used. In the meantime, each of us can help by using antibiotics only when they're really needed.",
+      "keyPoints": [
+        {
+          "text": "Topic: antibiotic resistance",
+          "match": [
+            "antibiotic",
+            "resist|power|effect"
+          ]
+        },
+        {
+          "text": "Resistant bacteria survive and multiply",
+          "match": [
+            "bacteria",
+            "surviv|multipl|spread"
+          ]
+        },
+        {
+          "text": "Misuse for colds and in farm animals",
+          "match": [
+            "cold|virus|animal|farm|misuse|overuse"
+          ]
+        },
+        {
+          "text": "Few new drugs, because they earn little",
+          "match": [
+            "new",
+            "earn|profit|money|economic|develop|companies"
+          ]
+        },
+        {
+          "text": "Governments test paying a fixed sum",
+          "match": [
+            "government|subscription|fixed"
+          ]
+        },
+        {
+          "text": "Conclusion: use them only when needed",
+          "match": [
+            "only when|need|careful|necessary"
+          ]
+        }
+      ],
+      "model": "The speaker discussed antibiotic resistance. When antibiotics are used, resistant bacteria survive and multiply. The problem is made worse because people take them for colds, which are caused by viruses, and because they are given to healthy farm animals. Few new drugs are developed, since companies earn little from them, so some governments are paying a fixed yearly sum. We should use antibiotics only when they're really needed."
+    },
+    {
+      "id": "rl-021",
+      "title": "The great library of Alexandria",
+      "accent": "en-AU",
+      "audioText": "Most of us have heard that the great library of Alexandria, with all the knowledge of the ancient world, was destroyed in a single terrible fire. It's a dramatic story, but the truth is slower and sadder. The library was founded in the third century BC, and its rulers were so keen to collect books that ships arriving in the harbour were searched for scrolls. These were copied, and sometimes the owners only got the copy back. Some books were probably lost in a fire during Julius Caesar's war, but the library survived. What really killed it was neglect. Later rulers lost interest, scholars were sent away, and there was no money to copy old scrolls, which fall apart after a few generations. So there may not have been a single villain. Knowledge isn't only lost in flames. It disappears when no one pays to look after it.",
+      "keyPoints": [
+        {
+          "text": "Topic: the library of Alexandria",
+          "match": [
+            "library",
+            "alexandria|ancient"
+          ]
+        },
+        {
+          "text": "The popular story is a single fire",
+          "match": [
+            "fire"
+          ]
+        },
+        {
+          "text": "The rulers collected scrolls from ships",
+          "match": [
+            "ship|collect|copied|scroll"
+          ]
+        },
+        {
+          "text": "Some books were lost under Caesar, but the library survived",
+          "match": [
+            "caesar|war|surviv|some"
+          ]
+        },
+        {
+          "text": "The real cause was neglect and lack of money",
+          "match": [
+            "neglect|money|interest|lack"
+          ]
+        },
+        {
+          "text": "Conclusion: knowledge must be looked after",
+          "match": [
+            "knowledge",
+            "look after|maintain|pay|care|preserv|lost"
+          ]
+        }
+      ],
+      "model": "The lecture was about the great library of Alexandria. Many people believe that it was destroyed in a single fire, but this isn't accurate. Its rulers collected scrolls, even from ships in the harbour. Some books were lost during Caesar's war, but the library survived. The real cause of its end was neglect, because later rulers lost interest and didn't pay for copies. Knowledge is lost when nobody looks after it."
+    },
+    {
+      "id": "rl-022",
+      "title": "How memory champions train",
+      "accent": "en-GB",
+      "audioText": "Memory champions can learn the order of a pack of cards in under twenty seconds. You might think that they were born with special brains. But when researchers scanned them, they found nothing unusual about the size or structure of their brains. What was different was the way they used them. During the task, areas for finding your way around became active. The champions were using a technique that's more than two thousand years old. You imagine a place you know well, like your home, and you put the things you want to remember along a route, preferably in strange and funny pictures. Later you walk through the house in your mind and collect them. In a follow-up study, ordinary people who practised this for forty days more than doubled the number of words they could remember. So an excellent memory is less a gift than a skill, and that should encourage everyone who's preparing for an exam.",
+      "keyPoints": [
+        {
+          "text": "Topic: how memory champions remember",
+          "match": [
+            "memory"
+          ]
+        },
+        {
+          "text": "Their brains are not unusual",
+          "match": [
+            "brain",
+            "not|normal|ordinary|nothing|unusual|same"
+          ]
+        },
+        {
+          "text": "They use areas for finding the way",
+          "match": [
+            "way|route|navigat|place|location"
+          ]
+        },
+        {
+          "text": "The technique: placing items along a familiar route",
+          "match": [
+            "imagin|place|route|house|home|picture"
+          ]
+        },
+        {
+          "text": "Ordinary people doubled their results after 40 days",
+          "match": [
+            "doubl|forty|40|practis|practic|train"
+          ]
+        },
+        {
+          "text": "Conclusion: memory is a skill, not a gift",
+          "match": [
+            "skill|learn|not a gift|anyone|everyone"
+          ]
+        }
+      ],
+      "model": "The speaker talked about memory champions. Researchers found that their brains are not unusual, but that they use areas for finding their way. Their technique is very old: they imagine a familiar place and put the things they want to remember along a route as strange pictures. Ordinary people who practised this for forty days doubled their results. A good memory is therefore a skill that everyone can learn."
+    },
+    {
+      "id": "rl-023",
+      "title": "Deep sea vents",
+      "accent": "en-US",
+      "audioText": "In 1977, scientists in a small submarine were exploring the sea floor near the Galapagos Islands. They were looking for hot springs, and they found them. What they hadn't expected was the life around them. In total darkness, more than two thousand metres down, there were giant worms, clams and white crabs. Until then, every textbook had said that all life depends on sunlight, because plants are at the beginning of every food chain. Here there was no light at all. Instead, bacteria were using chemicals from the hot water as a source of energy, and the other animals were living on the bacteria, or even with the bacteria inside their bodies. The discovery changed two fields at once. Some scientists now think that life on Earth may have begun in such places. Others are looking for life on distant moons that have oceans under their ice.",
+      "keyPoints": [
+        {
+          "text": "Topic: life around hot springs in the deep sea",
+          "match": [
+            "deep|sea floor|ocean",
+            "life|spring|vent|animals"
+          ]
+        },
+        {
+          "text": "Discovered in 1977 near the Galapagos",
+          "match": [
+            "1977|galapagos|submarine"
+          ]
+        },
+        {
+          "text": "Giant worms, clams and crabs lived in darkness",
+          "match": [
+            "worm|clam|crab|dark"
+          ]
+        },
+        {
+          "text": "It was believed that all life needs sunlight",
+          "match": [
+            "sunlight|light|sun"
+          ]
+        },
+        {
+          "text": "Bacteria use chemicals for energy",
+          "match": [
+            "bacteria",
+            "chemical|energy"
+          ]
+        },
+        {
+          "text": "Importance: origin of life and life on other moons",
+          "match": [
+            "began|origin|moon|begin|other planets"
+          ]
+        }
+      ],
+      "model": "The lecture described a discovery made near the Galapagos Islands in 1977. Scientists found giant worms, clams and crabs around hot springs on the dark sea floor. Until then, people had believed that all life depends on sunlight. Here, bacteria use chemicals from the hot water for energy, and other animals live on them. The discovery suggests that life may have begun there and could exist on distant moons."
+    },
+    {
+      "id": "rl-024",
+      "title": "Open offices",
+      "accent": "en-AU",
+      "audioText": "Open-plan offices were supposed to make people talk to each other. Remove the walls, the argument went, and ideas will flow. They also save money, which may have been the more important reason. In 2018, two researchers at Harvard tested the idea. They followed employees of two large companies before and after they moved into open offices, using small sensors that recorded when people spoke to each other. The result was the opposite of what managers expected. Face-to-face conversation fell by about seventy per cent, and emails increased. Why? When everyone can see and hear you, you protect yourself. You put on headphones, you look at your screen, and you send a message to somebody sitting five metres away. I don't conclude that we all need a private office. The best solution seems to be a choice of spaces, some for talking and some for quiet work.",
+      "keyPoints": [
+        {
+          "text": "Topic: open-plan offices",
+          "match": [
+            "open",
+            "office"
+          ]
+        },
+        {
+          "text": "They were meant to increase communication",
+          "match": [
+            "communicat|talk|ideas|conversation"
+          ]
+        },
+        {
+          "text": "They also save money",
+          "match": [
+            "money|save|cheap|cost"
+          ]
+        },
+        {
+          "text": "Study with sensors: conversation fell by about 70%",
+          "match": [
+            "70|seventy|fell|less|dropped|decreas"
+          ]
+        },
+        {
+          "text": "People protect themselves with headphones and emails",
+          "match": [
+            "headphone|email|protect|message"
+          ]
+        },
+        {
+          "text": "Conclusion: a choice of different spaces",
+          "match": [
+            "choice|different|spaces|quiet|mix"
+          ]
+        }
+      ],
+      "model": "The speaker talked about open-plan offices, which were supposed to improve communication and also save money. In a Harvard study, sensors showed that face-to-face conversation fell by about seventy percent after the move, while the number of emails increased. People protect themselves by wearing headphones and looking at their screens. The speaker concluded that the best solution is a choice of spaces, some for talking and others for quiet work."
+    },
+    {
+      "id": "rl-025",
+      "title": "Volcanoes and climate",
+      "accent": "en-GB",
+      "audioText": "In April 1815, a volcano called Tambora erupted in what is now Indonesia. It was the largest eruption in recorded history. The local effects were terrible, with tens of thousands of deaths. But the strangest effects came a year later, on the other side of the world. The volcano had thrown huge amounts of sulphur into the upper atmosphere, where it formed a thin veil that reflected sunlight. In Europe and North America, 1816 became known as the year without a summer. Snow fell in June, harvests failed, and the price of bread rose so sharply that there were riots. Thousands of families left for new regions. Meanwhile, a group of writers on holiday in Switzerland were kept indoors by the rain and decided to invent ghost stories. One of them was Mary Shelley, and her story was Frankenstein. It shows how closely nature, politics and even literature can be connected.",
+      "keyPoints": [
+        {
+          "text": "Topic: the eruption of Tambora and its effects",
+          "match": [
+            "volcan|eruption|erupt|tambora"
+          ]
+        },
+        {
+          "text": "It happened in 1815 in Indonesia and killed many",
+          "match": [
+            "1815|indonesia|death|killed|largest"
+          ]
+        },
+        {
+          "text": "Sulphur in the atmosphere reflected sunlight",
+          "match": [
+            "sulphur|sulfur|atmosphere|sunlight"
+          ]
+        },
+        {
+          "text": "1816 was a year without a summer",
+          "match": [
+            "summer|1816|cold|snow"
+          ]
+        },
+        {
+          "text": "Harvests failed and prices rose",
+          "match": [
+            "harvest|food|bread|price"
+          ]
+        },
+        {
+          "text": "It led to Frankenstein",
+          "match": [
+            "frankenstein|shelley|stor|literature|writer"
+          ]
+        }
+      ],
+      "model": "The lecture was about the eruption of Tambora in 1815, the largest in recorded history. It killed tens of thousands of people in Indonesia, and sulphur in the atmosphere reflected sunlight around the world. The following year had no summer in Europe and North America. Harvests failed, and bread became expensive. Bad weather also kept writers indoors in Switzerland, where Mary Shelley invented Frankenstein. Nature, politics and literature can be closely connected."
+    },
+    {
+      "id": "rl-026",
+      "title": "Second-hand clothes",
+      "accent": "en-US",
+      "audioText": "Second-hand clothing used to carry a certain stigma. You wore your older brother's jacket because your parents couldn't afford a new one. Today it's fashionable, and the market is growing several times faster than that for new clothes. Three things have changed. First, apps have made it easy. You can sell a pair of shoes from your sofa in five minutes. Second, young buyers worry about the environment, and they know how much water and energy new clothes require. Third, they want to look different from everybody else. All this sounds like good news, but I'd like to add a warning. Some research suggests that people who buy second-hand don't buy less. They buy more, because it's cheap and they feel good about it. A used shirt only helps the planet if it replaces a new one. If it's simply the tenth shirt in the cupboard, nothing has been gained.",
+      "keyPoints": [
+        {
+          "text": "Topic: the growth of second-hand clothes",
+          "match": [
+            "second-hand|second hand|used",
+            "cloth"
+          ]
+        },
+        {
+          "text": "They used to have a bad image, now fashionable",
+          "match": [
+            "fashion|stigma|image|poor|popular"
+          ]
+        },
+        {
+          "text": "Apps make buying and selling easy",
+          "match": [
+            "app|online|easy"
+          ]
+        },
+        {
+          "text": "Young buyers care about the environment and style",
+          "match": [
+            "environment|planet|different|unique"
+          ]
+        },
+        {
+          "text": "Warning: people may buy more",
+          "match": [
+            "more",
+            "buy|bought"
+          ]
+        },
+        {
+          "text": "Conclusion: it helps only if it replaces something new",
+          "match": [
+            "replac|instead of|only if|only help"
+          ]
+        }
+      ],
+      "model": "The speaker discussed the growing market for second-hand clothes. In the past they had a poor image, but now they are fashionable. Apps make it easy to sell them, and young buyers care about the environment and want to look different. However, the speaker gave a warning: some people buy more because used clothes are cheap. They only help the planet if they replace new ones."
+    },
+    {
+      "id": "rl-027",
+      "title": "The smell of rain",
+      "accent": "en-AU",
+      "audioText": "Many people love the smell of rain after a long dry period. It even has a name, petrichor, which was invented by two Australian scientists in 1964. They found that plants release oils during dry weather, and that these oils collect in rocks and soil. When the rain comes, they're released into the air. There's a second part to the smell, produced by bacteria in the soil. It's called geosmin, and human noses are incredibly sensitive to it. We can detect a few drops in a swimming pool. Why should that be? One theory is that our ancestors depended on rain for water and food, so that a good nose for it was useful. Recently, researchers filmed raindrops with high-speed cameras. They saw that each drop traps tiny bubbles of air, which rise and burst like the bubbles in a glass of lemonade and throw the scent into the wind.",
+      "keyPoints": [
+        {
+          "text": "Topic: the smell of rain",
+          "match": [
+            "smell|scent",
+            "rain"
+          ]
+        },
+        {
+          "text": "Plants release oils that collect in soil and rocks",
+          "match": [
+            "oil",
+            "plant|soil|rock"
+          ]
+        },
+        {
+          "text": "Bacteria produce geosmin",
+          "match": [
+            "bacteria|geosmin"
+          ]
+        },
+        {
+          "text": "Humans are very sensitive to it",
+          "match": [
+            "sensitive|detect|nose"
+          ]
+        },
+        {
+          "text": "Possible reason: our ancestors needed rain",
+          "match": [
+            "ancestor|water|surviv|food"
+          ]
+        },
+        {
+          "text": "High-speed cameras showed bubbles",
+          "match": [
+            "bubble|camera|film"
+          ]
+        }
+      ],
+      "model": "The lecture explained the smell of rain. During dry weather, plants release oils that collect in the soil and are freed by rain. Bacteria in the soil also produce a substance called geosmin, and the human nose is extremely sensitive to it, perhaps because our ancestors depended on rain. High-speed cameras have shown that raindrops trap tiny bubbles of air, which burst and throw the scent into the air."
+    },
+    {
+      "id": "rl-028",
+      "title": "Why do we procrastinate?",
+      "accent": "en-GB",
+      "audioText": "We all put things off, and we usually call it laziness or bad time management. Psychologists disagree. Procrastination, they say, is a problem with emotions and not with time. We avoid a task because it makes us feel bored, anxious or stupid. Watching a funny video brings instant relief, and that relief is a reward, so we do it again the next time. The price comes later, in the form of stress and guilt, which make the task feel even worse. If that's true, then buying a better calendar won't help much. What does help is to make the first step tiny. Don't write the essay, just open the document and write one bad sentence. And, surprisingly, it helps to forgive yourself. Students who forgave themselves for putting off their work before the first exam started earlier before the second one. Being angry with yourself simply adds another bad feeling to avoid.",
+      "keyPoints": [
+        {
+          "text": "Topic: procrastination, or putting things off",
+          "match": [
+            "procrastinat|put off|putting|delay"
+          ]
+        },
+        {
+          "text": "It is an emotional problem, not laziness",
+          "match": [
+            "emotion|feeling",
+            "not|lazi|time"
+          ]
+        },
+        {
+          "text": "Avoiding the task brings quick relief",
+          "match": [
+            "relief|reward|avoid|instant"
+          ]
+        },
+        {
+          "text": "Later there is stress and guilt",
+          "match": [
+            "stress|guilt|worse"
+          ]
+        },
+        {
+          "text": "Advice: make the first step very small",
+          "match": [
+            "small|tiny|first step"
+          ]
+        },
+        {
+          "text": "Advice: forgive yourself",
+          "match": [
+            "forgiv"
+          ]
+        }
+      ],
+      "model": "The speaker explained why people procrastinate. Psychologists see it as a problem with emotions, not with laziness or time management. We avoid tasks that make us feel bored or anxious, and this brings quick relief, but stress and guilt follow later. The speaker recommended making the first step very small, such as writing one sentence, and forgiving yourself, because students who did so started earlier the next time."
+    },
+    {
+      "id": "rl-029",
+      "title": "Building with earth",
+      "accent": "en-US",
+      "audioText": "About a third of the world's population lives in houses made of earth. We often think of mud buildings as primitive and temporary, yet parts of the Great Wall of China and whole towns in Yemen were built from earth, and some of them are hundreds of years old. The material has real advantages. It's usually available on the site, so it doesn't have to be transported. It needs very little energy, while the production of cement is responsible for about eight per cent of the world's carbon emissions. And thick earth walls keep rooms cool by day and warm at night. The enemy is water. An earth house needs a good roof and a dry foundation, and its walls have to be repaired regularly. Modern architects are solving this by adding a small amount of cement or lime. The bigger obstacle may be in our heads, because many people still connect earth with poverty.",
+      "keyPoints": [
+        {
+          "text": "Topic: building with earth",
+          "match": [
+            "earth|mud",
+            "build|house"
+          ]
+        },
+        {
+          "text": "A third of people live in such houses; some are very old",
+          "match": [
+            "third|old|hundreds|great wall|yemen"
+          ]
+        },
+        {
+          "text": "It is available locally and needs little energy",
+          "match": [
+            "local|site|energy|transport|available"
+          ]
+        },
+        {
+          "text": "Cement causes about 8% of emissions",
+          "match": [
+            "cement|emission|carbon"
+          ]
+        },
+        {
+          "text": "It keeps rooms cool by day and warm at night",
+          "match": [
+            "cool|warm|temperature"
+          ]
+        },
+        {
+          "text": "Problems: water, and a connection with poverty",
+          "match": [
+            "water|poverty|poor"
+          ]
+        }
+      ],
+      "model": "The lecture was about houses built from earth, in which about a third of the world's population lives. Some earth buildings are hundreds of years old. The material is available locally and needs little energy, whereas cement production causes about eight percent of carbon emissions. Earth walls also keep rooms cool by day and warm at night. The main problems are water and the fact that many people connect earth with poverty."
+    },
+    {
+      "id": "rl-030",
+      "title": "The first vaccine",
+      "accent": "en-AU",
+      "audioText": "In the eighteenth century, smallpox killed around four hundred thousand Europeans every year. In the English countryside, people knew that milkmaids who'd caught cowpox, a mild disease, never seemed to get smallpox. In 1796, a doctor named Edward Jenner tested this idea. He took material from a cowpox blister and put it into the arm of an eight-year-old boy. Later he exposed the boy to smallpox, and nothing happened. Today such an experiment would be completely unacceptable, of course. Jenner wasn't the first person to have the idea, but he was the first to test it carefully and to publish the results. He called it vaccination, after the Latin word for cow. Some people were afraid, and newspapers printed pictures of patients with cows growing out of their bodies. Nevertheless, the method spread quickly. In 1980, smallpox was officially declared to have disappeared, the first human disease ever to be defeated.",
+      "keyPoints": [
+        {
+          "text": "Topic: the first vaccine, against smallpox",
+          "match": [
+            "vaccin",
+            "smallpox|first|disease"
+          ]
+        },
+        {
+          "text": "Smallpox killed hundreds of thousands a year",
+          "match": [
+            "killed|died|deadly|death"
+          ]
+        },
+        {
+          "text": "Milkmaids with cowpox did not get smallpox",
+          "match": [
+            "milkmaid|cowpox|cow"
+          ]
+        },
+        {
+          "text": "Jenner tested it on a boy in 1796",
+          "match": [
+            "jenner|boy|1796|test"
+          ]
+        },
+        {
+          "text": "Some people were afraid, but it spread",
+          "match": [
+            "afraid|fear|spread|newspaper"
+          ]
+        },
+        {
+          "text": "Smallpox disappeared by 1980",
+          "match": [
+            "1980|disappear|defeat|eradicat"
+          ]
+        }
+      ],
+      "model": "The speaker described the first vaccine. Smallpox killed hundreds of thousands of Europeans every year, but milkmaids who had caught cowpox didn't get it. In 1796, Edward Jenner tested this by giving a boy cowpox and later exposing him to smallpox. Such an experiment would be unacceptable today. Although some people were afraid, vaccination spread quickly, and smallpox was declared defeated in 1980."
+    },
+    {
+      "id": "rl-031",
+      "title": "Street lights and crime",
+      "accent": "en-GB",
+      "audioText": "Ask people how to make a street safer, and most of them will say more light. It seems obvious, so cities spend a fortune on it. The research is more complicated. A large experiment in New York placed bright towers in some neighbourhoods and not in others, chosen at random. Serious crimes outdoors at night fell by about a third in the streets with extra light. So light can help. On the other hand, when several towns in England turned off some of their lamps after midnight to save money, researchers found no increase in crime. How can both be true? It seems to depend on the place. Light helps where people are around to see what's happening. In an empty street, it may only help the thief to see what he's doing. The practical lesson is to test before spending money, and to aim light at places that people actually use.",
+      "keyPoints": [
+        {
+          "text": "Topic: street lights and crime",
+          "match": [
+            "light",
+            "crime|safe"
+          ]
+        },
+        {
+          "text": "People believe more light is safer",
+          "match": [
+            "believe|think|obvious|most people|expect"
+          ]
+        },
+        {
+          "text": "New York: crime fell by about a third",
+          "match": [
+            "new york",
+            "third|fell|less|drop|reduc|decreas"
+          ]
+        },
+        {
+          "text": "England: switching off lamps did not raise crime",
+          "match": [
+            "england|english|turned off|switch"
+          ]
+        },
+        {
+          "text": "It depends on whether people are around",
+          "match": [
+            "depend|people are|busy|empty|around"
+          ]
+        },
+        {
+          "text": "Conclusion: test first and light the right places",
+          "match": [
+            "test|aim|places|before"
+          ]
+        }
+      ],
+      "model": "The lecture was about street lights and crime. Most people believe that more light makes streets safer. In New York, bright towers reduced serious crime at night by about a third. However, when English towns turned off some lamps after midnight, crime didn't increase. The effect seems to depend on the place: light helps when people are around to see. Cities should therefore test lighting before spending money."
+    },
+    {
+      "id": "rl-032",
+      "title": "Handmade in a digital age",
+      "accent": "en-US",
+      "audioText": "Twenty years ago, experts predicted that handmade goods would soon be nothing but a hobby. Machines were faster, cheaper and more precise. Yet small potteries, bakeries and furniture workshops are opening in cities all over the world. Why would anybody pay sixty dollars for a cup? Economists point to three things. The first is scarcity. If a product can be copied without limit, it loses value, and a handmade object can't be. The second is the story. Customers like to know who made something and how. The third is what it does to the maker. Many founders are former office workers who were tired of work that they couldn't touch. I don't want to be romantic about it. Most of these businesses earn very little, and many close within five years. But they remind us that price and speed aren't the only things that people look for, either as customers or as workers.",
+      "keyPoints": [
+        {
+          "text": "Topic: the return of handmade goods",
+          "match": [
+            "handmade|craft|made by hand"
+          ]
+        },
+        {
+          "text": "Experts had predicted their decline",
+          "match": [
+            "predict|expert|expected|disappear"
+          ]
+        },
+        {
+          "text": "They are scarce and cannot be copied",
+          "match": [
+            "scarc|cop|unique|limit"
+          ]
+        },
+        {
+          "text": "Customers like the story behind the product",
+          "match": [
+            "story|who made|know"
+          ]
+        },
+        {
+          "text": "Many makers are former office workers",
+          "match": [
+            "office|maker|worker|former"
+          ]
+        },
+        {
+          "text": "Most earn little, and many close",
+          "match": [
+            "earn|little|close|fail|not romantic"
+          ]
+        }
+      ],
+      "model": "The speaker discussed the return of handmade goods, although experts had predicted their decline. People pay high prices because handmade products are scarce and can't be copied, and because customers like the story behind them. Many makers are former office workers who wanted to produce something real. Most of these businesses earn little, and many close within five years, but they show that price and speed aren't everything."
+    },
+    {
+      "id": "rl-033",
+      "title": "How islands are born",
+      "accent": "en-AU",
+      "audioText": "Islands aren't as permanent as they look. Think of Hawaii. Deep below the Pacific there's a hot spot, where melted rock rises through the sea floor. Over hundreds of thousands of years, it builds up a volcano that finally breaks through the surface. But the floor of the ocean is moving, a few centimetres each year, about as fast as your fingernails grow. So the volcano is slowly carried away from its source of heat, it becomes inactive, and a new one starts to form behind it. That's why Hawaii is a chain. The islands in the north-west are the oldest, and the youngest, in the south-east, is still growing. Once the volcano is dead, rain and waves begin to wear it down, and the island sinks under its own weight. In the end, only a ring of coral may be left. In the meantime, another island is already growing under the water.",
+      "keyPoints": [
+        {
+          "text": "Topic: how volcanic islands such as Hawaii form",
+          "match": [
+            "island",
+            "hawaii|form|born|volcan"
+          ]
+        },
+        {
+          "text": "Melted rock rises at a hot spot",
+          "match": [
+            "hot spot|melted|rock|lava"
+          ]
+        },
+        {
+          "text": "The ocean floor moves slowly",
+          "match": [
+            "mov",
+            "floor|slow|centimet|plate"
+          ]
+        },
+        {
+          "text": "This creates a chain of islands of different ages",
+          "match": [
+            "chain|old|young|age"
+          ]
+        },
+        {
+          "text": "Islands wear down and sink",
+          "match": [
+            "rain|wave|wear|sink|erod"
+          ]
+        },
+        {
+          "text": "New islands keep forming",
+          "match": [
+            "new|another|next"
+          ]
+        }
+      ],
+      "model": "The lecture explained how islands such as Hawaii are formed. At a hot spot under the Pacific, melted rock rises and builds a volcano until it breaks through the surface. Because the ocean floor moves a few centimetres a year, the volcano is carried away and a new one forms, which creates a chain of islands of different ages. Old islands are worn down by rain and waves and finally sink."
+    },
+    {
+      "id": "rl-034",
+      "title": "Learning from video games",
+      "accent": "en-GB",
+      "audioText": "Game designers are experts in something that teachers struggle with every day: keeping people motivated when things are difficult. A typical player fails about eighty per cent of the time, and yet carries on. Why? First, the next goal is always clear and within reach. Second, the feedback is immediate. If you make a mistake, you know it within a second and not three weeks later, when the exam is returned. Third, failure is cheap. You simply try again. In a classroom, by contrast, a bad mark stays in your record for ever. I'm not suggesting that we should turn lessons into games with points and badges. When schools have tried that, the effect usually wore off quickly. What we can borrow is the structure: small steps, quick feedback and the freedom to fail without being punished. Some teachers now let students repeat a test until they've understood the topic, and the results are promising.",
+      "keyPoints": [
+        {
+          "text": "Topic: what teachers can learn from video games",
+          "match": [
+            "game",
+            "teach|school|learn|education"
+          ]
+        },
+        {
+          "text": "Players fail often but stay motivated",
+          "match": [
+            "fail|motivat|80|eighty"
+          ]
+        },
+        {
+          "text": "Goals are clear and reachable",
+          "match": [
+            "goal|clear|step"
+          ]
+        },
+        {
+          "text": "Feedback is immediate",
+          "match": [
+            "feedback|immediate|quick"
+          ]
+        },
+        {
+          "text": "Failure is cheap; players try again",
+          "match": [
+            "again|cheap|without|punish"
+          ]
+        },
+        {
+          "text": "Conclusion: borrow the structure, not points and badges",
+          "match": [
+            "structure|points|badge|repeat"
+          ]
+        }
+      ],
+      "model": "The speaker talked about what teachers can learn from video games. Players fail most of the time but stay motivated, because the goals are clear, the feedback is immediate and they can simply try again. In schools, a bad mark is permanent. Adding points and badges doesn't work for long, but teachers can borrow the structure of games: small steps, quick feedback and the chance to repeat a test."
+    },
+    {
+      "id": "rl-035",
+      "title": "Coffee houses and ideas",
+      "accent": "en-US",
+      "audioText": "When coffee arrived in England in the 1650s, people had been drinking beer from morning till night, partly because the water wasn't safe. Coffee made them alert instead of sleepy, and the houses where it was served soon became much more than cafés. For a penny, any man could sit down, read the newspapers and join the conversation, whatever his social class. They were nicknamed penny universities. Each one had its own specialists. Scientists met in one, writers in another. In Edward Lloyd's coffee house, ship owners and merchants exchanged news and shared their risks, and that's how the famous insurance market began. The king was so nervous about political discussions that he tried to close them all in 1675. There was such an outcry that he gave up within days. They had one serious fault, of course. Women were hardly ever admitted, and some of them wrote angry pamphlets about it.",
+      "keyPoints": [
+        {
+          "text": "Topic: coffee houses in England",
+          "match": [
+            "coffee"
+          ]
+        },
+        {
+          "text": "Coffee replaced beer and made people alert",
+          "match": [
+            "beer|alert|awake"
+          ]
+        },
+        {
+          "text": "Anyone could join for a penny",
+          "match": [
+            "penny|class|anyone|conversation|newspaper"
+          ]
+        },
+        {
+          "text": "Specialists met; Lloyd's insurance began",
+          "match": [
+            "lloyd|insurance|scientist|writer|merchant"
+          ]
+        },
+        {
+          "text": "The king tried to close them in 1675",
+          "match": [
+            "king|close|1675|political"
+          ]
+        },
+        {
+          "text": "Women were excluded",
+          "match": [
+            "women"
+          ]
+        }
+      ],
+      "model": "The lecture was about the coffee houses of seventeenth-century England. Coffee replaced beer and made people alert. For a penny, men of any class could read newspapers and join the conversation, so they were called penny universities. Scientists and writers met there, and the insurance market Lloyd's began in one. The king tried to close them in 1675 but failed. However, women were hardly ever admitted."
+    },
+    {
+      "id": "rl-036",
+      "title": "Nature through a phone camera",
+      "accent": "en-AU",
+      "audioText": "Millions of people now record the natural world with their phones. They photograph a bird or a plant, upload it to an app, and other users help to identify it. This citizen science, as it's called, has produced hundreds of millions of observations, far more than professional scientists could ever collect. It has helped to discover new species and to show how animals are moving north as the climate warms. But the data has to be handled with care. People take pictures where they live and where they walk, so there are thousands of records from city parks and almost none from remote mountains. They prefer colourful birds to small brown ones. And they go out when the sun is shining. If you simply counted the pictures, you'd think that nature takes a break when it rains. Statisticians have methods to correct for this, but only if they know about the problem in the first place.",
+      "keyPoints": [
+        {
+          "text": "Topic: citizen science using phones",
+          "match": [
+            "citizen|app|phone|people",
+            "nature|science|bird|plant|species"
+          ]
+        },
+        {
+          "text": "It has produced a huge number of observations",
+          "match": [
+            "million|huge|more than|large"
+          ]
+        },
+        {
+          "text": "It helped find new species and track climate change",
+          "match": [
+            "species|climate|north"
+          ]
+        },
+        {
+          "text": "Records come mostly from places where people live",
+          "match": [
+            "city|cities|where people|remote|park"
+          ]
+        },
+        {
+          "text": "People prefer colourful animals and good weather",
+          "match": [
+            "colour|color|sun|weather"
+          ]
+        },
+        {
+          "text": "Conclusion: the data must be corrected",
+          "match": [
+            "correct|care|statistic|bias"
+          ]
+        }
+      ],
+      "model": "The speaker discussed citizen science. Millions of people photograph birds and plants with their phones and upload them to apps, which produces far more observations than scientists could collect. This has helped to find new species and to show the effects of climate change. However, most records come from cities, and people prefer colourful animals and sunny weather. Therefore, statisticians have to correct the data carefully."
+    },
+    {
+      "id": "rl-037",
+      "title": "The power of checklists",
+      "accent": "en-GB",
+      "audioText": "In 1935, the American army tested a new bomber. It was the most advanced plane of its time, and it crashed soon after take-off, because the experienced pilot had forgotten one simple step. People said that it was too much plane for one man to fly. The pilots didn't ask for more training. They wrote a checklist that fitted on a small card, and the model went on to fly almost two million miles without a serious accident. Many years later, the surgeon Atul Gawande wondered whether the same idea could work in hospitals. His team developed a list with nineteen points, such as confirming the patient's name and counting the instruments. In eight hospitals around the world, deaths after operations fell by more than forty per cent. Some surgeons felt insulted at first. But a checklist doesn't replace skill. It protects skilled people from the small mistakes that all of us make when we're busy.",
+      "keyPoints": [
+        {
+          "text": "Topic: the usefulness of checklists",
+          "match": [
+            "checklist|list"
+          ]
+        },
+        {
+          "text": "A plane crashed in 1935 because a step was forgotten",
+          "match": [
+            "plane|pilot|crash|1935"
+          ]
+        },
+        {
+          "text": "Pilots wrote a list and flew safely",
+          "match": [
+            "safe|without|accident|card"
+          ]
+        },
+        {
+          "text": "Gawande used the idea in hospitals",
+          "match": [
+            "hospital|surgeon|operation|gawande"
+          ]
+        },
+        {
+          "text": "Deaths fell by more than 40%",
+          "match": [
+            "death|40|forty"
+          ]
+        },
+        {
+          "text": "Conclusion: it supports skilled people",
+          "match": [
+            "skill|mistake|replace|protect|busy"
+          ]
+        }
+      ],
+      "model": "The lecture was about checklists. In 1935, an advanced American plane crashed because an experienced pilot forgot one step. Pilots then wrote a checklist, and the plane flew for many years without serious accidents. Later, the surgeon Atul Gawande introduced a list with nineteen points in eight hospitals, and deaths after operations fell by more than forty percent. A checklist doesn't replace skill, but it protects busy people from small mistakes."
+    },
+    {
+      "id": "rl-038",
+      "title": "Water from fog",
+      "accent": "en-US",
+      "audioText": "In some of the driest places on Earth, there's hardly any rain, but there's fog. On the coast of Chile and Peru, thick clouds roll in from the cold ocean almost every night. For decades, people watched them drift by. Then researchers copied a trick from a desert beetle, which stands on its head in the wind and lets the drops run down its back into its mouth. They hung large nets between two poles on the hills. As the fog passes through, tiny drops collect on the threads, join together and run into a pipe. One square metre of net can produce between three and ten litres a day. There are no moving parts, and no electricity is needed. It's no solution for large cities, because the amounts are too small. But for a village that depends on water trucks, it can mean a vegetable garden, clean clothes and a little independence.",
+      "keyPoints": [
+        {
+          "text": "Topic: collecting water from fog",
+          "match": [
+            "fog",
+            "water"
+          ]
+        },
+        {
+          "text": "Dry coastal regions such as Chile and Peru",
+          "match": [
+            "chile|peru|coast|dry|desert"
+          ]
+        },
+        {
+          "text": "The idea was copied from a beetle",
+          "match": [
+            "beetle|copied|nature|insect"
+          ]
+        },
+        {
+          "text": "Nets catch drops, which run into a pipe",
+          "match": [
+            "net",
+            "drop|collect|catch|pipe"
+          ]
+        },
+        {
+          "text": "It needs no electricity and gives 3 to 10 litres per square metre",
+          "match": [
+            "electric|litre|liter|simple|moving"
+          ]
+        },
+        {
+          "text": "Conclusion: good for villages, not for cities",
+          "match": [
+            "village|small|cities|city"
+          ]
+        }
+      ],
+      "model": "The speaker explained how water can be collected from fog. In dry regions on the coast of Chile and Peru, there is little rain but a lot of fog. Researchers copied the idea from a desert beetle and put up large nets. Drops collect on the threads and run into a pipe, without any electricity. The amounts are too small for cities, but they can make a village more independent."
+    },
+    {
+      "id": "rl-039",
+      "title": "First impressions",
+      "accent": "en-AU",
+      "audioText": "How long does it take to form an opinion of someone? A second? A minute? In one experiment, people saw photographs of strangers for a tenth of a second and judged how trustworthy they were. Then they were given as much time as they liked. Their opinions hardly changed. They only became more certain. Such judgements have consequences. In studies of elections, people who knew nothing about the candidates could guess the winner about seventy per cent of the time, simply by choosing the face that looked more competent. The trouble is that these impressions aren't very accurate. A friendly face tells you almost nothing about a person's honesty. We can't switch off the first impression, but we can stop it from making our decisions. In job interviews, for instance, asking every candidate the same questions in the same order gives the facts a fair chance against the face.",
+      "keyPoints": [
+        {
+          "text": "Topic: first impressions",
+          "match": [
+            "first impression|impression|judge"
+          ]
+        },
+        {
+          "text": "We judge faces in a tenth of a second",
+          "match": [
+            "tenth|second|quick|fast"
+          ]
+        },
+        {
+          "text": "More time only makes us more certain",
+          "match": [
+            "time",
+            "certain|change|sure"
+          ]
+        },
+        {
+          "text": "Faces can predict election winners",
+          "match": [
+            "election|winner|candidate|70|seventy"
+          ]
+        },
+        {
+          "text": "They are not accurate",
+          "match": [
+            "not accurate|inaccurate|wrong|honest|reliable|not very"
+          ]
+        },
+        {
+          "text": "Conclusion: use the same questions in interviews",
+          "match": [
+            "interview|questions|same|decision"
+          ]
+        }
+      ],
+      "model": "The lecture was about first impressions. People judge a stranger's face in a tenth of a second, and more time only makes them more certain. In studies of elections, people could guess the winner about seventy percent of the time just by looking at the faces. However, such impressions are not accurate. We can't switch them off, but in job interviews, asking everyone the same questions leads to fairer decisions."
+    },
+    {
+      "id": "rl-040",
+      "title": "The return of the wolf",
+      "accent": "en-GB",
+      "audioText": "A hundred and fifty years ago, wolves had been wiped out in most of western Europe. Now they're back. Nobody brought them. They walked in from the east and the south, helped by laws that protect them and by the fact that people are leaving remote villages. There are now more than twenty thousand wolves in Europe. Supporters point to the benefits. Wolves keep the number of deer down, and that allows young trees to grow. Farmers who keep sheep see it differently, and they have good reason. A single attack can kill dozens of animals. Governments pay compensation, and they help to pay for fences and for special dogs, which work well where they're used. But the argument isn't only about sheep. Many country people feel that decisions are made in the city by those who never have to live with the results. Unless they're included, the wolf will remain a symbol of something much bigger.",
+      "keyPoints": [
+        {
+          "text": "Topic: the return of wolves to Europe",
+          "match": [
+            "wolf|wolves"
+          ]
+        },
+        {
+          "text": "They came back on their own, helped by laws",
+          "match": [
+            "law|protect|on their own|walked|themselves"
+          ]
+        },
+        {
+          "text": "Benefit: fewer deer, so trees can grow",
+          "match": [
+            "deer|tree|forest"
+          ]
+        },
+        {
+          "text": "Problem: attacks on sheep",
+          "match": [
+            "sheep|farmer"
+          ]
+        },
+        {
+          "text": "Compensation, fences and dogs help",
+          "match": [
+            "compensation|fence|dog|pay"
+          ]
+        },
+        {
+          "text": "Conclusion: country people must be included",
+          "match": [
+            "country|rural|include|city|decision"
+          ]
+        }
+      ],
+      "model": "The speaker talked about the return of wolves to western Europe. They came back on their own, helped by protective laws and empty villages. Wolves reduce the number of deer, which allows young trees to grow. However, farmers lose sheep, so governments pay compensation and support fences and dogs. Many country people feel that decisions are made in the city, and they need to be included."
+    },
+    {
+      "id": "rl-041",
+      "title": "Subtitles and language learning",
+      "accent": "en-US",
+      "audioText": "If you're learning a language, you've probably wondered whether to use subtitles when you watch a film. The answer depends on which subtitles. Researchers divided students into three groups, all of whom watched the same film in English. The first had subtitles in their own language, the second had English ones, and the third had none. Afterwards, the group with English subtitles was best at recognising English words, and it also understood new speakers better. Those with subtitles in their own language enjoyed the film, but their listening hardly improved. Reading in your own language seems to stop you from hearing the foreign one. Having no subtitles at all was useful only for advanced learners. So my advice for most of you is clear. Use subtitles in the language that you're learning, watch short scenes, and then watch them again without any text. You may be surprised by how much you suddenly hear.",
+      "keyPoints": [
+        {
+          "text": "Topic: subtitles and language learning",
+          "match": [
+            "subtitle"
+          ]
+        },
+        {
+          "text": "Study with three groups",
+          "match": [
+            "three|group|study|research"
+          ]
+        },
+        {
+          "text": "Subtitles in the foreign language worked best",
+          "match": [
+            "english|foreign|same language",
+            "best|better|improv"
+          ]
+        },
+        {
+          "text": "Subtitles in one's own language did not help",
+          "match": [
+            "own language",
+            "not|hardly|little|didn't|less"
+          ]
+        },
+        {
+          "text": "No subtitles help only advanced learners",
+          "match": [
+            "advanced|no subtitles|without"
+          ]
+        },
+        {
+          "text": "Advice: watch short scenes twice",
+          "match": [
+            "short|again|twice|scene"
+          ]
+        }
+      ],
+      "model": "The lecture was about using subtitles to learn a language. In a study with three groups, students who watched an English film with English subtitles improved most. Subtitles in their own language hardly helped, because reading stopped them from listening. Watching without subtitles was useful only for advanced learners. The speaker advised students to use subtitles in the foreign language, to watch short scenes and then to watch them again without text."
+    },
+    {
+      "id": "rl-042",
+      "title": "Why bridges fail",
+      "accent": "en-AU",
+      "audioText": "In 1940, a new bridge in the American state of Washington began to twist in the wind like a ribbon, and after a few hours it fell into the water. The film of it is famous, and it's shown to every student of engineering. The designers hadn't been careless. They'd made the bridge light and elegant, following a trend that had worked for years. The problem was that each success had encouraged engineers to go a little further, until they reached a point where a force that had never mattered, the wind, suddenly did. Historians have noticed that large bridge failures seem to happen about every thirty years. That's roughly one generation of engineers. The people who remember the last disaster retire, and the young ones have only seen success. So the lesson isn't merely technical. Organisations need to keep the memory of their failures alive, because success alone is a poor teacher.",
+      "keyPoints": [
+        {
+          "text": "Topic: why bridges fail",
+          "match": [
+            "bridge",
+            "fail|fell|collaps|disaster"
+          ]
+        },
+        {
+          "text": "A bridge in Washington collapsed in the wind in 1940",
+          "match": [
+            "1940|washington|wind"
+          ]
+        },
+        {
+          "text": "The designers made it light and elegant",
+          "match": [
+            "light|elegant|design"
+          ]
+        },
+        {
+          "text": "Each success encouraged more risk",
+          "match": [
+            "success",
+            "further|risk|encourag"
+          ]
+        },
+        {
+          "text": "Failures happen about every thirty years, one generation",
+          "match": [
+            "thirty|30|generation"
+          ]
+        },
+        {
+          "text": "Conclusion: remember failures",
+          "match": [
+            "remember|memory|learn|failures|forget"
+          ]
+        }
+      ],
+      "model": "The speaker explained why bridges fail. In 1940, a light and elegant bridge in Washington twisted in the wind and collapsed. Its designers had followed a trend, and each success had encouraged engineers to go further. Large failures seem to happen about every thirty years, when the engineers who remember the last disaster retire. Organisations should therefore keep the memory of their failures alive, because success is a poor teacher."
+    },
+    {
+      "id": "rl-043",
+      "title": "The science of happiness at work",
+      "accent": "en-GB",
+      "audioText": "Managers often believe that employees leave because of money. Employees who've left tell a different story. In survey after survey, pay is on the list, but it's rarely at the top. People mention a lack of respect, no chance to learn, and above all, the relationship with their direct manager. Two researchers at Harvard asked hundreds of workers to write a short diary entry every day. They found that the best days weren't those with praise or a bonus. They were the days when people had made progress in work that they considered meaningful, even if the progress was small. Interestingly, when managers were asked what motivates staff, they put progress last. That's an expensive mistake, but it's easily corrected. Remove small obstacles, set clear goals, and notice what's been achieved. None of it costs much. A free fruit basket in the kitchen is very nice, but it can't replace it.",
+      "keyPoints": [
+        {
+          "text": "Topic: what motivates or satisfies employees",
+          "match": [
+            "employee|work|staff",
+            "motivat|happ|satisf|leave"
+          ]
+        },
+        {
+          "text": "Money is not the main reason for leaving",
+          "match": [
+            "money|pay",
+            "not|rarely|less"
+          ]
+        },
+        {
+          "text": "Respect, learning and the manager matter more",
+          "match": [
+            "respect|learn|manager|relationship"
+          ]
+        },
+        {
+          "text": "Diary study: progress makes the best days",
+          "match": [
+            "progress|diary|meaningful"
+          ]
+        },
+        {
+          "text": "Managers underestimate progress",
+          "match": [
+            "managers",
+            "last|underestimat|mistake|don't know"
+          ]
+        },
+        {
+          "text": "Conclusion: remove obstacles, set goals, notice achievements",
+          "match": [
+            "obstacle|goal|notice|achiev"
+          ]
+        }
+      ],
+      "model": "The lecture was about what makes employees happy at work. Managers think that people leave because of money, but employees mention a lack of respect and the relationship with their manager. A study based on diaries found that people are happiest when they make progress in meaningful work. Managers usually underestimate this. They should remove small obstacles, set clear goals and notice what has been achieved, which costs very little."
+    },
+    {
+      "id": "rl-044",
+      "title": "Maps that lie",
+      "accent": "en-US",
+      "audioText": "Every flat map of the world is wrong, and that's not the fault of the map makers. The Earth is round, and you can't flatten the skin of an orange without tearing or stretching it. So each map has to choose what to get right. The one that most of us know from school was designed in 1569 by Mercator, for sailors. It shows directions correctly, and that was exactly what they needed. The price is that areas far from the equator look much too large. Greenland appears to be as big as Africa. In reality, Africa is fourteen times larger. Some people argue that this has shaped the way we see the world, making northern countries seem more important than they are. Other maps show the sizes correctly, but then the shapes look strange. So don't ask which map is the best. Ask what it's for, and what it had to leave out or change.",
+      "keyPoints": [
+        {
+          "text": "Topic: flat maps distort the world",
+          "match": [
+            "map",
+            "wrong|distort|lie|flat|accurate"
+          ]
+        },
+        {
+          "text": "The round Earth cannot be flattened",
+          "match": [
+            "round|orange|flatten|sphere|globe"
+          ]
+        },
+        {
+          "text": "Mercator's map of 1569 was made for sailors",
+          "match": [
+            "mercator|sailor|1569|direction"
+          ]
+        },
+        {
+          "text": "Areas far from the equator look too big, such as Greenland",
+          "match": [
+            "greenland|africa|large|size|big"
+          ]
+        },
+        {
+          "text": "This may influence how we see countries",
+          "match": [
+            "important|see the world|influence|view|northern"
+          ]
+        },
+        {
+          "text": "Conclusion: ask what a map is for",
+          "match": [
+            "purpose|what it is for|what it's for|ask"
+          ]
+        }
+      ],
+      "model": "The speaker explained why every flat map is wrong. The Earth is round and can't be flattened without stretching it, so each map must choose what to show correctly. Mercator's map of 1569 was made for sailors and shows directions well, but Greenland looks as large as Africa, which is really fourteen times bigger. This may make northern countries seem more important. We should always ask what a map is for."
+    },
+    {
+      "id": "rl-045",
+      "title": "Cooking and chemistry",
+      "accent": "en-AU",
+      "audioText": "When you toast bread or fry a steak, something wonderful happens. The surface turns brown and develops hundreds of new flavours. It's known as the Maillard reaction, after the French doctor who described it in 1912. Proteins and sugars react with each other, but only at temperatures well above the boiling point of water. That explains a lot of kitchen advice. If you put wet meat into a pan, the heat is used to evaporate the water, the temperature stays low, and the meat turns grey. So dry it first, make the pan hot, and don't fill it too full. It also explains why boiled food never becomes brown, however long you cook it. The same reaction gives us the taste of coffee, chocolate and beer. But don't overdo it. When food becomes black instead of brown, some of the substances that form may be harmful. Golden brown is a good goal, for flavour and for health.",
+      "keyPoints": [
+        {
+          "text": "Topic: the reaction that makes food brown",
+          "match": [
+            "brown",
+            "reaction|food|maillard|cook"
+          ]
+        },
+        {
+          "text": "Proteins and sugars react at high temperatures",
+          "match": [
+            "protein|sugar",
+            "high|temperature|heat|react"
+          ]
+        },
+        {
+          "text": "Wet food stays grey, so dry it and use a hot pan",
+          "match": [
+            "dry|wet|water|hot pan|grey|gray"
+          ]
+        },
+        {
+          "text": "Boiled food never turns brown",
+          "match": [
+            "boil"
+          ]
+        },
+        {
+          "text": "It also gives coffee, chocolate and beer their taste",
+          "match": [
+            "coffee|chocolate|beer"
+          ]
+        },
+        {
+          "text": "Conclusion: avoid burning food",
+          "match": [
+            "black|burn|harmful|golden|too much"
+          ]
+        }
+      ],
+      "model": "The lecture described the Maillard reaction, which makes food brown and creates hundreds of flavours. Proteins and sugars react, but only at high temperatures, so wet meat stays grey and boiled food never turns brown. The speaker advised us to dry the meat and use a hot pan. The same reaction gives coffee and chocolate their taste. However, food shouldn't become black, because burnt food may be harmful."
+    },
+    {
+      "id": "rl-046",
+      "title": "Why we like sad music",
+      "accent": "en-GB",
+      "audioText": "It seems strange that people choose to listen to sad music. In normal life, we try to avoid sadness. Yet when researchers asked hundreds of people about it, most said that sad songs gave them mainly pleasant feelings, such as peace, tenderness and a sense of wonder. How can that be? One explanation is that sad music offers the feeling without the cause. Nobody has died and nothing has been lost, so we can enjoy the emotion from a safe distance. Another is biological. When we're sad, the body releases a hormone that comforts us. With music, we may get the comfort without the pain. And then there's company. When you're unhappy, a sad song tells you that somebody else has felt the same. Not everyone enjoys it, though. People who score high on empathy tend to like sad music most. For those who suffer from depression, however, it can sometimes make things worse.",
+      "keyPoints": [
+        {
+          "text": "Topic: why people enjoy sad music",
+          "match": [
+            "sad",
+            "music|song"
+          ]
+        },
+        {
+          "text": "It produces mainly pleasant feelings",
+          "match": [
+            "pleasant|peace|positive|enjoy"
+          ]
+        },
+        {
+          "text": "We feel the emotion without a real cause",
+          "match": [
+            "without|safe|cause|no real"
+          ]
+        },
+        {
+          "text": "The body may release a comforting hormone",
+          "match": [
+            "hormone|comfort|bod"
+          ]
+        },
+        {
+          "text": "It gives a feeling of company",
+          "match": [
+            "company|someone|same|understood|alone"
+          ]
+        },
+        {
+          "text": "It suits empathetic people but may harm those with depression",
+          "match": [
+            "empath|depress"
+          ]
+        }
+      ],
+      "model": "The speaker asked why people enjoy sad music. In a survey, most people said that it gives them pleasant feelings such as peace. One reason is that we experience the emotion without a real cause, from a safe distance. The body may also release a comforting hormone, and a sad song tells us that someone else has felt the same. People with high empathy like it most, but it may be bad for those with depression."
+    },
+    {
+      "id": "rl-047",
+      "title": "The hidden language of packaging",
+      "accent": "en-US",
+      "audioText": "Look at a supermarket shelf, and you'll see a language without words. Green means natural, even if the product isn't. Black or gold means expensive. A matt surface suggests that something is organic or handmade, while a shiny one makes us think of snacks. Experiments show how powerful these signals are. When people drank the same coffee from mugs of different colours, they described it as more intense in a white mug. And when chips were served with a louder crunch, they were judged to be fresher. Packaging, in other words, doesn't only protect a product and attract our attention. It changes what we taste. Most of this is harmless. It becomes a problem when colours suggest something that isn't true, for example when a sugary cereal is sold in a green box with a picture of a field. The small print on the back is duller, but it's a better guide.",
+      "keyPoints": [
+        {
+          "text": "Topic: the messages of packaging",
+          "match": [
+            "packag"
+          ]
+        },
+        {
+          "text": "Colours carry meanings: green natural, black or gold expensive",
+          "match": [
+            "green|black|gold|colour|color"
+          ]
+        },
+        {
+          "text": "The surface also suggests something",
+          "match": [
+            "surface|shiny|matt"
+          ]
+        },
+        {
+          "text": "Experiments: colour and sound change taste",
+          "match": [
+            "coffee|mug|crunch|sound|taste"
+          ]
+        },
+        {
+          "text": "It can mislead, for example sugary cereal in a green box",
+          "match": [
+            "mislead|not true|cereal|sugar|wrong"
+          ]
+        },
+        {
+          "text": "Conclusion: read the information on the back",
+          "match": [
+            "read|back|small print|guide|label"
+          ]
+        }
+      ],
+      "model": "The lecture was about the messages of packaging. Green suggests that a product is natural, black or gold means expensive, and a matt surface makes us think of handmade goods. Experiments show that packaging even changes what we taste, since people found the same coffee more intense in a white mug. This is usually harmless, but it can mislead us, for example when a sugary cereal is sold in a green box. We should read the small print."
+    },
+    {
+      "id": "rl-048",
+      "title": "Sleep and learning",
+      "accent": "en-AU",
+      "audioText": "Students often study late into the night before an exam. I understand why, but the science says that it's one of the worst things you can do. While you sleep, your brain isn't resting. It's sorting. During deep sleep, it replays what happened during the day and moves important information from short-term to long-term storage. During the dreaming phase, it seems to connect new ideas with old ones, which is why solutions sometimes come to us in the morning. In experiments, people who learned something in the evening and then slept remembered far more than those who learned it and stayed awake. A lack of sleep also affects the next day, because a tired brain is bad at taking in anything new. So stop studying an hour before bed, go through the key points once more, and then let your brain do the rest. A short nap in the afternoon can help as well, if it's under thirty minutes.",
+      "keyPoints": [
+        {
+          "text": "Topic: sleep and learning",
+          "match": [
+            "sleep",
+            "learn|study|memory|remember|brain"
+          ]
+        },
+        {
+          "text": "Studying all night is a bad idea",
+          "match": [
+            "late|night",
+            "bad|worst|mistake|not"
+          ]
+        },
+        {
+          "text": "Deep sleep moves information to long-term memory",
+          "match": [
+            "deep|long-term|stor|long term"
+          ]
+        },
+        {
+          "text": "Dreaming connects new and old ideas",
+          "match": [
+            "dream|connect|ideas"
+          ]
+        },
+        {
+          "text": "People who slept remembered more",
+          "match": [
+            "remember|more|experiment"
+          ]
+        },
+        {
+          "text": "Advice: review briefly, then sleep; short naps help",
+          "match": [
+            "nap|before bed|review|advice|advis|stop"
+          ]
+        }
+      ],
+      "model": "The speaker explained the importance of sleep for learning. Studying late into the night before an exam is a bad idea. During deep sleep, the brain moves information into long-term memory, and while we dream, it connects new ideas with old ones. In experiments, people who slept after learning remembered much more. The speaker advised students to review the key points, then go to bed, and to take short naps."
+    },
+    {
+      "id": "rl-049",
+      "title": "Ship graveyards",
+      "accent": "en-GB",
+      "audioText": "Have you ever wondered what happens to a ship when it's too old to sail? Around seven hundred large ships are taken apart every year, and most of them end their lives on beaches in South Asia. They're driven onto the sand at high tide, and then workers cut them up by hand. Almost everything is reused. The steel goes into new buildings, and even the furniture and the light bulbs are sold in local shops. The work feeds hundreds of thousands of people. But it's among the most dangerous jobs in the world. Men fall from great heights, gas explodes, and poisonous substances run into the sea. An international agreement that came into force in 2025 demands safer conditions and a list of all the dangerous materials on board. Whether it succeeds will depend on inspections, and on ship owners, who still earn more when they sell to the yard with the lowest standards.",
+      "keyPoints": [
+        {
+          "text": "Topic: what happens to old ships",
+          "match": [
+            "ship",
+            "old|taken apart|broken|recycl"
+          ]
+        },
+        {
+          "text": "Most are taken apart on beaches in South Asia",
+          "match": [
+            "beach|south asia|asia"
+          ]
+        },
+        {
+          "text": "Almost everything is reused",
+          "match": [
+            "reus|steel|sold|furniture"
+          ]
+        },
+        {
+          "text": "It gives many people work",
+          "match": [
+            "work|job|people"
+          ]
+        },
+        {
+          "text": "It is dangerous and pollutes",
+          "match": [
+            "dangerous|poison|accident|pollut|gas"
+          ]
+        },
+        {
+          "text": "A new agreement demands safer conditions",
+          "match": [
+            "agreement|safer|2025|inspect|law"
+          ]
+        }
+      ],
+      "model": "The lecture was about what happens to old ships. Most of them are taken apart by hand on beaches in South Asia. Almost everything is reused, including the steel and the furniture, and the work provides jobs for hundreds of thousands of people. However, it's extremely dangerous and pollutes the sea. An international agreement from 2025 demands safer conditions, but its success will depend on inspections and on the ship owners."
+    },
+    {
+      "id": "rl-050",
+      "title": "The mathematics of voting",
+      "accent": "en-US",
+      "audioText": "You'd think that counting votes would be the simplest part of democracy. It isn't. Imagine that three friends are choosing a restaurant, and that each of them ranks three options. It's possible that most of them prefer Italian to Indian, that most prefer Indian to Chinese, and that most prefer Chinese to Italian. The group goes round in a circle, although each person is perfectly logical. A French philosopher described this in the eighteenth century. In 1951, the economist Kenneth Arrow went further. He proved that, with three or more options, no system of ranking can meet every reasonable condition of fairness at the same time. Does that mean that voting is pointless? Certainly not. It means that every system has weaknesses, and that the choice of the system can decide the result. That's why a discussion about the rules should take place before an election and never after it.",
+      "keyPoints": [
+        {
+          "text": "Topic: the mathematics of voting systems",
+          "match": [
+            "vot"
+          ]
+        },
+        {
+          "text": "Three friends ranking restaurants can go round in a circle",
+          "match": [
+            "restaurant|friend|circle"
+          ]
+        },
+        {
+          "text": "Each person is logical, but the group is not",
+          "match": [
+            "logical|group|each"
+          ]
+        },
+        {
+          "text": "Arrow proved in 1951 that no system is perfectly fair",
+          "match": [
+            "arrow|1951|proved",
+            "fair|perfect|no system"
+          ]
+        },
+        {
+          "text": "The system can decide the result",
+          "match": [
+            "system",
+            "result|decide|weakness"
+          ]
+        },
+        {
+          "text": "Conclusion: discuss the rules before an election",
+          "match": [
+            "before|rules|discuss"
+          ]
+        }
+      ],
+      "model": "The speaker talked about the mathematics of voting. When three friends rank three restaurants, the group can go round in a circle, although each person is logical. In 1951, Kenneth Arrow proved that no ranking system with three or more options can be perfectly fair. Voting isn't pointless, but every system has weaknesses and can influence the result. Therefore, the rules should be discussed before an election."
     }
   ]
 }

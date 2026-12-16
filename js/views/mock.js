@@ -12,10 +12,8 @@ import { auth, friendlyError } from '../auth.js';
 import { skillPanel } from './dashboard.js';
 import {
   MOCK_KINDS, mockCounts, mockPlan, mockId, myMockAccess, canTake, whatsappButton, unlockSteps,
-  saveMockResult, getMockResults, parseMockId, mockTitle, mocksComingSoon,
+  saveMockResult, getMockResults, parseMockId, mockTitle, mocksComingSoon, lockIcon,
 } from '../mocks.js';
-
-const lockIcon = html`<svg class="lock-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 1 1 6 0v3H9z"/></svg>`;
 
 /** Shown instead of the mock test pages while accounts are off. */
 function comingSoon(main, title) {
@@ -109,7 +107,7 @@ export default async function mock(main, ctx) {
     if (!auth.user) {
       return html`<section class="card unlock-card">
         <h2>${lockIcon} Create a free account to unlock mock tests</h2>
-        <p>Practice questions are free for everyone. For mock tests, create an account, then message us and we’ll unlock them for you.</p>
+        <p>For mock tests, create an account, then message us and we’ll unlock them for you.</p>
         <a class="btn primary" href="#/signup">Create free account</a>
       </section>`;
     }
@@ -127,6 +125,10 @@ export default async function mock(main, ctx) {
   function showList() {
     const kind = MOCK_KINDS.find((k) => k.id === lastKind) ?? MOCK_KINDS[0];
     const n = counts[kind.id];
+    // The tests this student can take come first, so they aren't lost among the locked ones.
+    const all = Array.from({ length: n }, (_, i) => i + 1);
+    const isOpen = (num) => canTake(access, mockId(kind.id, num));
+    const numbers = [...all.filter(isOpen), ...all.filter((num) => !isOpen(num))];
     mount(main, html`
       <div class="wrap">
         <h1>Mock tests</h1>
@@ -138,16 +140,16 @@ export default async function mock(main, ctx) {
         </div>
         <p class="small muted">${kind.note}</p>
         ${n ? html`<ul class="mock-list">
-          ${Array.from({ length: n }, (_, i) => {
-            const id = mockId(kind.id, i + 1);
+          ${numbers.map((num) => {
+            const id = mockId(kind.id, num);
             const open = canTake(access, id);
             const last = lastResult.get(id);
             return html`<li class="mock-item ${open ? '' : 'locked'}">
-              <span class="mi-num">${i + 1}</span>
-              <span class="mi-text"><span class="mi-title">${kind.short} ${i + 1}</span>
+              <span class="mi-num">${num}</span>
+              <span class="mi-text"><span class="mi-title">${kind.short} ${num}</span>
                 <span class="small muted">${last ? `Taken ${new Date(last.created_at).toLocaleDateString(undefined, { day: 'numeric', month: 'short' })}${last.scores?.overall ? ` · overall ${last.scores.overall}` : ''}` : (open ? 'Not taken yet' : 'Locked')}</span></span>
               ${open
-                ? html`<button type="button" class="btn ${last ? '' : 'primary'} small" data-start="${i + 1}">${last ? 'Take again' : 'Take test'}</button>`
+                ? html`<button type="button" class="btn ${last ? '' : 'primary'} small" data-start="${num}">${last ? 'Take again' : 'Take test'}</button>`
                 : html`<span class="mi-locked">${lockIcon} Locked</span>`}
             </li>`;
           })}
@@ -227,7 +229,7 @@ export default async function mock(main, ctx) {
         const result = controller.score(response);
         results.push({ type, item, result });
         recordAttempt({
-          item_id: item.id, item_type: type.id, score: result.score, max_score: result.max || 1, duration_ms: null,
+          item_id: item.id, item_type: type.id, score: result.score, max_score: result.max || 1, duration_ms: null, mock: true,
           response: type.kind === 'objective' ? response : { mock: true, traits: result.traits?.map((t) => [t.key, t.score]) },
         });
         step += 1;

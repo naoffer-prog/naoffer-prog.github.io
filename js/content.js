@@ -18,8 +18,23 @@ export function loadItems(typeId) {
   return cache.get(typeId);
 }
 
-/** { typeId: number of questions } for every type. */
-export async function loadCounts() {
-  const pairs = await Promise.all(TYPES.map(async (t) => [t.id, (await loadItems(t.id).catch(() => [])).length]));
-  return Object.fromEntries(pairs);
+let counts = null;
+
+/**
+ * { typeId: number of questions } for every type, from content/counts.json
+ * (written by dev/update_counts.py), so a page that only needs the numbers
+ * doesn't download every question.
+ */
+export function loadCounts() {
+  counts ??= fetch('content/counts.json')
+    .then((res) => {
+      if (!res.ok) throw new Error(`Could not load the question counts (${res.status})`);
+      return res.json();
+    })
+    .catch(async () => {
+      counts = null;
+      const pairs = await Promise.all(TYPES.map(async (t) => [t.id, (await loadItems(t.id).catch(() => [])).length]));
+      return Object.fromEntries(pairs);
+    });
+  return counts;
 }

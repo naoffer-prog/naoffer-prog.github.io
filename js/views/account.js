@@ -4,6 +4,7 @@ import { auth, signOut, deleteAccount, updatePassword, loadProfile, friendlyErro
 import { clearLocal } from '../store.js';
 import { formatPhone } from '../phone.js';
 import { mocksLocked, myMockAccess, whatsappLink, clearLocalMockResults } from '../mocks.js';
+import { myPractice, practiceNote } from '../practice-access.js';
 import { wirePasswordToggles, MIN_PASSWORD } from './login.js';
 
 export default async function account(main, ctx) {
@@ -20,6 +21,10 @@ export default async function account(main, ctx) {
     access = await myMockAccess().catch(() => null);
     if (!ctx.alive) return;
   }
+  const practice = await myPractice();
+  if (!ctx.alive) return;
+  const practiceRow = practice.unlimited ? ''
+    : html`<div><dt>Practice</dt><dd>${practiceNote(practice)} ${whatsappLink() ? html`<a href="${whatsappLink(u, p, 'practice')}" target="_blank" rel="noopener noreferrer">Ask on WhatsApp to unlock</a>` : html`<a href="#/help">How to unlock</a>`}</dd></div>`;
   const mockRow = !mocksLocked() || access === 'all' ? ''
     : access === null ? html`<div><dt>Mock tests</dt><dd><span class="muted">Couldn’t check right now</span></dd></div>`
       : access.size ? html`<div><dt>Mock tests</dt><dd>${access.size} unlocked · <a href="#/mock">Take a test</a></dd></div>`
@@ -34,6 +39,7 @@ export default async function account(main, ctx) {
         <div><dt>Mobile</dt><dd>${p.phone ? formatPhone(p.phone) : html`<span class="muted">Not added yet</span>`}</dd></div>
         <div><dt>Signs in with</dt><dd>${google ? 'Google' : 'Email and password'}</dd></div>
         ${u.created_at ? html`<div><dt>Member since</dt><dd>${new Date(u.created_at).toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' })}</dd></div>` : ''}
+        ${practiceRow}
         ${mockRow}
       </dl>
       <div class="q-actions">

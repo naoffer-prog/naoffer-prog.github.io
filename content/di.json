@@ -9,18 +9,57 @@
         "kind": "bar",
         "title": "Average weekly study hours, by year of degree",
         "unit": "hours",
-        "categories": ["Year 1", "Year 2", "Year 3", "Year 4"],
+        "categories": [
+          "Year 1",
+          "Year 2",
+          "Year 3",
+          "Year 4"
+        ],
         "series": [
-          {"name": "Study hours", "values": [14, 17, 21, 26]}
+          {
+            "name": "Study hours",
+            "values": [
+              14,
+              17,
+              21,
+              26
+            ]
+          }
         ],
         "note": "Practice data"
       },
       "keyPoints": [
-        {"text": "What it shows: weekly study hours in each year", "match": ["hour", "stud"]},
-        {"text": "The trend: study time rises every year", "match": ["increas|rise|rises|rose|grow|grew|go up|goes up|went up|climb"]},
-        {"text": "Lowest: about 14 hours in Year 1", "match": ["14|fourteen"]},
-        {"text": "Highest: about 26 hours in Year 4", "match": ["26|twenty six|twenty-six"]},
-        {"text": "Conclusion: final-year students study nearly twice as much", "match": ["twice|double|two times"]}
+        {
+          "text": "What it shows: weekly study hours in each year",
+          "match": [
+            "hour",
+            "stud"
+          ]
+        },
+        {
+          "text": "The trend: study time rises every year",
+          "match": [
+            "increas|rise|rises|rose|grow|grew|go up|goes up|went up|climb"
+          ]
+        },
+        {
+          "text": "Lowest: about 14 hours in Year 1",
+          "match": [
+            "14|fourteen"
+          ]
+        },
+        {
+          "text": "Highest: about 26 hours in Year 4",
+          "match": [
+            "26|twenty six|twenty-six"
+          ]
+        },
+        {
+          "text": "Conclusion: final-year students study nearly twice as much",
+          "match": [
+            "twice|double|two times"
+          ]
+        }
       ],
       "model": "This bar chart shows how many hours a week students spend studying in each year of their degree. Study time rises steadily, from about 14 hours in the first year to 17 in the second and 21 in the third, reaching a peak of 26 hours in the final year. Overall, final-year students study nearly twice as much as first-year students, probably because their coursework becomes more demanding."
     },
@@ -31,26 +70,74 @@
         "kind": "line",
         "title": "Average temperature through the year (°C)",
         "unit": "°C",
-        "categories": ["Jan", "Mar", "May", "Jul", "Sep", "Nov"],
+        "categories": [
+          "Jan",
+          "Mar",
+          "May",
+          "Jul",
+          "Sep",
+          "Nov"
+        ],
         "series": [
-          {"name": "Madrid", "values": [6, 11, 18, 26, 21, 10]},
-          {"name": "Sydney", "values": [23, 22, 16, 13, 16, 20]}
+          {
+            "name": "Madrid",
+            "values": [
+              6,
+              11,
+              18,
+              26,
+              21,
+              10
+            ]
+          },
+          {
+            "name": "Sydney",
+            "values": [
+              23,
+              22,
+              16,
+              13,
+              16,
+              20
+            ]
+          }
         ],
         "yMax": 30,
         "note": "Approximate averages"
       },
       "keyPoints": [
-        {"text": "What it compares: temperatures in Madrid and Sydney", "match": ["madrid", "sydney"]},
-        {"text": "Madrid peaks in July at about 26°C", "match": ["july", "26|twenty six|peak|highest|warmest|hottest"]},
+        {
+          "text": "What it compares: temperatures in Madrid and Sydney",
+          "match": [
+            "madrid",
+            "sydney"
+          ]
+        },
+        {
+          "text": "Madrid peaks in July at about 26°C",
+          "match": [
+            "july",
+            "26|twenty six|peak|highest|warmest|hottest"
+          ]
+        },
         {
           "text": "The pattern is reversed: Sydney is warmest in January",
-          "match": ["opposite|reverse|revers|contrast|whereas|southern hemisphere|january"]
+          "match": [
+            "opposite|reverse|revers|contrast|whereas|southern hemisphere|january"
+          ]
         },
         {
           "text": "Sydney changes less, staying between about 13 and 23°C",
-          "match": ["13|thirteen|23|twenty three|less|stable|steady|smaller|narrow"]
+          "match": [
+            "13|thirteen|23|twenty three|less|stable|steady|smaller|narrow"
+          ]
         },
-        {"text": "Conclusion: the seasons are opposite in the two cities", "match": ["season"]}
+        {
+          "text": "Conclusion: the seasons are opposite in the two cities",
+          "match": [
+            "season"
+          ]
+        }
       ],
       "model": "This line graph compares average temperatures in Madrid and Sydney through the year. Madrid is coldest in January at about 6 degrees and warms steadily to a peak of around 26 degrees in July. Sydney shows the opposite pattern: it is warmest in January at about 23 degrees and coolest in July at around 13. Overall, the two cities have opposite seasons, and Sydney's temperatures vary much less than Madrid's."
     },
@@ -61,20 +148,64 @@
         "kind": "pie",
         "title": "How students travel to campus",
         "slices": [
-          {"label": "Bus", "value": 34},
-          {"label": "Walking", "value": 26},
-          {"label": "Car", "value": 18},
-          {"label": "Bicycle", "value": 14},
-          {"label": "Train", "value": 8}
+          {
+            "label": "Bus",
+            "value": 34
+          },
+          {
+            "label": "Walking",
+            "value": 26
+          },
+          {
+            "label": "Car",
+            "value": 18
+          },
+          {
+            "label": "Bicycle",
+            "value": 14
+          },
+          {
+            "label": "Train",
+            "value": 8
+          }
         ],
         "note": "Practice data"
       },
       "keyPoints": [
-        {"text": "What it shows: how students get to campus", "match": ["travel|transport|get to|commut", "campus|university|college"]},
-        {"text": "The bus is the most popular, about a third", "match": ["bus", "34|third|most|largest|biggest|popular"]},
-        {"text": "Walking is second, about a quarter", "match": ["walk", "26|quarter|second"]},
-        {"text": "The train is least used, 8%", "match": ["train", "8|eight|least|smallest|lowest|fewest"]},
-        {"text": "Conclusion: most students don't drive", "match": ["majority|most students|more than half|over half|only 18|few drive|minority"]}
+        {
+          "text": "What it shows: how students get to campus",
+          "match": [
+            "travel|transport|get to|commut",
+            "campus|university|college"
+          ]
+        },
+        {
+          "text": "The bus is the most popular, about a third",
+          "match": [
+            "bus",
+            "34|third|most|largest|biggest|popular"
+          ]
+        },
+        {
+          "text": "Walking is second, about a quarter",
+          "match": [
+            "walk",
+            "26|quarter|second"
+          ]
+        },
+        {
+          "text": "The train is least used, 8%",
+          "match": [
+            "train",
+            "8|eight|least|smallest|lowest|fewest"
+          ]
+        },
+        {
+          "text": "Conclusion: most students don't drive",
+          "match": [
+            "majority|most students|more than half|over half|only 18|few drive|minority"
+          ]
+        }
       ],
       "model": "This pie chart shows how students travel to campus. The bus is the most popular option, used by just over a third of students, followed by walking at 26 percent. Eighteen percent drive, 14 percent cycle and only 8 percent take the train, the least common choice. Overall, the large majority of students use public transport or travel actively rather than by car."
     },
@@ -84,24 +215,70 @@
       "chart": {
         "kind": "table",
         "title": "Smartphone ownership by age group (%)",
-        "columns": ["Age group", "2015", "2025"],
+        "columns": [
+          "Age group",
+          "2015",
+          "2025"
+        ],
         "rows": [
-          ["18–29", "86", "97"],
-          ["30–49", "83", "95"],
-          ["50–64", "64", "89"],
-          ["65 and over", "30", "71"]
+          [
+            "18–29",
+            "86",
+            "97"
+          ],
+          [
+            "30–49",
+            "83",
+            "95"
+          ],
+          [
+            "50–64",
+            "64",
+            "89"
+          ],
+          [
+            "65 and over",
+            "30",
+            "71"
+          ]
         ],
         "note": "Practice data"
       },
       "keyPoints": [
-        {"text": "What it shows: smartphone ownership by age, 2015 and 2025", "match": ["smartphone|phone", "age"]},
-        {"text": "Ownership rose in every age group", "match": ["increas|rose|rise|grew|higher|went up|every"]},
-        {"text": "The youngest group owns the most, 97% in 2025", "match": ["18|youngest|young", "97|highest|most"]},
+        {
+          "text": "What it shows: smartphone ownership by age, 2015 and 2025",
+          "match": [
+            "smartphone|phone",
+            "age"
+          ]
+        },
+        {
+          "text": "Ownership rose in every age group",
+          "match": [
+            "increas|rose|rise|grew|higher|went up|every"
+          ]
+        },
+        {
+          "text": "The youngest group owns the most, 97% in 2025",
+          "match": [
+            "18|youngest|young",
+            "97|highest|most"
+          ]
+        },
         {
           "text": "The oldest group grew the most, from 30% to 71%",
-          "match": ["65|oldest|older|elderly", "30|71|biggest|largest|doubl|more than doubl"]
+          "match": [
+            "65|oldest|older|elderly",
+            "30|71|biggest|largest|doubl|more than doubl"
+          ]
         },
-        {"text": "Conclusion: the gap between age groups narrowed", "match": ["gap|difference", "narrow|smaller|clos|reduc|shrank|shrunk"]}
+        {
+          "text": "Conclusion: the gap between age groups narrowed",
+          "match": [
+            "gap|difference",
+            "narrow|smaller|clos|reduc|shrank|shrunk"
+          ]
+        }
       ],
       "model": "This table shows the percentage of people in four age groups who owned a smartphone in 2015 and 2025. Ownership increased in every group. Young adults aged 18 to 29 had the highest rate, rising from 86 to 97 percent, while the biggest change was among people aged 65 and over, whose ownership more than doubled from 30 to 71 percent. Overall, the gap between younger and older people narrowed considerably."
     },
@@ -112,20 +289,67 @@
         "kind": "bar",
         "title": "Average daily internet use, by age group",
         "unit": "hours",
-        "categories": ["16–24", "25–34", "35–54", "55+"],
+        "categories": [
+          "16–24",
+          "25–34",
+          "35–54",
+          "55+"
+        ],
         "series": [
-          {"name": "Weekdays", "values": [6, 5, 4, 3]},
-          {"name": "Weekends", "values": [8, 6, 4, 3]}
+          {
+            "name": "Weekdays",
+            "values": [
+              6,
+              5,
+              4,
+              3
+            ]
+          },
+          {
+            "name": "Weekends",
+            "values": [
+              8,
+              6,
+              4,
+              3
+            ]
+          }
         ],
         "yMax": 10,
         "note": "Practice data"
       },
       "keyPoints": [
-        {"text": "What it shows: daily internet use by age group", "match": ["internet|online", "age|group"]},
-        {"text": "The trend: use falls as age rises", "match": ["fall|falls|declin|decreas|less|lower|drops"]},
-        {"text": "Highest: 16–24-year-olds at weekends, about 8 hours", "match": ["8|eight"]},
-        {"text": "Lowest: over-55s, about 3 hours", "match": ["3|three"]},
-        {"text": "Weekend use is equal to or higher than weekday use", "match": ["weekend"]}
+        {
+          "text": "What it shows: daily internet use by age group",
+          "match": [
+            "internet|online",
+            "age|group"
+          ]
+        },
+        {
+          "text": "The trend: use falls as age rises",
+          "match": [
+            "fall|falls|declin|decreas|less|lower|drops"
+          ]
+        },
+        {
+          "text": "Highest: 16–24-year-olds at weekends, about 8 hours",
+          "match": [
+            "8|eight"
+          ]
+        },
+        {
+          "text": "Lowest: over-55s, about 3 hours",
+          "match": [
+            "3|three"
+          ]
+        },
+        {
+          "text": "Weekend use is equal to or higher than weekday use",
+          "match": [
+            "weekend"
+          ]
+        }
       ],
       "model": "This bar chart compares daily internet use on weekdays and weekends across four age groups. Use falls steadily with age. People aged 16 to 24 are online the most, about 6 hours on weekdays and 8 hours at weekends, while those over 55 use the internet for only about 3 hours. In every group, weekend use is equal to or higher than weekday use."
     },
@@ -136,19 +360,63 @@
         "kind": "line",
         "title": "International students at a university, 2016–2024",
         "unit": "students",
-        "categories": ["2016", "2018", "2020", "2022", "2024"],
+        "categories": [
+          "2016",
+          "2018",
+          "2020",
+          "2022",
+          "2024"
+        ],
         "series": [
-          {"name": "International students", "values": [3200, 3800, 2100, 4100, 5200]}
+          {
+            "name": "International students",
+            "values": [
+              3200,
+              3800,
+              2100,
+              4100,
+              5200
+            ]
+          }
         ],
         "yMax": 6000,
         "note": "Practice data"
       },
       "keyPoints": [
-        {"text": "What it shows: international students, 2016–2024", "match": ["international", "student"]},
-        {"text": "An early rise from about 3,200 to 3,800", "match": ["2016", "rose|increas|grew|rise|went up"]},
-        {"text": "A sharp fall to about 2,100 in 2020", "match": ["2020", "fall|fell|drop|declin|decreas"]},
-        {"text": "Recovery to a peak of about 5,200 in 2024", "match": ["2024", "peak|highest|recover"]},
-        {"text": "Conclusion: overall growth", "match": ["overall|in general|in summary|in conclusion"]}
+        {
+          "text": "What it shows: international students, 2016–2024",
+          "match": [
+            "international",
+            "student"
+          ]
+        },
+        {
+          "text": "An early rise from about 3,200 to 3,800",
+          "match": [
+            "2016",
+            "rose|increas|grew|rise|went up"
+          ]
+        },
+        {
+          "text": "A sharp fall to about 2,100 in 2020",
+          "match": [
+            "2020",
+            "fall|fell|drop|declin|decreas"
+          ]
+        },
+        {
+          "text": "Recovery to a peak of about 5,200 in 2024",
+          "match": [
+            "2024",
+            "peak|highest|recover"
+          ]
+        },
+        {
+          "text": "Conclusion: overall growth",
+          "match": [
+            "overall|in general|in summary|in conclusion"
+          ]
+        }
       ],
       "model": "This line graph shows the number of international students at a university between 2016 and 2024. Numbers rose from about 3,200 in 2016 to 3,800 in 2018, then dropped sharply to around 2,100 in 2020. After that, they recovered quickly, reaching a peak of about 5,200 in 2024. Overall, the university now has many more international students than before."
     },
@@ -159,21 +427,68 @@
         "kind": "pie",
         "title": "How households spend their monthly budget",
         "slices": [
-          {"label": "Housing", "value": 32},
-          {"label": "Food", "value": 18},
-          {"label": "Transport", "value": 15},
-          {"label": "Other", "value": 13},
-          {"label": "Savings", "value": 12},
-          {"label": "Leisure", "value": 10}
+          {
+            "label": "Housing",
+            "value": 32
+          },
+          {
+            "label": "Food",
+            "value": 18
+          },
+          {
+            "label": "Transport",
+            "value": 15
+          },
+          {
+            "label": "Other",
+            "value": 13
+          },
+          {
+            "label": "Savings",
+            "value": 12
+          },
+          {
+            "label": "Leisure",
+            "value": 10
+          }
         ],
         "note": "Practice data"
       },
       "keyPoints": [
-        {"text": "What it shows: how a monthly budget is spent", "match": ["spend|spent|budget|expenditure"]},
-        {"text": "Housing is the largest share, 32%", "match": ["housing|rent", "32|largest|biggest"]},
-        {"text": "Food is second, 18%", "match": ["food", "18|second|followed"]},
-        {"text": "Leisure is the smallest share, 10%", "match": ["leisure|entertain", "10|smallest|least"]},
-        {"text": "Savings make up 12%", "match": ["sav", "12"]}
+        {
+          "text": "What it shows: how a monthly budget is spent",
+          "match": [
+            "spend|spent|budget|expenditure"
+          ]
+        },
+        {
+          "text": "Housing is the largest share, 32%",
+          "match": [
+            "housing|rent",
+            "32|largest|biggest"
+          ]
+        },
+        {
+          "text": "Food is second, 18%",
+          "match": [
+            "food",
+            "18|second|followed"
+          ]
+        },
+        {
+          "text": "Leisure is the smallest share, 10%",
+          "match": [
+            "leisure|entertain",
+            "10|smallest|least"
+          ]
+        },
+        {
+          "text": "Savings make up 12%",
+          "match": [
+            "sav",
+            "12"
+          ]
+        }
       ],
       "model": "This pie chart shows how households spend their monthly budget. Housing takes the largest share at 32 per cent, followed by food at 18 per cent and transport at 15 per cent. Households save 12 per cent of their income, while leisure accounts for the smallest share, just 10 per cent. Other expenses make up the remaining 13 per cent."
     },
@@ -183,22 +498,74 @@
       "chart": {
         "kind": "table",
         "title": "Student survey: study methods (%)",
-        "columns": ["Study method", "Use it often", "Find it useful"],
+        "columns": [
+          "Study method",
+          "Use it often",
+          "Find it useful"
+        ],
         "rows": [
-          ["Rereading notes", "78", "41"],
-          ["Highlighting", "64", "35"],
-          ["Practice questions", "52", "83"],
-          ["Flashcards", "45", "67"],
-          ["Group study", "30", "58"]
+          [
+            "Rereading notes",
+            "78",
+            "41"
+          ],
+          [
+            "Highlighting",
+            "64",
+            "35"
+          ],
+          [
+            "Practice questions",
+            "52",
+            "83"
+          ],
+          [
+            "Flashcards",
+            "45",
+            "67"
+          ],
+          [
+            "Group study",
+            "30",
+            "58"
+          ]
         ],
         "note": "Practice data"
       },
       "keyPoints": [
-        {"text": "What it shows: how often students use study methods and how useful they find them", "match": ["study|method|revis"]},
-        {"text": "Rereading is used most (78%) but rated low (41%)", "match": ["reread", "78|most"]},
-        {"text": "Practice questions are rated most useful (83%)", "match": ["practice", "83|most useful|highest"]},
-        {"text": "Highlighting is rated least useful (35%)", "match": ["highlight", "35|least"]},
-        {"text": "Conclusion: the most popular methods are not the most useful", "match": ["not the most|overall|in contrast|however"]}
+        {
+          "text": "What it shows: how often students use study methods and how useful they find them",
+          "match": [
+            "study|method|revis"
+          ]
+        },
+        {
+          "text": "Rereading is used most (78%) but rated low (41%)",
+          "match": [
+            "reread",
+            "78|most"
+          ]
+        },
+        {
+          "text": "Practice questions are rated most useful (83%)",
+          "match": [
+            "practice",
+            "83|most useful|highest"
+          ]
+        },
+        {
+          "text": "Highlighting is rated least useful (35%)",
+          "match": [
+            "highlight",
+            "35|least"
+          ]
+        },
+        {
+          "text": "Conclusion: the most popular methods are not the most useful",
+          "match": [
+            "not the most|overall|in contrast|however"
+          ]
+        }
       ],
       "model": "This table shows how often students use different study methods and how useful they find them. Rereading notes is the most common method at 78 per cent, but only 41 per cent find it useful. In contrast, practice questions are rated the most useful at 83 per cent, although only 52 per cent use them often. Highlighting is rated least useful at 35 per cent. Overall, the most popular methods are not the most useful."
     },
@@ -209,19 +576,60 @@
         "kind": "bar",
         "title": "Average daily water use per person (litres)",
         "unit": "litres",
-        "categories": ["City A", "City B", "City C", "City D", "City E"],
+        "categories": [
+          "City A",
+          "City B",
+          "City C",
+          "City D",
+          "City E"
+        ],
         "series": [
-          {"name": "Water use", "values": [320, 250, 180, 140, 95]}
+          {
+            "name": "Water use",
+            "values": [
+              320,
+              250,
+              180,
+              140,
+              95
+            ]
+          }
         ],
         "yMax": 350,
         "note": "Practice data"
       },
       "keyPoints": [
-        {"text": "What it shows: daily water use per person in five cities", "match": ["water", "person|people|daily|day"]},
-        {"text": "City A uses the most, 320 litres", "match": ["320|highest|most"]},
-        {"text": "City E uses the least, 95 litres", "match": ["95|lowest|least"]},
-        {"text": "Use falls steadily from City A to City E", "match": ["fall|falls|declin|decreas|followed"]},
-        {"text": "City A uses more than three times as much as City E", "match": ["three times|triple|more than three"]}
+        {
+          "text": "What it shows: daily water use per person in five cities",
+          "match": [
+            "water",
+            "person|people|daily|day"
+          ]
+        },
+        {
+          "text": "City A uses the most, 320 litres",
+          "match": [
+            "320|highest|most"
+          ]
+        },
+        {
+          "text": "City E uses the least, 95 litres",
+          "match": [
+            "95|lowest|least"
+          ]
+        },
+        {
+          "text": "Use falls steadily from City A to City E",
+          "match": [
+            "fall|falls|declin|decreas|followed"
+          ]
+        },
+        {
+          "text": "City A uses more than three times as much as City E",
+          "match": [
+            "three times|triple|more than three"
+          ]
+        }
       ],
       "model": "This bar chart compares average daily water use per person in five cities. City A has the highest use at 320 litres, followed by City B at 250 litres and City C at 180 litres. Use then falls to 140 litres in City D and just 95 litres in City E, the lowest. Overall, people in City A use more than three times as much water as those in City E."
     },
@@ -232,22 +640,3031 @@
         "kind": "line",
         "title": "Book sales, 2014–2024 (millions of copies)",
         "unit": "million",
-        "categories": ["2014", "2016", "2018", "2020", "2022", "2024"],
+        "categories": [
+          "2014",
+          "2016",
+          "2018",
+          "2020",
+          "2022",
+          "2024"
+        ],
         "series": [
-          {"name": "Printed books", "values": [60, 57, 55, 58, 56, 54]},
-          {"name": "E-books", "values": [18, 22, 21, 27, 24, 23]}
+          {
+            "name": "Printed books",
+            "values": [
+              60,
+              57,
+              55,
+              58,
+              56,
+              54
+            ]
+          },
+          {
+            "name": "E-books",
+            "values": [
+              18,
+              22,
+              21,
+              27,
+              24,
+              23
+            ]
+          }
         ],
         "yMax": 70,
         "note": "Practice data"
       },
       "keyPoints": [
-        {"text": "What it shows: printed book and e-book sales", "match": ["print", "e-book|ebook|electronic|digital"]},
-        {"text": "Printed books sold far more throughout", "match": ["more|higher|outsold|dominat"]},
-        {"text": "Printed sales stayed fairly stable (54–60 million)", "match": ["stable|steady|fairly|slight"]},
-        {"text": "E-books peaked at 27 million in 2020", "match": ["2020|27|peak"]},
-        {"text": "Conclusion", "match": ["overall|in conclusion|in general"]}
+        {
+          "text": "What it shows: printed book and e-book sales",
+          "match": [
+            "print",
+            "e-book|ebook|electronic|digital"
+          ]
+        },
+        {
+          "text": "Printed books sold far more throughout",
+          "match": [
+            "more|higher|outsold|dominat"
+          ]
+        },
+        {
+          "text": "Printed sales stayed fairly stable (54–60 million)",
+          "match": [
+            "stable|steady|fairly|slight"
+          ]
+        },
+        {
+          "text": "E-books peaked at 27 million in 2020",
+          "match": [
+            "2020|27|peak"
+          ]
+        },
+        {
+          "text": "Conclusion",
+          "match": [
+            "overall|in conclusion|in general"
+          ]
+        }
       ],
       "model": "This line graph compares sales of printed books and e-books between 2014 and 2024. Printed books sold far more throughout the period, remaining fairly stable at between 54 and 60 million copies. E-book sales rose from 18 million to a peak of 27 million in 2020, before falling slightly to 23 million. Overall, printed books remain much more popular than e-books."
+    },
+    {
+      "id": "di-011",
+      "title": "Coffee and tea sales",
+      "chart": {
+        "kind": "line",
+        "title": "Café sales of hot drinks, by month (cups)",
+        "unit": "cups",
+        "categories": [
+          "Jan",
+          "Mar",
+          "May",
+          "Jul",
+          "Sep",
+          "Nov"
+        ],
+        "series": [
+          {
+            "name": "Coffee",
+            "values": [
+              900,
+              850,
+              700,
+              520,
+              680,
+              880
+            ]
+          },
+          {
+            "name": "Tea",
+            "values": [
+              600,
+              560,
+              430,
+              300,
+              450,
+              620
+            ]
+          }
+        ],
+        "yMax": 1000,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: sales of coffee and tea",
+          "match": [
+            "coffee",
+            "tea"
+          ]
+        },
+        {
+          "text": "Both fall towards the summer",
+          "match": [
+            "fall|fell|drop|declin|decreas",
+            "summer|july|warm"
+          ]
+        },
+        {
+          "text": "The lowest point is in July",
+          "match": [
+            "july",
+            "lowest|minimum|520|300|bottom|least"
+          ]
+        },
+        {
+          "text": "Coffee sells more than tea all year",
+          "match": [
+            "more|higher|above|outsell|outsold",
+            "coffee"
+          ]
+        },
+        {
+          "text": "Conclusion: hot drinks sell best in the cold months",
+          "match": [
+            "overall|in conclusion|winter|cold"
+          ]
+        }
+      ],
+      "model": "This line graph compares a café's monthly sales of coffee and tea. Both drinks sell best in winter, with about 900 cups of coffee and 600 cups of tea in January. Sales then fall steadily and reach their lowest point in July, at 520 and 300 cups, before they rise again in autumn. Coffee stays higher than tea all year. Overall, customers buy far more hot drinks in the colder months."
+    },
+    {
+      "id": "di-012",
+      "title": "Reasons for choosing a university",
+      "chart": {
+        "kind": "bar",
+        "title": "Main reasons for choosing a university (% of students)",
+        "unit": "%",
+        "categories": [
+          "Course",
+          "Location",
+          "Cost",
+          "Reputation",
+          "Friends"
+        ],
+        "series": [
+          {
+            "name": "Students",
+            "values": [
+              41,
+              23,
+              17,
+              14,
+              5
+            ]
+          }
+        ],
+        "yMax": 50,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: why students choose a university",
+          "match": [
+            "reason|why|choos|choice"
+          ]
+        },
+        {
+          "text": "The course is the main reason, 41%",
+          "match": [
+            "course",
+            "41|forty one|main|most|highest"
+          ]
+        },
+        {
+          "text": "Location comes second, 23%",
+          "match": [
+            "location",
+            "23|second|followed"
+          ]
+        },
+        {
+          "text": "Friends matter least, 5%",
+          "match": [
+            "friend",
+            "5|five|least|lowest|smallest"
+          ]
+        },
+        {
+          "text": "Conclusion: the course matters more than cost or reputation",
+          "match": [
+            "overall|in conclusion|more important|more than|matter"
+          ]
+        }
+      ],
+      "model": "This bar chart shows the main reasons why students choose a university. The course is by far the most common reason, named by 41 percent. Location is second at 23 percent, followed by cost at 17 percent and reputation at 14 percent. Friends are the least important factor, at only 5 percent. Overall, what students will study matters more to them than where the university is or how much it costs."
+    },
+    {
+      "id": "di-013",
+      "title": "Sources of electricity",
+      "chart": {
+        "kind": "pie",
+        "title": "Electricity production by source",
+        "slices": [
+          {
+            "label": "Wind",
+            "value": 31
+          },
+          {
+            "label": "Gas",
+            "value": 27
+          },
+          {
+            "label": "Nuclear",
+            "value": 18
+          },
+          {
+            "label": "Solar",
+            "value": 13
+          },
+          {
+            "label": "Hydro",
+            "value": 7
+          },
+          {
+            "label": "Other",
+            "value": 4
+          }
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: sources of electricity",
+          "match": [
+            "electric|energy|power"
+          ]
+        },
+        {
+          "text": "Wind is the largest source, 31%",
+          "match": [
+            "wind",
+            "31|largest|biggest|most|highest"
+          ]
+        },
+        {
+          "text": "Gas is second, 27%",
+          "match": [
+            "gas",
+            "27|second|followed|quarter"
+          ]
+        },
+        {
+          "text": "Hydro is small, 7%",
+          "match": [
+            "hydro|water",
+            "7|seven|small|only"
+          ]
+        },
+        {
+          "text": "Conclusion: renewables produce about half",
+          "match": [
+            "renewable|half|51|fifty"
+          ]
+        }
+      ],
+      "model": "This pie chart shows how electricity is produced. Wind is the largest source at 31 percent, followed by gas at 27 percent. Nuclear power provides 18 percent and solar 13 percent, while hydro accounts for only 7 percent. Other sources make up the remaining 4 percent. Overall, renewable sources, which are wind, solar and hydro, together produce about half of the electricity."
+    },
+    {
+      "id": "di-014",
+      "title": "Library visits during the week",
+      "chart": {
+        "kind": "bar",
+        "title": "Library visits by day of the week",
+        "unit": "visits",
+        "categories": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "series": [
+          {
+            "name": "Visits",
+            "values": [
+              820,
+              910,
+              960,
+              880,
+              610,
+              340,
+              290
+            ]
+          }
+        ],
+        "yMax": 1000,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: library visits on each day",
+          "match": [
+            "library|visit"
+          ]
+        },
+        {
+          "text": "Wednesday is the busiest day, 960",
+          "match": [
+            "wednesday",
+            "960|busiest|highest|peak|most"
+          ]
+        },
+        {
+          "text": "Sunday is the quietest day, 290",
+          "match": [
+            "sunday",
+            "290|quietest|lowest|least|fewest"
+          ]
+        },
+        {
+          "text": "Numbers fall sharply from Friday",
+          "match": [
+            "friday|weekend",
+            "fall|fell|drop|declin|lower|decreas"
+          ]
+        },
+        {
+          "text": "Conclusion: more people come on weekdays",
+          "match": [
+            "weekday|during the week|overall|working days"
+          ]
+        }
+      ],
+      "model": "This bar chart shows the number of library visits on each day of the week. Visits rise from 820 on Monday to a peak of 960 on Wednesday, the busiest day. They drop to 610 on Friday and fall further at the weekend, with only 290 visits on Sunday, the quietest day. Overall, the library is used far more on weekdays, probably because most students have classes then."
+    },
+    {
+      "id": "di-015",
+      "title": "Population of three towns",
+      "chart": {
+        "kind": "line",
+        "title": "Population of three towns (thousands)",
+        "unit": "thousand",
+        "categories": [
+          "1990",
+          "2000",
+          "2010",
+          "2020"
+        ],
+        "series": [
+          {
+            "name": "Ashford",
+            "values": [
+              40,
+              48,
+              61,
+              75
+            ]
+          },
+          {
+            "name": "Millbrook",
+            "values": [
+              52,
+              50,
+              47,
+              43
+            ]
+          },
+          {
+            "name": "Seaton",
+            "values": [
+              30,
+              31,
+              31,
+              32
+            ]
+          }
+        ],
+        "yMax": 80,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: the population of three towns",
+          "match": [
+            "population|people|inhabitants",
+            "town"
+          ]
+        },
+        {
+          "text": "Ashford grew strongly, from 40,000 to 75,000",
+          "match": [
+            "ashford",
+            "grew|grow|rose|increas|rise"
+          ]
+        },
+        {
+          "text": "Millbrook declined, from 52,000 to 43,000",
+          "match": [
+            "millbrook",
+            "fell|fall|declin|decreas|drop|lost"
+          ]
+        },
+        {
+          "text": "Seaton stayed almost the same",
+          "match": [
+            "seaton",
+            "stable|same|steady|hardly|unchanged|constant"
+          ]
+        },
+        {
+          "text": "Conclusion: Ashford is now the largest",
+          "match": [
+            "largest|biggest|overall|in conclusion"
+          ]
+        }
+      ],
+      "model": "This line graph shows the population of three towns between 1990 and 2020. Ashford grew strongly, from 40,000 people to 75,000. Millbrook, in contrast, was the largest town in 1990 with 52,000 people but declined to 43,000. The population of Seaton remained stable at just over 30,000. Overall, Ashford has become by far the largest of the three towns, while Millbrook has lost people."
+    },
+    {
+      "id": "di-016",
+      "title": "Time use of students",
+      "chart": {
+        "kind": "table",
+        "title": "How students spend a weekday (hours)",
+        "columns": [
+          "Activity",
+          "First year",
+          "Final year"
+        ],
+        "rows": [
+          [
+            "Sleep",
+            "8.5",
+            "7"
+          ],
+          [
+            "Classes",
+            "5",
+            "3"
+          ],
+          [
+            "Private study",
+            "2",
+            "6"
+          ],
+          [
+            "Work",
+            "1",
+            "3"
+          ],
+          [
+            "Leisure",
+            "7.5",
+            "5"
+          ]
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: how students spend their day",
+          "match": [
+            "student",
+            "time|hours|day"
+          ]
+        },
+        {
+          "text": "Final-year students study far more on their own",
+          "match": [
+            "private study|study",
+            "6|six|three times|more"
+          ]
+        },
+        {
+          "text": "First-year students have more leisure time",
+          "match": [
+            "leisure",
+            "more|7.5|seven and a half|less|5|five"
+          ]
+        },
+        {
+          "text": "Final-year students sleep less",
+          "match": [
+            "sleep",
+            "less|7|seven|fewer"
+          ]
+        },
+        {
+          "text": "Conclusion: the final year is busier",
+          "match": [
+            "overall|in conclusion|busier|harder|work"
+          ]
+        }
+      ],
+      "model": "This table compares how first-year and final-year students spend a weekday. Final-year students do six hours of private study, three times as much as first-year students, although they have fewer classes. They also work for three hours instead of one. As a result, they sleep only seven hours and have five hours of leisure, compared with seven and a half in the first year. Overall, the final year is clearly busier."
+    },
+    {
+      "id": "di-017",
+      "title": "Average rent in a city",
+      "chart": {
+        "kind": "line",
+        "title": "Average monthly rent for a one-room flat (dollars)",
+        "unit": "dollars",
+        "categories": [
+          "2012",
+          "2014",
+          "2016",
+          "2018",
+          "2020",
+          "2022",
+          "2024"
+        ],
+        "series": [
+          {
+            "name": "Rent",
+            "values": [
+              620,
+              680,
+              760,
+              870,
+              900,
+              1050,
+              1240
+            ]
+          }
+        ],
+        "yMax": 1500,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: rents over time",
+          "match": [
+            "rent"
+          ]
+        },
+        {
+          "text": "Rent rose throughout the period",
+          "match": [
+            "rose|rise|increas|grew|climb"
+          ]
+        },
+        {
+          "text": "It began at about 620 dollars in 2012",
+          "match": [
+            "620|six hundred|2012"
+          ]
+        },
+        {
+          "text": "It reached 1,240 dollars in 2024",
+          "match": [
+            "1240|1,240|2024|twelve hundred"
+          ]
+        },
+        {
+          "text": "Conclusion: rents doubled",
+          "match": [
+            "doubl|twice|two times"
+          ]
+        }
+      ],
+      "model": "This line graph shows the average monthly rent for a one-room flat between 2012 and 2024. Rent rose throughout the period. It began at about 620 dollars in 2012 and increased gradually to 900 dollars in 2020. After that, the rise became much steeper, and rents reached 1,240 dollars in 2024. Overall, the average rent doubled in twelve years, which must be a serious problem for students."
+    },
+    {
+      "id": "di-018",
+      "title": "How people get their news",
+      "chart": {
+        "kind": "bar",
+        "title": "Main source of news, by age group (%)",
+        "unit": "%",
+        "categories": [
+          "Social media",
+          "News websites",
+          "Television",
+          "Newspapers"
+        ],
+        "series": [
+          {
+            "name": "Under 30",
+            "values": [
+              52,
+              28,
+              15,
+              5
+            ]
+          },
+          {
+            "name": "Over 60",
+            "values": [
+              9,
+              16,
+              55,
+              20
+            ]
+          }
+        ],
+        "yMax": 60,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: where two age groups get their news",
+          "match": [
+            "news",
+            "age|under 30|over 60|young|old"
+          ]
+        },
+        {
+          "text": "Young people mostly use social media, 52%",
+          "match": [
+            "social media",
+            "52|half|most|young|under"
+          ]
+        },
+        {
+          "text": "Older people mostly use television, 55%",
+          "match": [
+            "television|tv",
+            "55|most|old|over"
+          ]
+        },
+        {
+          "text": "Newspapers are least used by the young, 5%",
+          "match": [
+            "newspaper",
+            "5|five|least|20|twenty"
+          ]
+        },
+        {
+          "text": "Conclusion: the two groups behave very differently",
+          "match": [
+            "overall|in contrast|differ|opposite|in conclusion"
+          ]
+        }
+      ],
+      "model": "This bar chart compares the main sources of news for people under 30 and people over 60. Just over half of the younger group, 52 percent, rely on social media, and only 5 percent read newspapers. In contrast, television is the main source for 55 percent of older people, while just 9 percent of them use social media. Overall, the two age groups get their news in very different ways."
+    },
+    {
+      "id": "di-019",
+      "title": "Recycling rates",
+      "chart": {
+        "kind": "bar",
+        "title": "Share of household waste that is recycled (%)",
+        "unit": "%",
+        "categories": [
+          "2005",
+          "2010",
+          "2015",
+          "2020",
+          "2025"
+        ],
+        "series": [
+          {
+            "name": "Recycled",
+            "values": [
+              18,
+              27,
+              36,
+              43,
+              45
+            ]
+          }
+        ],
+        "yMax": 50,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: the share of waste recycled",
+          "match": [
+            "recycl",
+            "waste|rubbish|household"
+          ]
+        },
+        {
+          "text": "The rate rose from 18% in 2005",
+          "match": [
+            "18|eighteen|2005"
+          ]
+        },
+        {
+          "text": "It reached 45% in 2025",
+          "match": [
+            "45|forty five|2025"
+          ]
+        },
+        {
+          "text": "Growth slowed down at the end",
+          "match": [
+            "slow|less|only|slight|level"
+          ]
+        },
+        {
+          "text": "Conclusion: less than half is recycled",
+          "match": [
+            "half|overall|in conclusion"
+          ]
+        }
+      ],
+      "model": "This bar chart shows the percentage of household waste that was recycled between 2005 and 2025. The rate rose quickly from 18 percent in 2005 to 36 percent in 2015, which means that it doubled in ten years. After that, growth slowed, and the rate increased only slightly from 43 to 45 percent in the last five years. Overall, there has been clear progress, but less than half of all waste is recycled."
+    },
+    {
+      "id": "di-020",
+      "title": "Types of holiday",
+      "chart": {
+        "kind": "pie",
+        "title": "Holidays taken last year, by type",
+        "slices": [
+          {
+            "label": "Beach",
+            "value": 36
+          },
+          {
+            "label": "City",
+            "value": 24
+          },
+          {
+            "label": "Countryside",
+            "value": 17
+          },
+          {
+            "label": "Activity",
+            "value": 12
+          },
+          {
+            "label": "Cruise",
+            "value": 6
+          },
+          {
+            "label": "Other",
+            "value": 5
+          }
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: types of holiday",
+          "match": [
+            "holiday|vacation|trip"
+          ]
+        },
+        {
+          "text": "Beach holidays are the most popular, 36%",
+          "match": [
+            "beach",
+            "36|third|most|popular|largest"
+          ]
+        },
+        {
+          "text": "City breaks are second, 24%",
+          "match": [
+            "city|cities",
+            "24|second|quarter"
+          ]
+        },
+        {
+          "text": "Cruises are rare, 6%",
+          "match": [
+            "cruise",
+            "6|six|only|small|few"
+          ]
+        },
+        {
+          "text": "Conclusion: beach and city holidays make up 60%",
+          "match": [
+            "60|sixty|overall|together|more than half"
+          ]
+        }
+      ],
+      "model": "This pie chart shows the types of holiday that people took last year. Beach holidays were the most popular, at 36 percent, followed by city trips at 24 percent and holidays in the countryside at 17 percent. Activity holidays made up 12 percent, while cruises were chosen by only 6 percent. Overall, beach and city holidays together accounted for 60 percent of all trips."
+    },
+    {
+      "id": "di-021",
+      "title": "Rainfall in two cities",
+      "chart": {
+        "kind": "bar",
+        "title": "Average rainfall by season (millimetres)",
+        "unit": "mm",
+        "categories": [
+          "Spring",
+          "Summer",
+          "Autumn",
+          "Winter"
+        ],
+        "series": [
+          {
+            "name": "Northport",
+            "values": [
+              180,
+              120,
+              260,
+              310
+            ]
+          },
+          {
+            "name": "Dunville",
+            "values": [
+              90,
+              240,
+              110,
+              40
+            ]
+          }
+        ],
+        "yMax": 400,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it compares: rainfall in two cities",
+          "match": [
+            "rain",
+            "northport|dunville|cities"
+          ]
+        },
+        {
+          "text": "Northport is wettest in winter, 310 mm",
+          "match": [
+            "northport",
+            "winter|310"
+          ]
+        },
+        {
+          "text": "Dunville is wettest in summer, 240 mm",
+          "match": [
+            "dunville",
+            "summer|240"
+          ]
+        },
+        {
+          "text": "Dunville is very dry in winter, 40 mm",
+          "match": [
+            "40|forty|driest|dry"
+          ]
+        },
+        {
+          "text": "Conclusion: the rainy seasons are opposite",
+          "match": [
+            "opposite|contrast|overall|different|whereas"
+          ]
+        }
+      ],
+      "model": "This bar chart compares seasonal rainfall in Northport and Dunville. Northport is wettest in winter, with 310 millimetres, and driest in summer, with 120. Dunville shows the opposite pattern: most of its rain, about 240 millimetres, falls in summer, while winter is very dry with only 40. Overall, Northport receives considerably more rain, and the two cities have their rainy seasons at different times of the year."
+    },
+    {
+      "id": "di-022",
+      "title": "Phone use in class",
+      "chart": {
+        "kind": "table",
+        "title": "Why students use their phones in class (%)",
+        "columns": [
+          "Reason",
+          "School pupils",
+          "University students"
+        ],
+        "rows": [
+          [
+            "Messages",
+            "58",
+            "49"
+          ],
+          [
+            "Looking things up",
+            "21",
+            "44"
+          ],
+          [
+            "Games",
+            "35",
+            "8"
+          ],
+          [
+            "Taking photos of slides",
+            "6",
+            "52"
+          ]
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: reasons for using phones in class",
+          "match": [
+            "phone",
+            "class|reason|student"
+          ]
+        },
+        {
+          "text": "Messages are the main reason for school pupils, 58%",
+          "match": [
+            "message",
+            "58|most|main|highest|common"
+          ]
+        },
+        {
+          "text": "University students often photograph slides, 52%",
+          "match": [
+            "photo|slide",
+            "52|half|most"
+          ]
+        },
+        {
+          "text": "Games are far more common among pupils",
+          "match": [
+            "game",
+            "35|8|eight|more|fewer"
+          ]
+        },
+        {
+          "text": "Conclusion: university students use phones more for learning",
+          "match": [
+            "learn|study|overall|useful"
+          ]
+        }
+      ],
+      "model": "This table shows why school pupils and university students use their phones in class. Sending messages is the most common reason among pupils, at 58 percent, and 35 percent of them play games. Only 8 percent of university students do that. Instead, 52 percent take photos of slides and 44 percent look things up. Overall, university students are much more likely to use their phones for learning."
+    },
+    {
+      "id": "di-023",
+      "title": "Car sales by engine",
+      "chart": {
+        "kind": "line",
+        "title": "New cars sold, by engine type (thousands)",
+        "unit": "thousand",
+        "categories": [
+          "2016",
+          "2018",
+          "2020",
+          "2022",
+          "2024"
+        ],
+        "series": [
+          {
+            "name": "Petrol",
+            "values": [
+              420,
+              400,
+              330,
+              290,
+              240
+            ]
+          },
+          {
+            "name": "Diesel",
+            "values": [
+              310,
+              240,
+              150,
+              90,
+              60
+            ]
+          },
+          {
+            "name": "Electric",
+            "values": [
+              10,
+              25,
+              80,
+              170,
+              280
+            ]
+          }
+        ],
+        "yMax": 500,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: car sales by type of engine",
+          "match": [
+            "car",
+            "petrol|diesel|electric|engine"
+          ]
+        },
+        {
+          "text": "Electric car sales rose sharply, to 280,000",
+          "match": [
+            "electric",
+            "rose|rise|grew|increas|280"
+          ]
+        },
+        {
+          "text": "Diesel fell the most, from 310,000 to 60,000",
+          "match": [
+            "diesel",
+            "fell|fall|drop|declin|decreas|60"
+          ]
+        },
+        {
+          "text": "Petrol also declined, to 240,000",
+          "match": [
+            "petrol",
+            "fell|fall|drop|declin|decreas|240"
+          ]
+        },
+        {
+          "text": "Conclusion: electric cars overtook petrol cars by 2024",
+          "match": [
+            "overall|overt|more than|first|lead|most"
+          ]
+        }
+      ],
+      "model": "This line graph shows how many new cars were sold with three types of engine between 2016 and 2024. Sales of petrol cars fell from 420,000 to 240,000, and diesel cars declined even more, from 310,000 to only 60,000. In contrast, electric cars grew rapidly, from 10,000 to 280,000. Overall, electric cars overtook petrol cars at the end of the period and became the most popular type."
+    },
+    {
+      "id": "di-024",
+      "title": "Where students live",
+      "chart": {
+        "kind": "pie",
+        "title": "Where first-year students live",
+        "slices": [
+          {
+            "label": "Halls of residence",
+            "value": 48
+          },
+          {
+            "label": "Shared flat",
+            "value": 22
+          },
+          {
+            "label": "With parents",
+            "value": 21
+          },
+          {
+            "label": "Own flat",
+            "value": 6
+          },
+          {
+            "label": "Other",
+            "value": 3
+          }
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: student accommodation",
+          "match": [
+            "student",
+            "live|accommodation|housing"
+          ]
+        },
+        {
+          "text": "Almost half live in halls, 48%",
+          "match": [
+            "hall",
+            "48|half|most|largest"
+          ]
+        },
+        {
+          "text": "Shared flats are second, 22%",
+          "match": [
+            "shared|share",
+            "22|second|followed"
+          ]
+        },
+        {
+          "text": "About a fifth live with their parents, 21%",
+          "match": [
+            "parent",
+            "21|fifth|similar"
+          ]
+        },
+        {
+          "text": "Conclusion: few live alone",
+          "match": [
+            "own flat|alone|6|six|overall"
+          ]
+        }
+      ],
+      "model": "This pie chart shows where first-year students live. Almost half of them, 48 percent, live in halls of residence. Shared flats are the second most common choice at 22 percent, closely followed by living with parents at 21 percent. Only 6 percent have their own flat. Overall, the great majority of first-year students live with other people, and university halls are clearly the most popular option."
+    },
+    {
+      "id": "di-025",
+      "title": "Hours of sleep by age",
+      "chart": {
+        "kind": "bar",
+        "title": "Average hours of sleep per night, by age",
+        "unit": "hours",
+        "categories": [
+          "5",
+          "10",
+          "15",
+          "25",
+          "45",
+          "70"
+        ],
+        "series": [
+          {
+            "name": "Sleep",
+            "values": [
+              11,
+              9.5,
+              8,
+              7.2,
+              6.8,
+              6.5
+            ]
+          }
+        ],
+        "yMax": 15,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: hours of sleep at different ages",
+          "match": [
+            "sleep",
+            "age|old|year"
+          ]
+        },
+        {
+          "text": "Five-year-olds sleep the most, 11 hours",
+          "match": [
+            "11|eleven"
+          ]
+        },
+        {
+          "text": "Sleep falls quickly until the teenage years",
+          "match": [
+            "fall|fell|drop|declin|decreas|less"
+          ]
+        },
+        {
+          "text": "Seventy-year-olds sleep least, 6.5 hours",
+          "match": [
+            "6.5|six and a half|70|seventy"
+          ]
+        },
+        {
+          "text": "Conclusion: we sleep less as we get older",
+          "match": [
+            "overall|older|with age|in conclusion"
+          ]
+        }
+      ],
+      "model": "This bar chart shows how many hours people sleep per night at different ages. Five-year-old children sleep the most, at 11 hours. The figure falls quickly to 8 hours at the age of 15, and then declines more slowly, to about 7 hours for adults. People aged 70 sleep the least, at six and a half hours. Overall, we need or get less sleep as we become older."
+    },
+    {
+      "id": "di-026",
+      "title": "Museum visitors",
+      "chart": {
+        "kind": "line",
+        "title": "Visitors to a city museum (thousands)",
+        "unit": "thousand",
+        "categories": [
+          "2017",
+          "2018",
+          "2019",
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024"
+        ],
+        "series": [
+          {
+            "name": "Visitors",
+            "values": [
+              210,
+              225,
+              240,
+              70,
+              95,
+              180,
+              250,
+              290
+            ]
+          }
+        ],
+        "yMax": 300,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: museum visitors over time",
+          "match": [
+            "museum",
+            "visitor|visit"
+          ]
+        },
+        {
+          "text": "A steady rise until 2019, to 240,000",
+          "match": [
+            "2019|240|rose|rise|increas"
+          ]
+        },
+        {
+          "text": "A sharp fall in 2020, to 70,000",
+          "match": [
+            "2020|70|seventy",
+            "fell|fall|drop|declin"
+          ]
+        },
+        {
+          "text": "A strong recovery to 290,000 in 2024",
+          "match": [
+            "2024|290",
+            "recover|rose|rise|peak|increas|highest"
+          ]
+        },
+        {
+          "text": "Conclusion: more visitors than before the fall",
+          "match": [
+            "overall|more than|in conclusion|higher"
+          ]
+        }
+      ],
+      "model": "This line graph shows the number of visitors to a city museum between 2017 and 2024. Numbers rose steadily from 210,000 to 240,000 in 2019 and then dropped sharply to only 70,000 in 2020. After that, the museum recovered. Visitor numbers reached 250,000 in 2023 and peaked at 290,000 in 2024. Overall, the museum now attracts more visitors than it did before the sudden fall."
+    },
+    {
+      "id": "di-027",
+      "title": "Languages studied",
+      "chart": {
+        "kind": "bar",
+        "title": "Languages studied at a language school (students)",
+        "categories": [
+          "English",
+          "Spanish",
+          "Mandarin",
+          "French",
+          "German"
+        ],
+        "series": [
+          {
+            "name": "2014",
+            "values": [
+              420,
+              180,
+              60,
+              150,
+              110
+            ]
+          },
+          {
+            "name": "2024",
+            "values": [
+              510,
+              320,
+              190,
+              130,
+              90
+            ]
+          }
+        ],
+        "yMax": 600,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: language students in 2014 and 2024",
+          "match": [
+            "language",
+            "student|stud|learn"
+          ]
+        },
+        {
+          "text": "English has the most students in both years, 510",
+          "match": [
+            "english",
+            "most|510|highest|popular|largest"
+          ]
+        },
+        {
+          "text": "Mandarin more than tripled, from 60 to 190",
+          "match": [
+            "mandarin",
+            "tripl|three times|190|fastest"
+          ]
+        },
+        {
+          "text": "French and German fell",
+          "match": [
+            "french|german",
+            "fell|fall|declin|decreas|drop|lost"
+          ]
+        },
+        {
+          "text": "Conclusion: English and Spanish grew, and are the largest",
+          "match": [
+            "overall|spanish|in conclusion"
+          ]
+        }
+      ],
+      "model": "This bar chart compares the number of students learning five languages in 2014 and 2024. English was the most popular language in both years and grew from 420 to 510 students. Spanish rose to 320, and Mandarin more than tripled, from 60 to 190. French and German, however, both declined slightly. Overall, interest in languages has increased, but mostly in English, Spanish and Mandarin."
+    },
+    {
+      "id": "di-028",
+      "title": "Family budget in two countries",
+      "chart": {
+        "kind": "table",
+        "title": "Household spending by category (%)",
+        "columns": [
+          "Category",
+          "Country A",
+          "Country B"
+        ],
+        "rows": [
+          [
+            "Housing",
+            "34",
+            "18"
+          ],
+          [
+            "Food",
+            "12",
+            "38"
+          ],
+          [
+            "Transport",
+            "14",
+            "11"
+          ],
+          [
+            "Education",
+            "6",
+            "9"
+          ],
+          [
+            "Leisure",
+            "16",
+            "7"
+          ]
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it compares: household spending in two countries",
+          "match": [
+            "spend|spent|budget",
+            "countr"
+          ]
+        },
+        {
+          "text": "Country A spends most on housing, 34%",
+          "match": [
+            "housing",
+            "34|most|third|largest"
+          ]
+        },
+        {
+          "text": "Country B spends most on food, 38%",
+          "match": [
+            "food",
+            "38|most|largest"
+          ]
+        },
+        {
+          "text": "Leisure is higher in Country A",
+          "match": [
+            "leisure",
+            "16|7|seven|more|twice"
+          ]
+        },
+        {
+          "text": "Conclusion: Country B has less money for extras",
+          "match": [
+            "overall|suggest|in conclusion|richer|poorer|probably"
+          ]
+        }
+      ],
+      "model": "This table compares household spending in two countries. Families in Country A spend most on housing, at 34 percent, but only 12 percent on food. In Country B, food takes the largest share at 38 percent, while housing accounts for 18 percent. People in Country A also spend more than twice as much on leisure, 16 percent compared with 7. Overall, the figures suggest that Country A is the richer of the two."
+    },
+    {
+      "id": "di-029",
+      "title": "Online shopping by product",
+      "chart": {
+        "kind": "bar",
+        "title": "People who bought the product online last year (%)",
+        "unit": "%",
+        "categories": [
+          "Clothes",
+          "Books",
+          "Electronics",
+          "Furniture",
+          "Food"
+        ],
+        "series": [
+          {
+            "name": "2015",
+            "values": [
+              38,
+              44,
+              35,
+              9,
+              6
+            ]
+          },
+          {
+            "name": "2025",
+            "values": [
+              66,
+              58,
+              61,
+              28,
+              31
+            ]
+          }
+        ],
+        "yMax": 75,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: online shopping in 2015 and 2025",
+          "match": [
+            "online",
+            "shop|bought|buy|product"
+          ]
+        },
+        {
+          "text": "Clothes were bought most in 2025, 66%",
+          "match": [
+            "clothes|clothing",
+            "66|most|highest"
+          ]
+        },
+        {
+          "text": "Books were first in 2015, 44%",
+          "match": [
+            "book",
+            "44|2015|first"
+          ]
+        },
+        {
+          "text": "Food rose about five times, from 6 to 31%",
+          "match": [
+            "food",
+            "five|31|fastest|biggest"
+          ]
+        },
+        {
+          "text": "Conclusion: every category increased",
+          "match": [
+            "overall|all|every",
+            "increas|rose|grew|growth|more"
+          ]
+        }
+      ],
+      "model": "This bar chart shows the percentage of people who bought five kinds of product online in 2015 and 2025. In 2015, books were the most popular, at 44 percent. Ten years later, clothes were in first place at 66 percent, followed by electronics at 61. Food showed the biggest change, rising from only 6 percent to 31. Overall, online shopping increased in every category."
+    },
+    {
+      "id": "di-030",
+      "title": "Commuting times",
+      "chart": {
+        "kind": "pie",
+        "title": "Time needed to travel to work (one way)",
+        "slices": [
+          {
+            "label": "Under 15 minutes",
+            "value": 19
+          },
+          {
+            "label": "15 to 30 minutes",
+            "value": 38
+          },
+          {
+            "label": "30 to 60 minutes",
+            "value": 29
+          },
+          {
+            "label": "Over 60 minutes",
+            "value": 11
+          },
+          {
+            "label": "Works at home",
+            "value": 3
+          }
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: how long people travel to work",
+          "match": [
+            "travel|commut|journey",
+            "work"
+          ]
+        },
+        {
+          "text": "Most common: 15 to 30 minutes, 38%",
+          "match": [
+            "38|thirty eight|most common|largest",
+            "15|fifteen|30|thirty"
+          ]
+        },
+        {
+          "text": "About 29% need 30 to 60 minutes",
+          "match": [
+            "29|second|followed"
+          ]
+        },
+        {
+          "text": "About one in ten needs over an hour, 11%",
+          "match": [
+            "11|eleven|tenth|over an hour|more than an hour|one in ten"
+          ]
+        },
+        {
+          "text": "Conclusion: more than half arrive within 30 minutes",
+          "match": [
+            "half|57|overall|majority"
+          ]
+        }
+      ],
+      "model": "This pie chart shows how long people need to travel to work. The most common journey takes between 15 and 30 minutes, for 38 percent of people. Another 29 percent need between 30 and 60 minutes, and 19 percent arrive in under 15. About 11 percent travel for more than an hour. Only 3 percent work at home. Overall, more than half of all workers reach their workplace within half an hour."
+    },
+    {
+      "id": "di-031",
+      "title": "Crop harvests",
+      "chart": {
+        "kind": "line",
+        "title": "Harvest per hectare (tonnes)",
+        "unit": "tonnes",
+        "categories": [
+          "1980",
+          "1990",
+          "2000",
+          "2010",
+          "2020"
+        ],
+        "series": [
+          {
+            "name": "Wheat",
+            "values": [
+              3.1,
+              4.2,
+              5.4,
+              6.1,
+              6.3
+            ]
+          },
+          {
+            "name": "Maize",
+            "values": [
+              4.0,
+              5.3,
+              7.2,
+              8.9,
+              10.4
+            ]
+          },
+          {
+            "name": "Barley",
+            "values": [
+              2.8,
+              3.5,
+              4.1,
+              4.6,
+              4.8
+            ]
+          }
+        ],
+        "yMax": 15,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: harvests of three crops",
+          "match": [
+            "harvest|crop|yield"
+          ]
+        },
+        {
+          "text": "All three increased",
+          "match": [
+            "all|each|every|three",
+            "rose|increas|grew|rise"
+          ]
+        },
+        {
+          "text": "Maize grew most, from 4 to over 10 tonnes",
+          "match": [
+            "maize|corn",
+            "most|10|ten|doubl|fastest"
+          ]
+        },
+        {
+          "text": "Barley has the lowest harvest, 4.8 tonnes",
+          "match": [
+            "barley",
+            "lowest|least|4.8|smallest"
+          ]
+        },
+        {
+          "text": "Conclusion: the gap between maize and the others widened",
+          "match": [
+            "overall|gap|difference|in conclusion"
+          ]
+        }
+      ],
+      "model": "This line graph shows the harvest per hectare of three crops between 1980 and 2020. All three increased. Maize grew the most, from 4 tonnes to more than 10. Wheat doubled from about 3 to 6 tonnes, although it has hardly changed since 2010. Barley had the lowest harvest throughout and reached 4.8 tonnes. Overall, farmers produce much more than they did in 1980, and the gap between maize and the other crops has widened."
+    },
+    {
+      "id": "di-032",
+      "title": "Exam results by study group",
+      "chart": {
+        "kind": "bar",
+        "title": "Average exam mark, by way of studying (out of 100)",
+        "unit": "marks",
+        "categories": [
+          "Alone",
+          "With a partner",
+          "In a group",
+          "With a tutor"
+        ],
+        "series": [
+          {
+            "name": "Mark",
+            "values": [
+              64,
+              71,
+              68,
+              79
+            ]
+          }
+        ],
+        "yMax": 100,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: exam marks for different ways of studying",
+          "match": [
+            "exam|mark",
+            "stud|way"
+          ]
+        },
+        {
+          "text": "Students with a tutor did best, 79",
+          "match": [
+            "tutor",
+            "79|best|highest"
+          ]
+        },
+        {
+          "text": "Students who studied alone did worst, 64",
+          "match": [
+            "alone",
+            "64|worst|lowest"
+          ]
+        },
+        {
+          "text": "A partner was slightly better than a group",
+          "match": [
+            "partner",
+            "71|better|group|68"
+          ]
+        },
+        {
+          "text": "Conclusion: working with others helps",
+          "match": [
+            "overall|with others|suggest|help|in conclusion"
+          ]
+        }
+      ],
+      "model": "This bar chart compares average exam marks for four ways of studying. Students who worked with a tutor did best, with an average of 79 out of 100. Those who studied with a partner got 71, slightly better than those in a group, who got 68. Students who studied alone had the lowest mark, 64. Overall, the chart suggests that studying with other people helps, especially if one of them is a tutor."
+    },
+    {
+      "id": "di-033",
+      "title": "Plastic, glass and paper packaging",
+      "chart": {
+        "kind": "pie",
+        "title": "Packaging waste by material",
+        "slices": [
+          {
+            "label": "Paper and card",
+            "value": 41
+          },
+          {
+            "label": "Plastic",
+            "value": 20
+          },
+          {
+            "label": "Glass",
+            "value": 19
+          },
+          {
+            "label": "Wood",
+            "value": 15
+          },
+          {
+            "label": "Metal",
+            "value": 5
+          }
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: packaging waste by material",
+          "match": [
+            "packag|waste",
+            "material|type|made"
+          ]
+        },
+        {
+          "text": "Paper and card are the largest share, 41%",
+          "match": [
+            "paper|card",
+            "41|largest|most|biggest"
+          ]
+        },
+        {
+          "text": "Plastic and glass are almost equal",
+          "match": [
+            "plastic",
+            "glass",
+            "20|19|similar|equal|fifth|almost"
+          ]
+        },
+        {
+          "text": "Metal is the smallest, 5%",
+          "match": [
+            "metal",
+            "5|five|smallest|least"
+          ]
+        },
+        {
+          "text": "Conclusion: plastic is only a fifth of the waste",
+          "match": [
+            "overall|only|fifth|in conclusion|surpris"
+          ]
+        }
+      ],
+      "model": "This pie chart shows what packaging waste is made of. Paper and card form the largest share, at 41 percent. Plastic accounts for 20 percent and glass for 19, so they are almost equal. Wood makes up 15 percent, while metal is the smallest category, at only 5 percent. Overall, it is surprising that plastic, which is discussed the most, is responsible for only a fifth of all packaging waste."
+    },
+    {
+      "id": "di-034",
+      "title": "Electricity use through the day",
+      "chart": {
+        "kind": "line",
+        "title": "Electricity use of a small town (megawatts)",
+        "unit": "MW",
+        "categories": [
+          "0:00",
+          "4:00",
+          "8:00",
+          "12:00",
+          "16:00",
+          "20:00"
+        ],
+        "series": [
+          {
+            "name": "Weekday",
+            "values": [
+              18,
+              14,
+              36,
+              33,
+              35,
+              42
+            ]
+          },
+          {
+            "name": "Sunday",
+            "values": [
+              20,
+              15,
+              21,
+              30,
+              27,
+              38
+            ]
+          }
+        ],
+        "yMax": 50,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: electricity use through the day",
+          "match": [
+            "electric|energy|power",
+            "day|hour|time"
+          ]
+        },
+        {
+          "text": "Use is lowest at about 4 a.m.",
+          "match": [
+            "4|four|night",
+            "lowest|least|minimum"
+          ]
+        },
+        {
+          "text": "Use is highest at about 8 p.m., 42 megawatts",
+          "match": [
+            "42|evening|20|eight|8",
+            "highest|peak|most|maximum"
+          ]
+        },
+        {
+          "text": "On weekdays there is a sharp rise in the morning",
+          "match": [
+            "morning|8|eight",
+            "rise|rises|increas|sharp|jump"
+          ]
+        },
+        {
+          "text": "Conclusion: weekday use is higher than Sunday use",
+          "match": [
+            "sunday",
+            "lower|higher|less|more|later|overall"
+          ]
+        }
+      ],
+      "model": "This line graph compares the electricity use of a small town on a weekday and on a Sunday. Use is lowest at about four in the morning, at around 15 megawatts. On weekdays it rises sharply to 36 megawatts by eight o'clock, while on Sundays the increase comes later. Both days reach their peak in the evening, with 42 megawatts on weekdays. Overall, more electricity is used on weekdays during working hours."
+    },
+    {
+      "id": "di-035",
+      "title": "Free-time activities of teenagers",
+      "chart": {
+        "kind": "bar",
+        "title": "Teenagers who do the activity at least once a week (%)",
+        "unit": "%",
+        "categories": [
+          "Sport",
+          "Gaming",
+          "Music",
+          "Reading",
+          "Volunteering"
+        ],
+        "series": [
+          {
+            "name": "Girls",
+            "values": [
+              54,
+              41,
+              38,
+              47,
+              16
+            ]
+          },
+          {
+            "name": "Boys",
+            "values": [
+              63,
+              82,
+              29,
+              26,
+              9
+            ]
+          }
+        ],
+        "yMax": 100,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it compares: activities of girls and boys",
+          "match": [
+            "girls",
+            "boys"
+          ]
+        },
+        {
+          "text": "Gaming shows the largest difference, 82% of boys and 41% of girls",
+          "match": [
+            "gam",
+            "82|41|twice|largest|biggest"
+          ]
+        },
+        {
+          "text": "Girls read more, 47% against 26%",
+          "match": [
+            "read",
+            "47|26|more|girls"
+          ]
+        },
+        {
+          "text": "Sport is popular with both",
+          "match": [
+            "sport",
+            "both|54|63|popular|half"
+          ]
+        },
+        {
+          "text": "Conclusion: volunteering is least common",
+          "match": [
+            "volunteer",
+            "least|lowest|few|16|9"
+          ]
+        }
+      ],
+      "model": "This bar chart compares the weekly free-time activities of girls and boys. The biggest difference is in gaming, which is popular with 82 percent of boys but only 41 percent of girls. Girls, however, are more likely to read, at 47 percent compared with 26. Sport is popular with both groups, with more than half taking part. Overall, volunteering is the least common activity for girls and boys alike."
+    },
+    {
+      "id": "di-036",
+      "title": "Life expectancy",
+      "chart": {
+        "kind": "line",
+        "title": "Life expectancy at birth (years)",
+        "unit": "years",
+        "categories": [
+          "1960",
+          "1980",
+          "2000",
+          "2020"
+        ],
+        "series": [
+          {
+            "name": "Country A",
+            "values": [
+              69,
+              74,
+              79,
+              83
+            ]
+          },
+          {
+            "name": "Country B",
+            "values": [
+              45,
+              56,
+              66,
+              74
+            ]
+          }
+        ],
+        "yMax": 100,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: life expectancy in two countries",
+          "match": [
+            "life expectancy|live",
+            "countr"
+          ]
+        },
+        {
+          "text": "It rose in both countries",
+          "match": [
+            "both",
+            "rose|increas|grew|rise|longer"
+          ]
+        },
+        {
+          "text": "Country A reached 83 years",
+          "match": [
+            "83|eighty three"
+          ]
+        },
+        {
+          "text": "Country B rose faster, from 45 to 74",
+          "match": [
+            "45|74|faster|more quickly|29"
+          ]
+        },
+        {
+          "text": "Conclusion: the gap became smaller",
+          "match": [
+            "gap|difference",
+            "narrow|smaller|clos|shrank|reduc|fell"
+          ]
+        }
+      ],
+      "model": "This line graph shows life expectancy in two countries between 1960 and 2020. It increased in both. In Country A, it rose steadily from 69 to 83 years. Country B started much lower, at only 45 years, but improved faster and reached 74 by 2020. The difference was 24 years at the beginning and 9 at the end. Overall, people in both countries live longer, and the gap has become much smaller."
+    },
+    {
+      "id": "di-037",
+      "title": "Hotel guests by season",
+      "chart": {
+        "kind": "table",
+        "title": "Guests at two hotels, by season",
+        "columns": [
+          "Season",
+          "Mountain Hotel",
+          "Beach Hotel"
+        ],
+        "rows": [
+          [
+            "Spring",
+            "640",
+            "890"
+          ],
+          [
+            "Summer",
+            "980",
+            "2150"
+          ],
+          [
+            "Autumn",
+            "520",
+            "760"
+          ],
+          [
+            "Winter",
+            "1870",
+            "210"
+          ]
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it compares: guests at two hotels",
+          "match": [
+            "hotel",
+            "guest|visitor|season"
+          ]
+        },
+        {
+          "text": "The Beach Hotel is busiest in summer, 2,150",
+          "match": [
+            "beach",
+            "summer|2150|2,150"
+          ]
+        },
+        {
+          "text": "The Mountain Hotel is busiest in winter, 1,870",
+          "match": [
+            "mountain",
+            "winter|1870|1,870"
+          ]
+        },
+        {
+          "text": "The Beach Hotel has only 210 guests in winter",
+          "match": [
+            "210|lowest|fewest|almost empty"
+          ]
+        },
+        {
+          "text": "Conclusion: the high seasons are opposite, yearly totals are similar",
+          "match": [
+            "opposite|total|overall|similar|about 4"
+          ]
+        }
+      ],
+      "model": "This table shows the number of guests at two hotels in each season. The Beach Hotel is busiest in summer, with 2,150 guests, but has only 210 in winter. The Mountain Hotel shows the opposite pattern: it welcomes 1,870 guests in winter and just 520 in autumn. Both have a moderate number of guests in spring. Overall, the hotels have opposite high seasons, but their yearly totals are almost the same."
+    },
+    {
+      "id": "di-038",
+      "title": "Causes of road accidents",
+      "chart": {
+        "kind": "pie",
+        "title": "Main causes of road accidents",
+        "slices": [
+          {
+            "label": "Distraction",
+            "value": 33
+          },
+          {
+            "label": "Speed",
+            "value": 25
+          },
+          {
+            "label": "Alcohol",
+            "value": 14
+          },
+          {
+            "label": "Weather",
+            "value": 12
+          },
+          {
+            "label": "Tiredness",
+            "value": 9
+          },
+          {
+            "label": "Other",
+            "value": 7
+          }
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: causes of road accidents",
+          "match": [
+            "accident|crash",
+            "cause|road|reason"
+          ]
+        },
+        {
+          "text": "Distraction is the main cause, 33%",
+          "match": [
+            "distract",
+            "33|third|main|most|largest"
+          ]
+        },
+        {
+          "text": "Speed is second, 25%",
+          "match": [
+            "speed|fast",
+            "25|quarter|second"
+          ]
+        },
+        {
+          "text": "Weather causes only 12%",
+          "match": [
+            "weather",
+            "12|twelve|only"
+          ]
+        },
+        {
+          "text": "Conclusion: most accidents are caused by drivers' behaviour",
+          "match": [
+            "behavio|driver|overall|avoid|prevent|human"
+          ]
+        }
+      ],
+      "model": "This pie chart shows the main causes of road accidents. Distraction, for example by phones, is the most common cause, responsible for a third of all accidents. Driving too fast comes second at 25 percent, followed by alcohol at 14 percent. Bad weather causes only 12 percent, and tiredness 9. Overall, the great majority of accidents result from the behaviour of drivers and could therefore be avoided."
+    },
+    {
+      "id": "di-039",
+      "title": "Working hours in four countries",
+      "chart": {
+        "kind": "bar",
+        "title": "Average hours worked per week",
+        "unit": "hours",
+        "categories": [
+          "Country A",
+          "Country B",
+          "Country C",
+          "Country D"
+        ],
+        "series": [
+          {
+            "name": "1990",
+            "values": [
+              44,
+              41,
+              39,
+              46
+            ]
+          },
+          {
+            "name": "2020",
+            "values": [
+              38,
+              39,
+              32,
+              45
+            ]
+          }
+        ],
+        "yMax": 50,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: weekly working hours in four countries",
+          "match": [
+            "work",
+            "hour"
+          ]
+        },
+        {
+          "text": "Hours fell in all four countries",
+          "match": [
+            "all|every|each|four",
+            "fell|fall|declin|decreas|drop|less"
+          ]
+        },
+        {
+          "text": "Country C has the shortest week, 32 hours",
+          "match": [
+            "country c",
+            "32|shortest|lowest|least"
+          ]
+        },
+        {
+          "text": "Country D works longest and hardly changed, 45 hours",
+          "match": [
+            "country d",
+            "45|longest|most|hardly|slight"
+          ]
+        },
+        {
+          "text": "Conclusion: people work less than in 1990",
+          "match": [
+            "overall|less than|in conclusion|fewer"
+          ]
+        }
+      ],
+      "model": "This bar chart compares average weekly working hours in four countries in 1990 and 2020. Hours fell in all of them. The largest change was in Country C, where the working week dropped from 39 to 32 hours, the shortest of the four. Country D had the longest week in both years, and it hardly changed, going from 46 to 45 hours. Overall, people work fewer hours than they did thirty years ago."
+    },
+    {
+      "id": "di-040",
+      "title": "Growth of a company",
+      "chart": {
+        "kind": "table",
+        "title": "Employees and stores of a company",
+        "columns": [
+          "Year",
+          "Employees",
+          "Stores"
+        ],
+        "rows": [
+          [
+            "2015",
+            "40",
+            "3"
+          ],
+          [
+            "2017",
+            "70",
+            "5"
+          ],
+          [
+            "2019",
+            "130",
+            "9"
+          ],
+          [
+            "2021",
+            "160",
+            "10"
+          ],
+          [
+            "2023",
+            "210",
+            "14"
+          ],
+          [
+            "2025",
+            "320",
+            "21"
+          ]
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: employees and stores of a company",
+          "match": [
+            "employee|staff",
+            "store|shop"
+          ]
+        },
+        {
+          "text": "Employees rose from 40 to 320",
+          "match": [
+            "40|forty|320",
+            "rose|increas|grew|rise"
+          ]
+        },
+        {
+          "text": "Stores rose from 3 to 21",
+          "match": [
+            "3|three|21|twenty one"
+          ]
+        },
+        {
+          "text": "Growth was slowest between 2019 and 2021",
+          "match": [
+            "2019|2021",
+            "slow|less|only|small"
+          ]
+        },
+        {
+          "text": "Conclusion: the company grew about seven or eight times",
+          "match": [
+            "overall|eight times|seven times|in conclusion"
+          ]
+        }
+      ],
+      "model": "This table shows the number of employees and stores of a company between 2015 and 2025. The number of employees rose from 40 to 320, while the number of stores grew from 3 to 21. Growth was slowest between 2019 and 2021, when only one store was opened, and fastest in the last two years. Overall, the company expanded strongly, and it now has about eight times as many employees as in 2015."
+    },
+    {
+      "id": "di-041",
+      "title": "Subjects at school",
+      "chart": {
+        "kind": "table",
+        "title": "Favourite school subject, by age (%)",
+        "columns": [
+          "Subject",
+          "Age 8",
+          "Age 12",
+          "Age 16"
+        ],
+        "rows": [
+          [
+            "Sport",
+            "38",
+            "31",
+            "22"
+          ],
+          [
+            "Art",
+            "29",
+            "17",
+            "11"
+          ],
+          [
+            "Mathematics",
+            "14",
+            "19",
+            "21"
+          ],
+          [
+            "Science",
+            "10",
+            "21",
+            "28"
+          ],
+          [
+            "Languages",
+            "9",
+            "12",
+            "18"
+          ]
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: favourite subjects at three ages",
+          "match": [
+            "subject",
+            "age|pupil|child|school"
+          ]
+        },
+        {
+          "text": "Sport is the favourite at age 8, 38%",
+          "match": [
+            "sport",
+            "38|favourite|most|first"
+          ]
+        },
+        {
+          "text": "Science becomes the favourite at 16, 28%",
+          "match": [
+            "science",
+            "28|16|sixteen|favourite"
+          ]
+        },
+        {
+          "text": "Art falls from 29% to 11%",
+          "match": [
+            "art",
+            "fell|fall|drop|declin|11|lose"
+          ]
+        },
+        {
+          "text": "Conclusion: academic subjects become more popular with age",
+          "match": [
+            "overall|older|academic|in conclusion"
+          ]
+        }
+      ],
+      "model": "This table shows the favourite school subjects of pupils aged 8, 12 and 16. At the age of 8, sport is the favourite with 38 percent, followed by art with 29. Art then falls to only 11 percent at the age of 16, while science rises from 10 to 28 percent and becomes the most popular subject. Overall, pupils seem to become more interested in academic subjects as they get older."
+    },
+    {
+      "id": "di-042",
+      "title": "Water consumption at home",
+      "chart": {
+        "kind": "pie",
+        "title": "How water is used at home",
+        "slices": [
+          {
+            "label": "Shower and bath",
+            "value": 36
+          },
+          {
+            "label": "Toilet",
+            "value": 27
+          },
+          {
+            "label": "Washing clothes",
+            "value": 12
+          },
+          {
+            "label": "Dishes",
+            "value": 6
+          },
+          {
+            "label": "Cleaning and garden",
+            "value": 9
+          },
+          {
+            "label": "Other",
+            "value": 10
+          }
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: how water is used at home",
+          "match": [
+            "water",
+            "home|house|use"
+          ]
+        },
+        {
+          "text": "Showers and baths use most, 36%",
+          "match": [
+            "shower|bath",
+            "36|third|most|largest"
+          ]
+        },
+        {
+          "text": "Toilets are second, 27%",
+          "match": [
+            "toilet",
+            "27|quarter|second"
+          ]
+        },
+        {
+          "text": "Washing dishes uses only 6%",
+          "match": [
+            "dish",
+            "6|six|only|least|smallest"
+          ]
+        },
+        {
+          "text": "Conclusion: the bathroom uses almost two thirds",
+          "match": [
+            "bathroom|two thirds|63|overall"
+          ]
+        }
+      ],
+      "model": "This pie chart shows how water is used at home. Showers and baths account for the largest share, at 36 percent, followed by toilets at 27 percent. Washing clothes uses 12 percent, cleaning and the garden 9 percent, and washing dishes only 6 percent. Overall, almost two thirds of the water is used in the bathroom, so this is clearly the best place to start saving."
+    },
+    {
+      "id": "di-043",
+      "title": "Concert ticket prices",
+      "chart": {
+        "kind": "line",
+        "title": "Average concert ticket price (dollars)",
+        "unit": "dollars",
+        "categories": [
+          "2000",
+          "2005",
+          "2010",
+          "2015",
+          "2020",
+          "2025"
+        ],
+        "series": [
+          {
+            "name": "Large stadium",
+            "values": [
+              45,
+              58,
+              72,
+              90,
+              110,
+              145
+            ]
+          },
+          {
+            "name": "Small club",
+            "values": [
+              12,
+              14,
+              16,
+              19,
+              22,
+              28
+            ]
+          }
+        ],
+        "yMax": 150,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: ticket prices for concerts",
+          "match": [
+            "ticket|price",
+            "concert"
+          ]
+        },
+        {
+          "text": "Stadium tickets rose from 45 to 145 dollars",
+          "match": [
+            "stadium",
+            "145|45|rose|increas|tripl"
+          ]
+        },
+        {
+          "text": "Club tickets rose from 12 to 28 dollars",
+          "match": [
+            "club",
+            "28|12|rose|increas|doubl"
+          ]
+        },
+        {
+          "text": "Stadium tickets are much more expensive",
+          "match": [
+            "more expensive|higher|five times|above|dearer|cost"
+          ]
+        },
+        {
+          "text": "Conclusion: the gap has grown",
+          "match": [
+            "gap|difference|overall|in conclusion"
+          ]
+        }
+      ],
+      "model": "This line graph shows the average price of concert tickets between 2000 and 2025. Tickets for large stadiums rose from 45 to 145 dollars, which is more than three times as much. Tickets for small clubs also became more expensive, but only from 12 to 28 dollars. Overall, prices increased for both, and the gap has grown: a stadium concert now costs about five times as much as an evening in a club."
+    },
+    {
+      "id": "di-044",
+      "title": "Reasons for moving house",
+      "chart": {
+        "kind": "bar",
+        "title": "Main reasons for moving house (%)",
+        "unit": "%",
+        "categories": [
+          "More space",
+          "New job",
+          "Lower cost",
+          "Family",
+          "Better area"
+        ],
+        "series": [
+          {
+            "name": "Moved",
+            "values": [
+              29,
+              24,
+              20,
+              15,
+              12
+            ]
+          }
+        ],
+        "yMax": 30,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: why people move house",
+          "match": [
+            "mov",
+            "reason|why|house|home"
+          ]
+        },
+        {
+          "text": "More space is the main reason, 29%",
+          "match": [
+            "space",
+            "29|main|most|highest|common"
+          ]
+        },
+        {
+          "text": "A new job is second, 24%",
+          "match": [
+            "job|work",
+            "24|second|quarter"
+          ]
+        },
+        {
+          "text": "A better area is least common, 12%",
+          "match": [
+            "area",
+            "12|least|lowest"
+          ]
+        },
+        {
+          "text": "Conclusion: the reasons are fairly evenly spread",
+          "match": [
+            "overall|even|no single|in conclusion|similar"
+          ]
+        }
+      ],
+      "model": "This bar chart shows the main reasons why people move house. The need for more space is the most common, at 29 percent, followed by a new job at 24 percent and lower costs at 20 percent. Family reasons account for 15 percent, while moving to a better area is the least common, at 12 percent. Overall, no single reason dominates, and practical needs matter more than the area itself."
+    },
+    {
+      "id": "di-045",
+      "title": "Bicycle and bus use",
+      "chart": {
+        "kind": "line",
+        "title": "Trips per day in a city centre (thousands)",
+        "unit": "thousand",
+        "categories": [
+          "2014",
+          "2016",
+          "2018",
+          "2020",
+          "2022",
+          "2024"
+        ],
+        "series": [
+          {
+            "name": "Bus",
+            "values": [
+              95,
+              92,
+              88,
+              40,
+              64,
+              78
+            ]
+          },
+          {
+            "name": "Bicycle",
+            "values": [
+              20,
+              26,
+              35,
+              48,
+              57,
+              66
+            ]
+          }
+        ],
+        "yMax": 100,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: bus and bicycle trips",
+          "match": [
+            "bus",
+            "bicycle|bike|cycl"
+          ]
+        },
+        {
+          "text": "Bus trips fell sharply in 2020, to 40,000",
+          "match": [
+            "2020|40|forty",
+            "fell|fall|drop|declin"
+          ]
+        },
+        {
+          "text": "Bicycle trips rose throughout, from 20,000 to 66,000",
+          "match": [
+            "bicycle|bike|cycl",
+            "rose|rise|increas|grew|66|tripl"
+          ]
+        },
+        {
+          "text": "In 2020, bicycles overtook buses",
+          "match": [
+            "overt|more than|higher|above|exceed"
+          ]
+        },
+        {
+          "text": "Conclusion: buses recovered, but not completely",
+          "match": [
+            "recover|overall|not completely|again|in conclusion"
+          ]
+        }
+      ],
+      "model": "This line graph compares daily bus and bicycle trips in a city centre between 2014 and 2024. Bicycle trips rose throughout the period, from 20,000 to 66,000. Bus trips declined slowly at first and then dropped sharply to 40,000 in 2020, when bicycles overtook buses for a short time. Overall, bus use has recovered to 78,000 trips a day, but not completely, while cycling has more than tripled."
+    },
+    {
+      "id": "di-046",
+      "title": "Students who work",
+      "chart": {
+        "kind": "bar",
+        "title": "Students with a part-time job, by faculty (%)",
+        "unit": "%",
+        "categories": [
+          "Arts",
+          "Business",
+          "Engineering",
+          "Law",
+          "Medicine"
+        ],
+        "series": [
+          {
+            "name": "Students",
+            "values": [
+              68,
+              59,
+              41,
+              47,
+              22
+            ]
+          }
+        ],
+        "yMax": 75,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: students with part-time jobs in each faculty",
+          "match": [
+            "student",
+            "job|work|part-time"
+          ]
+        },
+        {
+          "text": "Arts students work most often, 68%",
+          "match": [
+            "arts|art",
+            "68|most|highest|two thirds"
+          ]
+        },
+        {
+          "text": "Medical students work least often, 22%",
+          "match": [
+            "medic",
+            "22|least|lowest|fewest"
+          ]
+        },
+        {
+          "text": "Law and engineering are in the middle, under half",
+          "match": [
+            "law|engineering",
+            "47|41|half|middle"
+          ]
+        },
+        {
+          "text": "Conclusion: demanding timetables leave less time for work",
+          "match": [
+            "overall|probably|timetable|in conclusion|perhaps"
+          ]
+        }
+      ],
+      "model": "This bar chart shows the percentage of students in five faculties who have a part-time job. Arts students are the most likely to work, at 68 percent, followed by business students at 59. In law and engineering, fewer than half have a job. Medical students are at the bottom, with only 22 percent. Overall, there are large differences, probably because some courses have more classes and leave less time for work."
+    },
+    {
+      "id": "di-047",
+      "title": "Forest area",
+      "chart": {
+        "kind": "table",
+        "title": "Forest area (thousand square kilometres)",
+        "columns": [
+          "Region",
+          "1990",
+          "2005",
+          "2020"
+        ],
+        "rows": [
+          [
+            "North",
+            "420",
+            "435",
+            "460"
+          ],
+          [
+            "Central",
+            "310",
+            "295",
+            "290"
+          ],
+          [
+            "South",
+            "580",
+            "510",
+            "430"
+          ]
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: forest area in three regions",
+          "match": [
+            "forest",
+            "region|area"
+          ]
+        },
+        {
+          "text": "The South lost most, from 580 to 430",
+          "match": [
+            "south",
+            "lost|fell|declin|decreas|drop|430"
+          ]
+        },
+        {
+          "text": "The North gained forest, 420 to 460",
+          "match": [
+            "north",
+            "grew|rose|gain|increas|460"
+          ]
+        },
+        {
+          "text": "The Central region declined slightly",
+          "match": [
+            "central",
+            "slight|fell|declin|290|little"
+          ]
+        },
+        {
+          "text": "Conclusion: the total forest area became smaller",
+          "match": [
+            "overall|total|in conclusion|smaller"
+          ]
+        }
+      ],
+      "model": "This table shows the forest area of three regions in 1990, 2005 and 2020. The South lost the most: its forests declined from 580,000 to 430,000 square kilometres. The Central region also fell slightly, to 290,000. Only the North gained forest, growing from 420,000 to 460,000, so that it is now the region with the largest area. Overall, the total area became smaller, because the losses in the South were greater than the gains."
+    },
+    {
+      "id": "di-048",
+      "title": "Reading habits",
+      "chart": {
+        "kind": "bar",
+        "title": "Books read per year, by age group",
+        "unit": "books",
+        "categories": [
+          "Under 20",
+          "20 to 39",
+          "40 to 59",
+          "60 and over"
+        ],
+        "series": [
+          {
+            "name": "Printed",
+            "values": [
+              7,
+              5,
+              6,
+              11
+            ]
+          },
+          {
+            "name": "Digital",
+            "values": [
+              3,
+              5,
+              3,
+              2
+            ]
+          }
+        ],
+        "yMax": 15,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: printed and digital books read by age",
+          "match": [
+            "book",
+            "age|group|old"
+          ]
+        },
+        {
+          "text": "People over 60 read the most printed books, 11",
+          "match": [
+            "60|sixty|oldest|older",
+            "11|eleven|most"
+          ]
+        },
+        {
+          "text": "People aged 20 to 39 read as many digital as printed books",
+          "match": [
+            "20|twenty",
+            "5|five|same|equal"
+          ]
+        },
+        {
+          "text": "Digital books are less popular in most groups",
+          "match": [
+            "digital",
+            "less|fewer|lower|least"
+          ]
+        },
+        {
+          "text": "Conclusion: printed books are still preferred",
+          "match": [
+            "print",
+            "overall|prefer|popular|still|more"
+          ]
+        }
+      ],
+      "model": "This bar chart compares how many printed and digital books different age groups read per year. People aged 60 and over read the most printed books, 11 a year, but only 2 digital ones. Those aged 20 to 39 read an equal number of both, five each. In all the other groups, digital books are less common. Overall, printed books are still preferred by readers of nearly every age."
+    },
+    {
+      "id": "di-049",
+      "title": "Export goods",
+      "chart": {
+        "kind": "pie",
+        "title": "Exports of a country by type of goods",
+        "slices": [
+          {
+            "label": "Machines",
+            "value": 34
+          },
+          {
+            "label": "Chemicals",
+            "value": 19
+          },
+          {
+            "label": "Food",
+            "value": 16
+          },
+          {
+            "label": "Vehicles",
+            "value": 14
+          },
+          {
+            "label": "Textiles",
+            "value": 8
+          },
+          {
+            "label": "Other",
+            "value": 9
+          }
+        ],
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it shows: the exports of a country",
+          "match": [
+            "export"
+          ]
+        },
+        {
+          "text": "Machines are the largest group, 34%",
+          "match": [
+            "machine",
+            "34|third|largest|most|biggest"
+          ]
+        },
+        {
+          "text": "Chemicals are second, 19%",
+          "match": [
+            "chemical",
+            "19|second|followed"
+          ]
+        },
+        {
+          "text": "Textiles are small, 8%",
+          "match": [
+            "textile|clothes",
+            "8|eight|small|least"
+          ]
+        },
+        {
+          "text": "Conclusion: industrial goods dominate",
+          "match": [
+            "overall|industr|two thirds|67|in conclusion"
+          ]
+        }
+      ],
+      "model": "This pie chart shows what a country exports. Machines are the largest group, making up about a third of all exports. Chemicals come second at 19 percent, followed by food at 16 percent and vehicles at 14. Textiles account for only 8 percent. Overall, the country depends mainly on industrial goods: machines, chemicals and vehicles together represent two thirds of everything that it sells abroad."
+    },
+    {
+      "id": "di-050",
+      "title": "Visits to the doctor",
+      "chart": {
+        "kind": "bar",
+        "title": "Average visits to the doctor per year, by age",
+        "unit": "visits",
+        "categories": [
+          "0 to 9",
+          "10 to 29",
+          "30 to 49",
+          "50 to 69",
+          "70 and over"
+        ],
+        "series": [
+          {
+            "name": "Women",
+            "values": [
+              6,
+              4,
+              5,
+              7,
+              10
+            ]
+          },
+          {
+            "name": "Men",
+            "values": [
+              6,
+              2,
+              3,
+              5,
+              9
+            ]
+          }
+        ],
+        "yMax": 15,
+        "note": "Practice data"
+      },
+      "keyPoints": [
+        {
+          "text": "What it compares: doctor's visits of women and men by age",
+          "match": [
+            "doctor",
+            "women|men",
+            "age|old|group"
+          ]
+        },
+        {
+          "text": "Women visit the doctor more often than men in most groups",
+          "match": [
+            "women",
+            "more|higher|often"
+          ]
+        },
+        {
+          "text": "The highest number is for people of 70 and over, about 10",
+          "match": [
+            "70|seventy|oldest",
+            "10|ten|nine|9|most|highest"
+          ]
+        },
+        {
+          "text": "The lowest number is for men aged 10 to 29, only 2",
+          "match": [
+            "2|two|lowest|least"
+          ]
+        },
+        {
+          "text": "Conclusion: visits increase with age after 30",
+          "match": [
+            "increas|rise|rises|overall|grow"
+          ]
+        }
+      ],
+      "model": "This bar chart compares how often women and men of different ages visit the doctor each year. Young children go six times on average, with no difference between girls and boys. After that, women go more often than men in every group. Men aged 10 to 29 have the lowest number, only two visits, while women over 70 have the highest, with ten. Overall, visits increase steadily from the age of 30."
     }
   ]
 }

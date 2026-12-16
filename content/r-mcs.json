@@ -141,6 +141,566 @@
       ],
       "answer": 2,
       "explanation": "The final sentence gives the writer's conclusion. B is too strong ('not always'), and D reverses the finding."
+    },
+    {
+      "id": "r-mcs-011",
+      "title": "A clock without hands",
+      "passage": "In many Swiss railway stations, the red second hand of the clock stops for a moment at the top of every minute. It is not a fault. The hand needs only about fifty-eight seconds to go round, and then it waits for an electric signal that is sent to all the clocks in the country at the same time. In this way, every station shows exactly the same minute, and trains can leave precisely when the hand moves again. Passengers have come to regard the short pause as a moment of calm.",
+      "question": "Why does the second hand stop at the top of each minute?",
+      "options": [
+        "It gives passengers a moment to relax.",
+        "It has a small fault that cannot be repaired.",
+        "It is waiting for a signal that keeps all the clocks together.",
+        "It shows passengers that their train is late."
+      ],
+      "answer": 2,
+      "explanation": "The pause lets every clock wait for the same electric signal; the feeling of calm is only a side effect."
+    },
+    {
+      "id": "r-mcs-012",
+      "title": "The sound of silence",
+      "passage": "Engineers have built rooms so quiet that visitors can hear their own heartbeat. The walls, ceiling and floor are covered with foam wedges that absorb almost every sound. Companies use these rooms to test products such as hearing aids and loudspeakers. Many people assume that complete silence must be relaxing, but most visitors find the experience unpleasant and ask to leave within an hour. Without any echo, it becomes difficult even to keep one's balance, because we rely on sound more than we realise to judge where we are.",
+      "question": "Why do many visitors feel uncomfortable in these rooms?",
+      "options": [
+        "They are not allowed to leave for at least an hour.",
+        "They are disturbed by the noise of the products being tested.",
+        "They are afraid of damaging the foam on the walls.",
+        "They miss the sounds that normally help them to orientate themselves."
+      ],
+      "answer": 3,
+      "explanation": "Without echoes it is hard to judge \"where we are\", which is why balance suffers."
+    },
+    {
+      "id": "r-mcs-013",
+      "title": "Paying children to read",
+      "passage": "Some schools have tried paying pupils small sums of money for every book they finish. Reading increases at once, which delights teachers and parents. What happens after the payments stop is less encouraging. In several studies, pupils who had been paid went on to read less than those who had never received anything. Psychologists suggest that the reward changes the way children see the activity: a pleasure becomes a job, and nobody does a job for nothing.",
+      "question": "What does the writer suggest about paying pupils to read?",
+      "options": [
+        "It works better with older pupils than with younger ones.",
+        "It has no effect on the number of books that pupils read.",
+        "It should be continued until pupils leave school.",
+        "It may reduce their interest in reading in the long term."
+      ],
+      "answer": 3,
+      "explanation": "Reading rises at first, but after payments stop, paid pupils read less than the others."
+    },
+    {
+      "id": "r-mcs-014",
+      "title": "Buried telephone cables",
+      "passage": "Below the oceans lies a network of cables, most of them no thicker than a garden hose, that carries almost all international internet traffic. Satellites, which many people imagine to be responsible, handle only a tiny share. The cables break about once every two or three days somewhere in the world, usually because of fishing boats or anchors. Users rarely notice, since the data is automatically sent by another route. Islands that are connected by a single cable, however, can be cut off for weeks.",
+      "question": "Why do most people not notice when a cable breaks?",
+      "options": [
+        "The information travels through other cables instead.",
+        "Most breaks happen near small islands.",
+        "Satellites take over until the cable has been repaired.",
+        "The cables are repaired within a few hours."
+      ],
+      "answer": 0,
+      "explanation": "\"The data is automatically sent by another route.\" Satellites carry only a tiny share."
+    },
+    {
+      "id": "r-mcs-015",
+      "title": "The smell of fear in fish",
+      "passage": "In the 1930s, the biologist Karl von Frisch noticed that when a small fish was injured, the others in the tank fled in panic. He discovered that the damaged skin released a substance that served as an alarm. For a long time, scientists were puzzled: what advantage does the injured fish gain from warning the rest? The current view is that the substance probably did not develop as a warning at all. It seems to protect the skin against infection, and other fish have simply learned to take advantage of it.",
+      "question": "What do scientists now believe about the substance?",
+      "options": [
+        "It helps injured fish to escape from danger.",
+        "Its original purpose was not to warn other fish.",
+        "It was first produced by fish kept in tanks.",
+        "It attracts larger fish to the injured one."
+      ],
+      "answer": 1,
+      "explanation": "It \"probably did not develop as a warning at all\" but to protect the skin."
+    },
+    {
+      "id": "r-mcs-016",
+      "title": "A brief history of the passport",
+      "passage": "Before the First World War, it was possible to cross most European borders without any documents. Passports were introduced as a temporary measure during the war, when governments were worried about spies and wanted to keep skilled workers at home. After 1918, travellers complained bitterly about the new booklets, and international conferences discussed their abolition. Instead, the conferences agreed on a standard design. What had begun as an emergency measure had become permanent.",
+      "question": "What is the writer's main point?",
+      "options": [
+        "Travellers welcomed the introduction of passports.",
+        "International conferences succeeded in abolishing passports.",
+        "A measure that was meant to be temporary became a lasting one.",
+        "Passports were designed in order to catch spies."
+      ],
+      "answer": 2,
+      "explanation": "The last sentence sums it up: an emergency measure \"had become permanent\"."
+    },
+    {
+      "id": "r-mcs-017",
+      "title": "Planting by the Moon",
+      "passage": "Many gardeners plant their vegetables according to the phases of the Moon, as their grandparents did. Scientists who have tested the practice have found no difference in the harvest. Yet it would be a mistake to laugh at it. A gardener who follows a lunar calendar is forced to plan ahead, to keep records and to visit the garden regularly. Those habits certainly do improve results, whatever the Moon is doing.",
+      "question": "What does the writer believe about gardening by the Moon?",
+      "options": [
+        "It may help gardeners indirectly by encouraging good habits.",
+        "It works only for gardeners who keep no records.",
+        "It should be given up because it is not scientific.",
+        "It has been shown to increase the size of the harvest."
+      ],
+      "answer": 0,
+      "explanation": "The Moon has no effect, but the planning and record keeping it requires do improve results."
+    },
+    {
+      "id": "r-mcs-018",
+      "title": "Glass floors",
+      "passage": "Visitors to tall buildings can often step onto a glass floor and look straight down at the street. The panels are able to support the weight of several cars, and a sign nearby usually says so. Even so, many people cannot make themselves take the first step. Their reasoning mind accepts the figures, but a much older part of the brain sees an empty space and refuses to move. Information, it turns out, is a weak weapon against instinct.",
+      "question": "What does the example of the glass floor illustrate?",
+      "options": [
+        "People do not trust the signs in public buildings.",
+        "Glass is stronger than most visitors believe.",
+        "Fear of heights can be cured by providing information.",
+        "Knowing that something is safe does not always remove fear."
+      ],
+      "answer": 3,
+      "explanation": "People accept the figures but still can't step on the glass: \"Information is a weak weapon against instinct.\""
+    },
+    {
+      "id": "r-mcs-019",
+      "title": "The price of a view",
+      "passage": "Economists have long tried to put a price on things that are not sold in shops, such as clean air or a beautiful view. One method is to compare the prices of houses that are alike in every way except one. If a flat facing a park costs ten per cent more than an identical flat facing a car park, the difference tells us what people are prepared to pay for the trees. The method has an obvious limit: it records the wishes of those who can afford to buy a flat.",
+      "question": "What weakness of the method does the writer point out?",
+      "options": [
+        "It requires houses that are different in many ways.",
+        "It cannot be used for flats that are near a park.",
+        "It gives a higher value to car parks than to trees.",
+        "It reflects only the preferences of people with enough money."
+      ],
+      "answer": 3,
+      "explanation": "\"It records the wishes of those who can afford to buy a flat.\""
+    },
+    {
+      "id": "r-mcs-020",
+      "title": "The first women doctors",
+      "passage": "When Elizabeth Blackwell applied to study medicine in the United States in the 1840s, she was rejected by more than ten colleges. The staff of one small college, unwilling to decide, put the question to its male students. Believing that the application was a joke played by a rival school, they voted unanimously to accept her. She arrived a few weeks later, worked hard, and graduated first in her class in 1849.",
+      "question": "Why did the students vote to accept Elizabeth Blackwell?",
+      "options": [
+        "They wanted to support equal rights for women.",
+        "They admired her previous results.",
+        "They did not think that the application was serious.",
+        "They had been told to do so by the staff."
+      ],
+      "answer": 2,
+      "explanation": "They believed that the application was \"a joke played by a rival school\"."
+    },
+    {
+      "id": "r-mcs-021",
+      "title": "Faces in the clouds",
+      "passage": "Most of us have seen a face in a cloud, in the front of a car or in a piece of toast. The human brain is so eager to find faces that it accepts very weak evidence. From an evolutionary point of view, this makes sense. Mistaking a rock for a face costs nothing more than a moment's surprise, whereas failing to notice a hidden enemy might have cost our ancestors their lives. We are the descendants of those who saw too much rather than too little.",
+      "question": "According to the passage, why do people see faces where there are none?",
+      "options": [
+        "Natural objects often develop the shape of a face.",
+        "Their brains are damaged by too much visual information.",
+        "It was safer for our ancestors to notice too many faces than to miss one.",
+        "They have been trained to do so by advertisements."
+      ],
+      "answer": 2,
+      "explanation": "A false alarm \"costs nothing\", while missing an enemy could be fatal."
+    },
+    {
+      "id": "r-mcs-022",
+      "title": "Unfinished tasks",
+      "passage": "In the 1920s, a young psychologist in Berlin noticed that waiters could remember complicated orders perfectly until the bill was paid, and then forgot them at once. Her later experiments suggested that interrupted tasks stay in the mind better than completed ones. Writers of television series have understood this perfectly. By ending each episode in the middle of the action, they make sure that the story goes on running in the viewer's head until the following week.",
+      "question": "Why does the writer mention television series?",
+      "options": [
+        "To show that viewers soon forget what they have seen",
+        "To criticise the poor quality of modern television",
+        "To give an example of how unfinished stories remain in the memory",
+        "To explain why waiters enjoy watching series"
+      ],
+      "answer": 2,
+      "explanation": "Series use the same effect: what is interrupted stays in the mind."
+    },
+    {
+      "id": "r-mcs-023",
+      "title": "Cooling without electricity",
+      "passage": "In the hot, dry north of Nigeria, a teacher named Mohammed Bah Abba developed a simple refrigerator that needs no power. It consists of one clay pot inside another, with wet sand in between. As the water in the sand evaporates, it draws heat away from the inner pot, and vegetables that would spoil in three days stay fresh for up to three weeks. The idea was not entirely new, but by having the pots made in large numbers and sold at a low price, he brought it to people who needed it.",
+      "question": "What was Mohammed Bah Abba's main contribution?",
+      "options": [
+        "He persuaded farmers to buy electric refrigerators.",
+        "He found a way to grow vegetables in dry sand.",
+        "He made an existing idea cheap and widely available.",
+        "He discovered that evaporation draws heat away."
+      ],
+      "answer": 2,
+      "explanation": "\"The idea was not entirely new\", but he produced the pots in large numbers at a low price."
+    },
+    {
+      "id": "r-mcs-024",
+      "title": "Reading the rings",
+      "passage": "A tree adds a new ring to its trunk every year, wide in good years and narrow in dry ones. Since all the trees in a region share the same weather, they also share the same pattern. By matching the pattern of a living tree with that of an old beam, and that beam with an even older one, scientists have built up calendars that go back more than ten thousand years. An archaeologist who finds a piece of wood with enough rings can now often state the exact year in which the tree was cut down.",
+      "question": "What makes it possible to date old pieces of wood?",
+      "options": [
+        "Archaeologists know when most buildings were constructed.",
+        "Old wood contains wider rings than living trees do.",
+        "Every tree in the world has exactly the same pattern of rings.",
+        "Trees that grew in the same area have similar patterns of rings."
+      ],
+      "answer": 3,
+      "explanation": "Trees in one region \"share the same pattern\", so overlapping samples form a calendar."
+    },
+    {
+      "id": "r-mcs-025",
+      "title": "The power of a name",
+      "passage": "Fishermen used to throw the Patagonian toothfish back into the sea, because nobody wanted to eat a fish with such an ugly name. In 1977, an American importer began to sell it as Chilean sea bass, although it is not a bass and is not found only in Chile. Within twenty years, it had become so fashionable that it was in danger of disappearing. The fish itself had not changed at all.",
+      "question": "What does the story of the fish show?",
+      "options": [
+        "Fashionable foods are always sold at a high price.",
+        "Fish with unattractive names usually taste better.",
+        "A new name can completely change the demand for a product.",
+        "Importers are required to give the correct names of fish."
+      ],
+      "answer": 2,
+      "explanation": "The fish was the same; only the name changed, and demand became dangerous for the species."
+    },
+    {
+      "id": "r-mcs-026",
+      "title": "Do we need small talk with machines?",
+      "passage": "Early voice assistants answered questions as briefly as possible. Designers soon found that users preferred a little politeness, a short \"sure\" before the answer or a joke now and then. There is a danger in this. The more human a machine sounds, the more people are inclined to believe what it says, even when it is wrong. Some researchers therefore argue that a machine should sound slightly mechanical, as a reminder of what it is.",
+      "question": "Why do some researchers want machines to sound less human?",
+      "options": [
+        "So that users receive shorter answers",
+        "Because users dislike jokes made by machines",
+        "So that users do not trust them too easily",
+        "Because human voices are difficult to copy"
+      ],
+      "answer": 2,
+      "explanation": "The more human the voice, \"the more people are inclined to believe what it says, even when it is wrong\"."
+    },
+    {
+      "id": "r-mcs-027",
+      "title": "The disappearing village shop",
+      "passage": "When a village shop closes, the official statistics show a loss of one business and perhaps two jobs. They do not show the elderly man who no longer has a reason to leave his house, or the neighbour who used to notice when he did not appear. In some places, residents have bought shares in order to run the shop themselves. Such shops rarely make much profit, but their members judge them by a different standard.",
+      "question": "What does the writer imply about village shops?",
+      "options": [
+        "They could be profitable if they were better managed.",
+        "They provide more jobs than statistics suggest.",
+        "They have a social value that figures do not show.",
+        "They are mainly used by people without a car."
+      ],
+      "answer": 2,
+      "explanation": "The examples describe contact between people, which official statistics leave out."
+    },
+    {
+      "id": "r-mcs-028",
+      "title": "Right on time",
+      "passage": "Japanese trains are famous for being punctual. In 2017, one company made headlines around the world when it apologised because a train had left twenty seconds early. Foreign newspapers treated the story as a curiosity. The company's reasoning was perfectly logical, however. On a network where passengers have only a few minutes to change trains, someone who arrives exactly on time and finds an empty platform has been let down, whether the mistake was large or small.",
+      "question": "Why does the writer consider the apology reasonable?",
+      "options": [
+        "The company had promised to leave twenty seconds early.",
+        "Trains in Japan are often several minutes late.",
+        "A train that leaves early can cause passengers to miss it.",
+        "Foreign newspapers had criticised the company."
+      ],
+      "answer": 2,
+      "explanation": "Passengers who arrive exactly on time would find \"an empty platform\"."
+    },
+    {
+      "id": "r-mcs-029",
+      "title": "The limits of willpower",
+      "passage": "People who seem to have strong willpower are often admired for resisting temptation. When researchers asked them to report on their daily lives, they found something unexpected: these people hardly ever had to resist. They did not keep sweets in the house, they put their phones in another room when they worked, and they went running at the same time every day without thinking about it. Their secret was not a stronger will but a life arranged so that they rarely needed one.",
+      "question": "What did the researchers discover about people with strong willpower?",
+      "options": [
+        "They avoid situations in which they would be tempted.",
+        "They enjoy resisting things that they want.",
+        "They train their willpower by keeping sweets in the house.",
+        "They face more temptations than other people do."
+      ],
+      "answer": 0,
+      "explanation": "They \"hardly ever had to resist\", because they had arranged their lives to avoid temptation."
+    },
+    {
+      "id": "r-mcs-030",
+      "title": "Elevators and the city",
+      "passage": "Before the safety elevator was introduced in the 1850s, the top floors of a building were the cheapest. They were hot in summer, and everything had to be carried up the stairs, so servants and poor families lived there. The elevator turned the order upside down. Suddenly the upper floors offered light, quiet and a view without the effort. Within a few decades, the word \"penthouse\", which had once meant a simple shed on a roof, had come to stand for luxury.",
+      "question": "How did the elevator affect buildings?",
+      "options": [
+        "It made it cheaper to construct tall buildings.",
+        "It forced poor families to move to the top floors.",
+        "It made the upper floors more desirable than the lower ones.",
+        "It made the upper floors cooler in summer."
+      ],
+      "answer": 2,
+      "explanation": "The elevator \"turned the order upside down\": top floors went from the cheapest to a luxury."
+    },
+    {
+      "id": "r-mcs-031",
+      "title": "Copying in nature",
+      "passage": "The viceroy butterfly looks almost exactly like the monarch, which birds avoid because it makes them ill. For more than a century, textbooks described the viceroy as a harmless insect that fooled birds by copying a poisonous one. In 1991, two researchers finally tested this by offering birds the bodies of both species without their wings. The birds disliked the viceroy just as much. It appears that the two butterflies protect each other, since a bird that has tried one will leave both alone.",
+      "question": "What did the experiment in 1991 show?",
+      "options": [
+        "The viceroy is harmless and tastes good to birds.",
+        "The monarch is not really poisonous.",
+        "Birds can easily tell the two butterflies apart.",
+        "The viceroy also tastes unpleasant to birds."
+      ],
+      "answer": 3,
+      "explanation": "Without the wings, \"the birds disliked the viceroy just as much\", so the textbooks were wrong."
+    },
+    {
+      "id": "r-mcs-032",
+      "title": "Advice for sleepless nights",
+      "passage": "People who cannot fall asleep often stay in bed and try harder. Sleep specialists recommend the opposite. If you are still awake after about twenty minutes, get up, sit somewhere with a soft light and do something dull until you feel tired. The reason is that the brain learns by association. After enough sleepless hours, it begins to connect the bed with worry, and simply lying down is enough to make you feel awake.",
+      "question": "Why do specialists advise people to get up?",
+      "options": [
+        "To prevent the brain from connecting the bed with being awake",
+        "To help them to get used to bright light",
+        "To allow them to use the time for interesting work",
+        "To make them more tired through physical exercise"
+      ],
+      "answer": 0,
+      "explanation": "The brain \"learns by association\"; lying awake teaches it to link the bed with worry."
+    },
+    {
+      "id": "r-mcs-033",
+      "title": "Cities built for cars",
+      "passage": "After 1945, planners in many countries designed new towns around the car. Homes, offices and shops were placed in separate zones, connected by wide roads. It was expected to bring freedom. In practice, people without a car, including children, the elderly and the poor, found that they could hardly go anywhere, while those who had one spent more and more time sitting in it. Planners today try to bring the different parts of daily life closer together again.",
+      "question": "What criticism does the writer make of post-war planning?",
+      "options": [
+        "It placed homes too close to offices and shops.",
+        "It gave too much freedom to children.",
+        "It made daily life difficult for people who could not drive.",
+        "It did not provide enough roads for the number of cars."
+      ],
+      "answer": 2,
+      "explanation": "\"People without a car ... found that they could hardly go anywhere.\""
+    },
+    {
+      "id": "r-mcs-034",
+      "title": "The museum of failure",
+      "passage": "A museum in Sweden once displayed more than one hundred products that nobody wanted, among them a perfume made by a motorcycle company and a fat-free crisp that upset the stomach. Visitors laughed, but the founder's aim was serious. Most new products fail, he argued, and companies hide the fact instead of studying it. An organisation that is ashamed of its mistakes is likely to make them again, while one that displays them can laugh, learn and move on.",
+      "question": "What was the founder's main purpose?",
+      "options": [
+        "To help companies to sell unsuccessful products",
+        "To entertain visitors with funny products",
+        "To warn customers about dangerous food",
+        "To encourage companies to learn from their mistakes"
+      ],
+      "answer": 3,
+      "explanation": "Companies \"hide the fact instead of studying it\", and are therefore likely to repeat their mistakes."
+    },
+    {
+      "id": "r-mcs-035",
+      "title": "A taste for insects",
+      "passage": "Around two billion people eat insects regularly. They are rich in protein, and raising them requires far less land and water than raising cattle. Yet most Europeans find the idea disgusting. It is worth remembering that lobster was once regarded in the same way. In parts of North America, it was given to prisoners and servants, some of whom complained about having to eat it so often. Disgust, in other words, is learned, and what has been learned can change.",
+      "question": "Why does the writer mention lobster?",
+      "options": [
+        "To show that attitudes to food can change",
+        "To explain why insects are eaten in prisons",
+        "To compare the cost of two kinds of food",
+        "To prove that lobster is healthier than insects"
+      ],
+      "answer": 0,
+      "explanation": "Lobster was once despised and is now a luxury, so disgust for insects may also change."
+    },
+    {
+      "id": "r-mcs-036",
+      "title": "Handwriting experts",
+      "passage": "Some companies still ask applicants for a handwritten letter, which is then sent to an expert who claims to read character from the shape of the letters. In controlled studies, such experts have done no better than chance. When they do appear to succeed, it is usually because the text itself gives information about the writer. Given the same words copied by different people, their judgements fall apart. Companies would do just as well to toss a coin, and it would cost them less.",
+      "question": "What is the writer's opinion of handwriting analysis?",
+      "options": [
+        "It should be used only for copied texts.",
+        "It is more accurate than it used to be.",
+        "It is not a reliable way to choose employees.",
+        "It is useful when it is combined with an interview."
+      ],
+      "answer": 2,
+      "explanation": "The experts do \"no better than chance\", and tossing a coin would be cheaper."
+    },
+    {
+      "id": "r-mcs-037",
+      "title": "Why the sea is salty",
+      "passage": "Rain is slightly acidic, and as it runs over rocks it dissolves small amounts of minerals, including salt. Rivers carry these to the sea. The quantity in a river is so tiny that we cannot taste it. But when sea water evaporates, only the water leaves, while the minerals remain, and this has been going on for billions of years. The sea is not becoming much saltier today, because minerals are also removed, for example when they settle on the ocean floor.",
+      "question": "Why does the sea not become much saltier?",
+      "options": [
+        "Evaporation removes both water and salt.",
+        "Some of the minerals are taken out of the water again.",
+        "Rivers no longer carry any salt to the sea.",
+        "Rain water is too pure to dissolve any rocks."
+      ],
+      "answer": 1,
+      "explanation": "Minerals are also removed, \"for example when they settle on the ocean floor\"."
+    },
+    {
+      "id": "r-mcs-038",
+      "title": "The trouble with team brainstorming",
+      "passage": "Most companies believe that groups produce more ideas than individuals. When the two are compared fairly, the opposite is usually true: four people working alone and then putting their lists together come up with more ideas, and better ones, than four people in a room. In a group, only one person can speak at a time, and the others may forget their thoughts or decide that they are not good enough. The best approach seems to be to think alone first and talk afterwards.",
+      "question": "What does the writer recommend?",
+      "options": [
+        "Collecting ideas individually before discussing them in a group",
+        "Choosing one person to produce ideas for the group",
+        "Allowing several people to speak at the same time",
+        "Holding meetings with more than four people"
+      ],
+      "answer": 0,
+      "explanation": "\"Think alone first and talk afterwards\" is described as the best approach."
+    },
+    {
+      "id": "r-mcs-039",
+      "title": "A bridge of roots",
+      "passage": "In the rainy hills of north-eastern India, wooden bridges rot within a few years. The Khasi people found a different solution. They guide the roots of living fig trees across a river, using bamboo to support them, until the roots reach the other bank and take hold. It may take fifteen years before such a bridge can be used. From then on, however, it needs no repair and becomes stronger as the tree grows. Some are said to be several hundred years old.",
+      "question": "What advantage do the living bridges have over wooden ones?",
+      "options": [
+        "They become stronger instead of weaker with age.",
+        "They do not need a tree on the river bank.",
+        "They can be moved to another part of the river.",
+        "They can be built in a very short time."
+      ],
+      "answer": 0,
+      "explanation": "They take years to grow, but then need no repair and grow stronger, unlike wood that rots."
+    },
+    {
+      "id": "r-mcs-040",
+      "title": "Speaking of the weather",
+      "passage": "Forecasts often say that there is a thirty per cent chance of rain. When people are asked what this means, many answer that it will rain for thirty per cent of the day or over thirty per cent of the area. Strictly, it means that on ten days with conditions like these, it would rain on about three. Forecasters are sometimes blamed for being wrong when rain falls on such a day. In fact, if it never rained when they gave a figure of thirty per cent, their forecasts would be poor.",
+      "question": "What does the writer suggest about a forecast of a thirty per cent chance of rain?",
+      "options": [
+        "It means that people can leave their umbrellas at home.",
+        "It means that rain will fall for about a third of the day.",
+        "It is usually given when forecasters are certain.",
+        "It is not wrong simply because it rains on that day."
+      ],
+      "answer": 3,
+      "explanation": "Rain should fall on about three in ten such days, so a wet day doesn't show that the forecast was wrong."
+    },
+    {
+      "id": "r-mcs-041",
+      "title": "The library of things",
+      "passage": "In a growing number of towns, people can borrow a drill, a tent or a sewing machine from a so-called library of things. The argument in its favour is simple: an electric drill is used, on average, for only a few minutes in its whole life. Whether such libraries really reduce consumption is harder to say. Some members admit that after borrowing an ice-cream maker for a weekend, they went out and bought one.",
+      "question": "What doubt does the writer express about libraries of things?",
+      "options": [
+        "Their tools are used so often that they break.",
+        "They may sometimes lead people to buy more.",
+        "They do not offer the objects that people need.",
+        "They are too expensive for most towns to run."
+      ],
+      "answer": 1,
+      "explanation": "Some members bought the product after trying it, so the effect on consumption is unclear."
+    },
+    {
+      "id": "r-mcs-042",
+      "title": "Seeing in the dark ages",
+      "passage": "The expression \"Dark Ages\" suggests a period without learning or progress. It was popularised by Italian scholars of the fourteenth and fifteenth centuries, who admired ancient Rome and wished to present their own time as its rebirth. Modern historians avoid the term. In the supposedly dark centuries, farmers developed a heavier plough, monks copied ancient texts, and scholars in the Islamic world made great advances in medicine and mathematics. The darkness lay mainly in the eyes of those who invented the name.",
+      "question": "What is the writer's view of the term \"Dark Ages\"?",
+      "options": [
+        "It accurately describes a period without any progress.",
+        "It was invented by modern historians.",
+        "It should be used only for the history of Italy.",
+        "It is misleading and reflects the opinions of those who created it."
+      ],
+      "answer": 3,
+      "explanation": "The examples of progress contradict the name, which came from scholars who wanted to praise their own time."
+    },
+    {
+      "id": "r-mcs-043",
+      "title": "Where the money goes",
+      "passage": "When a disaster strikes, people all over the world send clothes, food and toys. It is a generous impulse, but experienced aid workers often dread it. Unsuitable goods fill airports and warehouses, and someone has to sort them while urgent supplies wait outside. Money can be used at once to buy exactly what is needed, frequently from local traders whose businesses also have to survive. The best gift, though it feels the least personal, is nearly always cash.",
+      "question": "Why do aid workers prefer money to goods?",
+      "options": [
+        "It can be spent quickly on what is really needed.",
+        "It is easier to collect than clothes and toys.",
+        "It can be used to build new airports.",
+        "It makes the givers feel more personally involved."
+      ],
+      "answer": 0,
+      "explanation": "Money \"can be used at once to buy exactly what is needed\", while goods block airports and warehouses."
+    },
+    {
+      "id": "r-mcs-044",
+      "title": "The art of the short story",
+      "passage": "A novelist can afford a weak chapter. The author of a short story has no such freedom, because every sentence has to justify its place. This is why many writers consider the shorter form more difficult, even though readers and publishers tend to treat it as practice for the real thing. The short story leaves out more than it tells. Its success depends on whether the reader can feel the weight of what has not been said.",
+      "question": "According to the writer, what makes a short story difficult to write?",
+      "options": [
+        "Publishers demand that it be finished quickly.",
+        "It must contain as much information as a novel.",
+        "Readers expect it to have a happy ending.",
+        "There is no room for anything unnecessary."
+      ],
+      "answer": 3,
+      "explanation": "\"Every sentence has to justify its place.\""
+    },
+    {
+      "id": "r-mcs-045",
+      "title": "Counting elephants from space",
+      "passage": "Counting elephants used to require low flights in small aircraft, which were dangerous for the crews and disturbed the animals. Researchers have now trained a computer to recognise elephants in satellite images. In open grassland it is about as accurate as a human observer, and it can examine thousands of square kilometres in a few minutes. Dense forest remains a problem, since a satellite cannot see through leaves. There, scientists still rely on microphones and on people who walk for days counting dung.",
+      "question": "What is a limitation of the new method?",
+      "options": [
+        "It disturbs the elephants more than aircraft do.",
+        "It cannot be used where trees hide the animals.",
+        "It is less accurate than people in open grassland.",
+        "It takes several days to examine a small area."
+      ],
+      "answer": 1,
+      "explanation": "\"A satellite cannot see through leaves\", so forest elephants must be counted in other ways."
+    },
+    {
+      "id": "r-mcs-046",
+      "title": "Bilingual street signs",
+      "passage": "In many regions with two languages, street signs show both. Visitors may think of this as a practical service, but nearly all the speakers of the smaller language also understand the larger one. The signs are there for a different reason. A language that can be seen every day on the way to work has a recognised place in public life; one that is heard only in the kitchen is slowly becoming a private matter. This explains why people can argue so fiercely about a few letters on a metal plate.",
+      "question": "According to the writer, what is the main function of bilingual signs?",
+      "options": [
+        "To teach the smaller language to children",
+        "To help visitors to find their way",
+        "To show that the smaller language has public status",
+        "To replace the larger language in public life"
+      ],
+      "answer": 2,
+      "explanation": "Almost everyone understands the larger language, so the signs matter as recognition \"in public life\"."
+    },
+    {
+      "id": "r-mcs-047",
+      "title": "Too clean for comfort?",
+      "passage": "Children who grow up on farms are less likely to suffer from asthma and hay fever than children in cities. One explanation is that early contact with many different microbes teaches the immune system to ignore harmless substances such as pollen. The idea is often misunderstood as a reason to stop washing. It is not dirt in general that helps, researchers stress, but variety: time outdoors, animals and other children. Washing one's hands before a meal remains as sensible as ever.",
+      "question": "What misunderstanding does the writer want to correct?",
+      "options": [
+        "That pollen is a harmless substance",
+        "That the research is an argument against hygiene",
+        "That contact with animals can be useful",
+        "That children on farms are healthier in some ways"
+      ],
+      "answer": 1,
+      "explanation": "The idea is wrongly seen as \"a reason to stop washing\"; hand washing is still sensible."
+    },
+    {
+      "id": "r-mcs-048",
+      "title": "An expensive mistake",
+      "passage": "In 1999, a spacecraft worth well over one hundred million dollars was lost as it reached Mars. The cause turned out to be embarrassingly simple. One team had calculated the force of the engines in pounds, while another assumed that the figures were in metric units. The engineers were neither careless nor stupid. Several of them had noticed that something was wrong with the route, but their worries were never formally recorded or followed up. The real failure was one of communication.",
+      "question": "What does the writer see as the true cause of the loss?",
+      "options": [
+        "Concerns were not passed on and dealt with properly.",
+        "The engineers were not sufficiently qualified.",
+        "The engines were not powerful enough to reach Mars.",
+        "The spacecraft was too cheap to be reliable."
+      ],
+      "answer": 0,
+      "explanation": "The unit error was the trigger, but \"the real failure was one of communication\"."
+    },
+    {
+      "id": "r-mcs-049",
+      "title": "Growing up slowly",
+      "passage": "Compared with other animals, human beings take a remarkably long time to grow up. A foal can run within hours of its birth, whereas a child needs about a year to take its first steps and many more to become independent. This is costly for the parents. It is also the source of our greatest strength. A brain that is still unfinished at birth can be shaped by its surroundings, so that a child can adapt to life in the Arctic or in a modern city equally well.",
+      "question": "What advantage of a long childhood does the writer describe?",
+      "options": [
+        "It protects children from dangerous animals.",
+        "It gives children time to become physically strong.",
+        "It allows people to adapt to very different conditions.",
+        "It makes life easier for parents."
+      ],
+      "answer": 2,
+      "explanation": "An unfinished brain \"can be shaped by its surroundings\", from the Arctic to the modern city."
+    },
+    {
+      "id": "r-mcs-050",
+      "title": "Queues for museums",
+      "passage": "Free entry to national museums is intended to make culture available to everybody. Visitor numbers do rise sharply when tickets are abolished. Surveys reveal, however, that many of the additional visits are made by the same well-educated people, who simply come more often. Price, it seems, is not the main barrier. People who were never taken to a museum as children often feel that such places are not meant for them, and a free ticket does not change that feeling.",
+      "question": "What conclusion can be drawn from the surveys?",
+      "options": [
+        "Free entry alone does not attract many new groups of visitors.",
+        "Fewer people visit museums when entry is free.",
+        "Children should not have to pay for museum tickets.",
+        "Museums should charge higher prices to regular visitors."
+      ],
+      "answer": 0,
+      "explanation": "The extra visits are made by the same people, so price \"is not the main barrier\"."
     }
   ]
 }

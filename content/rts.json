@@ -8,11 +8,36 @@
       "accent": "en-GB",
       "situation": "You borrowed lecture notes from your classmate Alex and promised to return them yesterday, but you forgot. Alex needs them to revise for an exam tomorrow. Speak to Alex.",
       "keyPoints": [
-        {"text": "Apologise", "match": ["sorry|apolog"]},
-        {"text": "Explain what happened", "match": ["forgot|forget|left|slipped"]},
-        {"text": "Offer a quick solution (bring them today, send photos)", "match": ["bring|photo|scan|drop|send|email|today|tonight|right now"]},
-        {"text": "Show you understand the exam is tomorrow", "match": ["exam|test|revis"]},
-        {"text": "End politely (thanks, good luck)", "match": ["thank|good luck|appreciate"]}
+        {
+          "text": "Apologise",
+          "match": [
+            "sorry|apolog"
+          ]
+        },
+        {
+          "text": "Explain what happened",
+          "match": [
+            "forgot|forget|left|slipped"
+          ]
+        },
+        {
+          "text": "Offer a quick solution (bring them today, send photos)",
+          "match": [
+            "bring|photo|scan|drop|send|email|today|tonight|right now"
+          ]
+        },
+        {
+          "text": "Show you understand the exam is tomorrow",
+          "match": [
+            "exam|test|revis"
+          ]
+        },
+        {
+          "text": "End politely (thanks, good luck)",
+          "match": [
+            "thank|good luck|appreciate"
+          ]
+        }
       ],
       "model": "Hi Alex, I'm really sorry. I completely forgot to bring your notes yesterday. I know you need them to revise for your exam tomorrow, so I'll take photos of every page and send them to you right now, and I'll drop the originals at your place this evening. Thanks for being so understanding, and good luck tomorrow."
     },
@@ -22,11 +47,36 @@
       "accent": "en-US",
       "situation": "Your manager at your part-time job has asked you to work an extra shift this Saturday. You can't, because you have a family event that day. Speak to your manager.",
       "keyPoints": [
-        {"text": "Thank them for asking", "match": ["thank|appreciate"]},
-        {"text": "Decline politely", "match": ["can't|cannot|unable|not able|won't be able|afraid|unfortunately"]},
-        {"text": "Give the reason", "match": ["family|event|wedding|birthday|celebration"]},
-        {"text": "Offer an alternative", "match": ["another|instead|swap|next|other day|sunday|friday|cover|extra hours"]},
-        {"text": "Apologise or show goodwill", "match": ["sorry|apolog|happy to help|hope"]}
+        {
+          "text": "Thank them for asking",
+          "match": [
+            "thank|appreciate"
+          ]
+        },
+        {
+          "text": "Decline politely",
+          "match": [
+            "can't|cannot|unable|not able|won't be able|afraid|unfortunately"
+          ]
+        },
+        {
+          "text": "Give the reason",
+          "match": [
+            "family|event|wedding|birthday|celebration"
+          ]
+        },
+        {
+          "text": "Offer an alternative",
+          "match": [
+            "another|instead|swap|next|other day|sunday|friday|cover|extra hours"
+          ]
+        },
+        {
+          "text": "Apologise or show goodwill",
+          "match": [
+            "sorry|apolog|happy to help|hope"
+          ]
+        }
       ],
       "model": "Hi, thanks for thinking of me for the Saturday shift. Unfortunately, I won't be able to work this weekend because I have a family wedding that day. I'm sorry for the short notice. I'd be happy to cover a shift on Sunday instead, or pick up extra hours next week if that helps."
     },
@@ -36,10 +86,30 @@
       "accent": "en-AU",
       "situation": "Your student club plans to hold its end-of-year party at an expensive restaurant, but many members can't afford it. Speak at the club meeting.",
       "keyPoints": [
-        {"text": "Raise the cost problem", "match": ["cost|expens|afford|price|money"]},
-        {"text": "Explain why it matters: everyone should be included", "match": ["member|everyone|include|left out|all of us"]},
-        {"text": "Suggest a cheaper alternative", "match": ["suggest|propose|instead|alternative|cheaper|picnic|campus|potluck|venue"]},
-        {"text": "Invite others to decide together", "match": ["vote|survey|ask|opinion|discuss|agree|what do you think"]}
+        {
+          "text": "Raise the cost problem",
+          "match": [
+            "cost|expens|afford|price|money"
+          ]
+        },
+        {
+          "text": "Explain why it matters: everyone should be included",
+          "match": [
+            "member|everyone|include|left out|all of us"
+          ]
+        },
+        {
+          "text": "Suggest a cheaper alternative",
+          "match": [
+            "suggest|propose|instead|alternative|cheaper|picnic|campus|potluck|venue"
+          ]
+        },
+        {
+          "text": "Invite others to decide together",
+          "match": [
+            "vote|survey|ask|opinion|discuss|agree|what do you think"
+          ]
+        }
       ],
       "model": "Hi everyone, before we book the restaurant, I'd like to raise a concern. It's quite expensive, and I know several members can't afford it, so they might miss the party. The end-of-year celebration should include everyone. Could we consider a cheaper option, like booking a room on campus and sharing food, or a picnic in the park? Maybe we could vote on it today so that everyone has a say."
     },
@@ -49,11 +119,36 @@
       "accent": "en-AU",
       "situation": "Your neighbour plays loud music late at night, and you have an important exam next week. You have never spoken to them before. You decide to knock on their door and talk to them.",
       "keyPoints": [
-        {"text": "Introduce yourself as the neighbour", "match": ["neighbour|neighbor|next door"]},
-        {"text": "Describe the problem politely", "match": ["music|noise|loud"]},
-        {"text": "Explain why it matters (your exam)", "match": ["exam|study|revis"]},
-        {"text": "Make a polite request or suggestion", "match": ["could you|would you|would it be possible|turn it down|lower"]},
-        {"text": "End positively", "match": ["thank|appreciate"]}
+        {
+          "text": "Introduce yourself as the neighbour",
+          "match": [
+            "neighbour|neighbor|next door"
+          ]
+        },
+        {
+          "text": "Describe the problem politely",
+          "match": [
+            "music|noise|loud"
+          ]
+        },
+        {
+          "text": "Explain why it matters (your exam)",
+          "match": [
+            "exam|study|revis"
+          ]
+        },
+        {
+          "text": "Make a polite request or suggestion",
+          "match": [
+            "could you|would you|would it be possible|turn it down|lower"
+          ]
+        },
+        {
+          "text": "End positively",
+          "match": [
+            "thank|appreciate"
+          ]
+        }
       ],
       "model": "Hi, sorry to bother you. I'm Sam, and I live next door. I wanted to mention that the music has been quite loud late at night, and I can hear it clearly from my flat. I have an important exam next week, so I really need to sleep and study. Would it be possible to turn it down after ten o'clock? I'd really appreciate it. Thanks so much for understanding."
     },
@@ -63,11 +158,36 @@
       "accent": "en-GB",
       "situation": "You missed the deadline for an assignment because you were ill for three days. You have a doctor's note. Speak to your tutor, Dr Patel, and ask for an extension.",
       "keyPoints": [
-        {"text": "Greet your tutor politely", "match": ["dr patel|hello|good morning|good afternoon"]},
-        {"text": "Explain that you were ill", "match": ["ill|sick|unwell"]},
-        {"text": "Mention the doctor's note", "match": ["doctor|note|certificate"]},
-        {"text": "Ask for an extension", "match": ["extension|extra time|more time"]},
-        {"text": "Thank your tutor", "match": ["thank|appreciate"]}
+        {
+          "text": "Greet your tutor politely",
+          "match": [
+            "dr patel|hello|good morning|good afternoon"
+          ]
+        },
+        {
+          "text": "Explain that you were ill",
+          "match": [
+            "ill|sick|unwell"
+          ]
+        },
+        {
+          "text": "Mention the doctor's note",
+          "match": [
+            "doctor|note|certificate"
+          ]
+        },
+        {
+          "text": "Ask for an extension",
+          "match": [
+            "extension|extra time|more time"
+          ]
+        },
+        {
+          "text": "Thank your tutor",
+          "match": [
+            "thank|appreciate"
+          ]
+        }
       ],
       "model": "Good morning, Dr Patel. I'm sorry to bother you, but I wanted to talk to you about the assignment deadline. Unfortunately, I was ill for three days last week and couldn't finish it on time. I have a doctor's note that I can show you. Would it be possible to have a short extension, perhaps until Friday? I'd really appreciate it. Thank you for your understanding."
     },
@@ -77,11 +197,36 @@
       "accent": "en-US",
       "situation": "You ordered a laptop online, but the company sent you the wrong model. It is the wrong colour and has less memory than the one you paid for. Call the customer service team.",
       "keyPoints": [
-        {"text": "Explain what you ordered", "match": ["order|bought|purchas"]},
-        {"text": "Describe the problem: wrong model, colour and memory", "match": ["wrong|colour|color|memory"]},
-        {"text": "Ask for the correct laptop or a refund", "match": ["replace|exchange|refund|correct"]},
-        {"text": "Ask how to return the wrong one", "match": ["return|collect|send back|pick up"]},
-        {"text": "End politely", "match": ["thank|appreciate"]}
+        {
+          "text": "Explain what you ordered",
+          "match": [
+            "order|bought|purchas"
+          ]
+        },
+        {
+          "text": "Describe the problem: wrong model, colour and memory",
+          "match": [
+            "wrong|colour|color|memory"
+          ]
+        },
+        {
+          "text": "Ask for the correct laptop or a refund",
+          "match": [
+            "replace|exchange|refund|correct"
+          ]
+        },
+        {
+          "text": "Ask how to return the wrong one",
+          "match": [
+            "return|collect|send back|pick up"
+          ]
+        },
+        {
+          "text": "End politely",
+          "match": [
+            "thank|appreciate"
+          ]
+        }
       ],
       "model": "Hello, I'm calling about a laptop I ordered from your website last week. Unfortunately, you sent me the wrong model. It's the wrong colour, and it has less memory than the one I paid for. Could you please send me the correct laptop as soon as possible, or give me a full refund? Also, could you tell me how to return this one? Thank you for your help."
     },
@@ -91,14 +236,36 @@
       "accent": "en-GB",
       "situation": "A friend is choosing between two courses next semester. One is easy but not very interesting, and the other is challenging but useful for their future career. Give your friend some advice.",
       "keyPoints": [
-        {"text": "Acknowledge the decision", "match": ["decision|choos|choice"]},
-        {"text": "Discuss the easy course", "match": ["easy|stress"]},
-        {"text": "Discuss the benefits of the challenging course", "match": ["career|future|employer"]},
+        {
+          "text": "Acknowledge the decision",
+          "match": [
+            "decision|choos|choice"
+          ]
+        },
+        {
+          "text": "Discuss the easy course",
+          "match": [
+            "easy|stress"
+          ]
+        },
+        {
+          "text": "Discuss the benefits of the challenging course",
+          "match": [
+            "career|future|employer"
+          ]
+        },
         {
           "text": "Give a clear recommendation",
-          "match": ["i'd recommend|i would recommend|i think you should|i suggest|i'd choose|go for|if i were you"]
+          "match": [
+            "i'd recommend|i would recommend|i think you should|i suggest|i'd choose|go for|if i were you"
+          ]
         },
-        {"text": "Offer support or encouragement", "match": ["help|support|manage|good luck"]}
+        {
+          "text": "Offer support or encouragement",
+          "match": [
+            "help|support|manage|good luck"
+          ]
+        }
       ],
       "model": "That's a tough decision. The easy course would give you a good grade without much stress, but if it isn't interesting, you might find it boring. The challenging course will take more work, but it's useful for your future career, and employers will value it. If I were you, I'd choose the challenging one. I'm happy to help you study, and I'm sure you can manage it. Good luck!"
     },
@@ -108,11 +275,36 @@
       "accent": "en-AU",
       "situation": "You borrowed a book from the university library, and you accidentally spilled coffee on it. Several pages are damaged. Speak to the librarian.",
       "keyPoints": [
-        {"text": "Explain which book you borrowed", "match": ["borrow|book"]},
-        {"text": "Apologise", "match": ["sorry|apolog"]},
-        {"text": "Describe the damage", "match": ["coffee|spill|damag|pages"]},
-        {"text": "Offer to pay or replace it", "match": ["pay|replace|fine"]},
-        {"text": "Ask what to do next", "match": ["what should|what can|how can|what do"]}
+        {
+          "text": "Explain which book you borrowed",
+          "match": [
+            "borrow|book"
+          ]
+        },
+        {
+          "text": "Apologise",
+          "match": [
+            "sorry|apolog"
+          ]
+        },
+        {
+          "text": "Describe the damage",
+          "match": [
+            "coffee|spill|damag|pages"
+          ]
+        },
+        {
+          "text": "Offer to pay or replace it",
+          "match": [
+            "pay|replace|fine"
+          ]
+        },
+        {
+          "text": "Ask what to do next",
+          "match": [
+            "what should|what can|how can|what do"
+          ]
+        }
       ],
       "model": "Hi, I'm really sorry, but I need to tell you about a book I borrowed from the library. I accidentally spilled coffee on it, and several pages are damaged. I feel terrible about it. I'm happy to pay for a replacement or any fine. What should I do next? Thank you, and sorry again."
     },
@@ -122,11 +314,36 @@
       "accent": "en-US",
       "situation": "You are working on a group project, and one team member has not attended any meetings or done any work. The deadline is in two weeks. Speak to this team member.",
       "keyPoints": [
-        {"text": "Raise the issue politely", "match": ["meeting|attend|contribut"]},
-        {"text": "Ask if everything is all right", "match": ["okay|ok|alright|all right|everything"]},
-        {"text": "Mention the deadline", "match": ["deadline|two weeks"]},
-        {"text": "Suggest a task or a plan", "match": ["could you|task|section|plan|take on"]},
-        {"text": "End positively", "match": ["thank|together|team"]}
+        {
+          "text": "Raise the issue politely",
+          "match": [
+            "meeting|attend|contribut"
+          ]
+        },
+        {
+          "text": "Ask if everything is all right",
+          "match": [
+            "okay|ok|alright|all right|everything"
+          ]
+        },
+        {
+          "text": "Mention the deadline",
+          "match": [
+            "deadline|two weeks"
+          ]
+        },
+        {
+          "text": "Suggest a task or a plan",
+          "match": [
+            "could you|task|section|plan|take on"
+          ]
+        },
+        {
+          "text": "End positively",
+          "match": [
+            "thank|together|team"
+          ]
+        }
       ],
       "model": "Hi Jordan, have you got a minute? I noticed you haven't been able to attend our meetings, and we haven't seen any of your work yet. Is everything okay? The deadline is in two weeks, so we really need everyone to contribute. Could you take on the section about the survey results? We can meet tomorrow to plan it together. Thanks, I think we can do a great job as a team."
     },
@@ -136,13 +353,1601 @@
       "accent": "en-GB",
       "situation": "You have a job interview tomorrow morning, but your university has just scheduled a compulsory exam at the same time. Call the company's HR manager to explain.",
       "keyPoints": [
-        {"text": "Say who you are and mention the interview", "match": ["interview"]},
-        {"text": "Explain the clash with your exam", "match": ["exam|clash|same time"]},
-        {"text": "Apologise", "match": ["sorry|apolog"]},
-        {"text": "Ask to reschedule", "match": ["reschedule|another day|another time|rearrange"]},
-        {"text": "Show you are still interested, and thank them", "match": ["interest|look forward|thank"]}
+        {
+          "text": "Say who you are and mention the interview",
+          "match": [
+            "interview"
+          ]
+        },
+        {
+          "text": "Explain the clash with your exam",
+          "match": [
+            "exam|clash|same time"
+          ]
+        },
+        {
+          "text": "Apologise",
+          "match": [
+            "sorry|apolog"
+          ]
+        },
+        {
+          "text": "Ask to reschedule",
+          "match": [
+            "reschedule|another day|another time|rearrange"
+          ]
+        },
+        {
+          "text": "Show you are still interested, and thank them",
+          "match": [
+            "interest|look forward|thank"
+          ]
+        }
       ],
       "model": "Hello, this is Alex Chen. I have an interview with you tomorrow morning at ten. I'm very sorry, but my university has just scheduled a compulsory exam at exactly the same time. I'm still very interested in the position. Would it be possible to reschedule the interview for another day? I'm free on Thursday or Friday. Thank you very much for understanding, and I look forward to meeting you."
+    },
+    {
+      "id": "rts-011",
+      "title": "A late delivery",
+      "accent": "en-US",
+      "situation": "You ordered a desk online two weeks ago. It should have arrived last Friday, but you have heard nothing from the shop. You telephone customer service. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Say what you ordered",
+          "match": [
+            "desk|order"
+          ]
+        },
+        {
+          "text": "Explain that it is late",
+          "match": [
+            "friday|late|not arrived|hasn't arrived|two weeks|should have"
+          ]
+        },
+        {
+          "text": "Ask where it is",
+          "match": [
+            "where|check|track|find out|status"
+          ]
+        },
+        {
+          "text": "Ask for a delivery date or a refund",
+          "match": [
+            "when|date|refund|cancel|by"
+          ]
+        },
+        {
+          "text": "Stay polite",
+          "match": [
+            "please|thank|could you|would you|appreciate"
+          ]
+        }
+      ],
+      "model": "Hello, I'm calling about a desk that I ordered two weeks ago. It should have arrived last Friday, but it still hasn't come, and I haven't received any message. Could you please check where it is and tell me when it will be delivered? If it can't arrive this week, I'd like to cancel the order and get a refund. Thank you for your help."
+    },
+    {
+      "id": "rts-012",
+      "title": "Feedback for a classmate",
+      "accent": "en-AU",
+      "situation": "A classmate has asked you to read her essay. The ideas are good, but the paragraphs are in a confusing order. She hopes to get a high mark. Tell her what you think.",
+      "keyPoints": [
+        {
+          "text": "Say something positive",
+          "match": [
+            "good|great|enjoy|like|interesting|strong"
+          ]
+        },
+        {
+          "text": "Mention the ideas",
+          "match": [
+            "idea|argument|point|content"
+          ]
+        },
+        {
+          "text": "Explain the problem with the order",
+          "match": [
+            "order|structure|organis|organiz|confus|follow"
+          ]
+        },
+        {
+          "text": "Suggest an improvement",
+          "match": [
+            "move|suggest|could|try|maybe|plan|outline"
+          ]
+        },
+        {
+          "text": "Offer more help",
+          "match": [
+            "happy to|if you want|if you like|help|read it again|look at"
+          ]
+        }
+      ],
+      "model": "Thanks for letting me read your essay. Your ideas are really interesting, and I enjoyed the examples. I did find the structure a little confusing, though, because the main argument only appears in the third paragraph. Maybe you could move it to the beginning and then use one paragraph for each point. If you like, I'd be happy to read it again after you've changed it."
+    },
+    {
+      "id": "rts-013",
+      "title": "Wrong order in a café",
+      "accent": "en-GB",
+      "situation": "You asked for a vegetarian sandwich in a café because you don't eat meat. The waiter has brought you one with chicken and is about to walk away. What do you say to him?",
+      "keyPoints": [
+        {
+          "text": "Get his attention politely",
+          "match": [
+            "excuse me|sorry"
+          ]
+        },
+        {
+          "text": "Say that the order is wrong",
+          "match": [
+            "wrong|mistake|not what|ordered|asked for"
+          ]
+        },
+        {
+          "text": "Explain that you don't eat meat",
+          "match": [
+            "vegetarian|don't eat meat|meat|chicken"
+          ]
+        },
+        {
+          "text": "Ask for the right sandwich",
+          "match": [
+            "change|bring|replace|could i|could you|swap|exchange"
+          ]
+        },
+        {
+          "text": "Thank him",
+          "match": [
+            "thank|appreciate|no problem|no rush"
+          ]
+        }
+      ],
+      "model": "Excuse me, I'm sorry, but I think there's been a mistake. I ordered the vegetarian sandwich, and this one has chicken in it. I don't eat meat, so I'm afraid I can't have it. Could you please bring me the vegetarian one instead? There's no rush, I know you're busy. Thank you very much."
+    },
+    {
+      "id": "rts-014",
+      "title": "Missing a doctor's appointment",
+      "accent": "en-US",
+      "situation": "You have an appointment with your doctor this afternoon, but your bus has broken down and you won't arrive in time. You call the reception desk. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Give the reason for your call",
+          "match": [
+            "appointment"
+          ]
+        },
+        {
+          "text": "Explain the problem",
+          "match": [
+            "bus|broken down|traffic|late|won't arrive|delayed"
+          ]
+        },
+        {
+          "text": "Apologise",
+          "match": [
+            "sorry|apolog"
+          ]
+        },
+        {
+          "text": "Ask for a new time",
+          "match": [
+            "another|new time|reschedul|later|tomorrow|move|change"
+          ]
+        },
+        {
+          "text": "Close politely",
+          "match": [
+            "thank|please|appreciate"
+          ]
+        }
+      ],
+      "model": "Hello, I have an appointment with the doctor at three this afternoon. I'm very sorry, but my bus has broken down and I won't be able to get there in time. Is there any chance of coming later today? If not, could you please give me another appointment tomorrow or later this week? Any time in the morning would suit me. Thank you very much for your help."
+    },
+    {
+      "id": "rts-015",
+      "title": "Persuading a friend to see an adviser",
+      "accent": "en-AU",
+      "situation": "Your friend is worried about failing a course and is thinking of leaving university. He hasn't spoken to anyone except you. You think the student adviser could help. Speak to your friend.",
+      "keyPoints": [
+        {
+          "text": "Show understanding",
+          "match": [
+            "understand|sorry|hard|difficult|stress|know how"
+          ]
+        },
+        {
+          "text": "Discourage a quick decision",
+          "match": [
+            "before you|don't decide|don't give up|not yet|wait|rush|leave"
+          ]
+        },
+        {
+          "text": "Suggest the adviser",
+          "match": [
+            "advis|counsel|speak to|talk to"
+          ]
+        },
+        {
+          "text": "Explain how it could help",
+          "match": [
+            "help|option|support|extra|extension|plan"
+          ]
+        },
+        {
+          "text": "Offer your support",
+          "match": [
+            "with you|i can|i'll|together|i could"
+          ]
+        }
+      ],
+      "model": "I'm sorry you're having such a difficult time, and I understand why you're worried. But please don't decide to leave before you've talked to someone. The student adviser deals with this every week and can explain all your options, like extra support or taking the course again. Why don't we book an appointment now? I can come with you if that makes it easier."
+    },
+    {
+      "id": "rts-016",
+      "title": "Borrowing a camera",
+      "accent": "en-GB",
+      "situation": "You need a good camera for a photography project next weekend. Your cousin has one, but is very careful with it. You want to borrow it for two days. What do you say to your cousin?",
+      "keyPoints": [
+        {
+          "text": "Ask to borrow the camera",
+          "match": [
+            "camera",
+            "borrow|lend|use"
+          ]
+        },
+        {
+          "text": "Explain why",
+          "match": [
+            "project|photo|course|assignment"
+          ]
+        },
+        {
+          "text": "Say when and for how long",
+          "match": [
+            "weekend|two days|saturday|sunday|monday"
+          ]
+        },
+        {
+          "text": "Promise to take care of it",
+          "match": [
+            "careful|care|look after|safe|damage|replace"
+          ]
+        },
+        {
+          "text": "Accept a refusal or say thank you",
+          "match": [
+            "understand|thank|no problem|if not|grateful"
+          ]
+        }
+      ],
+      "model": "Hi, I have a big favour to ask. I've got a photography project next weekend, and my phone isn't good enough for it. Would you be willing to lend me your camera for two days? I know how important it is to you, so I'd be really careful, keep it in its case and pay for any damage. If you'd rather not, I completely understand."
+    },
+    {
+      "id": "rts-017",
+      "title": "Giving directions on campus",
+      "accent": "en-US",
+      "situation": "A new student stops you outside the library. She is looking for the science building, where her first class starts in ten minutes. It is behind the sports centre. Help her.",
+      "keyPoints": [
+        {
+          "text": "Greet or reassure her",
+          "match": [
+            "hi|hello|don't worry|no problem|of course|sure|welcome"
+          ]
+        },
+        {
+          "text": "Say where the building is",
+          "match": [
+            "behind|sports centre|sports center|next to"
+          ]
+        },
+        {
+          "text": "Give directions",
+          "match": [
+            "turn|straight|left|right|walk|go past|cross"
+          ]
+        },
+        {
+          "text": "Mention the time",
+          "match": [
+            "minute|time|late"
+          ]
+        },
+        {
+          "text": "Offer more help",
+          "match": [
+            "show|walk with|if you|good luck|enjoy|ask"
+          ]
+        }
+      ],
+      "model": "Hi, of course I can help. Don't worry, you've got plenty of time, because it's only about five minutes from here. Go straight along this path until you see the sports centre, then turn left and walk around it. The science building is right behind it, with a big glass entrance. Actually, I'm going that way myself, so I can show you. Good luck with your first class!"
+    },
+    {
+      "id": "rts-018",
+      "title": "A mistake in your bill",
+      "accent": "en-AU",
+      "situation": "You have just received your electricity bill, and it is three times as high as usual. You have been away for most of the month. You call the electricity company. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Say why you are calling",
+          "match": [
+            "bill"
+          ]
+        },
+        {
+          "text": "Explain what is wrong",
+          "match": [
+            "three times|much higher|too high|usual|mistake|wrong"
+          ]
+        },
+        {
+          "text": "Give the reason for your doubt",
+          "match": [
+            "away|not at home|holiday|empty|month"
+          ]
+        },
+        {
+          "text": "Ask them to check",
+          "match": [
+            "check|look into|investigat|meter|reading"
+          ]
+        },
+        {
+          "text": "Ask about payment",
+          "match": [
+            "pay|until|wait|correct"
+          ]
+        }
+      ],
+      "model": "Good morning. I'm calling about the electricity bill that I received today. It's about three times as high as usual, and I think there must be a mistake, because I was away for most of the month and the flat was empty. Could you please check the meter reading? I'd also like to know whether I have to pay now or can wait until it's been corrected. Thank you."
+    },
+    {
+      "id": "rts-019",
+      "title": "Congratulating a colleague",
+      "accent": "en-GB",
+      "situation": "Your colleague has just been promoted to team leader. You had applied for the same position. She comes to your desk to speak to you. What do you say to her?",
+      "keyPoints": [
+        {
+          "text": "Congratulate her",
+          "match": [
+            "congratulat|well done|happy for you|pleased for you"
+          ]
+        },
+        {
+          "text": "Say that she deserves it",
+          "match": [
+            "deserv|worked hard|great job|perfect|excellent"
+          ]
+        },
+        {
+          "text": "Mention your own application openly",
+          "match": [
+            "applied|application|disappoint|myself|honest"
+          ]
+        },
+        {
+          "text": "Offer your support",
+          "match": [
+            "support|help|work with|count on"
+          ]
+        },
+        {
+          "text": "Look to the future",
+          "match": [
+            "forward|future|team|together"
+          ]
+        }
+      ],
+      "model": "Congratulations on your promotion! You've worked really hard for this, and you deserve it. I'll be honest, I applied myself, so I was a little disappointed, but I think they've made a very good choice. You can count on my support. If there's anything I can do to help while you're settling in, just let me know. I'm looking forward to working with you in your new role."
+    },
+    {
+      "id": "rts-020",
+      "title": "Returning a faulty kettle",
+      "accent": "en-US",
+      "situation": "You bought a kettle three days ago, and it has already stopped working. You have the receipt with you. You are at the customer service desk of the shop. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Say what you bought and when",
+          "match": [
+            "kettle",
+            "bought|days ago|last week|monday|purchased"
+          ]
+        },
+        {
+          "text": "Describe the fault",
+          "match": [
+            "stopped|doesn't work|not work|broken|faulty|switch on"
+          ]
+        },
+        {
+          "text": "Mention the receipt",
+          "match": [
+            "receipt"
+          ]
+        },
+        {
+          "text": "Ask for a refund or a new one",
+          "match": [
+            "refund|replac|exchange|new one|money back"
+          ]
+        },
+        {
+          "text": "Be polite",
+          "match": [
+            "please|thank|could|excuse"
+          ]
+        }
+      ],
+      "model": "Good afternoon. I bought this kettle here three days ago, and I'm afraid it's already stopped working. When I switch it on, the light comes on, but the water doesn't get hot. I've tried it in different sockets, so it's definitely faulty. I've got the receipt here. Could I please have a replacement, or a refund if you don't have the same model? Thank you."
+    },
+    {
+      "id": "rts-021",
+      "title": "Arriving late for a seminar",
+      "accent": "en-AU",
+      "situation": "You arrive twenty minutes late for a small seminar because of a train delay. The professor stops speaking and looks at you. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Apologise for being late",
+          "match": [
+            "sorry|apolog"
+          ]
+        },
+        {
+          "text": "Give the reason",
+          "match": [
+            "train|delay"
+          ]
+        },
+        {
+          "text": "Avoid disturbing the class",
+          "match": [
+            "interrupt|disturb|quiet|please continue|carry on|sit"
+          ]
+        },
+        {
+          "text": "Offer to catch up",
+          "match": [
+            "notes|catch up|after|miss|later"
+          ]
+        },
+        {
+          "text": "Say that it won't happen again",
+          "match": [
+            "again|earlier|next time|in future"
+          ]
+        }
+      ],
+      "model": "I'm very sorry I'm late, Professor, and I apologise for interrupting. My train was delayed by twenty minutes this morning. Please carry on, and I'll find a seat quietly. I'll ask someone for their notes after class so that I can catch up on what I missed. Next time I'll take an earlier train to make sure that it doesn't happen again."
+    },
+    {
+      "id": "rts-022",
+      "title": "Turning down an invitation",
+      "accent": "en-GB",
+      "situation": "A friend has invited you to his birthday dinner on Thursday evening. You have an important exam on Friday morning. He will be disappointed. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Thank him for the invitation",
+          "match": [
+            "thank|kind|lovely|nice of you"
+          ]
+        },
+        {
+          "text": "Say that you can't come",
+          "match": [
+            "can't|cannot|won't be able|unable|afraid|unfortunately"
+          ]
+        },
+        {
+          "text": "Give the reason",
+          "match": [
+            "exam|friday|study"
+          ]
+        },
+        {
+          "text": "Suggest another plan",
+          "match": [
+            "weekend|another|after|saturday|instead|take you|celebrate"
+          ]
+        },
+        {
+          "text": "Wish him well",
+          "match": [
+            "birthday|great time|enjoy|have fun"
+          ]
+        }
+      ],
+      "model": "Thank you so much for inviting me, it sounds like a lovely evening. Unfortunately, I won't be able to come, because I've got an important exam early on Friday morning and I need a quiet night. I'm really sorry to miss it. Could we celebrate at the weekend instead? I'd love to take you out for lunch on Saturday. Have a wonderful birthday, and enjoy the dinner!"
+    },
+    {
+      "id": "rts-023",
+      "title": "The broken heating",
+      "accent": "en-US",
+      "situation": "The heating in your rented flat has not worked for three days, and the nights are very cold. You have already sent your landlord two messages without getting an answer. You finally reach her on the phone. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Describe the problem",
+          "match": [
+            "heating"
+          ]
+        },
+        {
+          "text": "Say how long it has lasted",
+          "match": [
+            "three days|days|since"
+          ]
+        },
+        {
+          "text": "Mention the earlier messages",
+          "match": [
+            "message|wrote|text|email|contact"
+          ]
+        },
+        {
+          "text": "Explain why it is urgent",
+          "match": [
+            "cold|ill|sick|urgent|freez|night"
+          ]
+        },
+        {
+          "text": "Ask for action by a certain time",
+          "match": [
+            "repair|fix|send|engineer|today|tomorrow|someone"
+          ]
+        }
+      ],
+      "model": "Hello, I'm glad I've reached you. I'm calling about the heating in my flat, which hasn't worked for three days. I've sent you two messages about it, but perhaps you didn't see them. The nights are really cold, and it's becoming urgent, because my son is already ill. Could you please send an engineer today, or tomorrow morning at the latest? Thank you, I'd really appreciate it."
+    },
+    {
+      "id": "rts-024",
+      "title": "Asking a question after a lecture",
+      "accent": "en-AU",
+      "situation": "You did not understand one of the main theories in today's lecture, and it will be part of the exam. The lecturer is packing up her things. What do you say to her?",
+      "keyPoints": [
+        {
+          "text": "Ask whether she has time",
+          "match": [
+            "minute|moment|time|excuse me|quick"
+          ]
+        },
+        {
+          "text": "Say something about the lecture",
+          "match": [
+            "lecture|talk|today"
+          ]
+        },
+        {
+          "text": "Say what you didn't understand",
+          "match": [
+            "understand|theory|unclear|confus|follow"
+          ]
+        },
+        {
+          "text": "Ask for an explanation or a source",
+          "match": [
+            "explain|recommend|read|example|office hour"
+          ]
+        },
+        {
+          "text": "Thank her",
+          "match": [
+            "thank|appreciate|grateful"
+          ]
+        }
+      ],
+      "model": "Excuse me, Professor, do you have a minute? Thank you for the lecture today. I understood most of it, but I got a bit confused about the second theory, especially how it differs from the first one. Could you explain it briefly, or recommend something I could read before the exam? If you're in a hurry, I could also come to your office hours this week. Thank you."
+    },
+    {
+      "id": "rts-025",
+      "title": "Problems with a shared kitchen",
+      "accent": "en-GB",
+      "situation": "You live in a student flat with three others. One flatmate never washes his dishes, and the kitchen smells. You meet him there in the evening. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Start in a friendly way",
+          "match": [
+            "hi|hey|how are|do you have|can we"
+          ]
+        },
+        {
+          "text": "Describe the problem",
+          "match": [
+            "dish|kitchen|wash|smell|plates"
+          ]
+        },
+        {
+          "text": "Explain the effect on others",
+          "match": [
+            "we|others|everyone|cook|use"
+          ]
+        },
+        {
+          "text": "Suggest a solution",
+          "match": [
+            "could|rota|plan|same day|agree|schedule|maybe|after"
+          ]
+        },
+        {
+          "text": "End on good terms",
+          "match": [
+            "thank|appreciate|great|fair|okay"
+          ]
+        }
+      ],
+      "model": "Hey, do you have a minute? I wanted to talk about the kitchen. I know you've been really busy, but your dishes have been in the sink for several days, and it's started to smell. The rest of us can hardly cook in here. Could you wash them tonight? Maybe we could also make a simple plan, so that everyone cleans up on the same day. I think that would be fair. Thanks!"
+    },
+    {
+      "id": "rts-026",
+      "title": "Recommending a course to a friend",
+      "accent": "en-US",
+      "situation": "A friend wants to improve his Spanish before moving to Madrid in the summer. Last year you took an evening course that you really enjoyed. Tell him about it.",
+      "keyPoints": [
+        {
+          "text": "Mention the course",
+          "match": [
+            "course|class"
+          ]
+        },
+        {
+          "text": "Say what was good about it",
+          "match": [
+            "enjoy|teacher|practice|small group|speaking|fun|helpful"
+          ]
+        },
+        {
+          "text": "Give practical details",
+          "match": [
+            "evening|twice a week|price|cost|week|centre"
+          ]
+        },
+        {
+          "text": "Connect it with his plans",
+          "match": [
+            "madrid|spain|summer|before you"
+          ]
+        },
+        {
+          "text": "Suggest a next step",
+          "match": [
+            "website|sign up|register|trial|contact|send you|try"
+          ]
+        }
+      ],
+      "model": "If you want to improve your Spanish before you go to Madrid, I'd really recommend the evening course I took last year. It's at the language centre, twice a week, and the groups are small, so you spend most of the time speaking. The teacher was excellent and very patient. It isn't expensive, either. I'll send you the website tonight, and you could try a free lesson first."
+    },
+    {
+      "id": "rts-027",
+      "title": "A problem with a group project",
+      "accent": "en-AU",
+      "situation": "You are working on a presentation with two other students. It is due on Monday, but one of them has not replied to any messages and has not done her part. You speak to your tutor. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Say what the matter is about",
+          "match": [
+            "presentation|project|group"
+          ]
+        },
+        {
+          "text": "Describe the problem",
+          "match": [
+            "not replied|hasn't replied|message|contact|part"
+          ]
+        },
+        {
+          "text": "Say what you have already tried",
+          "match": [
+            "tried|wrote|called|sent|several"
+          ]
+        },
+        {
+          "text": "Mention the deadline",
+          "match": [
+            "monday|deadline|due"
+          ]
+        },
+        {
+          "text": "Ask for advice",
+          "match": [
+            "advice|what should|could we|suggest|recommend|possible"
+          ]
+        }
+      ],
+      "model": "Hello, could I speak to you about our group presentation? It's due on Monday, and one member of the group hasn't replied to any of our messages. We've tried to contact her several times this week, and I'm a little worried that something may have happened to her. Her part is still missing. What should we do? Could we present without it, or is it possible to get a few more days?"
+    },
+    {
+      "id": "rts-028",
+      "title": "Complaining about noise in a hotel",
+      "accent": "en-GB",
+      "situation": "You are staying in a hotel. There is loud building work outside your room, beginning at six in the morning. You booked a quiet room. You go to reception. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Give your room or introduce yourself",
+          "match": [
+            "room|guest|staying"
+          ]
+        },
+        {
+          "text": "Describe the problem",
+          "match": [
+            "noise|noisy|loud|building work|construction"
+          ]
+        },
+        {
+          "text": "Mention the time",
+          "match": [
+            "six|early|morning"
+          ]
+        },
+        {
+          "text": "Refer to your booking",
+          "match": [
+            "book|quiet|reserv"
+          ]
+        },
+        {
+          "text": "Ask for a solution",
+          "match": [
+            "another room|move|change|different|discount|refund"
+          ]
+        }
+      ],
+      "model": "Good morning, I'm staying in room 214. I'm afraid I have a problem. There's building work right outside my window, and it started at six o'clock this morning, so I hardly slept. When I booked, I asked for a quiet room, and nobody told me about the construction. Could you please move me to another room on the other side of the hotel? If that isn't possible, I'd like to talk about a discount."
+    },
+    {
+      "id": "rts-029",
+      "title": "Coffee on borrowed notes",
+      "accent": "en-US",
+      "situation": "Your study partner lent you her notes, and you accidentally spilled coffee on two pages. She needs them for a test on Wednesday. What do you say to her?",
+      "keyPoints": [
+        {
+          "text": "Admit what happened",
+          "match": [
+            "coffee|spill|accident"
+          ]
+        },
+        {
+          "text": "Apologise",
+          "match": [
+            "sorry|apolog"
+          ]
+        },
+        {
+          "text": "Say how serious it is",
+          "match": [
+            "two pages|pages|read|notes"
+          ]
+        },
+        {
+          "text": "Offer a solution",
+          "match": [
+            "copy|rewrite|write|type|scan|photo|new"
+          ]
+        },
+        {
+          "text": "Mention the test",
+          "match": [
+            "test|wednesday|in time"
+          ]
+        }
+      ],
+      "model": "I have to tell you something, and I'm really sorry. I had an accident with your notes yesterday, and I spilled coffee on two pages. Most of it can still be read, but it doesn't look good. I've already started to type those pages again, and I'll give you a clean copy tonight, so you'll have everything in time for the test on Wednesday. Is there anything else I can do?"
+    },
+    {
+      "id": "rts-030",
+      "title": "Asking for a recommendation letter",
+      "accent": "en-AU",
+      "situation": "You are applying for a master's programme and need a letter of recommendation. The deadline is in four weeks. You visit a professor whose seminar you took last year. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Remind the professor who you are",
+          "match": [
+            "seminar|course|last year|student"
+          ]
+        },
+        {
+          "text": "Say what you are applying for",
+          "match": [
+            "master|programme|program|apply"
+          ]
+        },
+        {
+          "text": "Ask for the letter",
+          "match": [
+            "letter|recommend|reference"
+          ]
+        },
+        {
+          "text": "Give the deadline",
+          "match": [
+            "four weeks|deadline|month|end of"
+          ]
+        },
+        {
+          "text": "Offer documents or thank the professor",
+          "match": [
+            "send|cv|transcript|thank|grateful|appreciate"
+          ]
+        }
+      ],
+      "model": "Good morning, Professor. I'm not sure if you remember me, but I took your seminar on urban history last year. I'm applying for a master's programme in the same field, and I wanted to ask whether you'd be willing to write a letter of recommendation for me. The deadline is in four weeks. I could send you my CV and the paper that I wrote for you. I'd be very grateful."
+    },
+    {
+      "id": "rts-031",
+      "title": "Finding a lost child",
+      "accent": "en-GB",
+      "situation": "You are in a large shopping centre. A small boy is standing alone and crying, and you think that he has lost his parents. You go to a member of staff at the information desk. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Say that you found a child",
+          "match": [
+            "child|boy"
+          ]
+        },
+        {
+          "text": "Describe the situation",
+          "match": [
+            "alone|lost|crying|parents|mother"
+          ]
+        },
+        {
+          "text": "Say where you found him",
+          "match": [
+            "near|next to|shop|entrance|floor|outside"
+          ]
+        },
+        {
+          "text": "Ask for help",
+          "match": [
+            "help|announce|call|could you|security"
+          ]
+        },
+        {
+          "text": "Offer to stay",
+          "match": [
+            "stay|wait|with him"
+          ]
+        }
+      ],
+      "model": "Excuse me, could you help me, please? I've found a little boy who seems to have lost his parents. He was standing alone and crying next to the escalator on the first floor. He says his name is Leo, and he's about four years old, with a red jacket. Could you make an announcement or call security? I'm happy to wait here with him until somebody comes."
+    },
+    {
+      "id": "rts-032",
+      "title": "Asking to change a presentation date",
+      "accent": "en-US",
+      "situation": "You are supposed to give a presentation next Tuesday, but you have to attend a court hearing as a witness on the same day. You speak to your lecturer. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Say what the problem is about",
+          "match": [
+            "presentation"
+          ]
+        },
+        {
+          "text": "Give the reason",
+          "match": [
+            "court|witness|hearing"
+          ]
+        },
+        {
+          "text": "Mention the date",
+          "match": [
+            "tuesday|same day"
+          ]
+        },
+        {
+          "text": "Ask for another date",
+          "match": [
+            "another|different|move|change|swap|postpone"
+          ]
+        },
+        {
+          "text": "Show that you are prepared",
+          "match": [
+            "ready|prepared|letter|proof|finish|earlier"
+          ]
+        }
+      ],
+      "model": "Excuse me, I'd like to talk to you about my presentation next Tuesday. I've just found out that I have to appear in court as a witness on the same day, and I'm not allowed to change it. I can show you the letter if you need it. Would it be possible to give my presentation on a different date? It's almost ready, so I could even do it earlier, this Thursday."
+    },
+    {
+      "id": "rts-033",
+      "title": "A suggestion at work",
+      "accent": "en-AU",
+      "situation": "Your team meets every morning for an hour, and most people think that this is too long. You have an idea for making the meetings shorter. Speak to your team leader.",
+      "keyPoints": [
+        {
+          "text": "Say what you want to talk about",
+          "match": [
+            "meeting"
+          ]
+        },
+        {
+          "text": "Describe the problem",
+          "match": [
+            "long|hour|time|late|busy"
+          ]
+        },
+        {
+          "text": "Make a suggestion",
+          "match": [
+            "suggest|could|idea|what if|how about|twice|fifteen|stand"
+          ]
+        },
+        {
+          "text": "Explain the advantage",
+          "match": [
+            "save|more time|focus|productive|finish|quick"
+          ]
+        },
+        {
+          "text": "Be open to other opinions",
+          "match": [
+            "think|try|week|open to|would you"
+          ]
+        }
+      ],
+      "model": "Do you have a moment? I've been thinking about our morning meetings. They usually take an hour, and several of us find it hard to finish our work because of that. I have a suggestion: what if we kept the daily meeting to fifteen minutes and discussed longer topics only once a week? It would save everyone a lot of time. Perhaps we could try it for two weeks. What do you think?"
+    },
+    {
+      "id": "rts-034",
+      "title": "Being given too much change",
+      "accent": "en-GB",
+      "situation": "You paid for some books with a twenty-dollar note. Outside the shop, you notice that the assistant gave you change for a fifty-dollar note. You go back inside. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Get the assistant's attention",
+          "match": [
+            "excuse me|hello|hi|sorry"
+          ]
+        },
+        {
+          "text": "Explain the mistake",
+          "match": [
+            "change|mistake|too much|wrong"
+          ]
+        },
+        {
+          "text": "Mention the amounts",
+          "match": [
+            "twenty|fifty|thirty"
+          ]
+        },
+        {
+          "text": "Return the money",
+          "match": [
+            "back|return|give you|here is|here's"
+          ]
+        },
+        {
+          "text": "Be friendly",
+          "match": [
+            "worry|happen|easily|day|busy|trouble"
+          ]
+        }
+      ],
+      "model": "Excuse me, I was here a few minutes ago and bought these books. I think there's been a mistake with the change. I paid with a twenty-dollar note, but you gave me change for fifty. So here's the extra thirty dollars back. Don't worry, it can easily happen when it's this busy. I just didn't want you to get into trouble at the end of the day."
+    },
+    {
+      "id": "rts-035",
+      "title": "Cancelling a trip with friends",
+      "accent": "en-US",
+      "situation": "You and two friends have booked a trip for next weekend. You have just learned that you have to work. Part of the money cannot be returned. Call one of your friends. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Say that you can't go",
+          "match": [
+            "can't|cannot|won't be able|unfortunately|bad news"
+          ]
+        },
+        {
+          "text": "Give the reason",
+          "match": [
+            "work"
+          ]
+        },
+        {
+          "text": "Apologise",
+          "match": [
+            "sorry|apolog|feel terrible"
+          ]
+        },
+        {
+          "text": "Deal with the money",
+          "match": [
+            "pay|money|cost|share|refund"
+          ]
+        },
+        {
+          "text": "Suggest a solution",
+          "match": [
+            "someone else|my place|instead|another|still go|take"
+          ]
+        }
+      ],
+      "model": "Hi, I'm afraid I've got bad news. I've just found out that I have to work next weekend, so I can't come on the trip. I'm so sorry, I was really looking forward to it. Of course I'll still pay my share, so you won't lose any money. Maybe somebody else could take my place? I could ask my sister. Please go anyway, and let's plan another trip together in the spring."
+    },
+    {
+      "id": "rts-036",
+      "title": "Reporting a lost card",
+      "accent": "en-AU",
+      "situation": "You are travelling abroad and have lost your bank card. You last used it yesterday evening in a restaurant. You call your bank. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Say what has happened",
+          "match": [
+            "lost|missing|can't find",
+            "card"
+          ]
+        },
+        {
+          "text": "Say when and where you last used it",
+          "match": [
+            "yesterday|restaurant|last used|evening"
+          ]
+        },
+        {
+          "text": "Ask for the card to be blocked",
+          "match": [
+            "block|cancel|stop"
+          ]
+        },
+        {
+          "text": "Ask whether it has been used",
+          "match": [
+            "used|payment|transaction|check"
+          ]
+        },
+        {
+          "text": "Ask about a new card or cash",
+          "match": [
+            "new|replac|send|cash|money|abroad"
+          ]
+        }
+      ],
+      "model": "Hello, I need to report a lost bank card, please. I'm travelling abroad at the moment. I last used it yesterday evening in a restaurant, and this morning I couldn't find it anywhere. Could you please block it immediately and check whether there have been any payments since then? I'd also like to know how I can get a new card or some cash while I'm away. Thank you."
+    },
+    {
+      "id": "rts-037",
+      "title": "Welcoming a new neighbour",
+      "accent": "en-GB",
+      "situation": "A family has just moved into the flat next to yours. You meet the mother on the stairs, carrying heavy boxes. She looks tired. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Introduce yourself",
+          "match": [
+            "i'm|my name|live|next door|neighbour|neighbor"
+          ]
+        },
+        {
+          "text": "Welcome her",
+          "match": [
+            "welcome|nice to meet"
+          ]
+        },
+        {
+          "text": "Offer help with the boxes",
+          "match": [
+            "help|carry|box|take"
+          ]
+        },
+        {
+          "text": "Give useful information",
+          "match": [
+            "rubbish|shop|park|supermarket|building|quiet"
+          ]
+        },
+        {
+          "text": "Invite further contact",
+          "match": [
+            "knock|coffee|anything|if you need|come"
+          ]
+        }
+      ],
+      "model": "Hello, you must be my new neighbour. I'm Daniel, and I live right next door. Welcome to the building! Those boxes look heavy, so let me help you carry them. You've chosen a nice place. It's quiet, and there's a small supermarket just around the corner that stays open until ten. If you need anything, like tools or a bit of milk, just knock. Come over for a coffee when you've settled in."
+    },
+    {
+      "id": "rts-038",
+      "title": "Declining a job offer",
+      "accent": "en-US",
+      "situation": "You have been offered a job by a small company, but you have decided to accept a position elsewhere. The manager was very kind to you. You call her. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Thank her for the offer",
+          "match": [
+            "thank|grateful|appreciate"
+          ]
+        },
+        {
+          "text": "Decline clearly",
+          "match": [
+            "accept another|decided|unable|not accept|can't accept|another position|decline"
+          ]
+        },
+        {
+          "text": "Give a reason",
+          "match": [
+            "closer|field|career|study|suits|experience"
+          ]
+        },
+        {
+          "text": "Say something positive about the company",
+          "match": [
+            "impress|enjoy|pleasure|team|kind|company"
+          ]
+        },
+        {
+          "text": "End politely",
+          "match": [
+            "wish|hope|future|best|sorry"
+          ]
+        }
+      ],
+      "model": "Good morning. Thank you very much for offering me the position, and for being so kind during the interview. I've thought about it carefully, and I've decided to accept another job, which is closer to the field that I studied. It wasn't an easy decision, because I was really impressed by your team. I'm sorry if this causes you any trouble. I wish you and the company all the best for the future."
+    },
+    {
+      "id": "rts-039",
+      "title": "Helping an older passenger",
+      "accent": "en-AU",
+      "situation": "You are on a crowded bus. An older man with a walking stick gets on, and nobody offers him a seat. You are sitting near the door. What do you say to him?",
+      "keyPoints": [
+        {
+          "text": "Speak to him politely",
+          "match": [
+            "excuse me|sir|hello|would you"
+          ]
+        },
+        {
+          "text": "Offer your seat",
+          "match": [
+            "seat|sit"
+          ]
+        },
+        {
+          "text": "Make it easy for him to accept",
+          "match": [
+            "getting off|next stop|don't mind|happy to stand|stand|please"
+          ]
+        },
+        {
+          "text": "Offer help",
+          "match": [
+            "help|hold|careful|take|bag"
+          ]
+        },
+        {
+          "text": "Be friendly",
+          "match": [
+            "welcome|day|problem|pleasure"
+          ]
+        }
+      ],
+      "model": "Excuse me, sir, would you like to sit down? Please, take my seat. I don't mind standing at all, and I'm getting off in a few stops anyway. Be careful, the bus is about to start. Can I hold your bag for a moment while you sit down? There you are. It's no problem at all. Have a nice day."
+    },
+    {
+      "id": "rts-040",
+      "title": "A misunderstanding about a meeting",
+      "accent": "en-GB",
+      "situation": "You waited for your friend outside the cinema for forty minutes yesterday. She now tells you that she was waiting at a different cinema. She is upset. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Stay calm and friendly",
+          "match": [
+            "worry|no problem|not your fault|okay|calm|upset"
+          ]
+        },
+        {
+          "text": "Explain your side",
+          "match": [
+            "waited|outside|forty|waiting|thought"
+          ]
+        },
+        {
+          "text": "Find the cause",
+          "match": [
+            "misunderstand|different|two cinemas|which|clear|confus"
+          ]
+        },
+        {
+          "text": "Take some responsibility",
+          "match": [
+            "should have|my fault|sorry|i could have"
+          ]
+        },
+        {
+          "text": "Suggest another meeting",
+          "match": [
+            "again|tomorrow|weekend|another|next time|let's"
+          ]
+        }
+      ],
+      "model": "Please don't be upset, it wasn't your fault. I was waiting outside the old cinema for forty minutes, and I thought that you'd forgotten. It was just a silly misunderstanding. I only wrote \"the cinema\", and I should have said which one. I'm sorry that you had to wait as well. Let's try again this weekend. I'll send you the address this time, and the popcorn is on me!"
+    },
+    {
+      "id": "rts-041",
+      "title": "Asking for quiet in the library",
+      "accent": "en-US",
+      "situation": "You are studying in the silent area of the library. Two students at the next table are talking and laughing. You have an exam tomorrow. What do you say to them?",
+      "keyPoints": [
+        {
+          "text": "Get their attention politely",
+          "match": [
+            "excuse me|sorry|hi"
+          ]
+        },
+        {
+          "text": "Describe the problem",
+          "match": [
+            "talk|loud|noise|hear|concentrat"
+          ]
+        },
+        {
+          "text": "Mention the silent area",
+          "match": [
+            "silent|quiet|area|library"
+          ]
+        },
+        {
+          "text": "Give your reason",
+          "match": [
+            "exam|study|tomorrow"
+          ]
+        },
+        {
+          "text": "Ask or suggest something",
+          "match": [
+            "could you|would you|café|cafe|group room|downstairs|mind"
+          ]
+        }
+      ],
+      "model": "Excuse me, sorry to interrupt you. Could you please keep your voices down a little? This is the silent area, and I'm finding it hard to concentrate. I've got an important exam tomorrow, so I really need the quiet. If you want to work together, there are some group rooms downstairs where you can talk as much as you like. Thank you, I really appreciate it."
+    },
+    {
+      "id": "rts-042",
+      "title": "Asking about a job advertisement",
+      "accent": "en-AU",
+      "situation": "You have seen an advertisement for a weekend job in a bookshop. It does not mention the working hours or the pay. You telephone the shop. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Say why you are calling",
+          "match": [
+            "advert|job|position"
+          ]
+        },
+        {
+          "text": "Show your interest",
+          "match": [
+            "interested|like to|love|enjoy|experience"
+          ]
+        },
+        {
+          "text": "Ask about the hours",
+          "match": [
+            "hours|times|when|saturday|sunday|weekend"
+          ]
+        },
+        {
+          "text": "Ask about the pay",
+          "match": [
+            "pay|wage|salary|per hour|earn"
+          ]
+        },
+        {
+          "text": "Ask how to apply",
+          "match": [
+            "apply|application|cv|send|come in|interview"
+          ]
+        }
+      ],
+      "model": "Good morning. I'm calling about the weekend job that you've advertised. I'm a literature student, I love books, and I've already worked in a shop, so I'm very interested. I just have a couple of questions. Could you tell me what the working hours would be, and how much you pay per hour? I'd also like to know how to apply. Should I send you my CV, or can I bring it in?"
+    },
+    {
+      "id": "rts-043",
+      "title": "Explaining a late assignment",
+      "accent": "en-GB",
+      "situation": "You could not submit your assignment last night because the university website stopped working ten minutes before the deadline. You took a photo of the error message. Speak to your lecturer.",
+      "keyPoints": [
+        {
+          "text": "Say what the matter is",
+          "match": [
+            "assignment|submit|essay"
+          ]
+        },
+        {
+          "text": "Explain the technical problem",
+          "match": [
+            "website|site|error|system|crash|stopped working"
+          ]
+        },
+        {
+          "text": "Mention the deadline",
+          "match": [
+            "deadline|last night|midnight|ten minutes"
+          ]
+        },
+        {
+          "text": "Offer proof",
+          "match": [
+            "photo|picture|screenshot|show"
+          ]
+        },
+        {
+          "text": "Ask for a solution",
+          "match": [
+            "email|accept|penalty|now|could i|upload|extension"
+          ]
+        }
+      ],
+      "model": "Hello, I need to talk to you about the assignment that was due last night. I tried to submit it about ten minutes before the deadline, but the university website stopped working and I got an error message. I took a photo of it, so I can show you. The assignment was finished. Could I email it to you now, please, and would you accept it without a penalty? I'm sorry for the trouble."
+    },
+    {
+      "id": "rts-044",
+      "title": "Checking on a sick classmate",
+      "accent": "en-US",
+      "situation": "A classmate has been ill for a week and has missed several classes. You call him. He is worried about falling behind. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Ask how he is",
+          "match": [
+            "how are|feeling|better"
+          ]
+        },
+        {
+          "text": "Reassure him",
+          "match": [
+            "don't worry|worry|rest|get well|important"
+          ]
+        },
+        {
+          "text": "Offer notes or materials",
+          "match": [
+            "notes|slides|send|copy|material"
+          ]
+        },
+        {
+          "text": "Tell him about the classes",
+          "match": [
+            "class|chapter|assignment|covered|topic|homework"
+          ]
+        },
+        {
+          "text": "Offer further help",
+          "match": [
+            "help|explain|bring|meet|go through|call"
+          ]
+        }
+      ],
+      "model": "Hi, how are you feeling today? Everyone's been asking about you. Please don't worry about your classes. The important thing is to rest and get better. You haven't missed too much, because we only finished chapter six and started a new topic on Thursday. I'll send you my notes and the slides this evening. When you're back, we can go through everything together. Do you need anything from the shops?"
+    },
+    {
+      "id": "rts-045",
+      "title": "A problem with a tour booking",
+      "accent": "en-AU",
+      "situation": "You booked a city tour in English for today. At the meeting point, the guide tells you that the tour will be in German only. You don't speak German. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Say what you booked",
+          "match": [
+            "book|english|tour"
+          ]
+        },
+        {
+          "text": "Explain the problem",
+          "match": [
+            "german|don't speak|understand"
+          ]
+        },
+        {
+          "text": "Show your booking",
+          "match": [
+            "confirmation|ticket|email|here|booking"
+          ]
+        },
+        {
+          "text": "Ask for a solution",
+          "match": [
+            "another|english tour|later|tomorrow|join|change"
+          ]
+        },
+        {
+          "text": "Mention your money back if necessary",
+          "match": [
+            "refund|money back|money"
+          ]
+        }
+      ],
+      "model": "Excuse me, I think there's a problem. I booked this tour in English, and here's the confirmation on my phone. I'm afraid I don't speak any German, so I wouldn't understand anything. Is there another tour in English later today or tomorrow morning that I could join? I'm only in the city until tomorrow evening. If that isn't possible, I'd like to have my money back, please."
+    },
+    {
+      "id": "rts-046",
+      "title": "Encouraging a nervous friend",
+      "accent": "en-GB",
+      "situation": "Your friend has to give a speech at her sister's wedding tomorrow. She hates speaking in public and wants to ask someone else to do it. What do you say to her?",
+      "keyPoints": [
+        {
+          "text": "Show understanding",
+          "match": [
+            "understand|normal|nervous|everyone|know how"
+          ]
+        },
+        {
+          "text": "Encourage her",
+          "match": [
+            "you can|you'll|great|confident|believe"
+          ]
+        },
+        {
+          "text": "Say why she is the right person",
+          "match": [
+            "sister|know her|love|best person|special"
+          ]
+        },
+        {
+          "text": "Give practical advice",
+          "match": [
+            "practis|practic|short|notes|breathe|slow|card"
+          ]
+        },
+        {
+          "text": "Offer help",
+          "match": [
+            "with me|listen|help|i'll be|tonight|front"
+          ]
+        }
+      ],
+      "model": "I understand that you're nervous. Almost everyone feels like that before a speech. But nobody knows your sister as well as you do, and it'll mean so much to her if you say a few words. Keep it short, write the main points on a card and speak slowly. Why don't you practise it with me tonight? And tomorrow I'll sit near the front, so you can look at me. You'll be great."
+    },
+    {
+      "id": "rts-047",
+      "title": "Asking a colleague to explain a program",
+      "accent": "en-US",
+      "situation": "Your company has introduced a new computer program, and you missed the training day because you were ill. You need to use the program for a report by Thursday. Speak to a colleague who was there.",
+      "keyPoints": [
+        {
+          "text": "Explain why you need help",
+          "match": [
+            "miss|ill|sick|training"
+          ]
+        },
+        {
+          "text": "Say what you need to learn",
+          "match": [
+            "program|software|system"
+          ]
+        },
+        {
+          "text": "Mention the report and the deadline",
+          "match": [
+            "report|thursday"
+          ]
+        },
+        {
+          "text": "Ask for a specific amount of time",
+          "match": [
+            "minutes|half an hour|time|lunch|today|tomorrow"
+          ]
+        },
+        {
+          "text": "Offer something in return or thanks",
+          "match": [
+            "thank|coffee|return|favour|favor|appreciate"
+          ]
+        }
+      ],
+      "model": "Hi, could I ask you for a favour? I was ill on the training day, so I've never used the new program, and I need it for a report that's due on Thursday. Would you have half an hour today or tomorrow to show me the basics? I've looked at the manual, but it's much easier when someone explains it. I'll buy you a coffee in return. Thank you so much!"
+    },
+    {
+      "id": "rts-048",
+      "title": "A noisy machine at the laundry",
+      "accent": "en-AU",
+      "situation": "You are using a washing machine in a public laundry. It has started to make a terrible noise, and water is running onto the floor. You call the number on the wall. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Say where you are",
+          "match": [
+            "laundry|street|machine"
+          ]
+        },
+        {
+          "text": "Describe the problem",
+          "match": [
+            "noise|water|floor|leak"
+          ]
+        },
+        {
+          "text": "Make it clear that it is urgent",
+          "match": [
+            "quick|immediately|urgent|now|soon|dangerous|slip"
+          ]
+        },
+        {
+          "text": "Ask what to do",
+          "match": [
+            "what should|how can|turn off|switch|stop|send"
+          ]
+        },
+        {
+          "text": "Mention your clothes or money",
+          "match": [
+            "clothes|money|inside|paid"
+          ]
+        }
+      ],
+      "model": "Hello, I'm calling from the laundry on Park Street. One of your machines, number five, is making a terrible noise, and water is running all over the floor. It's getting worse quickly, and someone could slip. What should I do? Is there a switch somewhere to turn it off? Please send someone as soon as possible. My clothes are still inside, so I'd also like to know how I can get them out."
+    },
+    {
+      "id": "rts-049",
+      "title": "Inviting a lecturer to speak",
+      "accent": "en-GB",
+      "situation": "You are the president of the student science club. You would like a well-known lecturer to give a short talk at your next meeting. You meet him in the corridor. What do you say?",
+      "keyPoints": [
+        {
+          "text": "Introduce yourself",
+          "match": [
+            "i'm|my name|president|science club"
+          ]
+        },
+        {
+          "text": "Say why you are asking him",
+          "match": [
+            "interesting|research|enjoy|student|admire|lecture"
+          ]
+        },
+        {
+          "text": "Invite him",
+          "match": [
+            "invite|talk|speak|give"
+          ]
+        },
+        {
+          "text": "Give details of the event",
+          "match": [
+            "meeting|minutes|thursday|evening|month|date|week"
+          ]
+        },
+        {
+          "text": "Leave him time to decide",
+          "match": [
+            "think|email|suit|if you|let me know|busy"
+          ]
+        }
+      ],
+      "model": "Excuse me, Dr Harris, do you have a minute? My name is Priya, and I'm the president of the student science club. Many of our members really enjoy your research on volcanoes, so we'd like to invite you to give a short talk at our next meeting. It's on the second Thursday in May at six o'clock, and about twenty minutes would be perfect. Could I email you the details, so that you can think about it?"
+    },
+    {
+      "id": "rts-050",
+      "title": "Sharing the cost of a gift",
+      "accent": "en-US",
+      "situation": "Your office is buying a retirement gift for a popular colleague. One person has not paid his share, although you have asked twice. You need the money by tomorrow. What do you say to him?",
+      "keyPoints": [
+        {
+          "text": "Start in a friendly way",
+          "match": [
+            "hi|hello|how are|quick|sorry to"
+          ]
+        },
+        {
+          "text": "Remind him about the gift",
+          "match": [
+            "gift|present|retire"
+          ]
+        },
+        {
+          "text": "Mention the money",
+          "match": [
+            "money|pay|share|ten|contribut"
+          ]
+        },
+        {
+          "text": "Give the deadline",
+          "match": [
+            "tomorrow|today|shop"
+          ]
+        },
+        {
+          "text": "Give him a choice without pressure",
+          "match": [
+            "if you|understand|no problem|prefer|transfer|cash|don't want"
+          ]
+        }
+      ],
+      "model": "Hi, sorry to bother you again. It's about the retirement gift for Helen. I'm going to the shop tomorrow at lunchtime, and your share is the only one that's still missing. It's ten pounds. Could you give me the money today, or transfer it this evening? And if you'd prefer not to take part, that's no problem at all. Just let me know, so that I can plan. Thanks!"
     }
   ]
 }

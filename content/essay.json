@@ -9,14 +9,30 @@
       "keyPoints": [
         {
           "text": "The case for free education (access, equality, less debt)",
-          "match": ["free", "access|equal|opportunit|afford|everyone|poor|disadvantag|debt"]
+          "match": [
+            "free",
+            "access|equal|opportunit|afford|everyone|poor|disadvantag|debt"
+          ]
         },
         {
           "text": "The case for paying (cost to taxpayers, personal benefit)",
-          "match": ["pay|fee|tuition", "tax|government|fund|budget|value|responsib|benefit|earn"]
+          "match": [
+            "pay|fee|tuition",
+            "tax|government|fund|budget|value|responsib|benefit|earn"
+          ]
         },
-        {"text": "Your own clear opinion", "match": ["i believe|i think|in my opinion|in my view|i would argue|i agree|personally|i am convinced"]},
-        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
       ],
       "model": "Whether university should be free is a question that divides governments and families alike. While there are strong arguments on both sides, I believe that tuition should be free or heavily subsidised, with students contributing in other ways.\n\nThose who support free education argue that it widens access. When tuition is free, talented students from low-income families are not discouraged by the prospect of large debts, and society benefits from a more skilled workforce. Countries such as Germany, which charge little or no tuition, show that free higher education can be sustainable.\n\nOn the other hand, critics point out that university is expensive to provide, and that graduates usually earn more than non-graduates over their lifetimes. From this perspective, it seems unfair to ask all taxpayers, including those who never attended university, to pay for a private benefit. Charging fees may also encourage students to choose their courses more carefully.\n\nIn my view, the benefits of an educated population are shared by everyone, so the cost should largely be shared too. However, a fair compromise would be to make tuition free while asking higher-earning graduates to repay part of the cost through the tax system.\n\nIn conclusion, although paying for university has some logic, free tuition supported by graduate contributions offers the best balance between fairness and opportunity."
     },
@@ -25,13 +41,30 @@
       "title": "Working from home",
       "prompt": "Technology has made it easier for people to work from home. Do the advantages of remote work outweigh the disadvantages?",
       "keyPoints": [
-        {"text": "Advantages (no commute, flexibility, work–life balance)", "match": ["commut|flexib|balance|productiv|save time|saves time|cost"]},
+        {
+          "text": "Advantages (no commute, flexibility, work–life balance)",
+          "match": [
+            "commut|flexib|balance|productiv|save time|saves time|cost"
+          ]
+        },
         {
           "text": "Disadvantages (isolation, communication, blurred boundaries)",
-          "match": ["isolat|lonel|communicat|distract|boundar|teamwork|collaborat"]
+          "match": [
+            "isolat|lonel|communicat|distract|boundar|teamwork|collaborat"
+          ]
         },
-        {"text": "Your own clear opinion", "match": ["i believe|i think|in my opinion|in my view|i would argue|i agree|personally|outweigh"]},
-        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|personally|outweigh"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
       ],
       "model": "Sample plan. Introduction: remote work is now common; state your view (e.g., the advantages outweigh the disadvantages when work is well organised). Body 1, advantages: no commute saves time and money; flexibility improves work–life balance; employers can hire from anywhere. Example: a parent who can work school hours. Body 2, disadvantages: isolation and weaker teamwork; home distractions; work and personal life blur. Show how they can be reduced: regular office days, clear working hours. Conclusion: restate your view and the condition (good organisation, some face-to-face time)."
     },
@@ -42,11 +75,17 @@
       "keyPoints": [
         {
           "text": "Benefits of public transport (less pollution and congestion)",
-          "match": ["public transport|bus|train|rail|metro", "pollut|emission|congestion|traffic|environment|climate"]
+          "match": [
+            "public transport|bus|train|rail|metro",
+            "pollut|emission|congestion|traffic|environment|climate"
+          ]
         },
         {
           "text": "The case for roads (rural areas, freight, flexibility)",
-          "match": ["road|car|highway", "rural|freight|goods|flexib|countryside|remote"]
+          "match": [
+            "road|car|highway",
+            "rural|freight|goods|flexib|countryside|remote"
+          ]
         },
         {
           "text": "Your own clear position",
@@ -54,7 +93,12 @@
             "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|to a large extent"
           ]
         },
-        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
       ],
       "model": "Sample plan. Introduction: state how far you agree (e.g., largely agree, with exceptions). Body 1, why public transport deserves more funding: moves more people per lane, cuts emissions and congestion, helps people who can't drive. Example: a new metro line reducing city traffic. Body 2, why roads still matter: rural areas without rail, freight and emergency services, maintaining existing roads safely. Conclusion: in cities prioritise public transport; keep investing in essential road maintenance and rural links."
     },
@@ -65,16 +109,29 @@
       "keyPoints": [
         {
           "text": "How technology can improve learning",
-          "match": ["technolog|laptop|tablet|computer|digital", "improve|help|access|interactive|benefit|skill"]
+          "match": [
+            "technolog|laptop|tablet|computer|digital",
+            "improve|help|access|interactive|benefit|skill"
+          ]
         },
-        {"text": "How technology can distract students", "match": ["distract|social media|games|attention|focus|concentrat"]},
+        {
+          "text": "How technology can distract students",
+          "match": [
+            "distract|social media|games|attention|focus|concentrat"
+          ]
+        },
         {
           "text": "Your own clear opinion",
           "match": [
             "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
           ]
         },
-        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
       ],
       "model": "Sample plan. Introduction: laptops and tablets are now common in classrooms; state your view (e.g., technology helps when teachers guide how it is used). Body 1, benefits: instant access to information; interactive tools and simulations; digital skills needed for work. Example: a science class using simulations to see experiments that would be too dangerous in a lab. Body 2, problems: games and social media distract students; less deep reading and handwriting; unequal access at home. Example: students checking messages during lessons. Conclusion: technology improves learning when it is used with clear rules and a clear purpose."
     },
@@ -85,11 +142,16 @@
       "keyPoints": [
         {
           "text": "Arguments for space exploration (science, technology, inspiration)",
-          "match": ["space", "science|technolog|discover|innovat|inspir|satellite"]
+          "match": [
+            "space",
+            "science|technolog|discover|innovat|inspir|satellite"
+          ]
         },
         {
           "text": "Arguments for spending on problems on Earth (poverty, health, climate)",
-          "match": ["poverty|health|hunger|education|climate|problems on earth"]
+          "match": [
+            "poverty|health|hunger|education|climate|problems on earth"
+          ]
         },
         {
           "text": "Your own clear opinion",
@@ -97,7 +159,12 @@
             "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
           ]
         },
-        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
       ],
       "model": "Sample plan. Introduction: space programmes cost billions; state your view (e.g., a moderate level of spending is justified because space research also helps life on Earth). Body 1, for space: new technology (satellites for weather forecasting, GPS, communications); scientific discovery; inspiring young people to study science. Example: satellite data used to monitor crops and climate. Body 2, for Earth first: urgent needs such as poverty, health care and climate change; the money could save lives now. Example: the cost of one mission compared with a national vaccination programme. Conclusion: balance both, and focus space spending on research that benefits people on Earth."
     },
@@ -106,10 +173,31 @@
       "title": "Renting or buying a home",
       "prompt": "In many countries, young people are choosing to rent rather than buy a home. Is this a positive or negative development? Give reasons and examples to support your answer.",
       "keyPoints": [
-        {"text": "Advantages of renting (flexibility, lower upfront cost)", "match": ["rent", "flexib|move|deposit|cost|cheap|maintenance"]},
-        {"text": "Disadvantages of renting (no ownership, insecurity)", "match": ["own|secur|investment|landlord|wealth"]},
-        {"text": "Your clear position", "match": ["positive|negative|i believe|i think|in my opinion|in my view|personally"]},
-        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+        {
+          "text": "Advantages of renting (flexibility, lower upfront cost)",
+          "match": [
+            "rent",
+            "flexib|move|deposit|cost|cheap|maintenance"
+          ]
+        },
+        {
+          "text": "Disadvantages of renting (no ownership, insecurity)",
+          "match": [
+            "own|secur|investment|landlord|wealth"
+          ]
+        },
+        {
+          "text": "Your clear position",
+          "match": [
+            "positive|negative|i believe|i think|in my opinion|in my view|personally"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
       ],
       "model": "Sample plan. Introduction: house prices have risen faster than wages, so more young people rent; state your view (e.g., it is mostly negative because it is often not a free choice). Body 1, advantages: flexibility to move for work or study; no large deposit; no repair costs. Example: a graduate who moves city for a first job. Body 2, disadvantages: rent payments build no wealth; less security because landlords can sell or raise rents; harder to settle and start a family. Example: tenants forced to move several times in a few years. Conclusion: renting suits some young people, but governments should make buying a realistic option."
     },
@@ -118,15 +206,31 @@
       "title": "Students with part-time jobs",
       "prompt": "Many university students now work part-time while they study. What are the advantages and disadvantages of this? Give your own opinion.",
       "keyPoints": [
-        {"text": "Advantages (money, experience, skills)", "match": ["part-time|part time|job|work", "money|experience|skill|independen|financ"]},
-        {"text": "Disadvantages (less time, stress, lower grades)", "match": ["time|stress|tired|grade|marks|exhaust"]},
+        {
+          "text": "Advantages (money, experience, skills)",
+          "match": [
+            "part-time|part time|job|work",
+            "money|experience|skill|independen|financ"
+          ]
+        },
+        {
+          "text": "Disadvantages (less time, stress, lower grades)",
+          "match": [
+            "time|stress|tired|grade|marks|exhaust"
+          ]
+        },
         {
           "text": "Your own clear opinion",
           "match": [
             "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
           ]
         },
-        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
       ],
       "model": "Sample plan. Introduction: rising costs mean many students work; state your view (e.g., a limited number of hours is beneficial). Body 1, advantages: income reduces debt; work experience and skills such as teamwork and time management; a stronger CV. Example: a student working in a café who learns customer service. Body 2, disadvantages: less time for study and rest; stress and tiredness; lower grades if hours are too long. Example: a student working night shifts before exams. Conclusion: part-time work is positive if it stays at around 10 to 15 hours a week."
     },
@@ -137,11 +241,29 @@
       "keyPoints": [
         {
           "text": "Reasons for a ban (children are vulnerable, unhealthy products, pressure on parents)",
-          "match": ["child", "vulnerab|influenc|unhealthy|junk|pressure|persuad|manipul"]
+          "match": [
+            "child",
+            "vulnerab|influenc|unhealthy|junk|pressure|persuad|manipul"
+          ]
         },
-        {"text": "Reasons against a ban (parents' role, freedom, useful products)", "match": ["parent|freedom|business|education|responsib"]},
-        {"text": "Your clear position", "match": ["i agree|i disagree|i partly agree|i strongly|to some extent|in my opinion|i believe|i think"]},
-        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+        {
+          "text": "Reasons against a ban (parents' role, freedom, useful products)",
+          "match": [
+            "parent|freedom|business|education|responsib"
+          ]
+        },
+        {
+          "text": "Your clear position",
+          "match": [
+            "i agree|i disagree|i partly agree|i strongly|to some extent|in my opinion|i believe|i think"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
       ],
       "model": "Sample plan. Introduction: children see many adverts online and on TV; state your position (e.g., I largely agree, especially for unhealthy food). Body 1, for a ban: young children cannot recognise persuasion; adverts for sugary food contribute to obesity; children pressure parents to buy. Example: countries that restrict food advertising during children's programmes. Body 2, against a full ban: parents can teach children about advertising; some adverts promote useful products such as books; a ban is hard to enforce online. Conclusion: ban adverts for unhealthy products aimed at young children, and teach media literacy in schools."
     },
@@ -150,10 +272,18 @@
       "title": "Is history worth studying?",
       "prompt": "Some people think that studying history is a waste of time for students today, because the world has changed so much. Others think it is essential. Discuss both views and give your own opinion.",
       "keyPoints": [
-        {"text": "Why some think history is less useful", "match": ["history", "waste|irrelevant|useless|outdated|practical|changed"]},
+        {
+          "text": "Why some think history is less useful",
+          "match": [
+            "history",
+            "waste|irrelevant|useless|outdated|practical|changed"
+          ]
+        },
         {
           "text": "Why history is valuable (lessons, identity, critical thinking)",
-          "match": ["lesson|mistake|identity|culture|understand|critical|evidence"]
+          "match": [
+            "lesson|mistake|identity|culture|understand|critical|evidence"
+          ]
         },
         {
           "text": "Your own clear opinion",
@@ -161,7 +291,12 @@
             "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
           ]
         },
-        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
       ],
       "model": "Sample plan. Introduction: schools have limited time, and some say practical subjects matter more; state your view (e.g., history is essential). Body 1, the critics' view: technology and society change quickly; students need job-related skills such as coding. Example: careers in technology that did not exist twenty years ago. Body 2, the value of history: it explains how today's world developed; it teaches lessons from past mistakes; it trains critical thinking about sources and evidence. Example: learning to judge propaganda helps students judge misinformation today. Conclusion: history remains essential, especially if it is taught through skills as well as facts."
     },
@@ -170,12 +305,1313 @@
       "title": "Taxing unhealthy food",
       "prompt": "Some people believe that governments should tax unhealthy foods, such as sugary drinks and fast food, to improve public health. Do you agree or disagree? Give reasons and examples.",
       "keyPoints": [
-        {"text": "Arguments for a tax (health, obesity, funding)", "match": ["tax", "health|obesity|sugar|disease|fund|revenue"]},
-        {"text": "Arguments against (unfair to poorer people, freedom of choice)", "match": ["poor|low-income|low income|unfair|freedom|choice"]},
-        {"text": "Your clear position", "match": ["i agree|i disagree|i partly agree|i strongly|in my opinion|i believe|i think|personally"]},
-        {"text": "A conclusion", "match": ["in conclusion|to conclude|overall|to sum up|in summary"]}
+        {
+          "text": "Arguments for a tax (health, obesity, funding)",
+          "match": [
+            "tax",
+            "health|obesity|sugar|disease|fund|revenue"
+          ]
+        },
+        {
+          "text": "Arguments against (unfair to poorer people, freedom of choice)",
+          "match": [
+            "poor|low-income|low income|unfair|freedom|choice"
+          ]
+        },
+        {
+          "text": "Your clear position",
+          "match": [
+            "i agree|i disagree|i partly agree|i strongly|in my opinion|i believe|i think|personally"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
       ],
       "model": "Sample plan. Introduction: diet-related diseases such as obesity and diabetes are rising; state your position (e.g., I agree, if the money is used well). Body 1, for a tax: higher prices reduce consumption; companies reformulate products with less sugar; the money can fund health services. Example: sugar taxes that led manufacturers to cut sugar in soft drinks. Body 2, against: it hits low-income families hardest; it limits personal choice; education may work better. Conclusion: a tax is justified if combined with cheaper healthy food and health education."
+    },
+    {
+      "id": "essay-011",
+      "title": "Examinations or continuous assessment",
+      "prompt": "Some people believe that students should be judged only by final examinations. Others prefer marks that are collected throughout the year. Discuss both views and give your own opinion.",
+      "keyPoints": [
+        {
+          "text": "The case for final examinations",
+          "match": [
+            "exam|fair|same conditions|pressure|cheat"
+          ]
+        },
+        {
+          "text": "The case for marks during the year",
+          "match": [
+            "throughout|coursework|continuous|regular|feedback|stress"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: say that schools use both methods, and state your opinion (for example, a mixture is best). Body 1, final exams: everyone works under the same conditions, so cheating is difficult; students learn to work under pressure. Body 2, marks during the year: less stress on one day; regular feedback; practical skills can be judged. Example: a science project that takes a month. Conclusion: restate your view and suggest how much each part should count."
+    },
+    {
+      "id": "essay-012",
+      "title": "Tourism and local culture",
+      "prompt": "International tourism brings money to many regions, but it can also damage local culture and the environment. Do the advantages outweigh the disadvantages?",
+      "keyPoints": [
+        {
+          "text": "Advantages of tourism",
+          "match": [
+            "job|money|income|econom|infrastructure|understanding"
+          ]
+        },
+        {
+          "text": "Disadvantages of tourism",
+          "match": [
+            "culture|environment|pollut|crowd|price|tradition"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: tourism is one of the world's largest industries; state your view. Body 1, advantages: jobs and income, better roads and airports, contact between cultures. Example: a fishing village where families now run guest houses. Body 2, disadvantages: higher rents, crowded streets, pollution, traditions turned into shows. Body 3, how to reduce the damage: visitor limits and local ownership. Conclusion: the advantages outweigh the disadvantages only if tourism is carefully managed."
+    },
+    {
+      "id": "essay-013",
+      "title": "Free museums",
+      "prompt": "Museums and galleries should be free for everyone, and governments should pay for them. To what extent do you agree or disagree?",
+      "keyPoints": [
+        {
+          "text": "Reasons for free entry",
+          "match": [
+            "access|everyone|poor|educat|learn|culture"
+          ]
+        },
+        {
+          "text": "Reasons against free entry",
+          "match": [
+            "tax|cost|money|expensive|fund|value"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: explain that some countries charge and others do not; state how far you agree. Body 1, in favour: everyone has access to culture and education, whatever they earn; school classes can visit often. Body 2, against: museums are expensive, taxpayers who never go have to pay, and tourists could contribute. Body 3, a compromise: free entry for residents and young people, and tickets for special exhibitions. Conclusion: repeat your position clearly."
+    },
+    {
+      "id": "essay-014",
+      "title": "Parents and children's screen time",
+      "prompt": "Many children spend several hours a day in front of a screen. Some think that parents should set strict limits, while others believe that children must learn to control themselves. What is your view?",
+      "keyPoints": [
+        {
+          "text": "Arguments for strict limits",
+          "match": [
+            "limit|sleep|health|exercise|attention|rule"
+          ]
+        },
+        {
+          "text": "Arguments for self-control",
+          "match": [
+            "self-control|responsib|themselves|trust|independen|learn to"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: describe the situation and state your opinion. Body 1, strict limits: protect sleep and health, leave time for exercise and friends, and help young children who cannot judge for themselves. Body 2, self-control: teenagers need to learn responsibility, and strict rules lead to secret use. Example: a family that agrees on rules together. Conclusion: limits should be clear for small children and become looser with age."
+    },
+    {
+      "id": "essay-015",
+      "title": "Building new homes",
+      "prompt": "In many cities there are not enough homes. Should governments allow more building on green land around cities, or should they build higher within the city?",
+      "keyPoints": [
+        {
+          "text": "Building on green land",
+          "match": [
+            "green|land|space|garden|nature|suburb"
+          ]
+        },
+        {
+          "text": "Building higher in the city",
+          "match": [
+            "high|tall|dens|transport|centre|center"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: housing shortages and rising rents; say which solution you prefer. Body 1, building on green land: quicker and cheaper, houses with gardens for families; but loss of nature and longer journeys. Body 2, building higher: land is used well, shops and public transport are close; but less light and higher construction costs. Example: an old industrial area that was turned into flats. Conclusion: use empty land inside the city first."
+    },
+    {
+      "id": "essay-016",
+      "title": "Success: talent or hard work",
+      "prompt": "Some people say that success in life comes mainly from talent. Others believe that hard work matters most. Discuss both views and give your own opinion.",
+      "keyPoints": [
+        {
+          "text": "The role of talent",
+          "match": [
+            "talent|gift|born|natural|abilit"
+          ]
+        },
+        {
+          "text": "The role of hard work",
+          "match": [
+            "hard work|practi|effort|discipline|train"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: define success, then state your opinion. Body 1, talent: natural ability helps people to learn faster; in sport or music, some advantages are born. Body 2, hard work: regular practice and discipline turn ability into results; many talented people achieve little without it. Example: a musician who practised for years before anyone noticed. Body 3: luck and support from others also play a part. Conclusion: talent opens the door, but effort decides how far we go."
+    },
+    {
+      "id": "essay-017",
+      "title": "Wild animals in the modern world",
+      "prompt": "Large sums are spent on saving wild animals from extinction. Some people think that this money should be used to help human beings instead. To what extent do you agree?",
+      "keyPoints": [
+        {
+          "text": "Reasons for protecting animals",
+          "match": [
+            "animal|species|ecosystem|nature|food chain|extinct"
+          ]
+        },
+        {
+          "text": "Reasons for helping people first",
+          "match": [
+            "human|people|poverty|hospital|hunger|poor"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: present the question and your position. Body 1, helping people first: poverty, hunger and disease are urgent; governments have limited budgets. Body 2, protecting animals: people depend on healthy ecosystems, for example on insects that pollinate crops; a species that has gone never comes back. Example: parks in which tourism pays for nature and creates jobs. Conclusion: the two aims do not exclude each other, and protecting nature helps people in the long term."
+    },
+    {
+      "id": "essay-018",
+      "title": "Cash or digital payments",
+      "prompt": "In some countries, people hardly use cash any more. Is this a positive or a negative development?",
+      "keyPoints": [
+        {
+          "text": "Positive aspects",
+          "match": [
+            "quick|convenien|safe|crime|easy|fast"
+          ]
+        },
+        {
+          "text": "Negative aspects",
+          "match": [
+            "privacy|elderly|old|poor|power cut|technical|spend more"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: describe the trend and state your opinion. Body 1, positive aspects: payments are quick and convenient, shops hold less cash and attract less crime, and taxes are harder to avoid. Body 2, negative aspects: older and poorer people may be excluded, companies collect private data, and nothing works during a power cut. Example: a storm that closed every shop in a town for two days. Conclusion: digital payment is useful, but cash should remain available."
+    },
+    {
+      "id": "essay-019",
+      "title": "Learning a foreign language at primary school",
+      "prompt": "Many countries now teach a foreign language to children from the age of six. Do the advantages of this outweigh the disadvantages?",
+      "keyPoints": [
+        {
+          "text": "Advantages of an early start",
+          "match": [
+            "accent|pronunciation|early|confiden|culture|easily|brain"
+          ]
+        },
+        {
+          "text": "Disadvantages of an early start",
+          "match": [
+            "first language|mother tongue|time|teacher|reading|mathematics|pressure"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: explain the trend and state your view. Body 1, advantages: young children copy pronunciation easily, are not afraid of mistakes and learn that other cultures exist. Body 2, disadvantages: less time for reading and mathematics, a lack of trained teachers, pressure on weak pupils. Example: a school that uses songs and games instead of tests. Conclusion: an early start is worthwhile if the lessons are playful and the teachers are well trained."
+    },
+    {
+      "id": "essay-020",
+      "title": "Fame and privacy",
+      "prompt": "Famous people often complain that journalists and fans do not respect their private life. Some believe that this is the price of fame. What is your opinion?",
+      "keyPoints": [
+        {
+          "text": "Arguments that it is the price of fame",
+          "match": [
+            "price|public|money|choose|chose|attention"
+          ]
+        },
+        {
+          "text": "Arguments for a right to privacy",
+          "match": [
+            "privacy|private|family|right|children|safe"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: photographers and social media follow stars everywhere; state your opinion. Body 1, the price of fame: many stars use public attention to earn money and choose to show their homes. Body 2, the right to privacy: everyone has a right to a private life, children did not choose to be famous, and some fans are dangerous. Example: a footballer whose address was published. Conclusion: public work can be discussed, but homes, families and health should be protected."
+    },
+    {
+      "id": "essay-021",
+      "title": "Voting as a duty",
+      "prompt": "In some countries, every citizen is required by law to vote. Should voting be compulsory?",
+      "keyPoints": [
+        {
+          "text": "Arguments for compulsory voting",
+          "match": [
+            "duty|everyone|all citizens|represent|fair|turnout"
+          ]
+        },
+        {
+          "text": "Arguments against compulsory voting",
+          "match": [
+            "free|freedom|force|right not|uninformed|protest"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: mention that a few countries fine people who do not vote; state your view. Body 1, in favour: the result represents all citizens, and parties have to think about poor and young people too. Body 2, against: freedom includes the right not to vote; people who are forced may choose at random. Body 3, alternatives: voting by post, elections on a Sunday, better political education. Conclusion: repeat your opinion and the strongest reason for it."
+    },
+    {
+      "id": "essay-022",
+      "title": "Old buildings and modern cities",
+      "prompt": "Cities should replace old buildings with modern ones that are better suited to today's needs. To what extent do you agree or disagree?",
+      "keyPoints": [
+        {
+          "text": "Reasons for modern buildings",
+          "match": [
+            "modern|energy|space|safe|need|cheap"
+          ]
+        },
+        {
+          "text": "Reasons for keeping old buildings",
+          "match": [
+            "history|old|identity|beaut|tourist|character"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: cities are growing, and space is limited; state how far you agree. Body 1, modern buildings: more homes on the same land, lower energy use, better access for people with a disability. Body 2, old buildings: they give a city its identity, attract tourists and store the carbon of their materials. Example: a factory that became a library. Conclusion: renovate where possible, and replace only buildings that are neither safe nor valuable."
+    },
+    {
+      "id": "essay-023",
+      "title": "Teamwork and individual work",
+      "prompt": "Many employers say that the ability to work in a team is the most important skill of all. Do you agree?",
+      "keyPoints": [
+        {
+          "text": "The importance of teamwork",
+          "match": [
+            "team|cooperat|together|communicat|share"
+          ]
+        },
+        {
+          "text": "The importance of other skills",
+          "match": [
+            "individual|independen|creativ|alone|knowledge|expert"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: describe why companies look for team players; state your opinion. Body 1, teamwork: modern projects are too large for one person, and different people notice different mistakes. Example: a hospital in which doctors and nurses must communicate. Body 2, other skills: knowledge, creativity and the ability to work independently are just as necessary; some tasks need silence. Conclusion: teamwork is essential in many jobs, but a team is only as good as its members."
+    },
+    {
+      "id": "essay-024",
+      "title": "Children and competitive sport",
+      "prompt": "Competitive sport is good for children because it prepares them for life. To what extent do you agree?",
+      "keyPoints": [
+        {
+          "text": "Benefits of competition",
+          "match": [
+            "disciplin|health|confiden|lose|losing|team|goal"
+          ]
+        },
+        {
+          "text": "Dangers of competition",
+          "match": [
+            "pressure|stress|injur|lose interest|parents|fun"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: many children join a sports club; state your position. Body 1, benefits: health, discipline, learning to win and to lose, working for a team. Body 2, dangers: pressure from ambitious parents, injuries caused by too much training, children who are never chosen and lose their confidence. Example: clubs in which everyone plays in every match until the age of ten. Conclusion: competition is useful if fun and health come first."
+    },
+    {
+      "id": "essay-025",
+      "title": "Waste and responsibility",
+      "prompt": "Who should be responsible for reducing household waste: the companies that produce packaging or the people who buy the products?",
+      "keyPoints": [
+        {
+          "text": "The responsibility of companies",
+          "match": [
+            "compan|producer|manufactur|packag|design"
+          ]
+        },
+        {
+          "text": "The responsibility of consumers",
+          "match": [
+            "consumer|buyer|people|customer|household|recycl"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: the amount of rubbish is growing; state your view. Body 1, companies: they decide how a product is packed, and customers often have no choice; laws and taxes can change their behaviour quickly. Body 2, consumers: they can buy less, choose refills and recycle; companies follow demand. Example: a deposit on bottles, which involves both. Conclusion: companies should carry the main responsibility, because they can act on a large scale, but consumers have to support them."
+    },
+    {
+      "id": "essay-026",
+      "title": "Living alone",
+      "prompt": "In many countries, more and more people live alone. What are the causes of this trend, and is it a positive or a negative development?",
+      "keyPoints": [
+        {
+          "text": "Causes of the trend",
+          "match": [
+            "marry|marri|later|income|career|divorce|older|longer"
+          ]
+        },
+        {
+          "text": "Effects of the trend",
+          "match": [
+            "lonel|freedom|independen|housing|rent|health"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: describe the trend and say whether you see it as positive. Body 1, causes: people marry later, divorce more often, live longer and can afford a flat of their own. Body 2, effects: more freedom and independence, but also loneliness, higher rents and greater energy use per person. Example: housing projects with private rooms and shared kitchens. Conclusion: living alone is positive when it is a choice, so cities should offer places to meet."
+    },
+    {
+      "id": "essay-027",
+      "title": "Schools without marks",
+      "prompt": "Some schools no longer give marks to young pupils, because they believe that marks destroy motivation. Do you think that this is a good idea?",
+      "keyPoints": [
+        {
+          "text": "Arguments for giving up marks",
+          "match": [
+            "motivat|fear|stress|confiden|comment|feedback"
+          ]
+        },
+        {
+          "text": "Arguments for keeping marks",
+          "match": [
+            "clear|compare|parent|effort|goal|prepare"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: explain the idea and give your opinion. Body 1, without marks: pupils are not afraid of mistakes, weak pupils keep their confidence, and written comments give better feedback. Body 2, with marks: parents and pupils get clear information, good work is rewarded, and children are prepared for later exams. Example: a school that replaces marks with regular talks until the age of ten. Conclusion: marks are unnecessary for young children but useful later."
+    },
+    {
+      "id": "essay-028",
+      "title": "News on social media",
+      "prompt": "More and more people get their news from social media instead of newspapers or television. Does this development have more advantages or more disadvantages?",
+      "keyPoints": [
+        {
+          "text": "Advantages",
+          "match": [
+            "fast|quick|free|access|opinion|everyone"
+          ]
+        },
+        {
+          "text": "Disadvantages",
+          "match": [
+            "false|fake|source|bubble|check|quality|journalis"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: describe the change and state your view. Body 1, advantages: news is fast and free, everybody can report what they see, and people can discuss it. Example: a fire that was reported by neighbours within minutes. Body 2, disadvantages: false stories spread quickly, programs show us only what we already believe, and good journalism loses money. Conclusion: the disadvantages are greater unless schools teach young people to check their sources."
+    },
+    {
+      "id": "essay-029",
+      "title": "Banning cars from city centres",
+      "prompt": "Private cars should be banned from the centres of large cities. To what extent do you agree or disagree?",
+      "keyPoints": [
+        {
+          "text": "Reasons for a ban",
+          "match": [
+            "pollut|air|noise|safe|space|cycl|pedestrian"
+          ]
+        },
+        {
+          "text": "Reasons against a ban",
+          "match": [
+            "shop|deliver|disab|elderly|business|public transport"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: traffic and air pollution are serious problems; state how far you agree. Body 1, for a ban: cleaner air, less noise, fewer accidents, more space for cafés and trees. Body 2, against a ban: shops fear for their business, people with a disability need a car, and deliveries must be possible. Example: a city that improved its buses first and then closed its centre step by step. Conclusion: a ban works if good public transport is available."
+    },
+    {
+      "id": "essay-030",
+      "title": "Is technology making us less social?",
+      "prompt": "Some people think that modern technology has made us less social. Others believe that it has brought people closer together. Discuss both views and give your own opinion.",
+      "keyPoints": [
+        {
+          "text": "Technology makes us less social",
+          "match": [
+            "face to face|phone|alone|lonel|screen|less social|dinner"
+          ]
+        },
+        {
+          "text": "Technology brings us together",
+          "match": [
+            "video|distance|abroad|contact|friend|family|together"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: introduce both opinions and state your own. Body 1, less social: people look at their phones during dinner, meet less often face to face and compare themselves with others. Body 2, closer together: video calls connect families across continents, and people with rare interests or illnesses find each other. Example: grandparents who read a story to a child abroad every evening. Conclusion: technology is only a tool, and it helps us most when it leads to real meetings."
+    },
+    {
+      "id": "essay-031",
+      "title": "Choosing a career",
+      "prompt": "When choosing a career, is it more important to earn a high salary or to enjoy the work? Discuss both views and give your opinion.",
+      "keyPoints": [
+        {
+          "text": "The importance of salary",
+          "match": [
+            "salary|money|pay|earn|family|security"
+          ]
+        },
+        {
+          "text": "The importance of enjoyment",
+          "match": [
+            "enjoy|happ|satisf|interest|stress|meaning"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: most people work for about forty years, so the question matters; state your opinion. Body 1, salary: money gives security, pays for a home and supports a family; debts after university are a burden. Body 2, enjoyment: people who like their work are healthier, learn more and stay longer. Example: a lawyer who became a teacher. Conclusion: once the basic needs are covered, satisfaction is more important than a higher income."
+    },
+    {
+      "id": "essay-032",
+      "title": "Rich countries and poorer countries",
+      "prompt": "Rich countries should give financial help to poorer ones. Others think that fair trade would be more effective. Discuss both views and give your opinion.",
+      "keyPoints": [
+        {
+          "text": "The case for financial help",
+          "match": [
+            "aid|help|disaster|money|hospital|school"
+          ]
+        },
+        {
+          "text": "The case for fair trade",
+          "match": [
+            "trade|market|job|export|independen|business"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: explain the two approaches and state which you prefer. Body 1, financial help: it saves lives after a disaster and builds schools and hospitals; but it may create dependence or disappear through corruption. Body 2, fair trade: farmers and factories earn their own income, and jobs last longer than donations. Example: coffee producers who receive a guaranteed price. Conclusion: aid is necessary in emergencies, but trade is the better long-term solution."
+    },
+    {
+      "id": "essay-033",
+      "title": "Learning practical skills at school",
+      "prompt": "Schools should teach practical skills such as cooking and managing money, and not only academic subjects. To what extent do you agree?",
+      "keyPoints": [
+        {
+          "text": "Reasons for practical skills",
+          "match": [
+            "cook|money|practical|health|life|everyday|debt"
+          ]
+        },
+        {
+          "text": "Reasons for academic subjects",
+          "match": [
+            "academic|science|language|parent|home|time|university"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: describe the discussion and state your opinion. Body 1, practical skills: healthy food, understanding contracts and avoiding debts are important for everybody; not all pupils learn this at home. Body 2, academic subjects: time is limited, universities and employers need knowledge, and parents could teach daily skills. Example: a mathematics lesson about rent and interest. Conclusion: practical topics should be part of normal subjects, so that nothing has to be given up."
+    },
+    {
+      "id": "essay-034",
+      "title": "Punishment and rehabilitation",
+      "prompt": "Some people believe that longer prison sentences are the best way to reduce crime. Others think that there are better methods. Discuss both views and give your own opinion.",
+      "keyPoints": [
+        {
+          "text": "The case for longer sentences",
+          "match": [
+            "prison|sentence|punish|deter|safe|protect"
+          ]
+        },
+        {
+          "text": "Better methods",
+          "match": [
+            "educat|train|work|rehabilit|poverty|prevent|cause"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: crime worries many people; state your opinion. Body 1, longer sentences: dangerous criminals are kept away from the public, and strict punishment may discourage others. Body 2, better methods: education and training in prison, help with finding work, and projects for young people deal with the causes of crime. Example: a country with short sentences in which few prisoners return. Conclusion: long sentences are necessary for violent crimes, but prevention reduces crime more effectively."
+    },
+    {
+      "id": "essay-035",
+      "title": "Online shopping",
+      "prompt": "Online shopping is replacing traditional shops in many towns. What problems does this cause, and what can be done about them?",
+      "keyPoints": [
+        {
+          "text": "Problems",
+          "match": [
+            "empty|job|centre|center|shop|packag|traffic|close"
+          ]
+        },
+        {
+          "text": "Solutions",
+          "match": [
+            "tax|rent|event|café|cafe|local|support|service"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: describe the change in town centres and state your general opinion. Body 1, problems: shops close and jobs are lost, centres become empty, older people lose a place to meet, and deliveries cause traffic and packaging waste. Body 2, solutions: lower rents and taxes for small shops, events and markets, cafés and libraries in empty buildings, and personal service that a website cannot offer. Conclusion: town centres will survive if they become places to meet and not only to buy."
+    },
+    {
+      "id": "essay-036",
+      "title": "A gap year before university",
+      "prompt": "Some students take a year off before they go to university. Do the advantages of a gap year outweigh the disadvantages?",
+      "keyPoints": [
+        {
+          "text": "Advantages",
+          "match": [
+            "experience|mature|travel|work|independen|motivat|language"
+          ]
+        },
+        {
+          "text": "Disadvantages",
+          "match": [
+            "cost|money|expensive|forget|lose|habit|time"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: explain what a gap year is and state your view. Body 1, advantages: young people become more independent, gain work experience, learn a language and find out what they really want to study. Example: a student who worked in a hospital and then chose medicine. Body 2, disadvantages: travel is expensive, some lose the habit of studying, and friends are a year ahead. Conclusion: the advantages are greater if the year is well planned and combines work with travel."
+    },
+    {
+      "id": "essay-037",
+      "title": "Robots and older people",
+      "prompt": "In some countries, robots are being developed to look after older people. Is this a positive or a negative development?",
+      "keyPoints": [
+        {
+          "text": "Positive aspects",
+          "match": [
+            "staff|lift|safe|medicine|independen|shortage|night"
+          ]
+        },
+        {
+          "text": "Negative aspects",
+          "match": [
+            "human|lonel|feeling|contact|privacy|expensive|touch"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: the population is ageing, and there are not enough carers; state your view. Body 1, positive aspects: robots can lift patients, remind them to take their medicine and call for help at night, so people can stay at home longer. Body 2, negative aspects: a machine has no feelings, older people may become lonely, and cameras threaten their privacy. Example: a robot that carries meals so that nurses have time to talk. Conclusion: robots should support human carers but never replace them."
+    },
+    {
+      "id": "essay-038",
+      "title": "Living in a big city or in the country",
+      "prompt": "Is it better for children to grow up in a big city or in the countryside? Discuss both views and give your own opinion.",
+      "keyPoints": [
+        {
+          "text": "Advantages of the city",
+          "match": [
+            "school|museum|doctor|transport|culture|opportunit"
+          ]
+        },
+        {
+          "text": "Advantages of the countryside",
+          "match": [
+            "nature|space|air|safe|quiet|free"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: say that parents often discuss this question, and state your opinion. Body 1, the city: a greater choice of schools, museums and sports clubs; teenagers can travel without their parents; contact with many cultures. Body 2, the countryside: clean air, space to play, contact with nature and animals, less traffic. Example: a family that lives in a small town near a city. Conclusion: for small children, the country may be better, while teenagers profit from the city."
+    },
+    {
+      "id": "essay-039",
+      "title": "The cost of sporting events",
+      "prompt": "Countries spend enormous sums on hosting events such as the Olympic Games. Is this a good use of public money?",
+      "keyPoints": [
+        {
+          "text": "Arguments for hosting",
+          "match": [
+            "tourist|job|pride|infrastructure|transport|sport"
+          ]
+        },
+        {
+          "text": "Arguments against hosting",
+          "match": [
+            "cost|debt|empty|hospital|school|money"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: mention how expensive such events have become; state your opinion. Body 1, arguments for: new transport and housing, tourists and jobs, national pride, children who discover a sport. Body 2, arguments against: budgets are almost always exceeded, stadiums stand empty afterwards, and the money is needed for schools and hospitals. Example: a city that used only existing buildings. Conclusion: hosting makes sense only if the buildings have a clear use after the event."
+    },
+    {
+      "id": "essay-040",
+      "title": "Free speech on the internet",
+      "prompt": "Should social media companies remove messages that are offensive or false, or should people be free to write what they like? Give your opinion.",
+      "keyPoints": [
+        {
+          "text": "Reasons for removing messages",
+          "match": [
+            "hate|false|harm|violence|protect|danger"
+          ]
+        },
+        {
+          "text": "Reasons for freedom",
+          "match": [
+            "freedom|free speech|censor|opinion|decide|power"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: explain the conflict between freedom and protection; state your opinion. Body 1, removing messages: false medical advice and calls for violence cause real harm, and victims of hate often stop speaking. Body 2, freedom: companies should not have the power to decide what is true, and unpopular opinions are sometimes right. Body 3, a solution: clear laws, independent courts and a right to complain. Conclusion: illegal content must be removed, but the rules should come from society and not from companies."
+    },
+    {
+      "id": "essay-041",
+      "title": "Genetically modified food",
+      "prompt": "Genetically modified crops could help to feed the world, but many people do not trust them. Do the benefits outweigh the risks?",
+      "keyPoints": [
+        {
+          "text": "Benefits",
+          "match": [
+            "harvest|hunger|drought|pesticide|vitamin|feed"
+          ]
+        },
+        {
+          "text": "Risks",
+          "match": [
+            "risk|health|compan|nature|farmers|unknown|depend"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: describe what genetically modified crops are and state your view. Body 1, benefits: higher harvests, plants that survive drought, fewer pesticides, rice with extra vitamins. Body 2, risks: effects on wild plants, farmers who depend on a few large companies, and fear of unknown effects on health, although studies have not confirmed this so far. Example: papaya farms in Hawaii that were saved from a virus. Conclusion: the benefits are greater if independent scientists test every crop."
+    },
+    {
+      "id": "essay-042",
+      "title": "Mobile phones at school",
+      "prompt": "Some parents want to be able to reach their children at any time, while many teachers would like to ban phones completely. Discuss both views and give your own opinion.",
+      "keyPoints": [
+        {
+          "text": "The view of the parents",
+          "match": [
+            "emergenc|safe|contact|reach|journey"
+          ]
+        },
+        {
+          "text": "The view of the teachers",
+          "match": [
+            "distract|concentrat|bully|talk|break|lesson"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: present the two positions and your own. Body 1, parents: they want to reach their child in an emergency, and phones make the journey to school safer. Body 2, teachers: phones distract pupils, are used for bullying, and prevent children from talking to each other during breaks. Example: a school in which phones are locked away in the morning and returned in the afternoon. Conclusion: children may bring a phone, but it should stay switched off until the last lesson."
+    },
+    {
+      "id": "essay-043",
+      "title": "Cutting art and music",
+      "prompt": "When schools have to save money, they often cut music and art first. Do you think that this is the right decision?",
+      "keyPoints": [
+        {
+          "text": "Reasons for cutting art and music",
+          "match": [
+            "money|budget|job|mathematics|reading|science|private"
+          ]
+        },
+        {
+          "text": "Reasons for keeping them",
+          "match": [
+            "creativ|express|confiden|talent|poor|culture|brain"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: describe the situation and state your opinion. Body 1, reasons for cutting: budgets are limited, reading and mathematics are needed for almost every job, and art can be learned in private clubs. Body 2, reasons for keeping: music and art develop creativity and confidence, some pupils succeed only there, and children from poor families have no other access. Example: a school orchestra that improved the atmosphere of the whole school. Conclusion: these subjects are not a luxury, and cuts should be shared fairly."
+    },
+    {
+      "id": "essay-044",
+      "title": "Retirement age",
+      "prompt": "As people live longer, some governments are raising the age of retirement. Is this fair and necessary? Give your opinion.",
+      "keyPoints": [
+        {
+          "text": "Reasons for a higher age",
+          "match": [
+            "longer|pension|tax|experience|healthy|money"
+          ]
+        },
+        {
+          "text": "Reasons against a higher age",
+          "match": [
+            "hard|physical|young|health|tired|builder|unfair"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: people live longer, and there are fewer young workers; state your opinion. Body 1, in favour: pensions must be paid for, many people are healthy at sixty-five, and companies lose valuable experience. Body 2, against: physical jobs wear people out, and poorer people often die earlier, so it can be unfair. Example: a builder and an office worker of the same age. Conclusion: a higher age is necessary, but it should depend on the kind of work, and part-time work should be possible."
+    },
+    {
+      "id": "essay-045",
+      "title": "Young people and history",
+      "prompt": "Many young people know little about the history of their own country. Why is this the case, and what can be done to change it?",
+      "keyPoints": [
+        {
+          "text": "Causes",
+          "match": [
+            "boring|dates|internet|school|lesson|interest|future"
+          ]
+        },
+        {
+          "text": "Solutions",
+          "match": [
+            "museum|film|visit|grandparent|project|story|game"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: describe the problem and say why it matters to you. Body 1, causes: lessons concentrate on dates and kings, schools give more time to science, and young people are more interested in the future. Body 2, solutions: visits to museums and historic places, interviews with grandparents, good films and games, projects about the history of their own street. Example: a class that researched the names on a war memorial. Conclusion: interest grows when history is connected with real people."
+    },
+    {
+      "id": "essay-046",
+      "title": "Fast fashion and its price",
+      "prompt": "Cheap clothes allow everyone to follow fashion, but they are often produced under poor conditions. Should consumers stop buying them?",
+      "keyPoints": [
+        {
+          "text": "Reasons for buying cheap clothes",
+          "match": [
+            "afford|poor|cheap|job|choice|income"
+          ]
+        },
+        {
+          "text": "Reasons against buying them",
+          "match": [
+            "condition|worker|environment|waste|water|quality"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: describe how cheap clothing has changed our habits; state your opinion. Body 1, in favour: people with a low income need affordable clothes, and factories give jobs to millions. Body 2, against: low wages and unsafe buildings, a high use of water, and clothes that are thrown away after a few weeks. Example: a shirt that costs less than a sandwich. Conclusion: consumers should buy less and better, but governments must also force companies to check their factories."
+    },
+    {
+      "id": "essay-047",
+      "title": "Is competition good for society?",
+      "prompt": "Some people believe that competition encourages people to do their best. Others feel that cooperation achieves more. Discuss both views and give your opinion.",
+      "keyPoints": [
+        {
+          "text": "The case for competition",
+          "match": [
+            "compet|best|innovat|price|motivat|win"
+          ]
+        },
+        {
+          "text": "The case for cooperation",
+          "match": [
+            "cooperat|together|share|team|help|trust"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: competition can be found in business, sport and school; state your opinion. Body 1, competition: it motivates people, leads to new ideas and keeps prices low. Body 2, cooperation: large problems such as diseases can only be solved together, and people who trust each other share their knowledge. Example: scientists from many countries who developed a vaccine. Conclusion: competition between teams and cooperation within them seem to bring the best results."
+    },
+    {
+      "id": "essay-048",
+      "title": "Keeping pets in cities",
+      "prompt": "More and more people in large cities keep pets in small flats. Do you think that this should be restricted?",
+      "keyPoints": [
+        {
+          "text": "Reasons for restrictions",
+          "match": [
+            "noise|small|space|suffer|neighbo|dirt|allerg"
+          ]
+        },
+        {
+          "text": "Reasons against restrictions",
+          "match": [
+            "lonel|health|responsib|compan|child|freedom"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: describe the trend and state your view. Body 1, restrictions: large dogs suffer in small flats, barking disturbs the neighbours, and parks become dirty. Body 2, no restrictions: pets reduce loneliness and stress, children learn responsibility, and owners walk more and meet other people. Example: an older man whose dog is his only company. Conclusion: a general ban would go too far, but owners should have to prove that they can care for the animal properly."
+    },
+    {
+      "id": "essay-049",
+      "title": "Advertising and our wishes",
+      "prompt": "Advertising makes us buy things that we do not need. To what extent do you agree or disagree?",
+      "keyPoints": [
+        {
+          "text": "Arguments for this view",
+          "match": [
+            "need|want|persuad|influenc|child|debt|feeling"
+          ]
+        },
+        {
+          "text": "Arguments against this view",
+          "match": [
+            "inform|choice|choose|decide|jobs|free|compet"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: we see hundreds of advertisements every day; state how far you agree. Body 1, agree: advertising sells feelings and not only products, uses our personal data and influences children in particular; some people get into debt. Body 2, disagree: it informs us about new products, pays for free television and websites, and adults can decide for themselves. Example: a healthy product that became known only through advertising. Conclusion: advertising is powerful but not all-powerful, and children need protection."
+    },
+    {
+      "id": "essay-050",
+      "title": "Should university lectures be replaced by online courses?",
+      "prompt": "Universities could save money by replacing traditional lectures with online courses. Would this be a good development for students?",
+      "keyPoints": [
+        {
+          "text": "Advantages of online courses",
+          "match": [
+            "flexib|cost|cheap|pause|repeat|home|distance"
+          ]
+        },
+        {
+          "text": "Disadvantages of online courses",
+          "match": [
+            "contact|motivat|lonel|question|discuss|practical|friend"
+          ]
+        },
+        {
+          "text": "Your own clear opinion",
+          "match": [
+            "i believe|i think|in my opinion|in my view|i would argue|i agree|i disagree|personally|i am convinced"
+          ]
+        },
+        {
+          "text": "A conclusion",
+          "match": [
+            "in conclusion|to conclude|overall|to sum up|in summary"
+          ]
+        }
+      ],
+      "model": "Sample plan. Introduction: online teaching has become common; state your opinion. Body 1, advantages: students can pause and repeat a lecture, live in a cheaper town and combine their studies with a job. Body 2, disadvantages: less contact with lecturers and friends, weaker motivation, and no practical work in laboratories. Example: a course with recorded lectures and weekly discussion groups. Conclusion: online courses are a useful addition, but a university is also a place where people meet."
     }
   ]
 }

@@ -15,7 +15,10 @@
         "A lack of public support for wind farms",
         "A shortage of suitable land for turbines"
       ],
-      "answer": [1, 2],
+      "answer": [
+        1,
+        2
+      ],
       "explanation": "The speaker says equipment costs have fallen dramatically, so A is the misunderstanding being corrected. D and E are never mentioned."
     },
     {
@@ -31,7 +34,11 @@
         "Being borrowed from another language",
         "Fitting the usual sound patterns of the language"
       ],
-      "answer": [0, 2, 4],
+      "answer": [
+        0,
+        2,
+        4
+      ],
       "explanation": "The speaker lists three factors in order (first, second, third) and says dictionary approval makes very little difference."
     },
     {
@@ -47,7 +54,11 @@
         "Roofs that have been painted white",
         "Heat produced by vehicles and air conditioners"
       ],
-      "answer": [0, 2, 4],
+      "answer": [
+        0,
+        2,
+        4
+      ],
       "explanation": "White roofs are part of the response to the problem, not a cause. Rainfall is not mentioned."
     },
     {
@@ -64,7 +75,11 @@
         "Meetings that are too short",
         "Using headphones for long periods"
       ],
-      "answer": [0, 1, 3],
+      "answer": [
+        0,
+        1,
+        3
+      ],
       "explanation": "The speaker gives three causes: eye contact, seeing yourself, and staying within the camera's view. Connections, meeting length and headphones are not mentioned."
     },
     {
@@ -80,7 +95,11 @@
         "Painted lines are as effective as physical barriers.",
         "Separated lanes attract a wider range of cyclists."
       ],
-      "answer": [0, 2, 4],
+      "answer": [
+        0,
+        2,
+        4
+      ],
       "explanation": "B is contradicted ('rather than distance or bad weather'), and D is the opposite of the final sentence."
     },
     {
@@ -97,7 +116,11 @@
         "It avoids taking the same nutrients from the soil every year.",
         "It increases the price farmers receive for beans."
       ],
-      "answer": [0, 2, 4],
+      "answer": [
+        0,
+        2,
+        4
+      ],
       "explanation": "The speaker mentions pests dying out, crops taking different nutrients, and beans and peas adding nitrogen. Nothing is said about removing all fertiliser, growing two crops at once or prices."
     },
     {
@@ -114,7 +137,11 @@
         "Count to more than one hundred",
         "Build nests from metal wire"
       ],
-      "answer": [0, 1, 3],
+      "answer": [
+        0,
+        1,
+        3
+      ],
       "explanation": "Tools, nut-cracking cars and face recognition are all described. Speaking, counting and wire nests are not mentioned."
     },
     {
@@ -130,7 +157,11 @@
         "Bioplastics are the best solution to plastic pollution.",
         "Reducing single-use plastic is more important."
       ],
-      "answer": [0, 2, 4],
+      "answer": [
+        0,
+        2,
+        4
+      ],
       "explanation": "B is contradicted (a cup in the ocean may persist for years), and D is the claim the speaker questions at the start."
     },
     {
@@ -147,7 +178,11 @@
         "A raised heart rate at night",
         "Hearing loss in all adults"
       ],
-      "answer": [0, 2, 4],
+      "answer": [
+        0,
+        2,
+        4
+      ],
       "explanation": "B and D reverse what the speaker says about children near airports. Hearing loss (F) is not mentioned."
     },
     {
@@ -164,8 +199,788 @@
         "Travel insurance is too expensive.",
         "Projects are always led by local communities."
       ],
-      "answer": [0, 2, 3],
+      "answer": [
+        0,
+        2,
+        3
+      ],
       "explanation": "The speaker criticises short-term volunteers, not long stays (B). Insurance (E) is not mentioned, and F is not a problem; the speaker says benefits come when projects are locally led."
+    },
+    {
+      "id": "l-mcm-011",
+      "title": "Why we forget phone numbers",
+      "accent": "en-US",
+      "audioText": "Thirty years ago, most people knew at least a dozen phone numbers by heart. Today many of us can't even remember our own. That isn't because our memories have become worse. We've simply handed the job over to our phones. Psychologists call this cognitive offloading, and in many ways it's sensible, since it leaves the mind free for other things. The risk appears when the device isn't available. My suggestion is modest: learn three numbers that you'd need in an emergency, and write them on a card in your wallet as well.",
+      "question": "What does the speaker say about remembering phone numbers?",
+      "options": [
+        "Writing numbers down makes them harder to remember.",
+        "People now rely on their devices to store them.",
+        "A few important numbers are still worth learning.",
+        "Modern people have weaker memories than before.",
+        "Phones should not be used to store numbers."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "The speaker rejects the idea that memory has become worse and calls offloading \"sensible\", with a few emergency numbers as a backup."
+    },
+    {
+      "id": "l-mcm-012",
+      "title": "Beavers as engineers",
+      "accent": "en-AU",
+      "audioText": "For centuries, beavers were hunted for their fur and regarded as a nuisance. Now several countries are bringing them back on purpose. When beavers build a dam, the stream spreads out and forms a pond. During heavy rain, these ponds hold back water that would otherwise rush towards the towns downstream. In dry summers they keep the land green. Insects, frogs and fish move in as well. There are costs, of course. Farmers sometimes find their fields under water, and trees are lost. So each project needs somebody to manage the conflicts.",
+      "question": "Which benefits of beavers does the speaker mention?",
+      "options": [
+        "Their fur brings income to local people.",
+        "They provide farmers with new fields.",
+        "They keep land moist during dry periods.",
+        "They create habitats for other animals.",
+        "Their ponds reduce flooding further down the stream."
+      ],
+      "answer": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "Flood protection, green land in dry summers and new wildlife are benefits. Flooded fields are a cost, and fur hunting belongs to the past."
+    },
+    {
+      "id": "l-mcm-013",
+      "title": "Preparing for the lab",
+      "accent": "en-GB",
+      "audioText": "A few words about Thursday's practical class. You'll be working in pairs, and I'll announce the pairs on Wednesday. Please read the instructions in advance, because we only have the laboratory for ninety minutes and there's no time to explain everything twice. You don't need to buy a laboratory coat. We'll lend you one. You do need to bring a notebook, a proper one, not loose sheets of paper. And if you wear contact lenses, please change to ordinary glasses that day.",
+      "question": "What should students do before or on Thursday?",
+      "options": [
+        "Write a report on loose paper",
+        "Bring a notebook",
+        "Buy a laboratory coat",
+        "Choose a partner",
+        "Read the instructions beforehand"
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Pairs are announced by the lecturer, coats are lent, and loose sheets are not allowed."
+    },
+    {
+      "id": "l-mcm-014",
+      "title": "The comeback of vinyl",
+      "accent": "en-US",
+      "audioText": "When compact discs arrived in the 1980s, vinyl records were expected to disappear. Sales did collapse, but since about 2007 they've been rising again, and in some countries records now earn more than compact discs. Sound quality is part of the explanation, though in blind tests many listeners can't hear a difference. More important, I think, is the ritual. You choose an album, take it out of its sleeve and listen to a whole side. People also like to own something they can hold, at a time when most music is invisible. Many buyers, surprisingly, are under thirty-five.",
+      "question": "According to the speaker, why are people buying vinyl records again?",
+      "options": [
+        "Older people prefer the music of their youth.",
+        "Records cannot be copied illegally.",
+        "They enjoy the process of playing a record.",
+        "They want to own a physical object.",
+        "Records have become much cheaper."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "The speaker stresses the ritual and owning \"something they can hold\". Many buyers are young, and price is never mentioned."
+    },
+    {
+      "id": "l-mcm-015",
+      "title": "Why planes avoid the Pacific",
+      "accent": "en-AU",
+      "audioText": "Passengers sometimes look at the map on the screen and wonder why their plane from America to Asia is flying so far north. Surely a straight line across the Pacific would be quicker. The answer is that the map is flat and the Earth isn't. On a globe, the shortest route between two northern cities curves towards the pole. There's a second reason. Winds at high altitude, known as jet streams, blow from west to east, and pilots adjust their route to use them or to avoid them. Safety plays a role too, as the northern route keeps aircraft closer to airports.",
+      "question": "Why do planes between America and Asia often fly far to the north?",
+      "options": [
+        "The airlines pay lower fees for the northern route.",
+        "It allows pilots to take account of strong winds.",
+        "It keeps them nearer to places where they can land.",
+        "The route is shorter on a globe than it appears on a flat map.",
+        "The air is warmer near the pole."
+      ],
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "Distance on a globe, jet streams and nearby airports are the three reasons given."
+    },
+    {
+      "id": "l-mcm-016",
+      "title": "The trouble with tropical wood",
+      "accent": "en-GB",
+      "audioText": "Tropical hardwood is strong, beautiful and resistant to insects, which is why it's used for garden furniture and floors. Unfortunately, a great deal of it is cut illegally. Labels that certify responsible forestry have helped, but inspectors can't be everywhere, and documents are easily forged. A new approach uses the wood itself. Its chemical make-up depends on the soil where the tree grew, so a laboratory can check whether a plank really comes from the country named on the papers. The method is still expensive, but the cost is falling.",
+      "question": "What problems with the trade in tropical wood does the speaker mention?",
+      "options": [
+        "Laboratories cannot tell where the wood comes from.",
+        "Customers are not interested in certified wood.",
+        "The wood is easily damaged by insects.",
+        "Papers that state its origin may be false.",
+        "There are not enough inspections to stop illegal cutting."
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation": "\"Inspectors can't be everywhere, and documents are easily forged.\" The wood resists insects, and laboratories can identify its origin."
+    },
+    {
+      "id": "l-mcm-017",
+      "title": "Language exchange evenings",
+      "accent": "en-US",
+      "audioText": "The language exchange meets every Tuesday at seven in the student centre. It's free, and you don't have to register. The idea is simple: you spend half an hour speaking the language you're learning, and half an hour helping someone else with yours. We don't follow a textbook, and nobody will correct every mistake, because the aim is to gain confidence. Complete beginners may find it difficult, so we suggest that you take at least one basic course first. Tea is provided, but please bring your own cup.",
+      "question": "What does the speaker say about the language exchange?",
+      "options": [
+        "Participants help each other with their languages.",
+        "It is not ideal for complete beginners.",
+        "A teacher corrects all the mistakes.",
+        "Participants have to register in advance.",
+        "A textbook is used in every session."
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "It is free, needs no registration and has no textbook; beginners are advised to take a basic course first."
+    },
+    {
+      "id": "l-mcm-018",
+      "title": "Lessons from the dodo",
+      "accent": "en-AU",
+      "audioText": "The dodo is remembered as a fat, stupid bird that was eaten to extinction. Almost everything about that picture is doubtful. Recent studies of its skull suggest that its brain was a normal size for its body. Sailors did catch dodos, but there were never many people on the island of Mauritius. The real killers were probably the animals that arrived with them, rats, pigs and monkeys, which ate the eggs. And the famous paintings show captive birds that had been fed too much. In the wild, dodos were very likely slimmer.",
+      "question": "Which common beliefs about the dodo does the speaker question?",
+      "options": [
+        "That it lived on Mauritius",
+        "That it was caught by sailors",
+        "That it was unintelligent",
+        "That it died out mainly because people ate it",
+        "That it was extremely fat"
+      ],
+      "answer": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "The speaker doubts its stupidity, its fatness and hunting as the main cause. Mauritius and the sailors are accepted facts."
+    },
+    {
+      "id": "l-mcm-019",
+      "title": "Cashless villages",
+      "accent": "en-GB",
+      "audioText": "In several East African countries, people who've never had a bank account send money by mobile phone every day. You hand over cash at a small shop, the amount is added to your phone, and you can send it to a relative at the other end of the country by text message. Researchers found that families with access to the service coped better with sudden problems, such as illness or a poor harvest, because help arrived at once. It also allowed many women to leave farming and start small businesses. Fees remain a concern for the very poorest.",
+      "question": "What effects of mobile money are mentioned?",
+      "options": [
+        "More women became able to run their own businesses.",
+        "The poorest people no longer had to pay fees.",
+        "Banks opened more branches in villages.",
+        "Families could deal more easily with emergencies.",
+        "Farmers received higher prices for their harvest."
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "Faster help in a crisis and new businesses run by women are the effects found. Fees are still a concern."
+    },
+    {
+      "id": "l-mcm-020",
+      "title": "Choosing a conference city",
+      "accent": "en-US",
+      "audioText": "We've looked at three cities for next year's conference. The first has the best airport, but hotel prices are very high in September. The second is cheap and charming, though participants from overseas would have to change planes at least twice. I'd like to propose the third. Its conference centre was renovated last year, there's a direct train from the airport, and the university has offered us rooms for students at a low price. The one drawback is the weather, since it often rains there, but we'll be indoors most of the time.",
+      "question": "Why does the speaker prefer the third city?",
+      "options": [
+        "Students could stay there cheaply.",
+        "Its conference centre is in good condition.",
+        "It has the largest airport.",
+        "It has better weather than the others.",
+        "It is easy to reach from the airport."
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "A direct train, the renovated centre and cheap rooms are its advantages. The weather is a drawback, and the best airport belongs to the first city."
+    },
+    {
+      "id": "l-mcm-021",
+      "title": "How to read a scientific paper",
+      "accent": "en-AU",
+      "audioText": "Beginners usually read a scientific paper from the first word to the last, and they're exhausted before they reach the interesting part. Experienced researchers don't do that. They read the title and the abstract, then they jump to the figures, because that's where the evidence is. After that they read the conclusion. Only if the paper is really important for their work do they go through the methods in detail. Take notes as you read, in your own words. If you can't explain a paragraph simply, you haven't understood it yet.",
+      "question": "What advice does the speaker give about reading scientific papers?",
+      "options": [
+        "Write notes in your own words.",
+        "Copy important paragraphs into your notes.",
+        "Start with the methods section.",
+        "Look at the figures at an early stage.",
+        "Read every section in order."
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "Experienced readers jump to the figures, and notes should be \"in your own words\". Reading in order is the beginners' habit."
+    },
+    {
+      "id": "l-mcm-022",
+      "title": "Salt in the soil",
+      "accent": "en-GB",
+      "audioText": "When farmers irrigate dry land year after year, they may slowly poison it. All water contains a little salt. The plants take up the water, the sun evaporates the rest, and the salt stays behind. After a few decades, a white crust may appear and crops begin to fail. This isn't a modern problem. It probably contributed to the decline of cities in ancient Mesopotamia. Better drainage helps, because it washes the salt away. So does drip irrigation, which uses far less water. And some farmers are switching to crops that tolerate salt.",
+      "question": "Which solutions to salty soil does the speaker mention?",
+      "options": [
+        "Improving drainage",
+        "Using less water",
+        "Growing different crops",
+        "Moving farms to other regions",
+        "Adding chemicals to the soil"
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "Drainage, drip irrigation with far less water and salt-tolerant crops are the three solutions."
+    },
+    {
+      "id": "l-mcm-023",
+      "title": "The pressure of live sport on television",
+      "accent": "en-US",
+      "audioText": "Live sport is one of the few things that people still watch at the moment it's broadcast, and that makes it enormously valuable to television companies. The money has transformed sport. Players earn more, stadiums are safer, and women's competitions are at last getting some attention. Supporters in the stadium have paid a price, though. Kick-off times are moved to suit viewers on the other side of the world, sometimes at short notice, and the last train home may already have left. Clubs should remember who creates the atmosphere that they're selling.",
+      "question": "What negative effects of television on sport does the speaker describe?",
+      "options": [
+        "Matches take place at times that are inconvenient for fans.",
+        "Women's sport is ignored by television companies.",
+        "Match times may be changed shortly before a game.",
+        "Players are paid less than in the past.",
+        "Stadiums have become more dangerous."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Supporters suffer from moved kick-off times, sometimes at short notice. The other points are contradicted."
+    },
+    {
+      "id": "l-mcm-024",
+      "title": "Sourdough in space",
+      "accent": "en-AU",
+      "audioText": "Baking bread on a space station sounds simple, but it isn't. Crumbs float away and can get into the equipment or into an astronaut's eyes, which is why tortillas have been used since the 1980s. There's also the question of heat. Without gravity, hot air doesn't rise, so an ordinary oven wouldn't work properly. Even so, engineers are keen to solve the problem. On a mission to Mars lasting several years, fresh food wouldn't just be a pleasure. The smell of baking could help the crew to cope with living in a metal box.",
+      "question": "What makes baking bread in space difficult?",
+      "options": [
+        "The smell disturbs the crew.",
+        "Flour is too heavy to transport.",
+        "Loose crumbs could cause damage or injury.",
+        "Heat does not circulate as it does on Earth.",
+        "Yeast cannot survive in space."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "Crumbs and the behaviour of hot air are the two problems. The smell is described as a benefit."
+    },
+    {
+      "id": "l-mcm-025",
+      "title": "Reducing traffic near schools",
+      "accent": "en-GB",
+      "audioText": "In many towns, a quarter of the morning traffic consists of parents driving their children to school. The result is dangerous streets, so even more parents decide to drive. To break the circle, some cities have closed the streets around schools to cars for half an hour in the morning and in the afternoon. Teachers report that pupils arrive calmer and more alert. Air quality improves, as you'd expect. Shopkeepers were worried at first, but most have noticed no change in sales. The biggest difficulty has been finding volunteers to move the barriers.",
+      "question": "What results of closing streets near schools are mentioned?",
+      "options": [
+        "Shops have lost many of their customers.",
+        "Teachers have to start work earlier.",
+        "The air is cleaner.",
+        "Pupils are more ready to learn.",
+        "More parents drive their children to school."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "Pupils arrive \"calmer and more alert\" and the air improves. Most shopkeepers noticed no change."
+    },
+    {
+      "id": "l-mcm-026",
+      "title": "The discovery of a tomb",
+      "accent": "en-US",
+      "audioText": "In 1922, after years of searching, Howard Carter found the tomb of Tutankhamun almost untouched. The young king hadn't been especially important. His tomb was small, and that's probably why it survived: the entrance had been covered by stones from the building of a later, larger one, and robbers never found it again. Carter worked slowly. It took him about ten years to record and remove more than five thousand objects. Archaeologists still admire his notes and photographs, even if they're critical of the way he treated the Egyptian members of his team.",
+      "question": "What does the speaker say about Howard Carter's work?",
+      "options": [
+        "It took many years to complete.",
+        "He recorded what he found carefully.",
+        "Some aspects of his behaviour are criticised today.",
+        "He was the first person ever to enter the tomb.",
+        "He found the tomb soon after he began to search."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "The tomb was \"almost untouched\", and robbers \"never found it again\", so he wasn't the first to enter. He had searched for years."
+    },
+    {
+      "id": "l-mcm-027",
+      "title": "How to give feedback to a colleague",
+      "accent": "en-AU",
+      "audioText": "Giving feedback to a colleague is uncomfortable, so people often wrap the criticism between two compliments. The trouble with this sandwich is that the listener either hears only the bread or learns to distrust every compliment. It's better to be direct. Describe one thing that you saw, explain what effect it had, and then stop talking and listen. Do it privately, and do it within a day or two. And don't keep good news for special occasions. Praise that stands alone is the praise that people believe.",
+      "question": "What does the speaker recommend when giving feedback?",
+      "options": [
+        "Describing a specific action and its effect",
+        "Giving praise separately from criticism",
+        "Waiting until the annual review",
+        "Beginning and ending with a compliment",
+        "Speaking to the person in private"
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "The \"sandwich\" of compliments is criticised. Feedback should be specific, private and given within a day or two."
+    },
+    {
+      "id": "l-mcm-028",
+      "title": "Mosquitoes that can't spread disease",
+      "accent": "en-GB",
+      "audioText": "Mosquitoes kill more people than any other animal, because of the diseases they carry. Spraying insecticide works for a while, until the insects become resistant. In several tropical cities, scientists are trying something different. They release mosquitoes that carry a natural bacterium called Wolbachia. It's harmless to humans, but it makes it much harder for viruses such as dengue to grow inside the insect. The bacterium is passed on to the next generation, so after a few months the releases can stop. In one Indonesian city, cases of dengue fell by about three quarters.",
+      "question": "What are the advantages of the new method, according to the speaker?",
+      "options": [
+        "It kills mosquitoes more quickly than insecticide.",
+        "It does no harm to people.",
+        "It has clearly reduced cases of a disease.",
+        "It does not have to be repeated for ever.",
+        "It prevents mosquitoes from biting humans."
+      ],
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "The mosquitoes are not killed and still bite; they simply pass on fewer viruses."
+    },
+    {
+      "id": "l-mcm-029",
+      "title": "Reasons to keep a paper diary",
+      "accent": "en-US",
+      "audioText": "I've tried every calendar app on the market, and I've gone back to a paper diary. Partly it's because the battery never dies. But the main reason is that a page is limited. On my phone I could add twenty tasks to a day without noticing that it was impossible. On paper, when the page is full, the day is full. I also find that I remember appointments better when I've written them by hand. The disadvantage is obvious: if I leave it on the bus, there's no copy.",
+      "question": "Why does the speaker prefer a paper diary?",
+      "options": [
+        "It can be replaced if it is lost.",
+        "It is easier to share with other people.",
+        "It is cheaper than an app.",
+        "It shows when a day has too many tasks.",
+        "It helps the speaker to remember appointments."
+      ],
+      "answer": [
+        3,
+        4
+      ],
+      "explanation": "The limited page and better memory are advantages. If the diary is lost, \"there's no copy\"."
+    },
+    {
+      "id": "l-mcm-030",
+      "title": "Wooden skyscrapers",
+      "accent": "en-AU",
+      "audioText": "Tall buildings made of wood sound like a fire risk, so let me start there. The thick panels used in modern timber construction don't burn easily. The outside turns to charcoal, and that protects the inside for a surprisingly long time. Wood is also light, so the foundations can be smaller, and the parts arrive at the site ready to be fitted together, which makes building faster and quieter. The carbon that the trees absorbed stays locked in the walls. The main obstacle at present isn't technical. In many countries, building regulations simply haven't caught up.",
+      "question": "Which advantages of building with wood are mentioned?",
+      "options": [
+        "The foundations do not need to be as large.",
+        "Construction takes less time.",
+        "Wood cannot be damaged by fire.",
+        "Carbon is stored in the building.",
+        "Regulations for timber buildings are simpler."
+      ],
+      "answer": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "The outside does burn and turn to charcoal, and regulations are described as the main obstacle."
+    },
+    {
+      "id": "l-mcm-031",
+      "title": "Volunteering at the festival",
+      "accent": "en-GB",
+      "audioText": "Thank you for offering to help at the summer festival. Each volunteer works two shifts of five hours, and in return you get a free ticket for all three days and a meal during every shift. You can tell us which job you'd prefer, though we can't promise that you'll get it. Please arrive half an hour before your first shift for a short training session. Camping is possible, but you need to bring your own tent. And if you can't come after all, let us know at least a week in advance.",
+      "question": "What will the volunteers receive?",
+      "options": [
+        "Free entry to the festival",
+        "The job of their choice",
+        "Payment for two shifts",
+        "A tent for the weekend",
+        "Food while they are working"
+      ],
+      "answer": [
+        0,
+        4
+      ],
+      "explanation": "A ticket and a meal during every shift are offered. Jobs can't be promised, and volunteers bring their own tents."
+    },
+    {
+      "id": "l-mcm-032",
+      "title": "The smell of old books",
+      "accent": "en-US",
+      "audioText": "Many people love the smell of old books. Chemists have analysed it, and it turns out to be the smell of slow destruction. As paper ages, it breaks down and releases hundreds of different substances, some of which remind us of vanilla or almonds. This isn't just a curiosity. Because each stage of decay has its own smell, researchers are developing sensors that can tell librarians which books need attention first, without touching or damaging a single page. The smell can even help to date a book.",
+      "question": "How can the smell of old books be useful?",
+      "options": [
+        "It can attract more visitors to libraries.",
+        "It can show which books are in the worst condition.",
+        "It can be used to make artificial vanilla.",
+        "It can protect paper from further decay.",
+        "It can give information about a book's age."
+      ],
+      "answer": [
+        1,
+        4
+      ],
+      "explanation": "Sensors could identify books that need attention, and the smell \"can even help to date a book\"."
+    },
+    {
+      "id": "l-mcm-033",
+      "title": "The case for shorter lectures",
+      "accent": "en-AU",
+      "audioText": "A traditional lecture lasts fifty minutes or an hour. Attention, unfortunately, doesn't. Studies of students' notes show that they write down less and less as the hour goes on. Some lecturers have responded by dividing their talks into sections of about fifteen minutes, with a short activity in between. Others record the basic content, ask students to watch it at home, and use class time for discussion and problems. The second approach gets better results in exams, but only if students actually watch the videos, and it takes far longer to prepare.",
+      "question": "What does the speaker say about recording the content for students to watch at home?",
+      "options": [
+        "It is less popular than traditional lectures.",
+        "It depends on students doing the work in advance.",
+        "It allows lecturers to teach larger groups.",
+        "It can improve exam results.",
+        "It requires more preparation from lecturers."
+      ],
+      "answer": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "Better results, the need for students to watch the videos and longer preparation are all stated; popularity and group size are not."
+    },
+    {
+      "id": "l-mcm-034",
+      "title": "Rats as heroes",
+      "accent": "en-GB",
+      "audioText": "Rats don't have many friends, but in parts of Africa and Asia they're saving lives. African giant pouched rats have an excellent sense of smell, and they can be trained to find land mines. They're so light that they don't set the mines off. A rat can search an area the size of a tennis court in half an hour, whereas a person with a metal detector might need several days, partly because the detector reacts to every old nail. The animals work for small pieces of banana, and they retire when they get old.",
+      "question": "Why are the rats better at finding mines than people with metal detectors?",
+      "options": [
+        "They can remove the mines from the ground.",
+        "They are able to work at night.",
+        "They are not confused by other metal objects.",
+        "They can be trained in a few days.",
+        "They can search much more quickly."
+      ],
+      "answer": [
+        2,
+        4
+      ],
+      "explanation": "They search in half an hour and, unlike the detector, don't react to old nails."
+    },
+    {
+      "id": "l-mcm-035",
+      "title": "The decline of the suit",
+      "accent": "en-US",
+      "audioText": "When I started work in a bank, I was sent home on my second day for wearing the wrong shoes. Today my colleagues come to the office in jeans. The change began in the technology industry, where founders wore T-shirts to show that they cared more about ideas than appearances. The pandemic did the rest. Something has been gained, as people are more comfortable and clothes cost less. But informality has hidden rules of its own, and newcomers often tell me that they found a suit simpler. At least you knew that it was right.",
+      "question": "What does the speaker say about informal clothes at work?",
+      "options": [
+        "They can make newcomers unsure what to wear.",
+        "They were first accepted in banks.",
+        "They save people money.",
+        "They make employees work less carefully.",
+        "They have fewer hidden rules than formal clothes."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Clothes cost less, but informality has \"hidden rules\", so some newcomers found a suit simpler."
+    },
+    {
+      "id": "l-mcm-036",
+      "title": "Living under water",
+      "accent": "en-AU",
+      "audioText": "In the 1960s, several teams tried living on the sea floor in small metal houses. The longest stays lasted for weeks. The idea was to study marine life and to prepare for mining the ocean. Divers who live under pressure save a great deal of time, because they don't need to return slowly to the surface after each dive. Yet life was hard. The air was damp, voices sounded strange because of the gases they breathed, and wounds healed badly. Robots can now do most of the work, and they don't complain about the food.",
+      "question": "What difficulties did people living under water face?",
+      "options": [
+        "They were not able to study marine life.",
+        "Their injuries took longer to heal.",
+        "They could not communicate with each other.",
+        "The air inside was unpleasant.",
+        "They had to return to the surface after every dive."
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Damp air and badly healing wounds are mentioned. Voices sounded strange, but people could still communicate."
+    },
+    {
+      "id": "l-mcm-037",
+      "title": "A talk about penicillin allergies",
+      "accent": "en-GB",
+      "audioText": "About one person in ten believes that they're allergic to penicillin. When they're tested, more than nine out of ten of them turn out not to be. Some had a rash as a child that was caused by a virus, and the label stayed with them for life. This matters, because doctors then have to choose other antibiotics, which are often less effective, more expensive and more likely to encourage resistant bacteria. So if you were told many years ago that you're allergic, ask whether you can be tested. But please don't experiment at home.",
+      "question": "Why is it a problem if people wrongly believe that they are allergic to penicillin?",
+      "options": [
+        "They may refuse to see a doctor at all.",
+        "They may pass the allergy on to their children.",
+        "They may receive medicines that work less well.",
+        "They may develop a rash from other antibiotics.",
+        "Their treatment may contribute to antibiotic resistance."
+      ],
+      "answer": [
+        2,
+        4
+      ],
+      "explanation": "The alternatives are \"often less effective, more expensive and more likely to encourage resistant bacteria\"."
+    },
+    {
+      "id": "l-mcm-038",
+      "title": "Slow ships",
+      "accent": "en-US",
+      "audioText": "Around eighty per cent of world trade travels by sea. A simple way to make ships cleaner is to make them slower. Reducing the speed by ten per cent cuts fuel use by nearly a fifth over the same distance, even after you've counted the extra days at sea. It costs nothing to introduce, and it lowers the danger of hitting whales. Ship owners are interested when fuel is expensive. Customers are the difficulty, because they want their goods on time, and nobody wants to be the first company to arrive late.",
+      "question": "What advantages of slower ships does the speaker mention?",
+      "options": [
+        "They burn less fuel.",
+        "They are less likely to injure whales.",
+        "They are preferred by customers.",
+        "They can carry more goods.",
+        "They need smaller crews."
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Lower fuel use and less danger for whales are advantages. Customers are \"the difficulty\"."
+    },
+    {
+      "id": "l-mcm-039",
+      "title": "Ancient writing on wax",
+      "accent": "en-AU",
+      "audioText": "When we think about writing in the Roman world, we imagine scrolls and inscriptions in stone. Everyday writing was different. Schoolchildren and shopkeepers used small wooden boards covered with wax. They wrote with a pointed stick, and the other end was flat so that mistakes could be smoothed away. The boards could be used hundreds of times. In London, archaeologists found more than four hundred of them in wet ground. The wax had gone, but the stick had scratched the wood, and experts have been able to read some of the messages, including a bill from the year 57.",
+      "question": "What does the speaker say about the wax boards?",
+      "options": [
+        "Mistakes on them were easy to correct.",
+        "They were mainly used for important laws.",
+        "They were used only by wealthy Romans.",
+        "They could be used again and again.",
+        "The wax on the boards from London had survived."
+      ],
+      "answer": [
+        0,
+        3
+      ],
+      "explanation": "The boards were for schoolchildren and shopkeepers, and the wax on the London boards had gone."
+    },
+    {
+      "id": "l-mcm-040",
+      "title": "Planting the right tree",
+      "accent": "en-GB",
+      "audioText": "Planting trees has become a popular answer to climate change, and politicians love it, because it makes a good photograph. I don't want to discourage anyone. But when a single fast-growing species is planted in straight rows, the result is closer to a farm than a forest. Few animals live there, and one disease can destroy everything. In dry regions, such plantations can even use up the groundwater. Often the best results come from doing less: fence off damaged land, keep the goats out, and let the forest grow back by itself.",
+      "question": "What problems with planting a single species does the speaker describe?",
+      "options": [
+        "The trees grow too slowly.",
+        "It provides a poor habitat for animals.",
+        "It may reduce the supply of water.",
+        "The trees are easily lost to disease.",
+        "It costs more than a natural forest."
+      ],
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "Few animals, the risk of one disease and the use of groundwater are the problems. The species are fast-growing."
+    },
+    {
+      "id": "l-mcm-041",
+      "title": "Moving a capital city",
+      "accent": "en-US",
+      "audioText": "Several countries have moved their capital to a new place. Brazil built Brasília in the 1950s in order to develop the empty centre of the country. Others have wanted to escape from a crowded old capital, or to choose a neutral site between rival regions. The plans always look wonderful on paper. In practice, new capitals are expensive, and for years they may feel lifeless, since officials fly home at weekends. And the old capital usually stays crowded, because business doesn't follow the government as quickly as everyone had hoped.",
+      "question": "What reasons for moving a capital does the speaker give?",
+      "options": [
+        "To reduce the cost of government",
+        "To attract more tourists",
+        "To get away from overcrowding",
+        "To avoid favouring one region over another",
+        "To encourage development in another part of the country"
+      ],
+      "answer": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "Development, a neutral site and escape from a crowded city are the reasons. New capitals are described as expensive."
+    },
+    {
+      "id": "l-mcm-042",
+      "title": "The honey thief",
+      "accent": "en-AU",
+      "audioText": "Honey is one of the most commonly faked foods in the world. Real honey is mixed with cheap syrup made from rice or corn, and the taste hardly changes. Customers are cheated, but the main victims are beekeepers, who can't compete with the low prices. If they give up, farmers lose the bees that pollinate their crops. Laboratories have developed better tests, though the cheats quickly learn to pass them. My own advice is to buy from someone nearby whom you can talk to, and to be suspicious of anything that seems too cheap.",
+      "question": "Who does the speaker say is harmed by fake honey?",
+      "options": [
+        "Farmers",
+        "Laboratory workers",
+        "Customers",
+        "Beekeepers",
+        "Producers of rice"
+      ],
+      "answer": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "Customers are cheated, beekeepers can't compete, and farmers may lose pollination."
+    },
+    {
+      "id": "l-mcm-043",
+      "title": "Memory and stress",
+      "accent": "en-GB",
+      "audioText": "A little stress before an exam isn't a bad thing. It makes you alert, and it can actually help you to store information. The problem is getting it out again. High levels of stress hormones make it difficult to recall things that you know perfectly well, which is why the answer comes to you on the bus home. What can you do? Practise under conditions like those of the exam, so that they feel familiar. If your mind goes blank, breathe slowly and begin with an easier question. And don't compare answers outside the door.",
+      "question": "What advice does the speaker give to students?",
+      "options": [
+        "Answer a simpler question if you cannot remember something.",
+        "Practise in conditions similar to those of the exam.",
+        "Study on the bus on the way to the exam.",
+        "Avoid any kind of stress before an exam.",
+        "Discuss the questions with friends just before you go in."
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "The speaker says that a little stress is useful and advises against comparing answers outside the door."
+    },
+    {
+      "id": "l-mcm-044",
+      "title": "Why old towns have narrow streets",
+      "accent": "en-US",
+      "audioText": "Tourists love the narrow streets of old Mediterranean and Middle Eastern towns, and they often assume that people simply couldn't plan any better. In fact, narrow streets made excellent sense. The houses shaded each other during the hottest part of the day. The wind couldn't carry dust and sand through the town so easily. And enemies who got through the gate were quickly lost. The streets only needed to be wide enough for a loaded donkey. It was the car, much later, that turned a clever solution into a problem.",
+      "question": "What advantages did narrow streets have?",
+      "options": [
+        "They provided protection from the sun.",
+        "They kept out wind and dust.",
+        "They were cheaper to build.",
+        "They allowed traffic to move quickly.",
+        "They made the town easier to defend."
+      ],
+      "answer": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "Shade, less dust and confused enemies are the advantages. Cost isn't mentioned, and traffic came later."
+    },
+    {
+      "id": "l-mcm-045",
+      "title": "Open research",
+      "accent": "en-AU",
+      "audioText": "When a research project is paid for with public money, the public should be able to read the results. That sounds obvious, yet for a long time most articles were hidden behind expensive subscriptions. Things are improving. Many funding bodies now insist that articles be free to read. The cost hasn't disappeared, however. It's been moved, because journals now often charge the authors, and researchers from poorer countries may not be able to pay. Some universities have started their own journals that charge neither the reader nor the writer. To my mind, that's the most promising way forward.",
+      "question": "Which opinions does the speaker express?",
+      "options": [
+        "Subscriptions are a fair way to finance journals.",
+        "Authors should pay for the publication of their work.",
+        "Journals run by universities are a good solution.",
+        "Publicly funded research should be freely available.",
+        "Researchers publish too many articles."
+      ],
+      "answer": [
+        2,
+        3
+      ],
+      "explanation": "The speaker supports free access and calls journals that charge neither side \"the most promising way forward\"."
+    },
+    {
+      "id": "l-mcm-046",
+      "title": "A walk around the botanical garden",
+      "accent": "en-GB",
+      "audioText": "Before we start our walk, let me tell you a little about the garden. It was founded in 1760 to grow medicinal plants for the university, so you'll still see a section of herbs arranged by the illnesses they were supposed to cure. Please don't taste anything. Several of them are poisonous. We'll finish in the palm house, which is over thirty degrees, so you may want to carry your coats. Photographs are welcome everywhere, but no flash in the orchid room, please. The tour takes about seventy minutes.",
+      "question": "What are visitors asked not to do?",
+      "options": [
+        "Eat any of the plants",
+        "Enter the section with herbs",
+        "Use a flash in the orchid room",
+        "Take photographs in the garden",
+        "Carry coats in the palm house"
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "Photographs are \"welcome everywhere\", except that flash isn't allowed in the orchid room. Tasting the plants is forbidden."
+    },
+    {
+      "id": "l-mcm-047",
+      "title": "How whales help the climate",
+      "accent": "en-US",
+      "audioText": "Whales do something for the climate that surprised even biologists. They feed in deep water, but they produce waste near the surface, and that waste is rich in iron. It feeds microscopic plants that absorb enormous amounts of carbon dioxide. When a whale dies, its huge body sinks and takes tonnes of carbon down to the sea floor, where it stays for centuries. There it also feeds whole communities of strange animals. Protecting whales won't solve the climate crisis, but it's an argument that economists, at least, seem to understand.",
+      "question": "In what ways do whales help to remove carbon from the atmosphere?",
+      "options": [
+        "They eat animals that produce carbon dioxide.",
+        "They prevent carbon from escaping from the sea floor.",
+        "Their waste feeds tiny plants that absorb it.",
+        "They breathe in large amounts of carbon dioxide.",
+        "Their bodies carry it to the bottom of the sea."
+      ],
+      "answer": [
+        2,
+        4
+      ],
+      "explanation": "Waste near the surface feeds microscopic plants, and dead whales sink with the carbon in their bodies."
+    },
+    {
+      "id": "l-mcm-048",
+      "title": "The decline of handshakes",
+      "accent": "en-AU",
+      "audioText": "The handshake is usually explained as a way of showing that you weren't holding a weapon. It's a good story, though the evidence is thin. What we do know is that it appears in Greek art two and a half thousand years ago. Researchers have also noticed that people often bring their hand close to their nose shortly after shaking hands, as if they were checking a smell, without being aware of it. During the pandemic, many predicted that the custom would die. It didn't, which suggests that it does something for us that a wave can't.",
+      "question": "What does the speaker say about the handshake?",
+      "options": [
+        "It has existed for a very long time.",
+        "It was certainly invented to prove that people were unarmed.",
+        "It survived a period when people avoided it.",
+        "It has been replaced by the wave in most countries.",
+        "It may be connected with the sense of smell."
+      ],
+      "answer": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "The weapon story has little evidence; Greek art, the smelling behaviour and survival after the pandemic are presented as known."
+    },
+    {
+      "id": "l-mcm-049",
+      "title": "Glass beaches",
+      "accent": "en-GB",
+      "audioText": "There are beaches in California and Russia that are covered with smooth pieces of coloured glass. They began as rubbish dumps. For decades, people threw bottles into the sea, and the waves broke them and polished the pieces for years until they looked like jewels. Tourists loved the result and took so much of it home that there's far less to see today. I like to tell this story to my students, because it has an uncomfortable message. Nature can sometimes turn our mistakes into something beautiful, but we shouldn't count on it.",
+      "question": "What is true of the glass beaches, according to the speaker?",
+      "options": [
+        "They show that rubbish in the sea is harmless.",
+        "They were designed to attract tourists.",
+        "Visitors have removed much of the glass.",
+        "The glass is dangerous to walk on.",
+        "They were created by human waste."
+      ],
+      "answer": [
+        2,
+        4
+      ],
+      "explanation": "They began as dumps, and tourists took much of the glass. The speaker warns that we shouldn't count on nature to fix mistakes."
+    },
+    {
+      "id": "l-mcm-050",
+      "title": "Reasons for learning chess at school",
+      "accent": "en-US",
+      "audioText": "Chess is taught in schools in several countries, and parents are often told that it will improve their children's marks in mathematics. I love chess, but I have to be honest: the evidence for that is weak. The best studies found little or no effect on other subjects. Does that mean we should stop? Not at all. Children learn to lose without throwing the board across the room. They learn to think before they move. And a shy child can sit opposite a confident one as an equal. Those seem to me perfectly good reasons.",
+      "question": "Why does the speaker support teaching chess at school?",
+      "options": [
+        "It improves results in mathematics.",
+        "It teaches children to accept defeat.",
+        "It allows different kinds of children to meet as equals.",
+        "It prepares children for professional competitions.",
+        "It encourages children to think before acting."
+      ],
+      "answer": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "The effect on mathematics is described as weak. Learning to lose, thinking before acting and meeting as equals are the speaker's own reasons."
     }
   ]
 }

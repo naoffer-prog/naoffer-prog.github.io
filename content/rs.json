@@ -101,6 +101,156 @@
       "id": "rs-020",
       "accent": "en-AU",
       "audioText": "Our study group meets in the library every Tuesday evening."
+    },
+    {
+      "id": "rs-021",
+      "accent": "en-AU",
+      "audioText": "The seminar on research ethics will begin at half past two."
+    },
+    {
+      "id": "rs-022",
+      "accent": "en-GB",
+      "audioText": "You can collect your student card from the reception desk."
+    },
+    {
+      "id": "rs-023",
+      "accent": "en-US",
+      "audioText": "The professor asked us to compare the two theories in detail."
+    },
+    {
+      "id": "rs-024",
+      "accent": "en-AU",
+      "audioText": "Our next meeting has been moved to Thursday afternoon."
+    },
+    {
+      "id": "rs-025",
+      "accent": "en-GB",
+      "audioText": "Please switch off your mobile phones before the exam starts."
+    },
+    {
+      "id": "rs-026",
+      "accent": "en-US",
+      "audioText": "The bus to the main campus leaves every fifteen minutes."
+    },
+    {
+      "id": "rs-027",
+      "accent": "en-AU",
+      "audioText": "Students should check their email regularly for important announcements."
+    },
+    {
+      "id": "rs-028",
+      "accent": "en-GB",
+      "audioText": "The experiment must be repeated under exactly the same conditions."
+    },
+    {
+      "id": "rs-029",
+      "accent": "en-US",
+      "audioText": "There is a small charge for printing in colour."
+    },
+    {
+      "id": "rs-030",
+      "accent": "en-AU",
+      "audioText": "The deadline for scholarship applications is the end of March."
+    },
+    {
+      "id": "rs-031",
+      "accent": "en-GB",
+      "audioText": "She presented her findings at an international conference last year."
+    },
+    {
+      "id": "rs-032",
+      "accent": "en-US",
+      "audioText": "You will need to show identification when you enter the building."
+    },
+    {
+      "id": "rs-033",
+      "accent": "en-AU",
+      "audioText": "The second half of the course focuses on modern architecture."
+    },
+    {
+      "id": "rs-034",
+      "accent": "en-GB",
+      "audioText": "Most of the recommended books are available online."
+    },
+    {
+      "id": "rs-035",
+      "accent": "en-US",
+      "audioText": "The science laboratory is located on the third floor."
+    },
+    {
+      "id": "rs-036",
+      "accent": "en-AU",
+      "audioText": "All visitors must sign in at the front entrance."
+    },
+    {
+      "id": "rs-037",
+      "accent": "en-GB",
+      "audioText": "The results were quite different from what we had expected."
+    },
+    {
+      "id": "rs-038",
+      "accent": "en-US",
+      "audioText": "Please submit a short summary of the article by Friday."
+    },
+    {
+      "id": "rs-039",
+      "accent": "en-AU",
+      "audioText": "The career centre can help you prepare for job interviews."
+    },
+    {
+      "id": "rs-040",
+      "accent": "en-GB",
+      "audioText": "Tutorials are optional, but attendance is strongly recommended."
+    },
+    {
+      "id": "rs-041",
+      "accent": "en-US",
+      "audioText": "The guest speaker has worked in public health for twenty years."
+    },
+    {
+      "id": "rs-042",
+      "accent": "en-AU",
+      "audioText": "You should back up your files at least once a week."
+    },
+    {
+      "id": "rs-043",
+      "accent": "en-GB",
+      "audioText": "The new student accommodation will open at the beginning of autumn."
+    },
+    {
+      "id": "rs-044",
+      "accent": "en-US",
+      "audioText": "His argument is interesting, but the evidence is rather weak."
+    },
+    {
+      "id": "rs-045",
+      "accent": "en-AU",
+      "audioText": "The economics lecture has been cancelled because of illness."
+    },
+    {
+      "id": "rs-046",
+      "accent": "en-GB",
+      "audioText": "We will discuss your project proposal during office hours."
+    },
+    {
+      "id": "rs-047",
+      "accent": "en-US",
+      "audioText": "The museum offers a discount for students and senior citizens."
+    },
+    {
+      "id": "rs-048",
+      "accent": "en-AU",
+      "audioText": "Make sure that every source is listed in your bibliography."
+    },
+    {
+      "id": "rs-049",
+      "accent": "en-GB",
+      "audioText": "The university gym is open from six in the morning."
+    },
+    {
+      "id": "rs-050",
+      "accent": "en-US",
+      "audioText": "Extra chairs have been placed at the back of the hall."
     }
   ]
 }

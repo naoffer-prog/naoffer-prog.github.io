@@ -120,6 +120,486 @@
         "In response, some communities have set up schools and recording projects to keep their languages alive."
       ],
       "explanation": "The opener gives the overall situation. 'This often happens' explains why children stop learning, 'Once the last fluent speakers die' gives the consequence, and 'In response' introduces the solution."
+    },
+    {
+      "id": "ro-011",
+      "title": "The story of the umbrella",
+      "paragraphs": [
+        "In ancient Egypt and China, umbrellas were used mainly as protection from the sun.",
+        "They were so closely linked with power that only important people were allowed to carry them.",
+        "When the umbrella later reached northern Europe, its purpose changed because of the wet climate.",
+        "At first, men there considered it a fashion item for women and refused to use one.",
+        "That attitude disappeared in the eighteenth century, after a well-known Londoner carried his in public for thirty years."
+      ],
+      "explanation": "\"They\" refers to umbrellas in the first sentence. \"That attitude\" refers to men refusing to use one, so it must come last."
+    },
+    {
+      "id": "ro-012",
+      "title": "How a bill becomes law",
+      "paragraphs": [
+        "A new law usually begins as a proposal called a bill, which is introduced in parliament.",
+        "Once it has been introduced, its general aims are debated by all the members.",
+        "If they approve those aims, a small committee then examines the text line by line.",
+        "The committee's changes must be accepted by the full parliament before a final vote is held.",
+        "Only after that vote can the bill be signed and become law."
+      ],
+      "explanation": "Follow the steps: introduced, debated, examined by a committee, its changes accepted, final vote, signed."
+    },
+    {
+      "id": "ro-013",
+      "title": "The discovery of X-rays",
+      "paragraphs": [
+        "In 1895, the physicist Wilhelm Röntgen was experimenting with an electric tube in a darkened room.",
+        "He noticed that a screen on the other side of the room had begun to glow.",
+        "Since the tube was covered with black card, he concluded that some unknown ray was passing through it.",
+        "He called it an X-ray, using the mathematical symbol for something unknown.",
+        "Within months, doctors around the world were using these rays to examine broken bones."
+      ],
+      "explanation": "The screen glowed first, then came the explanation, then the name, and finally the medical use of \"these rays\"."
+    },
+    {
+      "id": "ro-014",
+      "title": "Making a podcast",
+      "paragraphs": [
+        "The first step in making a podcast is to decide exactly who it is for.",
+        "With that audience in mind, you can choose a topic and plan several episodes.",
+        "Recording is the easy part, as long as you use a quiet room and a reasonable microphone.",
+        "Afterwards, the recording has to be edited to remove mistakes and long pauses.",
+        "The finished episode can then be uploaded and shared with your listeners."
+      ],
+      "explanation": "\"That audience\" refers to who it is for. Recording, \"afterwards\" editing, and \"the finished episode\" give the order."
+    },
+    {
+      "id": "ro-015",
+      "title": "Dutch elm disease",
+      "paragraphs": [
+        "In the twentieth century, millions of elm trees in Europe and North America were killed by a fungus.",
+        "The fungus is carried from tree to tree by small beetles that live under the bark.",
+        "Once inside, it blocks the channels that carry water to the leaves.",
+        "The tree responds by closing even more of these channels in an attempt to stop the infection.",
+        "As a result, the leaves dry out, and the tree may die within a few weeks."
+      ],
+      "explanation": "\"The fungus\" repeats the first sentence. \"Once inside\", \"these channels\" and \"As a result\" link the rest."
+    },
+    {
+      "id": "ro-016",
+      "title": "The rise of coffee houses",
+      "paragraphs": [
+        "Coffee houses first appeared in London in the middle of the seventeenth century.",
+        "For the price of a single penny, customers could drink coffee, read newspapers and join the conversation.",
+        "Different houses soon began to attract different groups, such as merchants, writers or scientists.",
+        "One that was popular with ship owners became a place to arrange insurance for their voyages.",
+        "It eventually developed into Lloyd's of London, one of the best-known insurance markets in the world."
+      ],
+      "explanation": "\"Different houses soon\" follows the general description. \"One that was popular\" is an example, and \"It\" refers to that house."
+    },
+    {
+      "id": "ro-017",
+      "title": "Why ships float",
+      "paragraphs": [
+        "A solid block of steel dropped into water sinks immediately.",
+        "A ship made of the same steel, however, floats without difficulty.",
+        "The difference lies in its shape, which contains a large amount of air.",
+        "Because of this air, the ship as a whole is less dense than the water it pushes aside.",
+        "If water enters and replaces the air, that advantage is lost and the ship goes down."
+      ],
+      "explanation": "\"However\" contrasts with the block of steel. \"This air\" and \"that advantage\" point back to the sentence before."
+    },
+    {
+      "id": "ro-018",
+      "title": "Planning a field trip",
+      "paragraphs": [
+        "Last year, the geography department decided to take its students to study a glacier.",
+        "Before booking anything, two lecturers visited the area to check that it was safe.",
+        "Their report recommended going in June, when most of the snow has melted.",
+        "The trip was therefore arranged for the second week of that month.",
+        "Every student returned with a notebook full of measurements and a very good suntan."
+      ],
+      "explanation": "\"Their report\" refers to the two lecturers. \"That month\" refers to June, and the return comes last."
+    },
+    {
+      "id": "ro-019",
+      "title": "The first traffic lights",
+      "paragraphs": [
+        "The first traffic light was installed in London in 1868, long before cars were common.",
+        "It was operated by hand and used gas lamps to show red and green at night.",
+        "Only weeks later, a gas leak caused it to explode and injured the policeman who controlled it.",
+        "After this accident, the idea was abandoned for several decades.",
+        "It returned in the early twentieth century, when electric lights made it both safe and practical."
+      ],
+      "explanation": "Time order: installed, weeks later, after this accident, then its return in the twentieth century."
+    },
+    {
+      "id": "ro-020",
+      "title": "Comparing prices",
+      "paragraphs": [
+        "Imagine that you want to compare the cost of living in two cities.",
+        "Looking at a single product, such as a cup of coffee, would tell you very little.",
+        "Economists therefore use a basket of typical goods, including food, rent and transport.",
+        "They add up the cost of this basket in each city, using the same quantities.",
+        "The two totals can then be compared to show which city is more expensive."
+      ],
+      "explanation": "\"Therefore\" gives the reason one product is not enough. \"This basket\" and \"The two totals\" follow in turn."
+    },
+    {
+      "id": "ro-021",
+      "title": "Sea otters and kelp",
+      "paragraphs": [
+        "Along the Pacific coast of North America, forests of giant seaweed called kelp provide shelter for many fish.",
+        "These forests are threatened by sea urchins, which eat the base of the plants.",
+        "Sea otters protect the kelp, because urchins are one of their favourite foods.",
+        "When otters were hunted for their fur, the number of urchins therefore exploded.",
+        "Wherever the otters have since returned, the underwater forests have started to grow again."
+      ],
+      "explanation": "\"These forests\" refers to kelp. The otters are introduced before being hunted, and \"have since returned\" must come last."
+    },
+    {
+      "id": "ro-022",
+      "title": "Writing the first novel",
+      "paragraphs": [
+        "Most first-time novelists begin with enthusiasm and write the opening chapters quickly.",
+        "Somewhere in the middle, that enthusiasm tends to disappear, and progress slows down.",
+        "Many writers give up at this point and start something new.",
+        "Those who finish usually do so by writing a small amount every day, whatever their mood.",
+        "Their first complete draft may not be good, but unlike an unfinished one, it can be improved."
+      ],
+      "explanation": "\"That enthusiasm\", \"at this point\", \"Those who finish\" and \"Their first complete draft\" each refer back."
+    },
+    {
+      "id": "ro-023",
+      "title": "The Suez Canal",
+      "paragraphs": [
+        "For centuries, ships travelling from Europe to India had to sail all the way around Africa.",
+        "A canal through Egypt, connecting the Mediterranean with the Red Sea, promised to shorten the journey dramatically.",
+        "Construction finally began in 1859, under the direction of a French diplomat.",
+        "It took ten years and the labour of many thousands of workers.",
+        "When the canal opened in 1869, the voyage from London to Mumbai became about seven thousand kilometres shorter."
+      ],
+      "explanation": "The problem comes first, then the idea of a canal, the construction, how long it took, and the opening."
+    },
+    {
+      "id": "ro-024",
+      "title": "Testing your memory",
+      "paragraphs": [
+        "In a classic experiment, people were asked to memorise a list of twenty words.",
+        "When they repeated the list, most could recall the first few words and the last few.",
+        "The words in the middle were much more likely to be forgotten.",
+        "Psychologists explain that the early words are rehearsed more, while the final ones are still fresh in the mind.",
+        "Good speakers make use of this effect by putting their main points at the beginning and the end."
+      ],
+      "explanation": "\"The words in the middle\" contrasts with the first and last. The explanation comes before the practical use of \"this effect\"."
+    },
+    {
+      "id": "ro-025",
+      "title": "From tree to chair",
+      "paragraphs": [
+        "A wooden chair begins with the choice of a suitable tree, usually a hardwood such as oak.",
+        "After the tree has been cut down, the trunk is sawn into long planks.",
+        "The planks have to dry for months, because wet wood bends and cracks.",
+        "Only when they are dry can they be cut into legs, seats and backs.",
+        "These parts are finally joined together and protected with oil or varnish."
+      ],
+      "explanation": "\"The trunk\", \"The planks\", \"Only when they are dry\" and \"These parts\" show the order of the process."
+    },
+    {
+      "id": "ro-026",
+      "title": "The collapse of a fishing town",
+      "paragraphs": [
+        "For generations, the town had depended on the cod that were caught just off the coast.",
+        "In the 1970s, larger boats with modern equipment began to take far more fish than before.",
+        "Within twenty years, there were so few cod left that the government banned all fishing.",
+        "The ban put almost half of the town's workers out of a job overnight.",
+        "Some of them have since found work in tourism, taking visitors out to watch whales."
+      ],
+      "explanation": "Follow the dates, then \"The ban\" and \"Some of them\", which refers to the workers."
+    },
+    {
+      "id": "ro-027",
+      "title": "How a vaccine is distributed",
+      "paragraphs": [
+        "Vaccines are easily damaged by heat, so they must be kept cold from the factory to the patient.",
+        "This chain of refrigerators and cool boxes is known as the cold chain.",
+        "In remote areas without electricity, keeping it unbroken is a serious challenge.",
+        "One solution is a refrigerator that runs on solar power and stores ice instead of using batteries.",
+        "Thanks to equipment like this, vaccines now reach villages that were once impossible to serve."
+      ],
+      "explanation": "\"This chain\" follows from keeping vaccines cold; \"it\" is the chain; the solution and \"equipment like this\" come last."
+    },
+    {
+      "id": "ro-028",
+      "title": "The Eiffel Tower",
+      "paragraphs": [
+        "The Eiffel Tower was built as the entrance to a world fair held in Paris in 1889.",
+        "Many artists signed a protest against it, calling it useless and ugly.",
+        "According to the original plan, it was to be taken down after twenty years.",
+        "By that time, however, it had proved valuable as a place for radio antennas.",
+        "It was therefore allowed to stay, and today it is the symbol of the city."
+      ],
+      "explanation": "\"By that time\" refers to the twenty years in the plan. \"Therefore\" explains why it was kept."
+    },
+    {
+      "id": "ro-029",
+      "title": "Solving a crime with fingerprints",
+      "paragraphs": [
+        "Every person has a unique pattern of lines on the tips of their fingers.",
+        "Police forces began to make use of this fact at the end of the nineteenth century.",
+        "They collected the prints of known criminals and arranged them according to their patterns.",
+        "When a print was found at the scene of a crime, it could be compared with the collection by hand.",
+        "Today, computers carry out the same comparison in a matter of seconds."
+      ],
+      "explanation": "\"This fact\" refers to the unique pattern. The collection must exist before a print can be compared with it."
+    },
+    {
+      "id": "ro-030",
+      "title": "Giving up sugar",
+      "paragraphs": [
+        "Last January, I decided to stop adding sugar to my tea.",
+        "For the first week, every cup tasted bitter, and I nearly gave up.",
+        "By the end of the third week, I had stopped noticing the difference.",
+        "Then a friend made me a cup with two spoons of sugar, just as I used to drink it.",
+        "To my surprise, it was so sweet that I couldn't finish it."
+      ],
+      "explanation": "Time markers show the order: last January, the first week, the third week, then, and the surprising result."
+    },
+    {
+      "id": "ro-031",
+      "title": "Glass recycling in practice",
+      "paragraphs": [
+        "Used glass bottles are first collected and sorted by colour.",
+        "They are then crushed into small pieces, which are known as cullet.",
+        "Magnets remove any metal, such as bottle tops, from the crushed glass.",
+        "The clean pieces are mixed with sand and melted in a furnace.",
+        "Because cullet melts at a lower temperature than sand, adding more of it saves energy."
+      ],
+      "explanation": "Follow the process. \"Cullet\" must be defined before the last sentence uses it."
+    },
+    {
+      "id": "ro-032",
+      "title": "An unexpected planet",
+      "paragraphs": [
+        "By the 1840s, astronomers had noticed that the planet Uranus did not move exactly as expected.",
+        "Some suggested that an unknown planet was pulling it out of position with its gravity.",
+        "A French mathematician, Urbain Le Verrier, calculated where this planet ought to be.",
+        "He sent his results to an observatory in Berlin, which pointed its telescope at the spot.",
+        "That same night, the observers found Neptune almost exactly where he had predicted."
+      ],
+      "explanation": "\"It\" refers to Uranus; \"this planet\" to the unknown one; \"That same night\" follows the letter to Berlin."
+    },
+    {
+      "id": "ro-033",
+      "title": "The trouble with meetings",
+      "paragraphs": [
+        "Most managers agree that they spend too much of their working week in meetings.",
+        "Yet few of them ever ask whether a particular meeting is really necessary.",
+        "One company tested this by cancelling every regular meeting for two weeks.",
+        "At the end of the trial, staff were asked which ones they had actually missed.",
+        "The answer was fewer than half, and the others were never brought back."
+      ],
+      "explanation": "\"Few of them\" refers to managers, \"tested this\" to whether meetings are necessary, and \"The answer\" to the question asked."
+    },
+    {
+      "id": "ro-034",
+      "title": "How pearls form",
+      "paragraphs": [
+        "A pearl begins when something irritating, such as a tiny parasite, gets inside the shell of an oyster.",
+        "The oyster cannot remove the intruder, so it covers it with a smooth material called nacre.",
+        "This is the same shiny substance that lines the inside of the shell.",
+        "Layer after layer is added, and over several years a pearl is formed.",
+        "Farmers copy the process by placing a small bead inside the oyster on purpose."
+      ],
+      "explanation": "\"The intruder\" is the irritating object; \"This\" is nacre; the farmers' copy of \"the process\" comes last."
+    },
+    {
+      "id": "ro-035",
+      "title": "The Great Exhibition building",
+      "paragraphs": [
+        "In 1850, the organisers of a huge exhibition in London urgently needed a building.",
+        "None of the designs they received could be completed in time.",
+        "Joseph Paxton, a gardener, then proposed a giant version of the greenhouses he had built.",
+        "His design used identical pieces of iron and glass that could be made in factories.",
+        "The whole structure, soon known as the Crystal Palace, was put up in about nine months."
+      ],
+      "explanation": "The problem (no building, no suitable design) leads to Paxton's proposal, \"His design\" and the finished structure."
+    },
+    {
+      "id": "ro-036",
+      "title": "Learning to drive",
+      "paragraphs": [
+        "In most countries, learner drivers must pass a theory test before they are allowed on the road.",
+        "With that certificate, they can begin lessons with a qualified instructor.",
+        "The early lessons take place on quiet streets, where mistakes are less dangerous.",
+        "As their confidence grows, learners move on to busy roads and night driving.",
+        "When the instructor believes that they are ready, they can book the practical test."
+      ],
+      "explanation": "\"That certificate\" refers to the theory test. Quiet streets come before busy roads, and the practical test is last."
+    },
+    {
+      "id": "ro-037",
+      "title": "The mystery of the missing bees",
+      "paragraphs": [
+        "In the winter of 2006, beekeepers in the United States opened their hives and found them almost empty.",
+        "The queen and the young bees were there, but most of the workers had disappeared.",
+        "Strangely, there were very few dead bees nearby to explain what had happened.",
+        "Researchers have since suggested several causes, including parasites, pesticides and poor nutrition.",
+        "Most now believe that no single factor is responsible, and that these problems act together."
+      ],
+      "explanation": "\"Strangely\" comments on the disappearance. \"These problems\" refers to the list of causes."
+    },
+    {
+      "id": "ro-038",
+      "title": "Designing a logo",
+      "paragraphs": [
+        "A designer usually begins by asking the client what the company stands for.",
+        "The answers are turned into dozens of rough sketches, most of which are thrown away.",
+        "Two or three of the best are then drawn on a computer and shown to the client.",
+        "After a favourite has been chosen, it is tested at different sizes and in black and white.",
+        "A logo that is still clear when it is printed on a pen is ready to be used."
+      ],
+      "explanation": "\"The answers\", \"the best\" of the sketches, \"a favourite\" and the final tests give the order."
+    },
+    {
+      "id": "ro-039",
+      "title": "The end of smallpox",
+      "paragraphs": [
+        "Smallpox was one of the deadliest diseases in history and killed hundreds of millions of people.",
+        "In 1967, the World Health Organization launched a major campaign to wipe it out.",
+        "Instead of vaccinating everyone, teams searched for new cases and vaccinated all the people around them.",
+        "This strategy stopped the virus from spreading, even where resources were limited.",
+        "In 1980, smallpox became the first human disease to be declared completely eradicated."
+      ],
+      "explanation": "\"It\" refers to smallpox, \"This strategy\" to vaccinating people around each case, and 1980 is the final date."
+    },
+    {
+      "id": "ro-040",
+      "title": "A change of plan",
+      "paragraphs": [
+        "The architects first intended to pull down the old factory and build offices on the site.",
+        "Local residents objected, arguing that the building was part of the town's history.",
+        "The council listened to them and refused permission to demolish it.",
+        "The architects therefore drew up new plans that kept the original walls.",
+        "The result, a library with a glass roof, has since won several awards."
+      ],
+      "explanation": "The first plan is followed by objections, the council's refusal, new plans and \"The result\"."
+    },
+    {
+      "id": "ro-041",
+      "title": "Sending a message by telegraph",
+      "paragraphs": [
+        "Before the telegraph, a message could travel no faster than the person who carried it.",
+        "In the 1840s, Samuel Morse showed that electrical signals could be sent along a wire.",
+        "Since the wire could carry only pulses, he helped to develop a code of dots and dashes.",
+        "Trained operators learned to translate this code into words at great speed.",
+        "For the first time, news from a distant city could arrive in minutes rather than days."
+      ],
+      "explanation": "\"The wire\" is introduced in the second sentence, \"this code\" in the third. The effect comes last."
+    },
+    {
+      "id": "ro-042",
+      "title": "Growing mushrooms on waste",
+      "paragraphs": [
+        "Coffee shops throw away large quantities of used coffee grounds every day.",
+        "A student in Rotterdam realised that this waste still contained plenty of nutrients.",
+        "She mixed some of it with mushroom spores and left the mixture in a dark cellar.",
+        "A few weeks later, she was picking her first crop of oyster mushrooms.",
+        "Her hobby has grown into a company that now supplies several local restaurants."
+      ],
+      "explanation": "\"This waste\" refers to the coffee grounds, \"some of it\" to the waste. \"A few weeks later\" and \"has grown\" follow."
+    },
+    {
+      "id": "ro-043",
+      "title": "Measuring a mountain",
+      "paragraphs": [
+        "In the nineteenth century, surveyors in India set out to measure the highest peaks of the Himalayas.",
+        "Foreigners were not allowed to enter Nepal, so they had to work from a great distance.",
+        "From several points on the plains, they measured the angle to the top of each mountain.",
+        "Simple geometry then allowed them to calculate how high the peaks were.",
+        "One of them, at first known only as Peak Fifteen, turned out to be the tallest in the world."
+      ],
+      "explanation": "The aim comes first, then the difficulty, the method, the calculation and the result."
+    },
+    {
+      "id": "ro-044",
+      "title": "The weekly shop",
+      "paragraphs": [
+        "Until the 1950s, most families bought fresh food from small shops almost every day.",
+        "They had little choice, because few homes had a refrigerator to keep it in.",
+        "As refrigerators became common, it was possible to buy food for several days at once.",
+        "Car ownership grew at the same time, so carrying heavy bags was no longer a problem.",
+        "These two changes together prepared the way for the large supermarket on the edge of town."
+      ],
+      "explanation": "\"They had little choice\" explains daily shopping. \"These two changes\" refers to refrigerators and cars."
+    },
+    {
+      "id": "ro-045",
+      "title": "Training a rescue dog",
+      "paragraphs": [
+        "Rescue dogs start their training when they are only a few months old.",
+        "At first, the trainer simply hides a short distance away and calls the dog.",
+        "When the puppy finds the trainer, it is rewarded with a toy or a game.",
+        "The hiding places gradually become more difficult, and strangers take the trainer's place.",
+        "After about two years, the dog can find a person buried under snow or rubble."
+      ],
+      "explanation": "\"At first\", \"gradually\" and \"After about two years\" mark the stages of training."
+    },
+    {
+      "id": "ro-046",
+      "title": "The origin of the sandwich",
+      "paragraphs": [
+        "The sandwich is named after an English nobleman, the fourth Earl of Sandwich.",
+        "He was said to be so fond of card games that he did not want to stop for dinner.",
+        "One evening, he asked for meat between two slices of bread, so that he could eat with one hand.",
+        "The other players began to order \"the same as Sandwich\".",
+        "The name stuck, although people had certainly eaten bread and meat together long before him."
+      ],
+      "explanation": "\"He\" refers to the Earl; the other players copy his order; \"The name stuck\" comes after it."
+    },
+    {
+      "id": "ro-047",
+      "title": "Rain on a hot pavement",
+      "paragraphs": [
+        "Many people enjoy the fresh smell that follows rain after a long dry period.",
+        "Part of it comes from oils that plants release into the soil during dry weather.",
+        "Another part is produced by bacteria that live in the ground.",
+        "When raindrops hit the earth, they trap tiny bubbles of air that carry these substances upwards.",
+        "The bubbles burst like those in a glass of lemonade and release the scent into the air."
+      ],
+      "explanation": "\"Part of it\" and \"Another part\" belong together. \"These substances\" refers to both, and \"The bubbles\" comes last."
+    },
+    {
+      "id": "ro-048",
+      "title": "Saving the old harbour",
+      "paragraphs": [
+        "Ten years ago, the old harbour was little more than a row of empty warehouses.",
+        "The turning point came when a group of artists rented one of them as a studio.",
+        "Their exhibitions attracted visitors, and soon two cafés opened next door.",
+        "Higher rents followed, and the developers were not far behind.",
+        "Ironically, the artists who started it all can no longer afford to work there."
+      ],
+      "explanation": "\"One of them\" refers to the warehouses, \"Their exhibitions\" to the artists, and \"it all\" to the whole story."
+    },
+    {
+      "id": "ro-049",
+      "title": "Why we use clinical trials",
+      "paragraphs": [
+        "A patient takes a new medicine and feels better the next day.",
+        "It is tempting to conclude that the medicine was responsible.",
+        "However, the patient might have recovered anyway, as people often do.",
+        "To find out, researchers compare a large group that takes the medicine with a similar group that does not.",
+        "Only if the first group does clearly better can the medicine be said to work."
+      ],
+      "explanation": "\"However\" rejects the tempting conclusion. \"To find out\" introduces the comparison, and \"the first group\" refers to it."
+    },
+    {
+      "id": "ro-050",
+      "title": "The journey of a letter",
+      "paragraphs": [
+        "Before it reaches you, a letter passes through many hands and machines.",
+        "After it has been collected from a post box, it is taken to a sorting centre.",
+        "There, a machine reads the address and prints a pattern of bars on the envelope.",
+        "Other machines use these bars to send the letter in the right direction.",
+        "Finally, a postal worker puts it into the correct order for a particular street and delivers it."
+      ],
+      "explanation": "The general statement comes first. \"There\" refers to the sorting centre and \"these bars\" to the printed pattern."
     }
   ]
 }

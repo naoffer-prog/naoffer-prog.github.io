@@ -7,15 +7,30 @@
       "title": "Urban farming",
       "passage": "In many cities, vacant lots, rooftops and even abandoned warehouses are being turned into farms. Supporters of urban agriculture point to several benefits. Growing food close to where it is eaten reduces the distance it must be transported, which can cut fuel use and keep produce fresher. Community gardens also bring neighbours together, and in areas where supermarkets are scarce they can improve access to fresh vegetables.\n\nHowever, urban farming faces significant obstacles. Land in cities is expensive, and many gardens operate on temporary leases, so they can be removed when a developer offers a better price. Soil on former industrial sites may be contaminated with heavy metals, meaning it must be tested and sometimes replaced before anything can be grown safely. High-tech indoor farms, which grow crops under artificial light, avoid some of these problems but use large amounts of electricity, which can make their produce more expensive than food grown in fields.\n\nMost researchers therefore see urban agriculture not as a replacement for conventional farming, which will continue to supply most of what cities eat, but as a valuable addition that can strengthen communities and make local food systems more resilient.",
       "keyPoints": [
-        {"text": "Topic: urban farming", "match": ["urban|city|cities", "farm|agricultur|garden|grow"]},
-        {"text": "Benefits: fresher food, less transport, stronger communities", "match": ["benefit|fresh|transport|communit|access|neighbour"]},
+        {
+          "text": "Topic: urban farming",
+          "match": [
+            "urban|city|cities",
+            "farm|agricultur|garden|grow"
+          ]
+        },
+        {
+          "text": "Benefits: fresher food, less transport, stronger communities",
+          "match": [
+            "benefit|fresh|transport|communit|access|neighbour"
+          ]
+        },
         {
           "text": "Obstacles: expensive land, contaminated soil, energy costs",
-          "match": ["land|expensive|cost|contaminat|soil|electricity|energy|obstacle|challenge|problem"]
+          "match": [
+            "land|expensive|cost|contaminat|soil|electricity|energy|obstacle|challenge|problem"
+          ]
         },
         {
           "text": "Conclusion: an addition to conventional farming, not a replacement",
-          "match": ["not a replacement|not replace|addition|complement|supplement|alongside|rather than"]
+          "match": [
+            "not a replacement|not replace|addition|complement|supplement|alongside|rather than"
+          ]
         }
       ],
       "model": "Although urban farming offers benefits such as fresher food, stronger communities and better access to vegetables, it faces obstacles including expensive land, contaminated soil and high energy costs, so it is best seen as a valuable addition to conventional farming rather than a replacement."
@@ -25,16 +40,30 @@
       "title": "The four-day week",
       "passage": "A growing number of companies have experimented with a four-day working week, in which employees work around 32 hours for the same pay. In several large trials, most participating firms reported that productivity stayed the same or improved, while staff reported lower stress, better sleep and fewer days off sick. Many companies also found it easier to recruit and keep workers, which reduced the costs of hiring and training.\n\nThe approach does not suit every organisation, however. Businesses that must provide services every day, such as hospitals, shops and call centres, cannot simply close for an extra day; they need to reorganise shifts or hire more people, which can increase costs. Critics also warn that some employees end up squeezing five days of work into four, leading to longer, more intense days that may cancel out the benefits.\n\nResearchers suggest that the success of a shorter week depends less on the number of days than on how work is organised. Firms that cut unnecessary meetings, reduced interruptions and set clear priorities were the most likely to maintain output. For this reason, many experts recommend that companies treat the four-day week as an opportunity to redesign work, rather than as a simple reduction in hours.",
       "keyPoints": [
-        {"text": "Topic: the four-day working week", "match": ["four day|4 day|four-day|4-day|shorter week|shorter working"]},
+        {
+          "text": "Topic: the four-day working week",
+          "match": [
+            "four day|4 day|four-day|4-day|shorter week|shorter working"
+          ]
+        },
         {
           "text": "Benefits: productivity kept, less stress, easier recruitment",
-          "match": ["productiv|stress|wellbeing|well-being|recruit|sick|health"]
+          "match": [
+            "productiv|stress|wellbeing|well-being|recruit|sick|health"
+          ]
         },
         {
           "text": "Drawbacks: doesn't suit every organisation; longer, intense days",
-          "match": ["not suit|not every|poorly|hospital|shop|cost|intens|longer|squeez|drawback|challenge"]
+          "match": [
+            "not suit|not every|poorly|hospital|shop|cost|intens|longer|squeez|drawback|challenge"
+          ]
         },
-        {"text": "Conclusion: success depends on redesigning how work is organised", "match": ["organi|redesign|meeting|priorit|how work"]}
+        {
+          "text": "Conclusion: success depends on redesigning how work is organised",
+          "match": [
+            "organi|redesign|meeting|priorit|how work"
+          ]
+        }
       ],
       "model": "Trials of a four-day week have often maintained productivity while reducing stress and helping recruitment, but because it suits some organisations poorly and can intensify workdays, its success depends mainly on redesigning how work is organised rather than simply cutting hours."
     },
@@ -43,10 +72,30 @@
       "title": "Electric scooters",
       "passage": "Shared electric scooters have appeared in hundreds of cities around the world over the past decade. Users unlock them with a smartphone app, ride them for short journeys and leave them almost anywhere. Supporters argue that scooters offer a convenient way to cover the 'last mile' between public transport and a final destination, and that they could reduce car use in crowded city centres. Because they are electric, they produce no exhaust emissions while being ridden.\n\nHowever, the evidence on their environmental benefits is mixed. Studies have found that many scooter trips replace walking or public transport rather than car journeys. In addition, early scooters often broke down within months, and collecting and charging them with vans added further emissions. Scooters have also raised safety concerns, both for riders, who are often inexperienced and rarely wear helmets, and for pedestrians, who complain about scooters left blocking pavements.\n\nIn response, many cities have introduced rules, such as speed limits, designated parking areas and limits on the number of operators. Manufacturers have also developed more durable models with swappable batteries. Whether scooters become a lasting part of urban transport may depend on how well cities manage these problems.",
       "keyPoints": [
-        {"text": "Topic: shared electric scooters", "match": ["scooter"]},
-        {"text": "Claimed benefits: convenient short trips, less car use", "match": ["convenien|last mile|short|reduce car|car use"]},
-        {"text": "Problems: mixed environmental benefits, safety, blocked pavements", "match": ["safety|walking|public transport|pavement|mixed"]},
-        {"text": "Responses: city rules and more durable designs", "match": ["rule|regulat|speed limit|parking|durable|manage"]}
+        {
+          "text": "Topic: shared electric scooters",
+          "match": [
+            "scooter"
+          ]
+        },
+        {
+          "text": "Claimed benefits: convenient short trips, less car use",
+          "match": [
+            "convenien|last mile|short|reduce car|car use"
+          ]
+        },
+        {
+          "text": "Problems: mixed environmental benefits, safety, blocked pavements",
+          "match": [
+            "safety|walking|public transport|pavement|mixed"
+          ]
+        },
+        {
+          "text": "Responses: city rules and more durable designs",
+          "match": [
+            "rule|regulat|speed limit|parking|durable|manage"
+          ]
+        }
       ],
       "model": "Although shared electric scooters offer convenient short trips and could reduce car use, their environmental benefits are mixed because they often replace walking or public transport, and they raise safety concerns, so their future depends on how well cities manage these problems through rules such as speed limits and designated parking."
     },
@@ -55,10 +104,30 @@
       "title": "Universal basic income",
       "passage": "Universal basic income (UBI) is the idea that every adult should receive a regular payment from the government, regardless of whether they work. Supporters believe it could reduce poverty, simplify complex welfare systems and give people security in an economy where automation may make many jobs uncertain. Because the payment is unconditional, they argue, it would remove the stigma attached to claiming benefits and allow people to retrain, care for relatives or start businesses.\n\nCritics raise two main objections. The first is cost: paying a meaningful amount to every adult would require either very large tax increases or cuts to other public services. The second is the concern that some people might choose to stop working. Experiments in countries such as Finland and Kenya have provided some evidence on this question. In general, they found that recipients did not work significantly less, and many reported better mental health and less financial stress. However, these trials were limited in size and length, so they cannot show how a permanent, nationwide scheme would affect the economy.\n\nAs a result, many economists see UBI as an interesting idea that requires further testing before it could replace existing welfare systems.",
       "keyPoints": [
-        {"text": "Topic: universal basic income, a regular payment to every adult", "match": ["basic income|ubi|payment"]},
-        {"text": "Benefits: less poverty, simpler welfare, security", "match": ["poverty|welfare|security|simplif"]},
-        {"text": "Concerns: high cost and people working less", "match": ["cost|tax|working less|work less|stop working|expensive"]},
-        {"text": "Trials were encouraging but limited, so more testing is needed", "match": ["trial|experiment|further testing|limited"]}
+        {
+          "text": "Topic: universal basic income, a regular payment to every adult",
+          "match": [
+            "basic income|ubi|payment"
+          ]
+        },
+        {
+          "text": "Benefits: less poverty, simpler welfare, security",
+          "match": [
+            "poverty|welfare|security|simplif"
+          ]
+        },
+        {
+          "text": "Concerns: high cost and people working less",
+          "match": [
+            "cost|tax|working less|work less|stop working|expensive"
+          ]
+        },
+        {
+          "text": "Trials were encouraging but limited, so more testing is needed",
+          "match": [
+            "trial|experiment|further testing|limited"
+          ]
+        }
       ],
       "model": "Universal basic income, an unconditional regular payment to every adult, could reduce poverty and simplify welfare, but critics worry about its high cost and people working less, and although trials found little reduction in work and better wellbeing, they were too limited to show the effects of a permanent national scheme, so further testing is needed."
     },
@@ -67,13 +136,30 @@
       "title": "Ageing populations",
       "passage": "In many countries, the population is getting older. People are living longer thanks to better healthcare, nutrition and living conditions, while birth rates have fallen as families choose to have fewer children. In Japan, for example, more than a quarter of the population is now aged 65 or over, and several European countries are following a similar path.\n\nThis shift creates significant challenges. As the proportion of older people rises, there are fewer working-age adults to pay the taxes that fund pensions and healthcare. Demand for medical and long-term care also increases, putting pressure on health systems and on families who care for elderly relatives. Some economists worry that slower growth in the workforce could also reduce economic growth.\n\nGovernments are responding in several ways. Many are gradually raising the age at which people can receive a state pension. Others are encouraging older people to remain in work by offering flexible or part-time roles, and some are using immigration to increase the number of working-age residents. Technology may also help, for example through robots that assist with care. An ageing population is not only a problem, however: older people contribute a great deal through volunteering, caring for grandchildren and passing on their experience.",
       "keyPoints": [
-        {"text": "Topic: ageing populations, with longer lives and fewer births", "match": ["ageing|aging|older|elderly"]},
-        {"text": "Challenges: fewer workers, pressure on pensions and care", "match": ["pension|health|care|worker|tax"]},
+        {
+          "text": "Topic: ageing populations, with longer lives and fewer births",
+          "match": [
+            "ageing|aging|older|elderly"
+          ]
+        },
+        {
+          "text": "Challenges: fewer workers, pressure on pensions and care",
+          "match": [
+            "pension|health|care|worker|tax"
+          ]
+        },
         {
           "text": "Responses: higher pension age, working longer, immigration, technology",
-          "match": ["raising|retire|immigra|technolog|robot|keep working|flexible"]
+          "match": [
+            "raising|retire|immigra|technolog|robot|keep working|flexible"
+          ]
         },
-        {"text": "Older people also contribute", "match": ["contribut|volunteer|grandchild"]}
+        {
+          "text": "Older people also contribute",
+          "match": [
+            "contribut|volunteer|grandchild"
+          ]
+        }
       ],
       "model": "Populations are ageing because people live longer and have fewer children, which leaves fewer workers to fund pensions and health care, so governments are raising the pension age, encouraging older people to keep working and using immigration and technology, although older people also contribute greatly through volunteering and caring for grandchildren."
     },
@@ -82,10 +168,30 @@
       "title": "Cultivated meat",
       "passage": "Cultivated meat, sometimes called lab-grown meat, is produced by growing animal cells in large steel tanks rather than raising and slaughtering animals. A small sample of cells is taken from a living animal and fed with nutrients so that it multiplies into muscle and fat tissue. In 2020, Singapore became the first country to approve the sale of cultivated chicken, and a small number of other countries have since followed.\n\nSupporters believe cultivated meat could greatly reduce the environmental impact of food production. Livestock farming uses large areas of land and water and is a major source of greenhouse gas emissions. Growing meat from cells could, in theory, require far less land and avoid the welfare concerns associated with keeping animals in intensive conditions.\n\nHowever, major obstacles remain. Producing cultivated meat at large scale is still very expensive, and the nutrients used to grow the cells are costly. Its environmental benefits also depend heavily on the energy used to run the production facilities; if that energy comes from fossil fuels, the advantage over some conventional meat may be small. Finally, many consumers are uncertain about eating meat grown in a factory, and some governments have moved to restrict or ban its sale. Whether cultivated meat becomes a common food will depend on reducing costs and winning public trust.",
       "keyPoints": [
-        {"text": "Topic: cultivated meat grown from animal cells", "match": ["cultivated|lab-grown|lab grown|cell"]},
-        {"text": "Benefits: less land, fewer emissions, better animal welfare", "match": ["land|emission|environment|welfare"]},
-        {"text": "Obstacles: high cost and energy use", "match": ["cost|expensive|energy"]},
-        {"text": "Consumer doubts: success depends on cost and trust", "match": ["consumer|trust|uncertain|public"]}
+        {
+          "text": "Topic: cultivated meat grown from animal cells",
+          "match": [
+            "cultivated|lab-grown|lab grown|cell"
+          ]
+        },
+        {
+          "text": "Benefits: less land, fewer emissions, better animal welfare",
+          "match": [
+            "land|emission|environment|welfare"
+          ]
+        },
+        {
+          "text": "Obstacles: high cost and energy use",
+          "match": [
+            "cost|expensive|energy"
+          ]
+        },
+        {
+          "text": "Consumer doubts: success depends on cost and trust",
+          "match": [
+            "consumer|trust|uncertain|public"
+          ]
+        }
       ],
       "model": "Cultivated meat, grown from animal cells, could reduce the land use, emissions and welfare problems of livestock farming, but it remains expensive, its environmental benefits depend on the energy used, and many consumers are uncertain, so its success will depend on lowering costs and winning public trust."
     },
@@ -94,10 +200,31 @@
       "title": "Online learning in rural areas",
       "passage": "For students in rural and remote areas, access to education has long been limited by distance. Schools may be far away, specialist teachers are often scarce, and universities may be hundreds of kilometres from home. Online learning has the potential to change this. With a reliable internet connection, a student in a small village can now attend live lessons, use digital libraries and even complete a university degree without moving to a city.\n\nYet the benefits have not been shared equally. Many rural areas still have slow or expensive internet, and some households cannot afford a suitable device. During school closures in recent years, these gaps became obvious: students without good connections often fell further behind. Online learning also requires a high degree of self-discipline, and younger students in particular may struggle without a teacher in the room.\n\nFor these reasons, experts argue that technology alone is not enough. Governments need to invest in broadband infrastructure and provide devices for students who need them. Schools can also combine online courses with local support, such as community learning centres where students study together with a tutor present. When these conditions are met, online learning can significantly widen educational opportunities for rural students.",
       "keyPoints": [
-        {"text": "Topic: online learning for rural students", "match": ["rural|remote|village", "online|internet|digital"]},
-        {"text": "Potential: lessons and degrees without moving", "match": ["access|opportunit|without moving|degree|lesson"]},
-        {"text": "Problems: poor internet, no devices, self-discipline", "match": ["slow|poor internet|device|afford|gap|behind"]},
-        {"text": "Solutions: broadband, devices and local support", "match": ["broadband|invest|infrastructure|local support|tutor"]}
+        {
+          "text": "Topic: online learning for rural students",
+          "match": [
+            "rural|remote|village",
+            "online|internet|digital"
+          ]
+        },
+        {
+          "text": "Potential: lessons and degrees without moving",
+          "match": [
+            "access|opportunit|without moving|degree|lesson"
+          ]
+        },
+        {
+          "text": "Problems: poor internet, no devices, self-discipline",
+          "match": [
+            "slow|poor internet|device|afford|gap|behind"
+          ]
+        },
+        {
+          "text": "Solutions: broadband, devices and local support",
+          "match": [
+            "broadband|invest|infrastructure|local support|tutor"
+          ]
+        }
       ],
       "model": "Online learning can give rural students access to lessons and degrees without moving, but poor internet, a lack of devices and the need for self-discipline limit its benefits, so governments must invest in broadband and devices and combine online courses with local support."
     },
@@ -106,10 +233,30 @@
       "title": "Nuclear power",
       "passage": "Nuclear power has been one of the most debated sources of energy for decades. Nuclear plants generate electricity by using the heat released when atoms are split, and they produce almost no greenhouse gas emissions while operating. Unlike wind and solar power, they can generate electricity at a steady rate regardless of the weather, which makes them useful for providing a stable base of supply.\n\nOpponents point to several drawbacks. Accidents, although rare, can have severe and long-lasting consequences, as the disasters at Chernobyl in 1986 and Fukushima in 2011 showed. Nuclear plants also produce radioactive waste that remains dangerous for thousands of years, and few countries have yet built permanent facilities to store it safely. In addition, new plants are extremely expensive and often take more than a decade to build, frequently running far over budget.\n\nSupporters respond that modern reactor designs are safer, and that, measured by deaths per unit of electricity produced, nuclear power is among the safest energy sources. Some engineers are developing smaller, factory-built reactors that they hope will be cheaper and quicker to construct. With many countries trying to cut emissions rapidly, a number of governments that had planned to phase out nuclear power are now reconsidering.",
       "keyPoints": [
-        {"text": "Topic: nuclear power", "match": ["nuclear"]},
-        {"text": "Benefits: low emissions and a steady supply", "match": ["emission|steady|stable|reliab"]},
-        {"text": "Drawbacks: accidents, long-lasting waste, high cost", "match": ["accident|waste|cost|expensive|disaster"]},
-        {"text": "Safer, smaller designs; governments reconsidering", "match": ["safer|smaller|reconsider|modern"]}
+        {
+          "text": "Topic: nuclear power",
+          "match": [
+            "nuclear"
+          ]
+        },
+        {
+          "text": "Benefits: low emissions and a steady supply",
+          "match": [
+            "emission|steady|stable|reliab"
+          ]
+        },
+        {
+          "text": "Drawbacks: accidents, long-lasting waste, high cost",
+          "match": [
+            "accident|waste|cost|expensive|disaster"
+          ]
+        },
+        {
+          "text": "Safer, smaller designs; governments reconsidering",
+          "match": [
+            "safer|smaller|reconsider|modern"
+          ]
+        }
       ],
       "model": "Nuclear power provides steady, low-emission electricity, but accidents, long-lasting radioactive waste and high construction costs have made it controversial, although supporters argue that modern and smaller reactors are safer and cheaper, which is why some governments are reconsidering it."
     },
@@ -118,10 +265,30 @@
       "title": "Gamification in education",
       "passage": "Gamification means using elements of games, such as points, badges, levels and leaderboards, in activities that are not games. In education, it has become increasingly popular, particularly in language-learning apps and online courses. The idea is simple: if learning feels more like playing, students may be more motivated to practise regularly. Features such as daily streaks and instant rewards can encourage learners to return every day, and some studies have found that gamified courses lead to higher engagement than traditional ones.\n\nHowever, researchers warn that gamification has limits. Rewards can increase motivation in the short term, but some students may focus on collecting points rather than on understanding the material. When the rewards stop, their interest may fall. Leaderboards can motivate high achievers but discourage students who are always near the bottom. There is also a risk that designers measure success by how much time users spend in an app rather than by how much they actually learn.\n\nThe most effective approaches seem to be those that use game elements to support meaningful goals, for example by giving clear feedback, allowing students to see their progress and offering challenges that match their level. Used carefully, gamification can make learning more engaging; used carelessly, it can distract from learning itself.",
       "keyPoints": [
-        {"text": "Topic: gamification, game elements in learning", "match": ["gamif|game"]},
-        {"text": "Benefits: more motivation and engagement", "match": ["motivat|engag"]},
-        {"text": "Risks: focus on points, discouraging leaderboards", "match": ["points|reward|leaderboard|distract"]},
-        {"text": "Works best when it supports meaningful goals, feedback and progress", "match": ["feedback|progress|meaningful|carefully"]}
+        {
+          "text": "Topic: gamification, game elements in learning",
+          "match": [
+            "gamif|game"
+          ]
+        },
+        {
+          "text": "Benefits: more motivation and engagement",
+          "match": [
+            "motivat|engag"
+          ]
+        },
+        {
+          "text": "Risks: focus on points, discouraging leaderboards",
+          "match": [
+            "points|reward|leaderboard|distract"
+          ]
+        },
+        {
+          "text": "Works best when it supports meaningful goals, feedback and progress",
+          "match": [
+            "feedback|progress|meaningful|carefully"
+          ]
+        }
       ],
       "model": "Gamification, which adds game elements such as points and badges to learning, can increase motivation and engagement, but students may focus on rewards rather than understanding and leaderboards can discourage weaker learners, so it works best when it supports meaningful goals through clear feedback and visible progress."
     },
@@ -130,12 +297,1344 @@
       "title": "Self-driving cars",
       "passage": "Self-driving cars have been described as one of the most important transport innovations since the invention of the car itself. Using cameras, radar and artificial intelligence, these vehicles aim to drive without human control. Supporters argue that they could greatly reduce road accidents, since most crashes are caused by human error, such as distraction, tiredness or speeding. They could also give independence to people who cannot drive, including many elderly and disabled people, and reduce congestion by communicating with each other.\n\nProgress, however, has been slower than many predicted. Although driverless taxis now operate in some cities, they usually work only in carefully mapped areas and in good weather. Unexpected situations, such as roadworks, unusual behaviour by pedestrians or heavy snow, remain difficult for the technology. There are also unresolved questions about responsibility: if a self-driving car causes an accident, it is not clear whether the owner, the manufacturer or the software developer should be held liable.\n\nSome experts also warn that cheap, convenient driverless cars could increase the total amount of driving, leading to more traffic rather than less unless they are shared. For these reasons, most analysts expect self-driving technology to spread gradually, beginning with specific uses such as taxis and delivery vehicles.",
       "keyPoints": [
-        {"text": "Topic: self-driving cars", "match": ["self-driving|driverless|autonomous"]},
-        {"text": "Benefits: fewer accidents, independence, less congestion", "match": ["accident|independen|congestion"]},
-        {"text": "Problems: slow progress, unexpected situations, unclear responsibility", "match": ["slow|unexpected|responsib|liab"]},
-        {"text": "Expected to spread gradually, starting with taxis and deliveries", "match": ["gradual|taxi|deliver"]}
+        {
+          "text": "Topic: self-driving cars",
+          "match": [
+            "self-driving|driverless|autonomous"
+          ]
+        },
+        {
+          "text": "Benefits: fewer accidents, independence, less congestion",
+          "match": [
+            "accident|independen|congestion"
+          ]
+        },
+        {
+          "text": "Problems: slow progress, unexpected situations, unclear responsibility",
+          "match": [
+            "slow|unexpected|responsib|liab"
+          ]
+        },
+        {
+          "text": "Expected to spread gradually, starting with taxis and deliveries",
+          "match": [
+            "gradual|taxi|deliver"
+          ]
+        }
       ],
       "model": "Self-driving cars could reduce accidents and give independence to people who cannot drive, but progress has been slow because unexpected situations remain difficult and legal responsibility is unclear, so the technology is expected to spread gradually, beginning with taxis and delivery vehicles."
+    },
+    {
+      "id": "swt-011",
+      "title": "Why some towns grow old",
+      "passage": "In many rural regions of Europe and East Asia, the population is not only shrinking but also ageing. Young people leave for the cities to study, and few of them return. With fewer children, schools close, and with fewer customers, so do shops, bus routes and doctors' practices. Each closure gives the remaining young families another reason to go.\n\nGovernments have tried many ways of stopping this process. Some have offered cheap houses, or even money, to anyone who would move to a village. Such offers attract attention, but many newcomers leave after a few years, because a house is of little use without work and a school. Working from home has improved the situation in places with fast internet and a railway station.\n\nOther communities have stopped fighting the numbers and have begun to plan for them. A doctor comes by bus once a week, several villages share one school, and empty houses are turned into gardens. Researchers call this smart shrinking. It may not bring the past back, but it can make life good for those who have decided to stay.",
+      "keyPoints": [
+        {
+          "text": "Topic: shrinking and ageing rural towns",
+          "match": [
+            "rural|village|town|countryside|region",
+            "shrink|ageing|aging|old|population|declin"
+          ]
+        },
+        {
+          "text": "Young people leave, and services close",
+          "match": [
+            "young|leave|service|school|shop|close"
+          ]
+        },
+        {
+          "text": "Cheap houses alone do not help without work and schools",
+          "match": [
+            "house|money|work|job|offer"
+          ]
+        },
+        {
+          "text": "Some communities adapt by planning for fewer people",
+          "match": [
+            "adapt|plan|share|smart|accept"
+          ]
+        }
+      ],
+      "model": "As young people leave rural regions and services close, offers such as cheap houses have had little lasting success without jobs and schools, so some communities now plan for a smaller population and adapt their services to those who stay."
+    },
+    {
+      "id": "swt-012",
+      "title": "Light at night",
+      "passage": "For most of human history, the night was dark. Today more than eighty per cent of the world's population lives under skies that are brightened by artificial light, and in many cities it is impossible to see more than a handful of stars. Astronomers were the first to complain, but the consequences reach much further. Migrating birds are attracted by bright buildings and collide with the windows, and young turtles crawl towards hotels instead of the sea.\n\nHuman beings are affected as well. Light in the evening, especially the bluish light of modern lamps, delays the release of a hormone that prepares the body for sleep. Researchers have linked this to sleeping problems and, more cautiously, to certain illnesses.\n\nUnlike most forms of pollution, this one disappears the moment that the source is switched off. Lamps can be directed downwards, dimmed after midnight and fitted with warmer colours. Towns that have done so have saved energy without any increase in accidents or crime. The main obstacle is the widespread belief that more light always means more safety.",
+      "keyPoints": [
+        {
+          "text": "Topic: light pollution at night",
+          "match": [
+            "light|artificial light"
+          ]
+        },
+        {
+          "text": "It harms animals",
+          "match": [
+            "bird|turtle|animal|wildlife"
+          ]
+        },
+        {
+          "text": "It disturbs human sleep",
+          "match": [
+            "sleep|health|human|people"
+          ]
+        },
+        {
+          "text": "It is easy to solve, although people believe light means safety",
+          "match": [
+            "eas|simpl|dim|direct|switch|reduc|solv"
+          ]
+        }
+      ],
+      "model": "Artificial light at night harms wildlife and disturbs human sleep, but unlike other forms of pollution it could easily be reduced by dimming and redirecting lamps, if people did not believe that more light always means more safety."
+    },
+    {
+      "id": "swt-013",
+      "title": "The return of the tram",
+      "passage": "In the middle of the twentieth century, cities all over the world removed their trams. They were considered slow and noisy, and they stood in the way of the private car, which was expected to solve every transport problem. Within twenty years, networks that had taken half a century to build had vanished under asphalt.\n\nSince the 1980s, the trend has been reversed. France alone had only three tram networks left in 1980 and now has almost thirty. Modern trams are quiet, can be entered without steps and carry as many passengers as four or five buses. Since they run on rails, they need less space than a road and often receive their own lane, so that they are not held up by traffic.\n\nTrams are expensive to build, however, and the construction can disturb residents and shops for several years. Smaller towns with few passengers are often better served by electric buses, which can use existing roads. Planners therefore recommend trams mainly for busy routes, where a large number of passengers justifies the cost.",
+      "keyPoints": [
+        {
+          "text": "Topic: the return of trams",
+          "match": [
+            "tram"
+          ]
+        },
+        {
+          "text": "They were removed in favour of cars",
+          "match": [
+            "remov|car|twentieth|abolish|disappear"
+          ]
+        },
+        {
+          "text": "Modern trams are quiet and carry many passengers",
+          "match": [
+            "quiet|passenger|space|capacity|efficient"
+          ]
+        },
+        {
+          "text": "They are expensive and suit only busy routes",
+          "match": [
+            "expensive|cost",
+            "busy|route|many passengers|large number"
+          ]
+        }
+      ],
+      "model": "Trams, which were removed from many cities in favour of cars, are returning because modern ones are quiet and carry many passengers, but since they are expensive to build, they are suitable mainly for busy routes."
+    },
+    {
+      "id": "swt-014",
+      "title": "Teenagers and friendship online",
+      "passage": "Friendship in adolescence has always required time, and the way in which that time is spent has changed. Surveys from several countries show that teenagers today meet their friends in person about half as often as teenagers did in the year 2000. Much of their contact has moved to phones and online games.\n\nMany adults see this as a loss, and some evidence supports them. Teenagers who rarely meet others face to face report more loneliness on average. Yet the picture is not uniform. For young people who live in remote areas, or whose interests are unusual, online contact can be the only way to find friends. Shy teenagers often say that they find it easier to talk about personal matters in writing.\n\nResearchers have become cautious about simple explanations. What seems to matter is whether online contact replaces meetings or supports them. Young people who use messages to arrange meetings and to stay in touch between them do well, while those who use them instead of meetings are more likely to feel alone.",
+      "keyPoints": [
+        {
+          "text": "Topic: teenagers' friendships move online",
+          "match": [
+            "teenager|adolescen|young",
+            "friend|online"
+          ]
+        },
+        {
+          "text": "They meet less often in person",
+          "match": [
+            "less|half|rarely|in person|face to face"
+          ]
+        },
+        {
+          "text": "Online contact helps some, such as shy or remote teenagers",
+          "match": [
+            "shy|remote|help|unusual|easier"
+          ]
+        },
+        {
+          "text": "It depends on whether it supports or replaces meetings",
+          "match": [
+            "support|replac|instead"
+          ]
+        }
+      ],
+      "model": "Teenagers now meet friends in person less often and communicate more online, which helps those who are shy or live in remote areas but is linked to loneliness when it replaces personal meetings instead of supporting them."
+    },
+    {
+      "id": "swt-015",
+      "title": "Saving food in shops",
+      "passage": "Supermarkets throw away large amounts of food that is perfectly safe to eat. One reason is the date on the package. Many customers do not distinguish between a use-by date, after which food may be dangerous, and a best-before date, which only promises perfect quality. Milk and yoghurt are often fine for days or even weeks after the latter.\n\nSeveral solutions are being tested. In France, large supermarkets have been obliged since 2016 to give unsold food to charities. Elsewhere, apps tell customers about meals that are sold cheaply shortly before closing time. Some shops have removed dates from fruit and vegetables altogether and rely on the good sense of their customers.\n\nNone of these measures deals with the largest source of waste, which is the private kitchen. In rich countries, households are responsible for more than half of the food that is thrown away. Experts therefore argue that better information, smaller packages and simple planning at home would achieve more than any law for supermarkets.",
+      "keyPoints": [
+        {
+          "text": "Topic: food waste",
+          "match": [
+            "food",
+            "waste|throw|thrown"
+          ]
+        },
+        {
+          "text": "Dates on packages are misunderstood",
+          "match": [
+            "date|label"
+          ]
+        },
+        {
+          "text": "Measures in shops: donations, apps, removing dates",
+          "match": [
+            "charit|donat|app|supermarket|shop"
+          ]
+        },
+        {
+          "text": "Households waste the most, so information and planning matter more",
+          "match": [
+            "household|home|kitchen|famil",
+            "inform|plan|more|most"
+          ]
+        }
+      ],
+      "model": "Although misunderstood date labels and supermarkets cause much food waste, which donations and apps can reduce, households throw away more than half of it, so better information and planning at home would achieve more."
+    },
+    {
+      "id": "swt-016",
+      "title": "The history of sugar",
+      "passage": "Sugar was once as precious as silk. In medieval Europe it was sold in tiny quantities by pharmacists, and kings showed off their wealth with castles and animals made from it. This changed when European powers established plantations in the Caribbean and Brazil. The work was brutal, and it was done by millions of enslaved Africans. As production rose, the price fell, and by the nineteenth century sugar had become an everyday source of energy for factory workers, who put it into their tea.\n\nThe consequences can still be felt. The slave trade shaped the population and the economy of whole continents. At the same time, the human body, which developed in a world where sweet things were rare, has difficulty in coping with a permanent supply. High consumption is linked to bad teeth, obesity and diabetes.\n\nMany governments now tax sweet drinks, and manufacturers have reduced the sugar in their recipes as a result. Thus a substance that was once a sign of wealth has become a problem that affects poor people in particular.",
+      "keyPoints": [
+        {
+          "text": "Topic: the history of sugar",
+          "match": [
+            "sugar"
+          ]
+        },
+        {
+          "text": "It was once a luxury",
+          "match": [
+            "luxur|precious|rare|wealth|expensive"
+          ]
+        },
+        {
+          "text": "Slave labour made it cheap",
+          "match": [
+            "slave|enslaved|plantation"
+          ]
+        },
+        {
+          "text": "It now causes health problems and is taxed",
+          "match": [
+            "health|diabet|obes|tax"
+          ]
+        }
+      ],
+      "model": "Sugar was once a rare luxury, but slave labour on plantations made it a cheap everyday product, and its high consumption now causes serious health problems that governments are trying to reduce with taxes."
+    },
+    {
+      "id": "swt-017",
+      "title": "Reading in a digital age",
+      "passage": "Is reading on a screen as good as reading on paper? More than fifty studies have compared the two, and the result is fairly clear. When people read longer, informative texts, they understand slightly more on paper. The difference is largest when they are under time pressure. With stories, on the other hand, there is hardly any difference.\n\nResearchers do not believe that the screen itself is to blame. Digital readers tend to skim, jump from one line to another and overestimate how much they have understood. They bring habits with them that they have learned from messages and social media. Paper also gives the memory some help, because readers often remember where on a page they found an idea.\n\nThis does not mean that schools should return all their tablets. Digital texts are cheap, can be enlarged for readers with weak eyesight and are always up to date. What pupils need is training. Those who are taught to slow down, take notes and ask themselves questions understand a text on a screen almost as well as one on paper.",
+      "keyPoints": [
+        {
+          "text": "Topic: reading on screens compared with paper",
+          "match": [
+            "screen|digital",
+            "paper|read"
+          ]
+        },
+        {
+          "text": "Informative texts are understood slightly better on paper",
+          "match": [
+            "better|more|understand|understood|comprehen"
+          ]
+        },
+        {
+          "text": "The reason is the habit of skimming",
+          "match": [
+            "skim|habit|quick|jump"
+          ]
+        },
+        {
+          "text": "Training can remove the disadvantage",
+          "match": [
+            "train|taught|teach|learn|slow"
+          ]
+        }
+      ],
+      "model": "People understand informative texts slightly better on paper than on a screen because they tend to skim digital texts, but since these have practical advantages, pupils should be trained to read them slowly and carefully."
+    },
+    {
+      "id": "swt-018",
+      "title": "Why cities need trees",
+      "passage": "A large street tree can cool the air around it by several degrees. It does so in two ways, by providing shade and by releasing water through its leaves. During heatwaves, this can save lives. Trees also hold back rainwater, filter some of the dust from the air and raise the value of nearby houses.\n\nIt would seem obvious, then, to plant as many as possible. Yet the life of a street tree is hard. Its roots are squeezed between pipes and cables, the soil is compressed by cars, and salt is spread around it in winter. Many young trees die within ten years, long before they provide any real benefit. Cities like to announce how many trees they have planted, but they rarely report how many have survived.\n\nExperts therefore recommend planting fewer trees in better conditions, with enough space for their roots and regular watering during the first years. Above all, old trees should be protected, since a single large one achieves as much as dozens of young ones.",
+      "keyPoints": [
+        {
+          "text": "Topic: trees in cities",
+          "match": [
+            "tree",
+            "city|cities|street|urban"
+          ]
+        },
+        {
+          "text": "Benefits: cooling, rainwater, cleaner air",
+          "match": [
+            "cool|rain|air|heat"
+          ]
+        },
+        {
+          "text": "Many young trees die because conditions are poor",
+          "match": [
+            "die|surviv|condition|root|young"
+          ]
+        },
+        {
+          "text": "Cities should plant fewer, care for them better and protect old ones",
+          "match": [
+            "old|care|protect|better condition|fewer"
+          ]
+        }
+      ],
+      "model": "Trees cool cities and hold back rainwater, but because many young street trees die in poor conditions, experts recommend planting fewer of them with better care and, above all, protecting old trees."
+    },
+    {
+      "id": "swt-019",
+      "title": "Designed for the average man",
+      "passage": "Crash tests with dummies have made cars much safer. For decades, however, almost all of these dummies were built to represent an average man. Women, who tend to sit closer to the steering wheel and have a different neck structure, were more likely to be seriously injured in comparable accidents. The engineers had no bad intentions. They had simply never asked who was missing.\n\nSimilar gaps have been found in other fields. Many medicines were tested mainly on men, so that the recommended amounts were sometimes too high for women. Early speech recognition programs understood male voices better, because they had been trained with them. Office temperatures were calculated from the needs of a forty-year-old man in a suit.\n\nClosing these gaps is not only a matter of fairness. Products that are tested with a greater variety of people usually turn out better for everyone, including older people and those who are smaller or larger than average. Several organisations that finance research now require applicants to explain how they have taken these differences into account.",
+      "keyPoints": [
+        {
+          "text": "Topic: products designed and tested mainly for men",
+          "match": [
+            "men|male|man",
+            "product|test|design|research"
+          ]
+        },
+        {
+          "text": "Examples: crash dummies, medicines, voice recognition",
+          "match": [
+            "car|crash|medicine|voice|speech|dumm"
+          ]
+        },
+        {
+          "text": "Women suffer disadvantages",
+          "match": [
+            "women|female",
+            "injur|risk|disadvantag|harm|worse|danger"
+          ]
+        },
+        {
+          "text": "Testing with more varied people benefits everyone",
+          "match": [
+            "everyone|all|varie|divers",
+            "better|benefit|improv"
+          ]
+        }
+      ],
+      "model": "Because products such as cars and medicines were long designed and tested mainly for men, women faced greater risks, and including a wider variety of people in research would lead to better results for everyone."
+    },
+    {
+      "id": "swt-020",
+      "title": "Learning from octopuses",
+      "passage": "The octopus is one of the strangest intelligent animals. It can open jars, find its way through mazes and recognise individual people, sometimes squirting water at those whom it dislikes. What makes this remarkable is that our last common ancestor was probably a simple worm that lived more than five hundred million years ago. Intelligence, in other words, has developed at least twice.\n\nThe octopus has also taken a completely different route. Two thirds of its nerve cells are not in its brain but in its arms, which can taste what they touch and solve simple problems without asking for instructions. Scientists who design robots are interested in this arrangement, since a machine whose parts can react independently would need less computing power and would be more flexible.\n\nSadly, most species of octopus live for only one or two years and die soon after they have had their young. Almost nothing that an individual has learned can be passed on. It makes one wonder what they might achieve if they had grandparents.",
+      "keyPoints": [
+        {
+          "text": "Topic: the intelligence of the octopus",
+          "match": [
+            "octopus",
+            "intelligen|clever|smart"
+          ]
+        },
+        {
+          "text": "It developed separately from ours",
+          "match": [
+            "separate|independent|different|ancestor|twice"
+          ]
+        },
+        {
+          "text": "Most nerve cells are in its arms, which interests robot designers",
+          "match": [
+            "arm|nerve|robot"
+          ]
+        },
+        {
+          "text": "Its short life prevents it from passing on knowledge",
+          "match": [
+            "short|life|pass|die|year"
+          ]
+        }
+      ],
+      "model": "The octopus developed intelligence separately from humans, with most of its nerve cells in its arms, an arrangement that inspires robot designers, but its short life prevents it from passing on what it has learned."
+    },
+    {
+      "id": "swt-021",
+      "title": "Small farms, big share",
+      "passage": "Most people imagine modern agriculture as endless fields and enormous machines. In reality, about five out of six farms in the world are smaller than two hectares, and together they produce roughly a third of the world's food. In Africa and large parts of Asia, the share is much higher.\n\nSmall farms have some advantages. They usually grow several crops on the same land, so that a single disease or a fall in prices does not ruin them. They employ more people, and their harvest per hectare is often greater than that of large farms, because families look after their fields with great care. Their weakness is income. Without credit, storage and access to markets, farmers have to sell immediately after the harvest, when prices are lowest.\n\nDevelopment programmes used to concentrate on seeds and fertiliser. The most successful ones today begin with roads, storage buildings and reliable information about prices, which many farmers receive on their phones. If small farmers earned more, it is argued, hunger would fall in exactly those regions where it is now greatest.",
+      "keyPoints": [
+        {
+          "text": "Topic: the importance of small farms",
+          "match": [
+            "small",
+            "farm"
+          ]
+        },
+        {
+          "text": "They produce about a third of the world's food",
+          "match": [
+            "third|share|food"
+          ]
+        },
+        {
+          "text": "Advantages: several crops, careful work, jobs",
+          "match": [
+            "crop|harvest|job|employ|productive|advantage"
+          ]
+        },
+        {
+          "text": "Low income; they need markets, storage and information",
+          "match": [
+            "income|market|storage|price|credit|infrastructure|earn"
+          ]
+        }
+      ],
+      "model": "Small farms produce about a third of the world's food and often have high harvests, but their income is low, so roads, storage and information about prices would help farmers to earn more and reduce hunger."
+    },
+    {
+      "id": "swt-022",
+      "title": "The quiet success of toilets",
+      "passage": "In a survey by a medical journal, readers were asked to name the greatest medical advance since 1840. They did not choose antibiotics or the discovery of DNA. They chose the sanitary revolution, in other words clean water and toilets. In the cities of the nineteenth century, one child in four died before the age of five, often from diseases that spread through dirty water. Once sewers had been built, the number fell dramatically, long before most modern medicines existed.\n\nToday, more than three billion people still have no safe toilet. Building them is only part of the solution. Aid organisations have learned that toilets which nobody wants are soon used for storing tools. Projects are more successful if villagers take part in the planning, and if schools teach children why hygiene matters.\n\nEconomists have calculated that every dollar spent on sanitation saves several dollars, because people are ill less often and can work or go to school. Nevertheless, politicians rarely mention the subject. It is hard to look impressive in front of a toilet.",
+      "keyPoints": [
+        {
+          "text": "Topic: the importance of toilets and sanitation",
+          "match": [
+            "toilet|sanitation|sanitary|sewer"
+          ]
+        },
+        {
+          "text": "It reduced deaths in the nineteenth century",
+          "match": [
+            "death|died|disease|nineteenth|saved"
+          ]
+        },
+        {
+          "text": "Billions still lack safe toilets",
+          "match": [
+            "billion|lack|still|without"
+          ]
+        },
+        {
+          "text": "Success requires involving people; it is also economical but neglected",
+          "match": [
+            "villager|people|communit|involve|educat|econom|politic"
+          ]
+        }
+      ],
+      "model": "Clean water and toilets have saved more lives than many medicines, yet billions of people still lack them, and projects succeed only when communities are involved and politicians recognise how much money sanitation saves."
+    },
+    {
+      "id": "swt-023",
+      "title": "Remote islands and clean energy",
+      "passage": "Small islands pay some of the highest electricity prices in the world, because the diesel for their generators has to be brought in by ship. At the same time, they usually have more sun and wind than they could ever use. This makes them ideal places for testing a future without fossil fuels.\n\nEl Hierro, one of the Canary Islands, built a wind farm that is connected to two water reservoirs. When there is too much wind, water is pumped uphill; when the wind drops, the water flows down again and drives turbines. On some days, the island of eleven thousand people has been supplied entirely by renewable energy. Over a whole year, however, the average is closer to half, as calm weeks are more common than had been expected.\n\nSuch projects show both what is possible and where the difficulties lie. Producing clean electricity is no longer the problem. Storing it for days or weeks at a reasonable price is, and the solutions found on islands may one day be useful on every continent.",
+      "keyPoints": [
+        {
+          "text": "Topic: renewable energy on islands",
+          "match": [
+            "island",
+            "energy|renewable|electric|wind"
+          ]
+        },
+        {
+          "text": "Diesel is expensive, and there is plenty of sun and wind",
+          "match": [
+            "diesel|expensive|sun|wind"
+          ]
+        },
+        {
+          "text": "El Hierro combines wind and water storage but reaches only about half",
+          "match": [
+            "hierro|half|water|reservoir|partly|not completely"
+          ]
+        },
+        {
+          "text": "Storage remains the main problem",
+          "match": [
+            "stor"
+          ]
+        }
+      ],
+      "model": "Islands with expensive diesel and plenty of wind are ideal for testing renewable energy, but projects such as the one on El Hierro show that storing electricity for calm periods remains the main problem."
+    },
+    {
+      "id": "swt-024",
+      "title": "Measuring noise with phones",
+      "passage": "For many years, city noise was measured with a few expensive instruments. The results were accurate but told officials little about individual streets. Then researchers began to use the microphones in ordinary phones. Volunteers walked through their neighbourhoods with an app, and within weeks there were detailed maps that no city could have afforded.\n\nThe maps revealed some surprises. Streets with little traffic were sometimes louder than main roads, because of bars, building sites or air-conditioning units. Poor districts were on average noisier than rich ones. In one Spanish city, residents used such data to persuade the council to restrict the opening hours of outdoor cafés.\n\nThe method has its limits. Phones differ in quality, and volunteers do not walk everywhere or at every hour. Professional instruments are still needed in order to check the results. But the greatest advantage may not be technical at all. People who have measured a problem themselves are more likely to demand, and to accept, a solution.",
+      "keyPoints": [
+        {
+          "text": "Topic: measuring city noise with phones",
+          "match": [
+            "noise",
+            "phone|app|volunteer|citizen"
+          ]
+        },
+        {
+          "text": "It produces detailed, surprising maps",
+          "match": [
+            "map|detail"
+          ]
+        },
+        {
+          "text": "Limits: quality differs, professional checks are needed",
+          "match": [
+            "limit|quality|accura|professional|less precise"
+          ]
+        },
+        {
+          "text": "People become involved in solving the problem",
+          "match": [
+            "involve|demand|solution|participat|accept|act"
+          ]
+        }
+      ],
+      "model": "Volunteers with phone apps can create detailed noise maps that cities could not afford, and although the results must be checked with professional instruments, taking part makes residents more likely to demand and accept solutions."
+    },
+    {
+      "id": "swt-025",
+      "title": "Is breakfast important?",
+      "passage": "Breakfast is often called the most important meal of the day. The phrase became popular through advertising by cereal companies in the early twentieth century, but for a long time scientists seemed to agree. People who ate breakfast were slimmer and healthier than those who did not.\n\nThe problem lay in the comparison. People who eat breakfast also tend to smoke less, sleep longer and take more exercise, so it was impossible to say what had caused what. In recent years, researchers have carried out experiments in which participants were told at random either to eat or to skip breakfast. On average, the groups hardly differed in weight. Those who skipped the meal ate a little more at lunch, but not enough to make up for it.\n\nThis does not make breakfast useless. Children who eat in the morning appear to concentrate better at school, and people with diabetes should not change their habits without advice. For healthy adults, however, the conclusion is refreshingly simple. Eat breakfast if you are hungry, and do not feel guilty if you are not.",
+      "keyPoints": [
+        {
+          "text": "Topic: whether breakfast is important",
+          "match": [
+            "breakfast"
+          ]
+        },
+        {
+          "text": "Earlier studies seemed to show that it is essential, but the comparison was misleading",
+          "match": [
+            "earlier|studies|habit|mislead|long considered|essential|most important|believ"
+          ]
+        },
+        {
+          "text": "Experiments found hardly any difference in weight",
+          "match": [
+            "weight|experiment|hardly|little|no difference"
+          ]
+        },
+        {
+          "text": "It helps children, but healthy adults can decide themselves",
+          "match": [
+            "child|adult|hungry|choose|decide"
+          ]
+        }
+      ],
+      "model": "Although breakfast was long considered essential, experiments have shown that skipping it hardly affects weight, so healthy adults can decide for themselves, while children may concentrate better if they eat in the morning."
+    },
+    {
+      "id": "swt-026",
+      "title": "Sand, the forgotten resource",
+      "passage": "After water, sand is the natural resource that human beings use most. It is the main ingredient of concrete, glass and roads, and it is found in every phone. Worldwide, about fifty billion tonnes of sand and gravel are used every year, enough to build a wall around the equator many metres high.\n\nIt may seem absurd to worry about a lack of sand, given the size of the deserts. Desert sand, however, is of little use to builders, because the wind has made its grains too smooth to hold together. Dubai, in the middle of a desert, has imported sand from Australia. The material that is needed comes from rivers, lakes and beaches, and removing it can destroy fishing grounds, damage bridges and make floods worse. In some countries, criminal gangs control the trade.\n\nThere are alternatives. Old concrete can be crushed and used again, and buildings can be designed to need less of it. What is missing in most countries is any record of how much sand is taken, and from where.",
+      "keyPoints": [
+        {
+          "text": "Topic: sand as a scarce resource",
+          "match": [
+            "sand"
+          ]
+        },
+        {
+          "text": "It is needed in huge amounts for building",
+          "match": [
+            "concrete|build|glass|construct|huge|most"
+          ]
+        },
+        {
+          "text": "Desert sand is unsuitable; taking it from rivers and beaches causes damage",
+          "match": [
+            "river|beach|desert|damage|destroy"
+          ]
+        },
+        {
+          "text": "Solutions: recycling concrete, better control",
+          "match": [
+            "recycl|reus|crush|control|record|less|alternative"
+          ]
+        }
+      ],
+      "model": "Sand is used in huge amounts for construction, but because desert sand is unsuitable, it is taken from rivers and beaches with serious environmental damage, which could be reduced by reusing concrete and controlling the trade."
+    },
+    {
+      "id": "swt-027",
+      "title": "One language for the whole company",
+      "passage": "Companies that operate in several countries often choose English as their common language. The decision seems practical, and in meetings it usually is. Studies of such companies, however, have revealed some hidden costs. Employees who are less confident in English speak less, even when they have valuable ideas. Their colleagues may wrongly conclude that they have nothing to say. Promotions then go to those who speak well and not necessarily to those who work well.\n\nSome firms have found ways to reduce the problem. Documents are sent out before a meeting so that everyone can prepare, and native speakers are trained to avoid idioms and to speak more slowly. Interestingly, people who speak English as a second language often understand each other better than they understand native speakers.\n\nThe researchers do not recommend giving up a common language, since translation is slow and expensive. They suggest that companies should treat language as a matter of fairness and not merely of efficiency, and that the effort should not be left entirely to those who had to learn it.",
+      "keyPoints": [
+        {
+          "text": "Topic: English as a common language in companies",
+          "match": [
+            "english|common language|language",
+            "compan|firm|work|business"
+          ]
+        },
+        {
+          "text": "Less confident speakers are disadvantaged",
+          "match": [
+            "disadvantag|less confident|confiden|speak less|quiet|silent|overlook"
+          ]
+        },
+        {
+          "text": "Measures: documents in advance, simpler speech",
+          "match": [
+            "prepar|advance|slow|simple|idiom|train|document"
+          ]
+        },
+        {
+          "text": "Companies should treat language as a question of fairness",
+          "match": [
+            "fair|effort|native"
+          ]
+        }
+      ],
+      "model": "Using English as a common language is practical for international companies but disadvantages employees who are less confident in it, so firms should share documents in advance, train native speakers to speak simply and treat language as a matter of fairness."
+    },
+    {
+      "id": "swt-028",
+      "title": "Dust across the ocean",
+      "passage": "Every year, winds carry more than a hundred million tonnes of dust from the Sahara across the Atlantic. Some of it falls into the sea, and some reaches South America, about eight thousand kilometres away. For a long time, it was regarded as nothing more than a nuisance that turned the sky orange and covered cars with a brown film.\n\nSatellite measurements have changed this view. The dust contains phosphorus, an element that plants cannot live without. The soil of the Amazon rainforest is surprisingly poor, and heavy rain constantly washes nutrients away. The amount of phosphorus that arrives from Africa is roughly the same as the amount that is lost. Much of it comes from a single dry lake in Chad, where the remains of tiny water creatures have turned to powder.\n\nIn other words, the most fertile forest on Earth is partly fed by one of its emptiest deserts. The discovery is a reminder that regions which seem to have nothing in common can depend on each other, and that changes in one may have consequences in the other.",
+      "keyPoints": [
+        {
+          "text": "Topic: dust from the Sahara",
+          "match": [
+            "dust",
+            "sahara|desert|africa"
+          ]
+        },
+        {
+          "text": "It crosses the Atlantic to South America",
+          "match": [
+            "atlantic|south america|amazon|ocean"
+          ]
+        },
+        {
+          "text": "It brings phosphorus that the rainforest needs",
+          "match": [
+            "phosphor|nutrient|fertili|feed"
+          ]
+        },
+        {
+          "text": "Conclusion: distant regions depend on each other",
+          "match": [
+            "depend|connect|link|distant"
+          ]
+        }
+      ],
+      "model": "Dust from the Sahara, once regarded as a nuisance, carries phosphorus across the Atlantic and replaces the nutrients that the Amazon rainforest loses, which shows that very distant regions can depend on each other."
+    },
+    {
+      "id": "swt-029",
+      "title": "Learning to fail",
+      "passage": "In many professions, mistakes are hidden, because those who admit them fear the consequences. Aviation has chosen another path. Pilots can report their own errors without being punished, provided that they did not act on purpose. The reports are collected, stripped of names and shared with airlines all over the world. Largely because of this system, flying has become one of the safest ways to travel.\n\nHospitals have tried to copy the idea with mixed results. In a hospital, an error usually affects a single patient and is noticed by few people, so it is easier to say nothing. Doctors may also be afraid of lawyers. Where hospitals have succeeded, the change began at the top: senior doctors talked openly about their own mistakes, and the first question was no longer who was to blame but how the error had been possible.\n\nThe principle could be useful in many other places, from schools to government offices. People do not become careless if they are not punished, research suggests. On the contrary, they pay more attention when they know that their reports will lead to improvements.",
+      "keyPoints": [
+        {
+          "text": "Topic: reporting mistakes without punishment",
+          "match": [
+            "mistake|error",
+            "report|punish|admit|open"
+          ]
+        },
+        {
+          "text": "Aviation became very safe this way",
+          "match": [
+            "aviation|airline|pilot|fly"
+          ]
+        },
+        {
+          "text": "Hospitals find it harder",
+          "match": [
+            "hospital|doctor"
+          ]
+        },
+        {
+          "text": "It works when leaders set an example, and it improves attention",
+          "match": [
+            "leader|senior|top|improv|learn|blame|example"
+          ]
+        }
+      ],
+      "model": "Aviation has become extremely safe because pilots can report mistakes without punishment, and hospitals and other organisations can achieve similar improvements if their leaders speak openly about errors and ask how they happened instead of who is to blame."
+    },
+    {
+      "id": "swt-030",
+      "title": "Noise under the sea",
+      "passage": "The sea was once described as a silent world, but it never was. Whales sing, fish grunt and shrimps crackle. Sound travels more than four times faster in water than in air, and many animals depend on it to find food, partners and their way. Over the past sixty years, however, the noise of ships in some regions has doubled about every ten years. To it are added the explosions used in the search for oil and the hammering involved in building wind farms.\n\nThe effects are serious. Whales have to call louder or give up altogether, and fish near busy shipping routes grow more slowly. When shipping fell in the spring of 2020, researchers noticed that whales became less stressed within weeks.\n\nThat is also the good news, since noise leaves nothing behind. Ships that sail a little more slowly are much quieter and use less fuel, and better designed propellers can help as well. Around building sites, curtains of air bubbles absorb much of the sound. What is still missing is an international limit, as there has long been for other kinds of pollution.",
+      "keyPoints": [
+        {
+          "text": "Topic: noise in the sea",
+          "match": [
+            "noise|sound",
+            "sea|ocean|water|marine"
+          ]
+        },
+        {
+          "text": "Sources: ships, oil exploration, building",
+          "match": [
+            "ship|oil|building|construction"
+          ]
+        },
+        {
+          "text": "It harms whales and fish",
+          "match": [
+            "whale|fish|animal|marine life"
+          ]
+        },
+        {
+          "text": "Solutions exist, but international limits are missing",
+          "match": [
+            "slow|propeller|bubble|limit|international|rule"
+          ]
+        }
+      ],
+      "model": "Growing noise in the sea from ships, oil exploration and construction harms whales and fish that depend on sound, and although slower ships and other simple measures would quickly help, there is still no international limit."
+    },
+    {
+      "id": "swt-031",
+      "title": "Why we buy what others buy",
+      "passage": "When people cannot judge the quality of a product, they look at what others are doing. A restaurant with a queue outside attracts more guests than the empty one next door, even if nobody in the queue has eaten there before. Psychologists call this social proof, and it is usually a sensible shortcut. If many people have chosen something, it is unlikely to be terrible.\n\nCompanies know how to use it. Websites announce how many people are looking at the same hotel room, and bestseller lists help books to remain bestsellers. In one experiment, visitors to a music website could see how often each song had been downloaded. Songs that had by chance been popular at the beginning became far more popular later, whatever their quality.\n\nThe effect can also be used for good purposes. Hotel guests reused their towels more often when a card told them that most guests did so than when it asked them to protect the environment. It is useful to know about social proof, then, whether one wants to resist it or to put it to work.",
+      "keyPoints": [
+        {
+          "text": "Topic: social proof, or copying others",
+          "match": [
+            "social proof|others|copy|follow"
+          ]
+        },
+        {
+          "text": "It is often a sensible shortcut",
+          "match": [
+            "sensible|shortcut|useful|quality|judge"
+          ]
+        },
+        {
+          "text": "Companies use it to sell",
+          "match": [
+            "compan|website|sell|market|bestseller|business"
+          ]
+        },
+        {
+          "text": "It can also encourage good behaviour",
+          "match": [
+            "environment|towel|good|positive|encourag"
+          ]
+        }
+      ],
+      "model": "People often copy the choices of others when they cannot judge quality themselves, a sensible shortcut known as social proof that companies use to increase sales but that can also encourage environmentally friendly behaviour."
+    },
+    {
+      "id": "swt-032",
+      "title": "The comeback of the bison",
+      "passage": "In the early nineteenth century, between thirty and sixty million bison lived on the plains of North America. By 1889, hunters had reduced them to around a thousand. The killing was partly commercial and partly deliberate, since the government hoped to force the native peoples, who depended on the animals, onto reservations.\n\nToday there are again about half a million bison. Most of them, however, live on farms and are kept for their meat, and many carry some genes from cattle. Only around thirty thousand live in herds that are managed for conservation. Several native nations have taken over some of these animals, and for them the return has a meaning that goes far beyond biology.\n\nEcologists welcome the development as well. Bison eat grass but leave many flowers, and they make shallow holes in the ground in which water collects. Where they have been reintroduced, the number of plant species has roughly doubled. The main obstacles are the lack of large connected areas and the fears of cattle farmers, who worry about diseases and damaged fences.",
+      "keyPoints": [
+        {
+          "text": "Topic: the return of the bison",
+          "match": [
+            "bison"
+          ]
+        },
+        {
+          "text": "They were almost wiped out in the nineteenth century",
+          "match": [
+            "nineteenth|almost|hunter|wiped|thousand|extinct|killed"
+          ]
+        },
+        {
+          "text": "Numbers have recovered, though most live on farms",
+          "match": [
+            "farm|half a million|recover|again|return"
+          ]
+        },
+        {
+          "text": "They benefit native peoples and nature, but lack space",
+          "match": [
+            "native|plant|species|nature|ecolog|space|farmers"
+          ]
+        }
+      ],
+      "model": "After being almost wiped out in the nineteenth century, bison have returned to North America, and although most live on farms and wild herds lack space, their return benefits native peoples and increases the variety of plants."
+    },
+    {
+      "id": "swt-033",
+      "title": "The value of public libraries",
+      "passage": "When the internet arrived, some politicians predicted the end of public libraries. Why should a city pay for shelves of books when everything could be found online? In many places, budgets were cut and branches were closed. Yet in countries that kept investing, visitor numbers have remained stable or have even risen.\n\nThe reason is that libraries have changed. Lending books is still at the centre, but people also come to use a computer, to learn a language, to get help with a form or simply to sit in a warm room without having to buy anything. In Helsinki, the new central library offers sewing machines, recording studios and a cinema, and books take up only a third of the space. It receives about two million visits a year.\n\nSociologists describe such buildings as places where people of all ages and incomes meet, which has become rare in modern cities. The benefit is difficult to measure and therefore easy to overlook when money is short. Communities that have lost their library often discover what it was worth only afterwards.",
+      "keyPoints": [
+        {
+          "text": "Topic: the role of public libraries",
+          "match": [
+            "librar"
+          ]
+        },
+        {
+          "text": "Predictions that the internet would replace them were wrong",
+          "match": [
+            "internet|online|predict|end|digital"
+          ]
+        },
+        {
+          "text": "They now offer many other services",
+          "match": [
+            "service|computer|offer|learn|activit|more than books"
+          ]
+        },
+        {
+          "text": "They bring people together, which is easily overlooked",
+          "match": [
+            "meet|together|communit|social|all ages|overlook"
+          ]
+        }
+      ],
+      "model": "Although the internet was expected to replace them, public libraries remain popular because they now offer many services and bring together people of all ages and incomes, a social benefit that is easily overlooked when budgets are cut."
+    },
+    {
+      "id": "swt-034",
+      "title": "Training the immune system",
+      "passage": "Most people know that vaccines protect them against a particular disease. Doctors have now discovered that something similar may help people with allergies. For a long time, parents were advised to keep peanuts away from babies in order to prevent a dangerous allergy. In spite of this advice, the number of allergic children went on rising.\n\nA British research team noticed that peanut allergies were rare among children in Israel, where a popular snack for babies contains peanuts. In a large study, six hundred babies with a high risk were divided into two groups. One group regularly ate small amounts of peanut from the first year, while the other avoided it completely. At the age of five, the allergy was about eighty per cent less common in the first group.\n\nThe old advice had therefore been not only useless but harmful. Official recommendations in several countries have been changed. The researchers stress that babies at high risk should first be examined by a doctor, and that whole nuts are dangerous for small children because they can choke on them.",
+      "keyPoints": [
+        {
+          "text": "Topic: preventing peanut allergies",
+          "match": [
+            "allerg",
+            "peanut|nut|food"
+          ]
+        },
+        {
+          "text": "The old advice was to avoid peanuts",
+          "match": [
+            "avoid|old advice|advised|keep away|earlier advice"
+          ]
+        },
+        {
+          "text": "A study showed early contact reduces the allergy by about 80%",
+          "match": [
+            "early|study|80|eighty|small amounts|less"
+          ]
+        },
+        {
+          "text": "Recommendations changed, but a doctor should be asked",
+          "match": [
+            "recommend|advice|doctor|official|medical"
+          ]
+        }
+      ],
+      "model": "Contrary to the old advice to avoid peanuts, a large study has shown that giving babies small amounts early greatly reduces the risk of an allergy, so official recommendations have changed, although babies at high risk should see a doctor first."
+    },
+    {
+      "id": "swt-035",
+      "title": "The trouble with measuring schools",
+      "passage": "Parents want to know which school is the best, and newspapers are happy to publish lists based on examination results. At first sight, this seems fair. A closer look shows that such lists mainly measure the pupils and not the school. Children from wealthy, educated families tend to do well wherever they go, so a school in a rich district may come first without teaching particularly well.\n\nSome countries have tried to correct this by measuring progress. They compare what a child knew on the first day with what he or she knows at the end. On these lists, some modest schools in poor areas suddenly rise to the top. The figures vary from year to year, though, especially in small schools, and not everything that matters can be tested.\n\nThere is another danger. When results decide a school's reputation, teachers are tempted to concentrate on the test and to neglect music, sport or curiosity. Experts suggest that parents should use lists as one source of information among several, and that a visit during a normal school day often reveals more.",
+      "keyPoints": [
+        {
+          "text": "Topic: ranking schools by exam results",
+          "match": [
+            "school",
+            "list|rank|result|measur"
+          ]
+        },
+        {
+          "text": "Results reflect family background more than teaching",
+          "match": [
+            "famil|background|wealth|rich|pupils"
+          ]
+        },
+        {
+          "text": "Measuring progress is fairer but imperfect",
+          "match": [
+            "progress"
+          ]
+        },
+        {
+          "text": "Focus on tests narrows teaching; parents should visit",
+          "match": [
+            "visit|one source|narrow|neglect|caution|several"
+          ]
+        }
+      ],
+      "model": "Lists of schools based on exam results mainly reflect pupils' family background, and although measuring progress is fairer, it has limits and may narrow teaching, so parents should use lists cautiously and visit schools themselves."
+    },
+    {
+      "id": "swt-036",
+      "title": "Houses from printers",
+      "passage": "A printer that produces houses sounds like science fiction, but hundreds of them have already been built. A computer-controlled arm moves along rails and places one layer of special concrete on top of another until the walls are finished, which may take less than two days. No moulds are needed, curved walls cost no more than straight ones, and there is little waste.\n\nSupporters hope that the technology will help to solve the shortage of affordable homes, particularly after disasters. Whole streets have been printed in Mexico and Texas. Critics point out that the walls account for only a small part of the cost of a house. Windows, pipes, cables and the roof still have to be installed by hand, and the land is often the most expensive item of all. Besides, the concrete usually contains a high proportion of cement, which is bad for the climate.\n\nEngineers are working on mixtures with clay and recycled materials. For the time being, printing will probably be used where skilled workers are hard to find and speed is essential, and it will not replace traditional building in general.",
+      "keyPoints": [
+        {
+          "text": "Topic: printing houses",
+          "match": [
+            "print",
+            "house|home|building"
+          ]
+        },
+        {
+          "text": "It is fast, flexible and produces little waste",
+          "match": [
+            "fast|quick|speed|waste|cheap|flexib"
+          ]
+        },
+        {
+          "text": "Limits: walls are a small part of the cost, and cement harms the climate",
+          "match": [
+            "cost|wall|cement|climate|land|small part"
+          ]
+        },
+        {
+          "text": "It will be useful in special cases but not replace normal building",
+          "match": [
+            "replace|traditional|special|shortage|disaster|workers"
+          ]
+        }
+      ],
+      "model": "Printing houses from concrete is fast and produces little waste, but since walls account for only a small part of the cost and cement harms the climate, the method will support traditional building in special situations without replacing it."
+    },
+    {
+      "id": "swt-037",
+      "title": "The wisdom of crowds",
+      "passage": "In 1906, the scientist Francis Galton visited a country fair where people could guess the weight of an ox. Almost eight hundred people took part. None of them gave the exact answer, but when Galton calculated the average of all the guesses, it was wrong by less than one per cent. It was closer than the estimate of any expert.\n\nThe result has been repeated many times, with jars of sweets, stock prices and even the position of a lost submarine. The explanation is that individual errors cancel each other out: some people guess too high, others too low. This works only if certain conditions are met. The group must be varied, and its members must judge independently. As soon as people hear what others think, their guesses move closer together, and they become more confident without becoming more accurate.\n\nThis has practical consequences. A company that wants good advice from its staff should collect opinions in writing before the meeting begins. If the boss speaks first, the wisdom of the crowd is lost.",
+      "keyPoints": [
+        {
+          "text": "Topic: the accuracy of group estimates",
+          "match": [
+            "group|crowd|average|many people",
+            "guess|estimat|judg|accura|wisdom"
+          ]
+        },
+        {
+          "text": "Galton's ox shows that the average is very close",
+          "match": [
+            "galton|average|ox|close|accura"
+          ]
+        },
+        {
+          "text": "Conditions: variety and independence",
+          "match": [
+            "independen|varie|divers|influence"
+          ]
+        },
+        {
+          "text": "Collect opinions before discussion",
+          "match": [
+            "before|writing|first|collect|separate"
+          ]
+        }
+      ],
+      "model": "The average of many guesses is often more accurate than an expert's, but only if the group is varied and its members judge independently, so organisations should collect opinions before people begin to influence each other."
+    },
+    {
+      "id": "swt-038",
+      "title": "Antarctica and its rules",
+      "passage": "Antarctica has no government, no permanent population and no army. It is the only continent that has never seen a war. This is the result of a treaty signed by twelve countries in 1959, at the height of the Cold War, and since joined by more than forty others. It reserves the continent for peaceful purposes and scientific research. Claims to its land were neither accepted nor rejected but simply frozen.\n\nCooperation has produced important discoveries, among them the hole in the ozone layer and ice cores that record the climate of the past eight hundred thousand years. A further agreement, which came into force in 1998, bans mining.\n\nThe system is under pressure, however. More than a hundred thousand tourists now visit each year, bringing seeds and microbes with them. Fishing for krill, the tiny animals on which whales and penguins depend, is growing. And as the ice melts, interest in what lies beneath it may return. Since all decisions require the agreement of every voting member, the treaty is hard to change, which is at once its strength and its weakness.",
+      "keyPoints": [
+        {
+          "text": "Topic: the Antarctic Treaty",
+          "match": [
+            "antarctic",
+            "treaty|agreement|rule"
+          ]
+        },
+        {
+          "text": "It reserves the continent for peace and research",
+          "match": [
+            "peace|research|scien"
+          ]
+        },
+        {
+          "text": "It has been successful: discoveries, ban on mining",
+          "match": [
+            "discover|mining|success|cooperat"
+          ]
+        },
+        {
+          "text": "Tourism, fishing and melting ice put it under pressure",
+          "match": [
+            "touris|fish|pressure|threat|ice"
+          ]
+        }
+      ],
+      "model": "Since 1959, an international treaty has successfully reserved Antarctica for peaceful research and later banned mining, but growing tourism, fishing and melting ice are putting pressure on rules that are difficult to change."
+    },
+    {
+      "id": "swt-039",
+      "title": "Music and the brain of the elderly",
+      "passage": "Learning an instrument is often regarded as something for children. Researchers in Japan and Germany have recently studied people over sixty who took piano lessons for the first time. After six months, their hearing in noisy surroundings had improved, and scans showed that certain areas of the brain had shrunk less than usual for their age. A comparison group that merely listened to music and learned about its history showed smaller effects.\n\nWhy should the piano be so demanding? A player has to read notes, move ten fingers independently, listen and correct mistakes, all at the same time. Few activities involve so many parts of the brain at once. In addition, the lessons were enjoyable, so that people continued to practise.\n\nThe scientists are careful not to promise too much. The groups were small, and nobody knows whether music can prevent dementia. Nor is the piano the only option. Dancing, learning a language or singing in a choir may have similar effects. The message is simply that the brain remains able to learn, and that it is never too late to begin something difficult.",
+      "keyPoints": [
+        {
+          "text": "Topic: older people learning an instrument",
+          "match": [
+            "older|elderly|over sixty|old",
+            "instrument|piano|music"
+          ]
+        },
+        {
+          "text": "Hearing improved and the brain shrank less",
+          "match": [
+            "hearing|brain"
+          ]
+        },
+        {
+          "text": "Playing involves many skills at once",
+          "match": [
+            "many|several|at once|same time|demanding|skills"
+          ]
+        },
+        {
+          "text": "Results are limited, but it is never too late to learn",
+          "match": [
+            "never too late|learn|small|caution|cautious|other activities|not proven"
+          ]
+        }
+      ],
+      "model": "Studies suggest that learning the piano after sixty improves hearing and slows changes in the brain because it demands many skills at once, and although the evidence is limited, it shows that people are never too old to learn."
+    },
+    {
+      "id": "swt-040",
+      "title": "Paying with data",
+      "passage": "Many of the services that we use every day, such as email, maps and video platforms, cost nothing. Their providers earn money by collecting information about us and by selling advertisements that match our interests. Users often accept this exchange without knowing what it involves. An average website shares data with dozens of companies whose names hardly anybody has heard.\n\nThe European Union introduced strict rules in 2018. Companies have to ask for permission, and people can demand to see or delete their data. The result has been a flood of windows asking for consent, which most users click away without reading. Critics conclude that individual consent is the wrong method, because nobody has the time to study hundreds of contracts.\n\nTwo alternatives are being discussed. Some experts want certain practices, such as following people from website to website, to be banned altogether. Others propose that users should be able to pay a small fee instead of giving their data. Opponents reply that privacy would then become a luxury for those who can afford it.",
+      "keyPoints": [
+        {
+          "text": "Topic: free online services paid for with personal data",
+          "match": [
+            "data|personal information",
+            "free|service|online"
+          ]
+        },
+        {
+          "text": "Companies earn money with advertising",
+          "match": [
+            "advertis|earn|sell|money"
+          ]
+        },
+        {
+          "text": "The consent required by law does not work well",
+          "match": [
+            "consent|permission|rules|law|click"
+          ]
+        },
+        {
+          "text": "Alternatives: bans or fees, each debated",
+          "match": [
+            "ban|fee|pay|alternative"
+          ]
+        }
+      ],
+      "model": "Free online services earn money from users' personal data, and since the consent required by European law protects people poorly, experts are discussing alternatives such as banning certain practices or allowing users to pay instead."
+    },
+    {
+      "id": "swt-041",
+      "title": "The long journey of a wooden chair",
+      "passage": "Furniture used to be made to last for generations. Today, a cheap wardrobe is often thrown away after five or ten years, partly because it cannot survive being moved to another flat. In the United States alone, about ten million tonnes of furniture are thrown away every year, and most of it ends up in the ground. Boards made from glued wood chips are difficult to recycle.\n\nManufacturers have begun to react. Some offer spare parts or buy back used products and sell them again. A few rent furniture to companies and students and repair it when it is returned. Designers are developing pieces that are held together by joints instead of glue, so that they can be taken apart as often as necessary.\n\nWhether these ideas will change the industry depends on prices. As long as a new table costs less than the repair of an old one, few people will choose the repair. Several governments are therefore considering lower taxes on repairs and a fee for products that cannot be recycled.",
+      "keyPoints": [
+        {
+          "text": "Topic: furniture waste",
+          "match": [
+            "furniture"
+          ]
+        },
+        {
+          "text": "Cheap furniture is soon thrown away and hard to recycle",
+          "match": [
+            "thrown|waste|recycl|cheap"
+          ]
+        },
+        {
+          "text": "Companies offer spare parts, buy-back, renting or better design",
+          "match": [
+            "spare|buy back|rent|repair|design|manufactur"
+          ]
+        },
+        {
+          "text": "Success depends on prices and taxes",
+          "match": [
+            "price|tax|cost|government|cheaper"
+          ]
+        }
+      ],
+      "model": "Cheap furniture that is soon thrown away and hard to recycle creates huge amounts of waste, and although manufacturers are beginning to offer spare parts, rentals and better designs, real change will depend on making repairs cheaper than new products."
+    },
+    {
+      "id": "swt-042",
+      "title": "Languages of the hands",
+      "passage": "Many people believe that sign language is the same all over the world, or that it is simply spoken language expressed with the hands. Both ideas are wrong. There are more than two hundred sign languages, each with its own vocabulary and grammar. British and American signers, whose hearing neighbours can talk to each other without difficulty, hardly understand one another, because American Sign Language developed from the French one.\n\nFor about a century, these languages were suppressed. In 1880, a congress of teachers in Milan decided that deaf children should learn to speak and read lips, and signing was forbidden in most schools. Many pupils left school with a poor education, as lip-reading gives access to only part of what is said.\n\nSince the 1960s, linguists have shown that signing is processed in the same areas of the brain as speech, and that children learn it in the same stages. More and more countries recognise it as an official language. Parents of deaf children are now usually advised to start using signs as early as possible, whether or not the child will also learn to speak.",
+      "keyPoints": [
+        {
+          "text": "Topic: sign languages",
+          "match": [
+            "sign"
+          ]
+        },
+        {
+          "text": "There are many, with their own grammar",
+          "match": [
+            "many|own|grammar|two hundred|different|full|real"
+          ]
+        },
+        {
+          "text": "They were forbidden in schools for a long time",
+          "match": [
+            "forbid|forbidden|suppress|ban|1880|school"
+          ]
+        },
+        {
+          "text": "Research has proved their value, and they are now recognised",
+          "match": [
+            "research|brain|recogni|official|linguist"
+          ]
+        }
+      ],
+      "model": "Sign languages are complete languages with their own grammar that differ between countries, and although they were forbidden in schools for about a century, research has proved their value, so they are now widely recognised and recommended for deaf children."
+    },
+    {
+      "id": "swt-043",
+      "title": "Night buses and the night economy",
+      "passage": "About a quarter of all employees in large cities work in the evening or at night. They clean offices, look after patients, load trucks and serve meals. Yet most cities are planned for the day. Public transport is reduced after midnight, canteens are closed, and streets that are safe at noon may feel threatening at two in the morning.\n\nAmsterdam was one of the first cities to appoint a so-called night mayor, whose task is to speak for everyone who lives or works at night. More than fifty cities have followed. The night mayors bring together club owners, residents and the police, and they have helped to solve old conflicts about noise. In Amsterdam, some clubs received permission to stay open around the clock, so that guests no longer left all at the same time. Complaints from neighbours fell by about a third.\n\nNightlife attracts most of the attention, but the less visible workers may profit more. London, for example, has used the results of a survey of night workers to improve its bus routes. A city that never sleeps, it seems, needs somebody who stays awake on its behalf.",
+      "keyPoints": [
+        {
+          "text": "Topic: cities at night",
+          "match": [
+            "night",
+            "cit"
+          ]
+        },
+        {
+          "text": "Many people work at night, but cities are planned for the day",
+          "match": [
+            "work|employee",
+            "day|planned|night"
+          ]
+        },
+        {
+          "text": "Night mayors help to solve conflicts",
+          "match": [
+            "mayor"
+          ]
+        },
+        {
+          "text": "Workers benefit too, e.g. from better buses",
+          "match": [
+            "bus|transport|worker|benefit|improv"
+          ]
+        }
+      ],
+      "model": "Although a quarter of employees in large cities work at night, cities are planned mainly for the day, so many have appointed night mayors, who have reduced conflicts about noise and can also improve conditions, such as transport, for night workers."
+    },
+    {
+      "id": "swt-044",
+      "title": "Counting the poor",
+      "passage": "For many years, a person was regarded as extremely poor if he or she lived on less than about two dollars a day. The figure is simple and allows comparisons between countries. By this measure, the share of people in extreme poverty has fallen from more than a third in 1990 to less than a tenth today, which is one of the greatest successes of our time.\n\nIncome, however, tells only part of the story. A family may earn three dollars a day and still have no clean water, no school nearby and no electricity. Researchers at Oxford therefore developed an index that looks at ten aspects of daily life, from food to the floor of the house. Countries with the same income can have very different results. Some have invested in schools and health, while others have not.\n\nThe index is more complicated, and it requires detailed surveys. Its advantage is that it shows governments exactly what people lack and where. Money measures how poor people are, one might say, while the index shows what could be done about it.",
+      "keyPoints": [
+        {
+          "text": "Topic: measuring poverty",
+          "match": [
+            "poverty|poor"
+          ]
+        },
+        {
+          "text": "Income is simple and shows great progress",
+          "match": [
+            "income|dollar|fallen|progress|simple|money"
+          ]
+        },
+        {
+          "text": "It ignores water, schools and health",
+          "match": [
+            "ignor|water|school|health|only part|other aspects|not show"
+          ]
+        },
+        {
+          "text": "A broader index shows governments what is needed",
+          "match": [
+            "index|govern|broader|lack|need"
+          ]
+        }
+      ],
+      "model": "Measuring poverty by income is simple and shows great progress, but because it ignores aspects such as water, schools and health, a broader index has been developed that shows governments what people lack."
+    },
+    {
+      "id": "swt-045",
+      "title": "A second life for batteries",
+      "passage": "The battery of an electric car has to be replaced when it has lost about twenty or thirty per cent of its capacity. For a car, it is then too weak. For other purposes, it may still serve for ten years or more. In a growing number of projects, old batteries are therefore connected in large containers, where they store solar energy during the day and release it in the evening. A football stadium in Amsterdam uses almost a hundred and fifty of them.\n\nThe idea saves raw materials, but it is not as simple as it sounds. Batteries from different cars are built in different ways, and each one has to be tested before it can be used. As new batteries become cheaper, the effort may no longer pay. Some experts argue that it would be better to recycle the old ones at once, because modern plants can recover more than ninety per cent of the valuable metals.\n\nBoth solutions will probably be needed. What matters most, engineers agree, is that batteries should be designed from the beginning so that they can be opened, tested and taken apart.",
+      "keyPoints": [
+        {
+          "text": "Topic: using old car batteries again",
+          "match": [
+            "batter"
+          ]
+        },
+        {
+          "text": "They are too weak for cars but can store solar energy",
+          "match": [
+            "store|solar|energy|weak|capacity"
+          ]
+        },
+        {
+          "text": "Problems: testing is difficult, new ones become cheaper",
+          "match": [
+            "test|cheap|effort|differen|cost"
+          ]
+        },
+        {
+          "text": "Recycling is an alternative; design matters most",
+          "match": [
+            "recycl|design"
+          ]
+        }
+      ],
+      "model": "Old batteries from electric cars can still store solar energy for years, but because testing them is difficult and new ones are becoming cheaper, recycling may also be necessary, and above all batteries should be designed so that they can easily be taken apart."
+    },
+    {
+      "id": "swt-046",
+      "title": "The meaning of street names",
+      "passage": "Street names help us to find our way, but they also tell us what a society considers important. A study of several European capitals found that more than ninety per cent of the streets named after people honoured men. Streets named after women were not only fewer but usually shorter and further from the centre.\n\nNames change when power changes. After revolutions, and after the end of communism in Eastern Europe, thousands of streets were renamed, sometimes for the fourth or fifth time. Today, many cities are debating whether streets should carry the names of slave traders or colonial generals. Supporters of renaming say that a street name is an honour and not a history lesson. Opponents fear that uncomfortable parts of the past will be forgotten, and residents complain about the cost of new documents.\n\nSome cities have found a compromise. They keep the old name but add a sign that explains who the person was and what he did. New streets, meanwhile, are named mainly after women, so that the balance changes gradually.",
+      "keyPoints": [
+        {
+          "text": "Topic: what street names show about society",
+          "match": [
+            "street",
+            "name"
+          ]
+        },
+        {
+          "text": "Most honour men",
+          "match": [
+            "men|women|male"
+          ]
+        },
+        {
+          "text": "Names change with political power, and renaming is debated",
+          "match": [
+            "chang|renam|power|debat|politic"
+          ]
+        },
+        {
+          "text": "Compromise: explanatory signs and new streets named after women",
+          "match": [
+            "sign|explain|compromise|new streets"
+          ]
+        }
+      ],
+      "model": "Street names reflect what a society values, since most honour men and many change with political power, and as renaming is controversial, some cities keep old names with explanatory signs while naming new streets after women."
+    },
+    {
+      "id": "swt-047",
+      "title": "Elephants and villages",
+      "passage": "In parts of Kenya and India, elephants destroy fields and sometimes kill people, and angry farmers kill elephants in return. Electric fences are expensive and often break. A more unusual solution is based on an observation that local people had known for a long time: elephants are afraid of bees, whose stings hurt the soft skin around their eyes and inside their trunks.\n\nThe biologist Lucy King therefore developed a fence made of beehives. They hang between wooden posts and are connected by a wire. When an elephant touches the wire, the hives begin to swing, and the bees come out. In tests, about eighty per cent of the elephants turned away. The farmers can sell the honey, and the bees pollinate their crops at the same time.\n\nThe method does not work everywhere. Bees need water and flowers, so the hives are often empty during a drought, which is exactly when hungry elephants come closest to the villages. It works best in combination with other measures, such as growing crops that elephants dislike. Its greatest merit may be that it turns a conflict into a source of income.",
+      "keyPoints": [
+        {
+          "text": "Topic: protecting fields from elephants with bees",
+          "match": [
+            "elephant",
+            "bee|hive"
+          ]
+        },
+        {
+          "text": "Conflict between farmers and elephants",
+          "match": [
+            "farmer|field|crop|conflict|village"
+          ]
+        },
+        {
+          "text": "Most elephants avoid the hives, and farmers earn money from honey",
+          "match": [
+            "honey|80|eighty|income|most|avoid|keep"
+          ]
+        },
+        {
+          "text": "It is less useful during a drought and needs other measures",
+          "match": [
+            "drought|combin|other measures|not everywhere|dry"
+          ]
+        }
+      ],
+      "model": "Fences made of beehives keep most elephants away from farmers' fields and provide income from honey, but since the hives are often empty during a drought, they work best in combination with other measures."
+    },
+    {
+      "id": "swt-048",
+      "title": "Doing nothing",
+      "passage": "In a well-known experiment, people were asked to sit alone in an empty room for up to fifteen minutes with nothing to do but think. Most of them found it unpleasant. Some even preferred to give themselves a mild electric shock, although they had earlier said that they would pay to avoid one.\n\nThe result is often quoted as proof that we have lost the ability to be alone with our thoughts. The truth may be more complicated. In later studies, participants who had been given a little guidance, for instance a list of pleasant topics, enjoyed the time much more. And people who were asked to predict how they would feel expected the experience to be worse than it turned out to be.\n\nDoing nothing seems to be a skill that can be learned. It may be worth the effort, because the mind uses quiet moments to connect ideas, to process feelings and to plan ahead. Those who fill every pause with a phone deprive themselves of these moments. A few minutes at the window, without any particular aim, would be a good beginning.",
+      "keyPoints": [
+        {
+          "text": "Topic: being alone with nothing to do",
+          "match": [
+            "nothing|alone|thought|quiet|idle"
+          ]
+        },
+        {
+          "text": "Many people find it unpleasant",
+          "match": [
+            "unpleasant|dislike|shock|uncomfortable|difficult"
+          ]
+        },
+        {
+          "text": "It becomes easier with guidance and is better than expected",
+          "match": [
+            "guidance|learn|skill|better|practi|expect"
+          ]
+        },
+        {
+          "text": "Quiet moments help the mind",
+          "match": [
+            "mind|idea|feeling|plan|connect"
+          ]
+        }
+      ],
+      "model": "Many people find it unpleasant to be alone with their thoughts, but doing nothing is a skill that can be learned, and it is worthwhile because quiet moments help the mind to connect ideas, process feelings and plan."
+    },
+    {
+      "id": "swt-049",
+      "title": "Fairness among animals",
+      "passage": "Two monkeys sit in neighbouring cages. Each of them gives a researcher a small stone and receives a piece of cucumber in return. Both are content. Then one of them is given a grape, which monkeys like much more. The other sees this, and when it is offered cucumber again, it throws the piece out of the cage.\n\nThe experiment, first published in 2003, became famous as evidence that animals have a sense of fairness. Similar reactions have been observed in dogs, crows and chimpanzees. Other scientists were not convinced. They suggested that the monkey was simply disappointed because it could see a grape and did not get it, whoever received it. Some later studies supported this more modest explanation, while others did not.\n\nThe debate is still open, but it has been useful in itself. It has forced researchers to ask what fairness actually means. Complaining when we receive less than others may be its simplest form. A far rarer step is to object when we receive more, and so far only human beings and, occasionally, chimpanzees have been seen to take it.",
+      "keyPoints": [
+        {
+          "text": "Topic: whether animals have a sense of fairness",
+          "match": [
+            "animal|monkey",
+            "fair"
+          ]
+        },
+        {
+          "text": "Experiment: a monkey refused cucumber when another got a grape",
+          "match": [
+            "cucumber|grape|refus|reject|experiment"
+          ]
+        },
+        {
+          "text": "Others explain it as disappointment",
+          "match": [
+            "disappoint|simpl|other scientists|other explanation|debate|doubt|disput"
+          ]
+        },
+        {
+          "text": "Objecting to receiving more is almost only human",
+          "match": [
+            "more",
+            "human|rare|only"
+          ]
+        }
+      ],
+      "model": "Monkeys that refuse a poor reward when others receive a better one seem to have a sense of fairness, although some scientists explain this as disappointment, and objecting to receiving more than others is almost only seen in human beings."
+    },
+    {
+      "id": "swt-050",
+      "title": "Looking slowly at art",
+      "passage": "Visitors to large museums spend an average of less than thirty seconds in front of each work of art, and part of that time goes into reading the label or taking a photograph. Many people leave with sore feet and the vague feeling that they have seen everything and nothing. Researchers speak of museum fatigue, a term that is more than a hundred years old.\n\nSome museums now encourage the opposite. On Slow Art Day, which is held every April in more than a hundred cities, visitors look at only five works, for ten minutes each, and discuss them afterwards. In studies, people who looked for longer not only noticed more details but also remembered the pictures better and enjoyed them more. Doctors in training have been sent to galleries for similar exercises, and they became better at noticing symptoms in their patients.\n\nIt is not necessary to wait for a special day. Guides advise visitors to choose a single room, to walk around it once and then to sit down in front of whatever attracts them. The rest of the museum will still be there next time.",
+      "keyPoints": [
+        {
+          "text": "Topic: looking at art slowly",
+          "match": [
+            "art|museum|picture|painting",
+            "slow|long|few"
+          ]
+        },
+        {
+          "text": "Most visitors look only briefly",
+          "match": [
+            "brief|thirty seconds|short|quick|seconds"
+          ]
+        },
+        {
+          "text": "Looking longer improves memory, enjoyment and observation",
+          "match": [
+            "remember|enjoy|notice|detail|memory"
+          ]
+        },
+        {
+          "text": "Advice: choose only a few works",
+          "match": [
+            "few|single|one room|choose|five"
+          ]
+        }
+      ],
+      "model": "Most museum visitors look at each work for only a few seconds and leave exhausted, whereas those who choose a few works and look at them for longer notice more details, remember them better and enjoy the visit more."
     }
   ]
 }

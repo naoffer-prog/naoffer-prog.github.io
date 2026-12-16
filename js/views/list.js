@@ -6,6 +6,8 @@ import { loadItems } from '../content.js';
 import { getAttempts, summarize } from '../store.js';
 import { percent } from '../scoring.js';
 import { itemTitle, difficulties, bookmarks, toggleBookmark, bookmarkIcon } from '../item-meta.js';
+import { lockIcon } from '../mocks.js';
+import { myPractice, canPractise, practiceNote, practiceLockCard } from '../practice-access.js';
 import notFound from './not-found.js';
 
 export function timing(type) {
@@ -21,7 +23,8 @@ const blank = () => ({ q: '', status: 'all', level: 'all', marked: false, order:
 export default async function list(main, ctx, typeId) {
   const type = getType(typeId);
   if (!type) return notFound(main);
-  const [items, attempts] = await Promise.all([loadItems(type.id), getAttempts().catch(() => [])]);
+  const [items, attempts, access] = await Promise.all([loadItems(type.id), getAttempts().catch(() => []), myPractice()]);
+  const lockCard = access.reached ? await practiceLockCard(access) : '';
   if (!ctx.alive) return;
   const { byItem } = summarize(attempts);
   const tries = new Map();
@@ -40,7 +43,7 @@ export default async function list(main, ctx, typeId) {
           <span class="badge">${zone?.name}</span>${type.isNew ? html` <span class="badge new">New in 2025</span>` : ''}
           <h1>${type.name}</h1>
         </div>
-        ${items.length ? html`<a class="btn primary" href="#/practice/${type.id}/${firstOpen + 1}">${byItem.size ? 'Continue practising' : 'Start practising'}</a>` : ''}
+        ${items.length && !access.reached ? html`<a class="btn primary" href="#/practice/${type.id}/${firstOpen + 1}">${byItem.size ? 'Continue practising' : 'Start practising'}</a>` : ''}
       </div>
       <details class="tips about-type">
         <summary>About this question type</summary>
@@ -49,6 +52,7 @@ export default async function list(main, ctx, typeId) {
         <p class="small"><strong>Counts towards:</strong> ${skillList(type)} · <strong>In the real test:</strong> ${type.inTest} questions · <strong>Time:</strong> ${timing(type)}</p>
       </details>
 
+      ${lockCard}
       <form class="filter-bar" id="filters" role="search" aria-label="Filter questions">
         <input type="search" name="q" placeholder="Search by title" value="${f.q}" aria-label="Search by title">
         <label>Status
@@ -87,20 +91,23 @@ export default async function list(main, ctx, typeId) {
       && (!f.marked || marked.has(it.id)));
     if (f.order === 'last') rows.reverse();
     mount(box, html`
-      <p class="small muted" aria-live="polite">Showing ${rows.length} of ${items.length} questions</p>
+      <p class="small muted" aria-live="polite">Showing ${rows.length} of ${items.length} questions${access.unlimited ? '' : html` · ${practiceNote(access)}`}</p>
       ${rows.length ? html`<div class="card table-card"><div class="table-wrap"><table class="data q-table">
         <thead><tr><th class="num">#</th><th>Title</th><th>Difficulty</th><th>Your best</th><th class="center">Bookmark</th><th></th></tr></thead>
         <tbody>${rows.map(({ it, i }) => {
           const best = byItem.get(it.id);
           const lv = level.get(it.id);
           const on = marked.has(it.id);
+          const open = canPractise(access, it.id);
           return html`<tr>
             <td class="num">${i + 1}</td>
             <td><a href="#/practice/${type.id}/${i + 1}">${itemTitle(it, i)}</a></td>
             <td><span class="level level-${lv.toLowerCase()}">${lv}</span></td>
             <td>${best ? html`<span class="ok-text">${percent(best.score, best.max)}%</span> <span class="small muted">· ${tries.get(it.id)}×</span>` : html`<span class="muted small">Not practised</span>`}</td>
             <td class="center"><button type="button" class="bm-btn ${on ? 'on' : ''}" data-mark="${it.id}" aria-pressed="${on}" aria-label="Bookmark ${itemTitle(it, i)}">${raw(bookmarkIcon(on))}</button></td>
-            <td class="right"><a class="btn small" href="#/practice/${type.id}/${i + 1}">${best ? 'Practise again' : 'Practise'}</a></td>
+            <td class="right">${open
+              ? html`<a class="btn small" href="#/practice/${type.id}/${i + 1}">${best ? 'Practise again' : 'Practise'}</a>`
+              : html`<a class="mi-locked" href="#/practice/${type.id}/${i + 1}" aria-label="${itemTitle(it, i)} is locked: how to unlock">${lockIcon} Locked</a>`}</td>
           </tr>`;
         })}</tbody>
       </table></div></div>` : html`<div class="card empty-list"><p>No questions match these filters.</p></div>`}

@@ -10,10 +10,12 @@
 // mock test pages say "coming soon" until accounts are switched on.
 
 import { TYPES, zoneOf } from './types.js';
-import { loadItems } from './content.js';
+import { loadItems, loadCounts } from './content.js';
 import { config, accountsEnabled } from './config.js';
 import { auth, rest } from './auth.js';
 import { html } from './ui.js';
+
+export const lockIcon = html`<svg class="lock-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 1 1 6 0v3H9z"/></svg>`;
 
 export const MOCK_KINDS = [
   { id: 'full', name: 'Full Mock Test', short: 'Full Mock', zones: ['speaking', 'writing', 'reading', 'listening'], note: 'All 22 question types in real-test order · about 45 minutes · needs a microphone' },
@@ -42,11 +44,8 @@ export const kindTypes = (kind) => TYPES.filter((t) => kind.zones.includes(zoneO
 
 /** Number of tests in each kind, e.g. { full: 10, reading: 10, ... }. */
 export async function mockCounts() {
-  const sizes = new Map();
-  await Promise.all(TYPES.map(async (t) => {
-    sizes.set(t.id, (await loadItems(t.id).catch(() => [])).length);
-  }));
-  return Object.fromEntries(MOCK_KINDS.map((k) => [k.id, Math.min(...kindTypes(k).map((t) => sizes.get(t.id) ?? 0))]));
+  const sizes = await loadCounts();
+  return Object.fromEntries(MOCK_KINDS.map((k) => [k.id, Math.min(...kindTypes(k).map((t) => sizes[t.id] ?? 0))]));
 }
 
 /** Questions in test n of a kind: question n of each type, in real-test order. */
@@ -113,8 +112,9 @@ export function clearLocalMockResults() {
 /**
  * A wa.me link that opens a chat with the site owner, with a message already
  * filled in so they can find the student on the admin page. Null when no
- * WhatsApp number is set. purpose: 'unlock' (ask for mock tests), 'help', or
- * 'reset' (forgotten password).
+ * WhatsApp number is set. purpose: 'unlock' (ask for mock tests), 'practice'
+ * (ask for more practice questions), 'start' (both, right after signing up),
+ * 'help', or 'reset' (forgotten password).
  */
 export function whatsappLink(user = auth.user, profile = auth.profile, purpose = 'unlock') {
   const number = String(config.whatsappNumber ?? '').replace(/\D/g, '');
@@ -122,10 +122,12 @@ export function whatsappLink(user = auth.user, profile = auth.profile, purpose =
   const name = profile?.full_name || user?.name || '';
   const lines = [{
     help: `Hi! I have a question about ${config.siteName}.`,
+    start: `Hi! I’ve signed up on ${config.siteName}. Please unlock free practising and my mock tests.`,
+    practice: `Hi! Please unlock free practising for me on ${config.siteName}.`,
     reset: `Hi! I’ve forgotten my ${config.siteName} password. Please set a new one for me.`,
   }[purpose] ?? `Hi! I’ve signed up on ${config.siteName}. Please unlock my mock tests.`];
   if (name) lines.push(`Name: ${name}`);
-  if (user?.email) lines.push(`Email: ${user.email}`);
+  if (user?.email) lines.push(`${user.provider === 'google' ? 'Google sign-up mail ID' : ['practice', 'start'].includes(purpose) ? 'Sign-up mail ID' : 'Email'}: ${user.email}`);
   return `https://wa.me/${number}?text=${encodeURIComponent(lines.join('\n'))}`;
 }
 
@@ -145,12 +147,14 @@ export function whatsappChat(phone, label) {
   return html`<a class="btn whatsapp" href="https://wa.me/${number}" target="_blank" rel="noopener noreferrer">${chatIcon}<span>${label}</span></a>`;
 }
 
-/** How a student gets their mock tests unlocked. */
-export function unlockSteps() {
+/** How a student gets their mock tests (or practice, or both) unlocked. */
+export function unlockSteps(purpose = 'unlock') {
   const wa = Boolean(whatsappLink());
+  const what = { practice: 'the rest of the practice questions', start: 'all practice questions and your mock tests' }[purpose] ?? 'your mock tests';
+  const page = purpose === 'unlock' ? html`<a href="#/mock">Mock tests</a>` : html`<a href="#/practice">Practice Material</a>`;
   return html`<ol class="steps-list">
     <li>${wa ? 'Tap the button below. WhatsApp opens with a message that has your name and email already filled in.' : 'Contact your teacher or the site team and give them the email you signed up with.'}</li>
-    <li>${wa ? 'Send the message. We’ll unlock your mock tests, usually within a day.' : 'Ask them to unlock your mock tests.'}</li>
-    <li>Come back to <a href="#/mock">Mock tests</a> and start.</li>
+    <li>${wa ? `Send the message. We’ll unlock ${what}, usually within a day.` : `Ask them to unlock ${what}.`}</li>
+    <li>Come back to ${page} and start.</li>
   </ol>`;
 }

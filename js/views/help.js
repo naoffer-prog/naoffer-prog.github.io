@@ -3,13 +3,17 @@
 import { html, mount } from '../ui.js';
 import { config, accountsEnabled } from '../config.js';
 import { whatsappButton, mocksLocked, mocksComingSoon } from '../mocks.js';
+import { practiceLimit, practiceButtonLabel } from '../practice-access.js';
 
 export default function help(main) {
+  const limit = practiceLimit();
   const faqs = [
+    limit && ['How do I unlock more practice questions?', html`You can do any ${limit} different questions straight away, and repeat them as often as you like. To unlock the rest for free, send us the mail ID you signed up with on WhatsApp: use the “${practiceButtonLabel()}” button on the <a href="#/practice">Practice Material</a> page. We usually unlock it within a day.`],
     mocksLocked() && ['How do I unlock mock tests?', html`Message us on WhatsApp from the <a href="#/mock">Mock Tests</a> page (or the button below). The message already has your name and email in it. We unlock your tests, usually within a day, and they appear on the Mock Tests page.`],
     ['Is it really free?', mocksComingSoon()
       ? 'Yes. Every practice question and template is free, and the mock tests will be too when they arrive. There are no paid plans.'
-      : 'Yes. Every practice question, template and mock test is free. There are no paid plans.'],
+      : limit || mocksLocked() ? 'Yes. There are no paid plans. Message us on WhatsApp and we unlock the questions and mock tests for you, at no cost.'
+        : 'Yes. Every practice question, template and mock test is free. There are no paid plans.'],
     ['How are my answers scored?', html`Reading and listening answers are marked instantly with PTE’s rules, including partial credit and minus marks where the real test uses them. Speaking and writing get a practice estimate from what can be measured in the browser: content, length, form and fluency. Each question type’s page explains its scoring.`],
     ['How does the 10–90 estimate work?', 'It turns your average score in the question types that feed each skill into a number on the 10–90 scale. Pearson doesn’t publish its own conversion, so use it as a guide to your progress, not a prediction of your test result.'],
     ['My microphone isn’t working', html`Open <a href="#/mic">Microphone Check</a>. Allow the microphone when your browser asks. If you said no by mistake, click the padlock or settings icon in the address bar and allow the microphone for this site. Chrome or Edge on a computer works best for speaking questions.`],

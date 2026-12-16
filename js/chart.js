@@ -16,9 +16,12 @@ function niceMax(v) {
 
 const fmt = (v) => (Math.abs(v) >= 10000 ? `${Math.round(v / 1000)}K` : Number.isInteger(v) ? v.toLocaleString() : v.toFixed(1));
 
-function legend(series, y) {
+// Short units ("%", "mm") sit next to the top number; longer ones get their own label above the axis.
+const longUnit = (unit) => (unit && unit.length > 3 ? unit : '');
+
+function legend(series, y, unit) {
   if (series.length < 2) return '';
-  let x = 56;
+  let x = Math.max(56, longUnit(unit).length * 7 + 32);
   return series.map((s, i) => {
     const out = html`<g transform="translate(${x},${y})"><rect class="cat-${i + 1}" width="12" height="12" rx="3"></rect><text class="ch-label" x="18" y="10">${s.name}</text></g>`;
     x += 34 + s.name.length * 7.5;
@@ -32,7 +35,8 @@ function axes(max, unit, top, bottom, left, right) {
     const v = (max / ticks) * i;
     const y = bottom - ((bottom - top) * i) / ticks;
     return html`<line class="${i === 0 ? 'ch-base' : 'ch-grid'}" x1="${left}" x2="${right}" y1="${y}" y2="${y}"></line>
-      <text class="ch-tick" x="${left - 8}" y="${y + 4}" text-anchor="end">${fmt(v)}${i === ticks && unit ? ` ${unit}` : ''}</text>`;
+      <text class="ch-tick" x="${left - 8}" y="${y + 4}" text-anchor="end">${fmt(v)}${i === ticks && unit && !longUnit(unit) ? ` ${unit}` : ''}</text>
+      ${i === ticks && longUnit(unit) ? html`<text class="ch-tick" x="12" y="${top - 14}">${unit}</text>` : ''}`;
   });
 }
 
@@ -56,11 +60,12 @@ function bar(c) {
       return html`<path class="cat-${si + 1}" d="${d}"><title>${cat}${c.series.length > 1 ? `, ${s.name}` : ''}: ${fmt(v)}${c.unit ? ` ${c.unit}` : ''}</title></path>`;
     })}<text class="ch-tick" x="${left + ci * band + band / 2}" y="${bottom + 20}" text-anchor="middle">${cat}</text>`;
   });
-  return html`${axes(max, c.unit, top, bottom, left, right)}${marks}${legend(c.series, 40)}`;
+  return html`${axes(max, c.unit, top, bottom, left, right)}${marks}${legend(c.series, 40, c.unit)}`;
 }
 
 function line(c) {
-  const [left, right, top, bottom] = [64, W - 90, 64, H - 48];
+  const longest = c.series.length > 1 ? Math.max(...c.series.map((s) => s.name.length)) : 0;
+  const [left, right, top, bottom] = [64, W - Math.max(90, longest * 7.5 + 18), 64, H - 48];
   const max = c.yMax ?? niceMax(Math.max(...c.series.flatMap((s) => s.values)));
   const step = (right - left) / Math.max(1, c.categories.length - 1);
   const px = (i) => left + i * step;
@@ -73,7 +78,7 @@ function line(c) {
       ${c.series.length > 1 ? html`<text class="ch-label" x="${px(lastI) + 10}" y="${py(s.values[lastI]) + 4}">${s.name}</text>` : ''}`;
   });
   const cats = c.categories.map((cat, i) => html`<text class="ch-tick" x="${px(i)}" y="${bottom + 20}" text-anchor="middle">${cat}</text>`);
-  return html`${axes(max, c.unit, top, bottom, left, right)}${lines}${cats}${legend(c.series, 40)}`;
+  return html`${axes(max, c.unit, top, bottom, left, right)}${lines}${cats}${legend(c.series, 40, c.unit)}`;
 }
 
 function pie(c) {

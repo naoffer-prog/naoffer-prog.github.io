@@ -4,6 +4,7 @@ import { html, mount, meter } from '../ui.js';
 import { TYPES, ZONES, zoneOf } from '../types.js';
 import { loadCounts } from '../content.js';
 import { getAttempts, summarize } from '../store.js';
+import { myPractice, practiceNote, practiceLockCard } from '../practice-access.js';
 
 const stroke = (body) => html`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
 export const ZONE_ICONS = {
@@ -14,7 +15,8 @@ export const ZONE_ICONS = {
 };
 
 export default async function material(main, ctx) {
-  const [attempts, counts] = await Promise.all([getAttempts().catch(() => []), loadCounts()]);
+  const [attempts, counts, access] = await Promise.all([getAttempts().catch(() => []), loadCounts(), myPractice()]);
+  const lockCard = access.reached ? await practiceLockCard(access) : '';
   if (!ctx.alive) return;
   const { byType } = summarize(attempts);
 
@@ -32,6 +34,7 @@ export default async function material(main, ctx) {
   mount(main, html`<div class="wrap">
     <h1>Practice Material</h1>
     <p class="instructions">Choose a question type. Each one has the real-test timings, tips, the scoring rules and model answers.</p>
+    ${lockCard || (access.unlimited ? '' : html`<p class="free-line">${practiceNote(access)} <span class="small muted">Try any ${access.limit} questions, of any type. After that, message us on WhatsApp and we’ll unlock the rest for free.</span></p>`)}
     ${ZONES.map((z) => {
       const types = TYPES.filter((t) => zoneOf(t) === z.id);
       const total = types.reduce((s, t) => s + (counts[t.id] ?? 0), 0);

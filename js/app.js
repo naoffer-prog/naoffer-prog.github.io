@@ -37,7 +37,7 @@ const routes = [
   { re: /^\/daily\/?$/, view: daily, title: 'Daily Feedback', nav: '/daily' },
   { re: /^\/mic\/?$/, view: mic, title: 'Microphone Check', nav: '/mic', open: true },
   { re: /^\/help\/?$/, view: help, title: 'Need Help', nav: '/help', open: true, setup: true },
-  { re: /^\/access\/?$/, view: access, title: 'Unlock mock tests', nav: '/mock' },
+  { re: /^\/access\/?$/, view: access, title: 'Unlock access', nav: '/mock' },
   { re: /^\/login\/?$/, view: (m, c) => login(m, c, 'login'), title: 'Sign in', nav: '', open: true, setup: true },
   { re: /^\/signup\/?$/, view: (m, c) => login(m, c, 'signup'), title: 'Create account', nav: '', open: true, setup: true },
   { re: /^\/forgot\/?$/, view: (m, c) => login(m, c, 'forgot'), title: 'Reset password', nav: '', open: true, setup: true },

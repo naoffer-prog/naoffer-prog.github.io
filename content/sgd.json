@@ -38,11 +38,37 @@
         }
       ],
       "keyPoints": [
-        {"text": "Topic: whether the library should open 24 hours", "match": ["library", "24|twenty four|twenty-four|all night|overnight|open"]},
-        {"text": "Maya: students who work part-time need to study at night", "match": ["work|job|part time|part-time"]},
-        {"text": "Daniel: all-night opening is expensive (staff, security, heating)", "match": ["cost|expens|money|staff|security"]},
-        {"text": "Priya: concerns about health and sleep", "match": ["health|wellbeing|well-being|sleep|pressure"]},
-        {"text": "Outcome: compromise of one floor open during exams, midnight otherwise", "match": ["compromise|one floor|midnight|agree"]}
+        {
+          "text": "Topic: whether the library should open 24 hours",
+          "match": [
+            "library",
+            "24|twenty four|twenty-four|all night|overnight|open"
+          ]
+        },
+        {
+          "text": "Maya: students who work part-time need to study at night",
+          "match": [
+            "work|job|part time|part-time"
+          ]
+        },
+        {
+          "text": "Daniel: all-night opening is expensive (staff, security, heating)",
+          "match": [
+            "cost|expens|money|staff|security"
+          ]
+        },
+        {
+          "text": "Priya: concerns about health and sleep",
+          "match": [
+            "health|wellbeing|well-being|sleep|pressure"
+          ]
+        },
+        {
+          "text": "Outcome: compromise of one floor open during exams, midnight otherwise",
+          "match": [
+            "compromise|one floor|midnight|agree"
+          ]
+        }
       ],
       "model": "The speakers discussed whether the university library should open twenty-four hours. Maya supported the idea because many students work part-time and can only study at night. Daniel argued that all-night opening is expensive because of security and other staff, and preferred longer evening hours. Priya was concerned about students' health and sleep. They reached a compromise: one floor would stay open all night during exams, and the library would open until midnight for the rest of the year, with reminders about the importance of sleep."
     },
@@ -82,11 +108,37 @@
         }
       ],
       "keyPoints": [
-        {"text": "Topic: putting lectures online", "match": ["lecture", "online|record"]},
-        {"text": "Tom: recordings give flexibility (pause, rewind, own time)", "match": ["flexib|pause|rewind|own time|own pace|suit"]},
-        {"text": "Aisha: attendance fell; first-years need routine and contact", "match": ["attendance|routine|campus|social|meet"]},
-        {"text": "Ken: students with disabilities or long commutes depend on recordings", "match": ["disab|commut|access|distance"]},
-        {"text": "Outcome: keep recordings, make live sessions interactive", "match": ["interactive|discussion|activit|redesign|agree"]}
+        {
+          "text": "Topic: putting lectures online",
+          "match": [
+            "lecture",
+            "online|record"
+          ]
+        },
+        {
+          "text": "Tom: recordings give flexibility (pause, rewind, own time)",
+          "match": [
+            "flexib|pause|rewind|own time|own pace|suit"
+          ]
+        },
+        {
+          "text": "Aisha: attendance fell; first-years need routine and contact",
+          "match": [
+            "attendance|routine|campus|social|meet"
+          ]
+        },
+        {
+          "text": "Ken: students with disabilities or long commutes depend on recordings",
+          "match": [
+            "disab|commut|access|distance"
+          ]
+        },
+        {
+          "text": "Outcome: keep recordings, make live sessions interactive",
+          "match": [
+            "interactive|discussion|activit|redesign|agree"
+          ]
+        }
       ],
       "model": "The group discussed recording first-year lectures. Tom said recordings give students flexibility to pause, rewind and study at their own pace. Aisha agreed but noted that attendance fell by almost half, and first-year students need the routine and social contact of campus. Ken said recordings are essential for students with disabilities or long commutes. They all agreed to keep the recordings but make live sessions interactive, so that recordings become a revision tool rather than a replacement."
     },
@@ -109,20 +161,54 @@
           "accent": "en-AU",
           "text": "What about peer assessment? Each member could rate the others' contributions, and that could adjust the final mark."
         },
-        {"speaker": "Aisha", "accent": "en-GB", "text": "That sounds fairer, although people might not want to give their friends low ratings."},
+        {
+          "speaker": "Aisha",
+          "accent": "en-GB",
+          "text": "That sounds fairer, although people might not want to give their friends low ratings."
+        },
         {
           "speaker": "Tom",
           "accent": "en-US",
           "text": "Maybe the ratings could be anonymous and checked by the tutor, along with the group's meeting notes."
         },
-        {"speaker": "Mei", "accent": "en-AU", "text": "So a shared group mark, adjusted by anonymous peer ratings. I think we all agree on that."}
+        {
+          "speaker": "Mei",
+          "accent": "en-AU",
+          "text": "So a shared group mark, adjusted by anonymous peer ratings. I think we all agree on that."
+        }
       ],
       "keyPoints": [
-        {"text": "Topic: how group projects should be marked", "match": ["group|team", "mark|grade|assess"]},
-        {"text": "Aisha: individual marks, because some people do most of the work", "match": ["individual"]},
-        {"text": "Tom: teamwork is part of what is assessed", "match": ["teamwork|cooperat|working as a team|work together"]},
-        {"text": "Mei: peer assessment to adjust marks", "match": ["peer|rating"]},
-        {"text": "Agreement: a shared mark adjusted by anonymous peer ratings", "match": ["anonymous|agree|compromise|adjust"]}
+        {
+          "text": "Topic: how group projects should be marked",
+          "match": [
+            "group|team",
+            "mark|grade|assess"
+          ]
+        },
+        {
+          "text": "Aisha: individual marks, because some people do most of the work",
+          "match": [
+            "individual"
+          ]
+        },
+        {
+          "text": "Tom: teamwork is part of what is assessed",
+          "match": [
+            "teamwork|cooperat|working as a team|work together"
+          ]
+        },
+        {
+          "text": "Mei: peer assessment to adjust marks",
+          "match": [
+            "peer|rating"
+          ]
+        },
+        {
+          "text": "Agreement: a shared mark adjusted by anonymous peer ratings",
+          "match": [
+            "anonymous|agree|compromise|adjust"
+          ]
+        }
       ],
       "model": "The students discussed how group projects should be marked. Aisha argued for individual marks because some members do most of the work. Tom felt that teamwork is part of what is assessed, so individual marks might reduce cooperation. Mei suggested peer assessment to adjust marks, and although Aisha worried about rating friends, Tom proposed anonymous ratings checked by the tutor. They agreed on a shared mark adjusted by anonymous peer ratings."
     },
@@ -162,11 +248,37 @@
         }
       ],
       "keyPoints": [
-        {"text": "Topic: whether to ban phones in schools", "match": ["phone|mobile", "ban|school"]},
-        {"text": "Raj: phones distract students; bans may help concentration", "match": ["distract|concentrat|notification"]},
-        {"text": "Laura: phones can be learning tools", "match": ["learning|tool|apps"]},
-        {"text": "Ben: safety, and parents contacting children", "match": ["safety|safe|parent"]},
-        {"text": "Outcome: stricter for younger students, more freedom for older ones", "match": ["younger|older|freedom|compromise"]}
+        {
+          "text": "Topic: whether to ban phones in schools",
+          "match": [
+            "phone|mobile",
+            "ban|school"
+          ]
+        },
+        {
+          "text": "Raj: phones distract students; bans may help concentration",
+          "match": [
+            "distract|concentrat|notification"
+          ]
+        },
+        {
+          "text": "Laura: phones can be learning tools",
+          "match": [
+            "learning|tool|apps"
+          ]
+        },
+        {
+          "text": "Ben: safety, and parents contacting children",
+          "match": [
+            "safety|safe|parent"
+          ]
+        },
+        {
+          "text": "Outcome: stricter for younger students, more freedom for older ones",
+          "match": [
+            "younger|older|freedom|compromise"
+          ]
+        }
       ],
       "model": "The speakers discussed whether phones should be banned in schools. Raj supported a ban because notifications distract students and bans can improve concentration. Laura argued that phones are useful learning tools, while Ben raised safety, as parents want to contact their children. Raj suggested students could hand in their phones during the day. They moved towards a compromise: stricter rules for younger students, more freedom for older ones, and phones allowed for specific activities."
     },
@@ -206,11 +318,37 @@
         }
       ],
       "keyPoints": [
-        {"text": "Topic: a proposal for meat-free days in the cafeteria", "match": ["meat", "cafeteria|canteen|day"]},
-        {"text": "Hannah: supports it to reduce carbon emissions", "match": ["carbon|environment|emission|footprint|climate"]},
-        {"text": "Carlos: students should have a choice", "match": ["choice|choose|decide|freedom"]},
-        {"text": "Nisha: make vegetarian food tastier and cheaper", "match": ["tast|cheap"]},
-        {"text": "Outcome: vegetarian by default, meat on request, carbon labels", "match": ["default|on request|label"]}
+        {
+          "text": "Topic: a proposal for meat-free days in the cafeteria",
+          "match": [
+            "meat",
+            "cafeteria|canteen|day"
+          ]
+        },
+        {
+          "text": "Hannah: supports it to reduce carbon emissions",
+          "match": [
+            "carbon|environment|emission|footprint|climate"
+          ]
+        },
+        {
+          "text": "Carlos: students should have a choice",
+          "match": [
+            "choice|choose|decide|freedom"
+          ]
+        },
+        {
+          "text": "Nisha: make vegetarian food tastier and cheaper",
+          "match": [
+            "tast|cheap"
+          ]
+        },
+        {
+          "text": "Outcome: vegetarian by default, meat on request, carbon labels",
+          "match": [
+            "default|on request|label"
+          ]
+        }
       ],
       "model": "The speakers discussed a proposal to make the university cafeteria meat-free two days a week. Hannah supported it to reduce carbon emissions. Carlos agreed with the goal but felt students should have a choice, and Nisha suggested making vegetarian options tastier and cheaper instead. Since defaults influence choices, Carlos proposed making vegetarian meals the default on those days with meat available on request, and Nisha added carbon labels on the menu."
     },
@@ -250,11 +388,37 @@
         }
       ],
       "keyPoints": [
-        {"text": "Topic: exams versus coursework", "match": ["exam", "coursework|course work"]},
-        {"text": "Oliver: exams are fair and the same for everyone", "match": ["fair|same"]},
-        {"text": "Fatima: coursework shows ability over time, closer to real work", "match": ["over time|pressure|real work|one day"]},
-        {"text": "Jake: coursework is harder to check for cheating", "match": ["cheat|plagiar"]},
-        {"text": "Outcome: a mix of exams and coursework with checks", "match": ["mix|combination|both|balance"]}
+        {
+          "text": "Topic: exams versus coursework",
+          "match": [
+            "exam",
+            "coursework|course work"
+          ]
+        },
+        {
+          "text": "Oliver: exams are fair and the same for everyone",
+          "match": [
+            "fair|same"
+          ]
+        },
+        {
+          "text": "Fatima: coursework shows ability over time, closer to real work",
+          "match": [
+            "over time|pressure|real work|one day"
+          ]
+        },
+        {
+          "text": "Jake: coursework is harder to check for cheating",
+          "match": [
+            "cheat|plagiar"
+          ]
+        },
+        {
+          "text": "Outcome: a mix of exams and coursework with checks",
+          "match": [
+            "mix|combination|both|balance"
+          ]
+        }
       ],
       "model": "The students compared exams and coursework. Oliver felt exams are fairest because everyone faces the same conditions and no one else can do the work. Fatima argued that exams test performance under pressure on one day, while coursework shows ability over time and is closer to real work. Jake worried that coursework is harder to check for cheating with AI tools. They agreed on a mix: exams for core knowledge and coursework with checks such as presentations."
     },
@@ -282,7 +446,11 @@
           "accent": "en-GB",
           "text": "Pride is important, but the same money could build several sports centres in neighbourhoods where young people have nowhere to go."
         },
-        {"speaker": "Marcus", "accent": "en-US", "text": "Exactly. If the club wants a stadium, it should pay most of the cost itself."},
+        {
+          "speaker": "Marcus",
+          "accent": "en-US",
+          "text": "Exactly. If the club wants a stadium, it should pay most of the cost itself."
+        },
         {
           "speaker": "Leo",
           "accent": "en-AU",
@@ -290,11 +458,36 @@
         }
       ],
       "keyPoints": [
-        {"text": "Topic: public money for a new stadium", "match": ["stadium"]},
-        {"text": "Supporters claim jobs and tourism", "match": ["job|tourist|tourism"]},
-        {"text": "Marcus: economic benefits are usually smaller than promised", "match": ["smaller|exaggerat|overestimat|elsewhere|studies"]},
-        {"text": "Leo: local pride and community events", "match": ["pride|concert|communit"]},
-        {"text": "Outcome: the club pays most; the council contributes with conditions", "match": ["club|condition|contribut"]}
+        {
+          "text": "Topic: public money for a new stadium",
+          "match": [
+            "stadium"
+          ]
+        },
+        {
+          "text": "Supporters claim jobs and tourism",
+          "match": [
+            "job|tourist|tourism"
+          ]
+        },
+        {
+          "text": "Marcus: economic benefits are usually smaller than promised",
+          "match": [
+            "smaller|exaggerat|overestimat|elsewhere|studies"
+          ]
+        },
+        {
+          "text": "Leo: local pride and community events",
+          "match": [
+            "pride|concert|communit"
+          ]
+        },
+        {
+          "text": "Outcome: the club pays most; the council contributes with conditions",
+          "match": [
+            "club|condition|contribut"
+          ]
+        }
       ],
       "model": "The speakers discussed whether the city should spend public money on a new stadium. Supporters claim it would bring jobs and tourists, but Marcus pointed to studies showing that the economic benefits are usually smaller than promised. Leo argued that a stadium brings local pride and could host community events. Grace felt the money could fund neighbourhood sports centres instead. They suggested the club pay most of the cost, with a smaller council contribution on condition of community use."
     },
@@ -334,11 +527,37 @@
         }
       ],
       "keyPoints": [
-        {"text": "Topic: learning languages with apps", "match": ["app"]},
-        {"text": "Sofia: apps are cheap, flexible and motivating", "match": ["cheap|flexible|motivat|streak"]},
-        {"text": "Tariq: apps help vocabulary but not speaking", "match": ["vocabular", "speak|conversation"]},
-        {"text": "Emma: real conversation practice with people is needed", "match": ["native|teacher|partner|real person"]},
-        {"text": "Outcome: combine apps with conversation practice", "match": ["combin|both|mix"]}
+        {
+          "text": "Topic: learning languages with apps",
+          "match": [
+            "app"
+          ]
+        },
+        {
+          "text": "Sofia: apps are cheap, flexible and motivating",
+          "match": [
+            "cheap|flexible|motivat|streak"
+          ]
+        },
+        {
+          "text": "Tariq: apps help vocabulary but not speaking",
+          "match": [
+            "vocabular",
+            "speak|conversation"
+          ]
+        },
+        {
+          "text": "Emma: real conversation practice with people is needed",
+          "match": [
+            "native|teacher|partner|real person"
+          ]
+        },
+        {
+          "text": "Outcome: combine apps with conversation practice",
+          "match": [
+            "combin|both|mix"
+          ]
+        }
       ],
       "model": "The speakers discussed learning languages with apps. Sofia said apps are cheap, flexible and motivating because of daily streaks. Tariq felt apps help with vocabulary but do not teach people to speak, and Emma agreed that real conversation practice with native speakers or teachers is needed. Sofia noted that lessons are expensive and some apps offer AI speaking practice. They concluded that the best approach is to combine apps with real conversation partners."
     },
@@ -361,20 +580,54 @@
           "accent": "en-AU",
           "text": "That's a real risk. Still, an internship that lasts months is basically a job. If the intern is doing real work, they should get at least the minimum wage."
         },
-        {"speaker": "Chloe", "accent": "en-GB", "text": "Exactly. And employers benefit from the work, so it's not just a favour to the student."},
+        {
+          "speaker": "Chloe",
+          "accent": "en-GB",
+          "text": "Exactly. And employers benefit from the work, so it's not just a favour to the student."
+        },
         {
           "speaker": "Ryan",
           "accent": "en-US",
           "text": "Maybe there could be an exception for short placements that are part of a university course, where the main purpose is learning."
         },
-        {"speaker": "Ahmed", "accent": "en-AU", "text": "I could agree to that, as long as longer internships are always paid."}
+        {
+          "speaker": "Ahmed",
+          "accent": "en-AU",
+          "text": "I could agree to that, as long as longer internships are always paid."
+        }
       ],
       "keyPoints": [
-        {"text": "Topic: whether internships should be paid", "match": ["internship|intern", "paid|pay|wage"]},
-        {"text": "Chloe: unpaid internships favour students from wealthier families", "match": ["afford|wealthy|rich|famil|unfair"]},
-        {"text": "Ryan: small organisations and charities may not be able to pay", "match": ["charit|small organisation|small organization"]},
-        {"text": "Ahmed: long internships are real work and deserve the minimum wage", "match": ["minimum wage|real work"]},
-        {"text": "Outcome: exception for short course placements; longer ones paid", "match": ["exception|placement"]}
+        {
+          "text": "Topic: whether internships should be paid",
+          "match": [
+            "internship|intern",
+            "paid|pay|wage"
+          ]
+        },
+        {
+          "text": "Chloe: unpaid internships favour students from wealthier families",
+          "match": [
+            "afford|wealthy|rich|famil|unfair"
+          ]
+        },
+        {
+          "text": "Ryan: small organisations and charities may not be able to pay",
+          "match": [
+            "charit|small organisation|small organization"
+          ]
+        },
+        {
+          "text": "Ahmed: long internships are real work and deserve the minimum wage",
+          "match": [
+            "minimum wage|real work"
+          ]
+        },
+        {
+          "text": "Outcome: exception for short course placements; longer ones paid",
+          "match": [
+            "exception|placement"
+          ]
+        }
       ],
       "model": "The speakers discussed whether internships should be paid. Chloe argued that unpaid internships are unfair because only students whose families can support them can afford them. Ryan worried that small organisations such as charities cannot afford to pay interns. Ahmed said that long internships are real work and deserve at least the minimum wage. They agreed that short placements that are part of a university course could be an exception, but longer internships should always be paid."
     },
@@ -414,13 +667,3275 @@
         }
       ],
       "keyPoints": [
-        {"text": "Topic: replacing printed textbooks with digital ones", "match": ["digital|electronic|e-book|ebook", "print|paper|textbook"]},
-        {"text": "Isabel: digital books are cheaper and everyone can use them at once", "match": ["cheap|same time"]},
-        {"text": "Kenji: reading on screens can be harder", "match": ["screen|concentrat"]},
-        {"text": "Zara: not every student has a laptop or internet", "match": ["laptop|internet|connection"]},
-        {"text": "Outcome: mostly digital, some printed copies, laptop loans", "match": ["balance|mostly|lend|loan|compromise"]}
+        {
+          "text": "Topic: replacing printed textbooks with digital ones",
+          "match": [
+            "digital|electronic|e-book|ebook",
+            "print|paper|textbook"
+          ]
+        },
+        {
+          "text": "Isabel: digital books are cheaper and everyone can use them at once",
+          "match": [
+            "cheap|same time"
+          ]
+        },
+        {
+          "text": "Kenji: reading on screens can be harder",
+          "match": [
+            "screen|concentrat"
+          ]
+        },
+        {
+          "text": "Zara: not every student has a laptop or internet",
+          "match": [
+            "laptop|internet|connection"
+          ]
+        },
+        {
+          "text": "Outcome: mostly digital, some printed copies, laptop loans",
+          "match": [
+            "balance|mostly|lend|loan|compromise"
+          ]
+        }
       ],
       "model": "The speakers discussed the library's plan to replace printed textbooks with digital versions. Isabel supported it because digital books are cheaper and every student can access them at the same time. Kenji argued that many students find it harder to concentrate on screens, and Zara pointed out that not all students have laptops or reliable internet. Isabel suggested lending laptops. They agreed on a balance: mostly digital books, some printed copies of core texts and laptop loans."
+    },
+    {
+      "id": "sgd-011",
+      "title": "Choosing a place to study",
+      "dialogue": [
+        {
+          "speaker": "Nadine",
+          "accent": "en-GB",
+          "text": "The library closes at eight during the holidays. Where do you all study in the evening?"
+        },
+        {
+          "speaker": "Pavel",
+          "accent": "en-US",
+          "text": "In the café near the station. A bit of noise helps me, and I get more done than at home."
+        },
+        {
+          "speaker": "Ruth",
+          "accent": "en-AU",
+          "text": "I couldn't do that. I can hear every conversation. I've put a desk in my bedroom, facing the wall."
+        },
+        {
+          "speaker": "Nadine",
+          "accent": "en-GB",
+          "text": "I tried that, but then I work until midnight, and I can't sleep, because I'm still thinking about it."
+        },
+        {
+          "speaker": "Pavel",
+          "accent": "en-US",
+          "text": "They say that you should never work in the room where you sleep."
+        },
+        {
+          "speaker": "Ruth",
+          "accent": "en-AU",
+          "text": "The physics building is open until eleven, by the way. There's an empty seminar room on the second floor."
+        },
+        {
+          "speaker": "Nadine",
+          "accent": "en-GB",
+          "text": "Really? Can anyone use it?"
+        },
+        {
+          "speaker": "Ruth",
+          "accent": "en-AU",
+          "text": "With a student card, yes. We could go together on Tuesdays and Thursdays."
+        },
+        {
+          "speaker": "Pavel",
+          "accent": "en-US",
+          "text": "I'll join you, as long as I can bring my coffee."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: where to study in the evening",
+          "match": [
+            "study|work",
+            "evening|where|place|library"
+          ]
+        },
+        {
+          "text": "Pavel: the café, because some noise helps",
+          "match": [
+            "café|cafe|noise"
+          ]
+        },
+        {
+          "text": "Ruth: a quiet desk in her bedroom",
+          "match": [
+            "bedroom|desk|quiet|home"
+          ]
+        },
+        {
+          "text": "Nadine: she cannot sleep if she works in her bedroom",
+          "match": [
+            "sleep"
+          ]
+        },
+        {
+          "text": "Outcome: use the physics building together",
+          "match": [
+            "physics|seminar room|together"
+          ]
+        }
+      ],
+      "model": "The students discussed where to study when the library closes at eight. Pavel works in a café, because some noise helps him. Ruth needs quiet and has put a desk in her bedroom. Nadine tried that too, but then she couldn't sleep. Ruth mentioned that the physics building is open until eleven and that there is an empty seminar room. They agreed to study there together on Tuesdays and Thursdays."
+    },
+    {
+      "id": "sgd-012",
+      "title": "A broken laptop before the deadline",
+      "dialogue": [
+        {
+          "speaker": "Victor",
+          "accent": "en-US",
+          "text": "My laptop died last night. My report's due on Wednesday, and the repair shop needs a week."
+        },
+        {
+          "speaker": "Lin",
+          "accent": "en-AU",
+          "text": "Do you have a copy of the report somewhere?"
+        },
+        {
+          "speaker": "Victor",
+          "accent": "en-US",
+          "text": "An old one, from ten days ago. It's about half of the text."
+        },
+        {
+          "speaker": "Amelie",
+          "accent": "en-GB",
+          "text": "The library lends laptops for three days. I had one in the spring. You only need your card."
+        },
+        {
+          "speaker": "Lin",
+          "accent": "en-AU",
+          "text": "And the computer centre might be able to rescue your files. They saved my photos once, and it took them an hour."
+        },
+        {
+          "speaker": "Victor",
+          "accent": "en-US",
+          "text": "I didn't know that they did that."
+        },
+        {
+          "speaker": "Amelie",
+          "accent": "en-GB",
+          "text": "Go there first, before they close at four. If they can't help, at least you'll know how much you have to write again."
+        },
+        {
+          "speaker": "Lin",
+          "accent": "en-AU",
+          "text": "And from now on, save everything online."
+        },
+        {
+          "speaker": "Victor",
+          "accent": "en-US",
+          "text": "Believe me, I've learned that lesson. I'm going right now."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: Victor's broken laptop before a deadline",
+          "match": [
+            "laptop|computer",
+            "broke|broken|died|stopped|report|deadline"
+          ]
+        },
+        {
+          "text": "Victor: the report is due on Wednesday, and he has only an old copy",
+          "match": [
+            "wednesday|old|half|copy"
+          ]
+        },
+        {
+          "text": "Amelie: the library lends laptops",
+          "match": [
+            "library|lend|borrow"
+          ]
+        },
+        {
+          "text": "Lin: the computer centre may rescue the files",
+          "match": [
+            "computer centre|computer center|rescue|files|save"
+          ]
+        },
+        {
+          "text": "Outcome: he goes to the computer centre first",
+          "match": [
+            "first|centre|center|right now"
+          ]
+        }
+      ],
+      "model": "Victor's laptop broke just before the deadline for his report, which is due on Wednesday. The repair shop needs a week, and he has only an old copy with half of the text. Amelie told him that the library lends laptops for three days. Lin suggested that the computer centre could rescue his files, as they once saved his photos. They advised Victor to go to the centre first and to save everything online in future."
+    },
+    {
+      "id": "sgd-013",
+      "title": "Laptops in lectures",
+      "dialogue": [
+        {
+          "speaker": "Emma",
+          "accent": "en-AU",
+          "text": "I think our lecturer should ask people to close their laptops. The student in front of me was shopping online for an hour, and I couldn't stop looking."
+        },
+        {
+          "speaker": "Ryan",
+          "accent": "en-GB",
+          "text": "But I take all my notes on my laptop. I type much faster than I write, and I can search them later."
+        },
+        {
+          "speaker": "Mia",
+          "accent": "en-US",
+          "text": "There's research on that, actually. People who write by hand remember more, because they have to decide what's important."
+        },
+        {
+          "speaker": "Emma",
+          "accent": "en-AU",
+          "text": "That's what I noticed too. When I type, I just copy everything without thinking."
+        },
+        {
+          "speaker": "Ryan",
+          "accent": "en-GB",
+          "text": "Still, a ban would be unfair to students who need a computer because of a disability. They'd have to explain themselves to everybody."
+        },
+        {
+          "speaker": "Mia",
+          "accent": "en-US",
+          "text": "How about a laptop area at the back? Then nobody is distracted, and nobody has to explain anything. Let's suggest it to the lecturer."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: using laptops in lectures",
+          "match": [
+            "laptop|computer",
+            "lecture|class"
+          ]
+        },
+        {
+          "text": "Emma: laptops distract other students",
+          "match": [
+            "distract|shopping|look"
+          ]
+        },
+        {
+          "text": "Ryan: typing is faster and some students need a computer",
+          "match": [
+            "fast|type|typing|disab|search"
+          ]
+        },
+        {
+          "text": "Mia: writing by hand helps memory",
+          "match": [
+            "hand",
+            "remember|memory|write|writing"
+          ]
+        },
+        {
+          "text": "Outcome: a laptop area at the back",
+          "match": [
+            "back|area|suggest"
+          ]
+        }
+      ],
+      "model": "Three students discussed whether laptops should be allowed in lectures. Emma wanted them closed because other people's screens distract her. Ryan disagreed, since he types faster than he writes and some students with a disability need a computer. Mia mentioned research that shows that people who write by hand remember more. In the end, she suggested a laptop area at the back of the room, and they decided to propose it to the lecturer."
+    },
+    {
+      "id": "sgd-014",
+      "title": "A field trip destination",
+      "dialogue": [
+        {
+          "speaker": "Jack",
+          "accent": "en-GB",
+          "text": "We have to choose between the coast and the mountains for our geography trip. I'd go for the coast, because we could study how the cliffs are changing."
+        },
+        {
+          "speaker": "Nina",
+          "accent": "en-US",
+          "text": "The mountains would be more interesting, though. There's an old glacier valley, and it fits the topic of this term perfectly."
+        },
+        {
+          "speaker": "Leo",
+          "accent": "en-AU",
+          "text": "Have you checked the prices? The hostel in the mountains costs twice as much, and the bus takes six hours."
+        },
+        {
+          "speaker": "Nina",
+          "accent": "en-US",
+          "text": "Six hours? I didn't know that. We'd lose a whole day just travelling."
+        },
+        {
+          "speaker": "Jack",
+          "accent": "en-GB",
+          "text": "And the coast is only two hours away. We could even come back the same night if the weather's bad."
+        },
+        {
+          "speaker": "Leo",
+          "accent": "en-AU",
+          "text": "Then let's take the coast this time, and ask the department to pay for the mountains next year."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: where to go on a geography trip",
+          "match": [
+            "trip",
+            "coast|mountain|geography"
+          ]
+        },
+        {
+          "text": "Jack: the coast, to study the cliffs",
+          "match": [
+            "coast",
+            "cliff"
+          ]
+        },
+        {
+          "text": "Nina: the mountains fit the topic of the term",
+          "match": [
+            "mountain",
+            "glacier|topic|valley|term"
+          ]
+        },
+        {
+          "text": "Leo: the mountains are expensive and far away",
+          "match": [
+            "expensive|cost|price|twice|six hours|far"
+          ]
+        },
+        {
+          "text": "Outcome: the coast this year, the mountains next year",
+          "match": [
+            "next year|coast"
+          ]
+        }
+      ],
+      "model": "The students discussed where to go on their geography trip. Jack preferred the coast, because they could study how the cliffs are changing. Nina suggested the mountains, since the glacier valley fits this term's topic. Leo pointed out that the mountains were twice as expensive and six hours away by bus. Nina then agreed that they would lose a day. They decided to go to the coast now and to ask for the mountains next year."
+    },
+    {
+      "id": "sgd-015",
+      "title": "Cooking or eating in the canteen",
+      "dialogue": [
+        {
+          "speaker": "Sara",
+          "accent": "en-US",
+          "text": "I've stopped eating in the canteen. It's nearly eight pounds for a meal, and I can cook for half of that."
+        },
+        {
+          "speaker": "Ben",
+          "accent": "en-AU",
+          "text": "I know, but when do you find the time? I'm in the lab until seven, and then I'm too tired to cook."
+        },
+        {
+          "speaker": "Olivia",
+          "accent": "en-GB",
+          "text": "I cook for the whole week on Sunday. It takes two hours, and I freeze everything."
+        },
+        {
+          "speaker": "Ben",
+          "accent": "en-AU",
+          "text": "Doesn't it get boring, the same food every day?"
+        },
+        {
+          "speaker": "Olivia",
+          "accent": "en-GB",
+          "text": "A little. That's why I'd love to share. If three of us each cooked one big meal, we'd have three different dishes."
+        },
+        {
+          "speaker": "Sara",
+          "accent": "en-US",
+          "text": "That's a great idea. We'd save money, and it would be more fun. Ben, could you manage one meal a week?"
+        },
+        {
+          "speaker": "Ben",
+          "accent": "en-AU",
+          "text": "One meal, yes. As long as nobody expects anything complicated."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: cooking or eating in the canteen",
+          "match": [
+            "cook",
+            "canteen|eat|meal"
+          ]
+        },
+        {
+          "text": "Sara: the canteen is expensive",
+          "match": [
+            "expensive|cost|money|eight|half|cheaper"
+          ]
+        },
+        {
+          "text": "Ben: he has no time to cook",
+          "match": [
+            "time|tired|lab|late"
+          ]
+        },
+        {
+          "text": "Olivia: she cooks for the week on Sunday",
+          "match": [
+            "week|sunday|freez"
+          ]
+        },
+        {
+          "text": "Outcome: each of them cooks one meal and they share",
+          "match": [
+            "share|each|three"
+          ]
+        }
+      ],
+      "model": "The students talked about whether to cook or to eat in the canteen. Sara has stopped eating there because it is too expensive. Ben said that he works in the lab until seven and is too tired to cook. Olivia explained that she cooks for the whole week on Sunday, although it gets a little boring. They finally agreed that each of them would cook one big meal and that they would share, which saves money and is more fun."
+    },
+    {
+      "id": "sgd-016",
+      "title": "Choosing a topic for a presentation",
+      "dialogue": [
+        {
+          "speaker": "David",
+          "accent": "en-AU",
+          "text": "We need a topic by Friday. What about social media and mental health? There's plenty of material."
+        },
+        {
+          "speaker": "Grace",
+          "accent": "en-GB",
+          "text": "That's the problem. Every other group will choose it. Our tutor said she'd like to hear something new."
+        },
+        {
+          "speaker": "Sam",
+          "accent": "en-US",
+          "text": "My grandfather worked in the old paper factory here. We could talk about how the town changed when it closed."
+        },
+        {
+          "speaker": "David",
+          "accent": "en-AU",
+          "text": "It's original, but can we find enough sources? We need at least six."
+        },
+        {
+          "speaker": "Sam",
+          "accent": "en-US",
+          "text": "The local archive has photographs and newspapers, and I could interview him."
+        },
+        {
+          "speaker": "Grace",
+          "accent": "en-GB",
+          "text": "I love that. An interview would make it much more personal than statistics from the internet."
+        },
+        {
+          "speaker": "David",
+          "accent": "en-AU",
+          "text": "All right, you've convinced me. I'll go to the archive tomorrow and check what they have."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: choosing a topic for a presentation",
+          "match": [
+            "topic|presentation"
+          ]
+        },
+        {
+          "text": "David: social media, because there is a lot of material",
+          "match": [
+            "social media",
+            "material|source|plenty|easy|information"
+          ]
+        },
+        {
+          "text": "Grace: other groups will choose it; the tutor wants something new",
+          "match": [
+            "other group|every|new|original"
+          ]
+        },
+        {
+          "text": "Sam: the closing of the paper factory",
+          "match": [
+            "factory|paper"
+          ]
+        },
+        {
+          "text": "Outcome: they choose the factory and visit the archive",
+          "match": [
+            "archive|interview|agreed|decided"
+          ]
+        }
+      ],
+      "model": "The group had to choose a topic for a presentation. David suggested social media and mental health, because there is plenty of material. Grace thought that other groups would choose it and that their tutor wanted something new. Sam proposed the old paper factory where his grandfather had worked. David was worried about the sources, but Sam mentioned the local archive and an interview. They agreed on the factory, and David will visit the archive."
+    },
+    {
+      "id": "sgd-017",
+      "title": "Studying abroad",
+      "dialogue": [
+        {
+          "speaker": "Laura",
+          "accent": "en-GB",
+          "text": "I've been offered a place in Japan for a whole year. Everyone tells me to go, but I'm not sure."
+        },
+        {
+          "speaker": "Tim",
+          "accent": "en-US",
+          "text": "A year is a long time. I went to Spain for one term, and it was enough to improve my language."
+        },
+        {
+          "speaker": "Amira",
+          "accent": "en-AU",
+          "text": "I'd take the year. The first three months, you're just trying to find your way around. The best part comes later."
+        },
+        {
+          "speaker": "Laura",
+          "accent": "en-GB",
+          "text": "That's what the adviser said. But I'd graduate a year later than my friends, and it's expensive."
+        },
+        {
+          "speaker": "Tim",
+          "accent": "en-US",
+          "text": "Have you asked about scholarships? There was one for exchange students last year, and hardly anyone applied."
+        },
+        {
+          "speaker": "Amira",
+          "accent": "en-AU",
+          "text": "And graduating later isn't a disaster. Employers like people who've lived abroad."
+        },
+        {
+          "speaker": "Laura",
+          "accent": "en-GB",
+          "text": "You're right. I'll look at the scholarship tonight and decide by the end of the week."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: whether to study abroad for a year",
+          "match": [
+            "abroad|japan",
+            "year|study"
+          ]
+        },
+        {
+          "text": "Laura: she worries about money and finishing later",
+          "match": [
+            "expensive|cost|money|later|graduat"
+          ]
+        },
+        {
+          "text": "Tim: one term was enough; he mentions a scholarship",
+          "match": [
+            "term|spain|scholarship"
+          ]
+        },
+        {
+          "text": "Amira: a full year is better",
+          "match": [
+            "whole year|full year|best part|longer|first three months|later"
+          ]
+        },
+        {
+          "text": "Outcome: Laura will look at the scholarship and decide soon",
+          "match": [
+            "scholarship|decide|end of the week"
+          ]
+        }
+      ],
+      "model": "Laura told her friends that she had been offered a year in Japan. She was worried because it is expensive and she would graduate later. Tim said that one term in Spain had been enough for him, but he also told her about a scholarship. Amira recommended the full year, since the best part comes after the first months, and employers like experience abroad. Laura decided to look at the scholarship and make a decision this week."
+    },
+    {
+      "id": "sgd-018",
+      "title": "Buying or renting textbooks",
+      "dialogue": [
+        {
+          "speaker": "Chris",
+          "accent": "en-US",
+          "text": "This biology book costs ninety dollars, and we only need three chapters of it."
+        },
+        {
+          "speaker": "Hannah",
+          "accent": "en-AU",
+          "text": "I always buy used copies. Last year I sold mine again and got nearly all of the money back."
+        },
+        {
+          "speaker": "Josh",
+          "accent": "en-GB",
+          "text": "I rent the digital version. It's twenty dollars for a term, and I don't have to carry anything."
+        },
+        {
+          "speaker": "Chris",
+          "accent": "en-US",
+          "text": "But you can't keep it. What if you need it again for the final exams?"
+        },
+        {
+          "speaker": "Josh",
+          "accent": "en-GB",
+          "text": "I've made notes by then. Honestly, how often do you open a book from your first year?"
+        },
+        {
+          "speaker": "Hannah",
+          "accent": "en-AU",
+          "text": "The library also has four copies. Nobody seems to know that."
+        },
+        {
+          "speaker": "Chris",
+          "accent": "en-US",
+          "text": "Really? Then I'll try the library first, and if they're all out, I'll look for a used one."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: how to get expensive textbooks",
+          "match": [
+            "book|textbook"
+          ]
+        },
+        {
+          "text": "Chris: the new book is expensive and only partly needed",
+          "match": [
+            "ninety|90|expensive|three chapters|cost"
+          ]
+        },
+        {
+          "text": "Hannah: buy used copies and sell them again",
+          "match": [
+            "used|second-hand|second hand|sell|sold"
+          ]
+        },
+        {
+          "text": "Josh: rent the digital version",
+          "match": [
+            "rent|digital"
+          ]
+        },
+        {
+          "text": "Outcome: Chris will try the library first",
+          "match": [
+            "library"
+          ]
+        }
+      ],
+      "model": "The students discussed how to deal with expensive textbooks. Chris complained that a biology book costs ninety dollars, although they need only three chapters. Hannah buys used copies and sells them again, while Josh rents the digital version because it is cheap and light. Chris worried that he might need it later. Hannah then mentioned that the library has four copies, so Chris will try the library first and otherwise buy a used one."
+    },
+    {
+      "id": "sgd-019",
+      "title": "The start time of classes",
+      "dialogue": [
+        {
+          "speaker": "Maya",
+          "accent": "en-AU",
+          "text": "The university is asking whether classes should start at eight instead of nine. I'd be happy, because I'd have free afternoons for my job."
+        },
+        {
+          "speaker": "Luke",
+          "accent": "en-GB",
+          "text": "Eight o'clock? I live an hour away. I'd have to get up before six."
+        },
+        {
+          "speaker": "Zoe",
+          "accent": "en-US",
+          "text": "It's not only the travelling. Young people's inner clock runs later, so half the class would be asleep."
+        },
+        {
+          "speaker": "Maya",
+          "accent": "en-AU",
+          "text": "But in winter it's dark by four. I'd rather finish early and do some sport in the daylight."
+        },
+        {
+          "speaker": "Luke",
+          "accent": "en-GB",
+          "text": "Couldn't they offer both? One group at eight and another at ten?"
+        },
+        {
+          "speaker": "Zoe",
+          "accent": "en-US",
+          "text": "That would need more rooms and more staff. I doubt that they'd pay for it."
+        },
+        {
+          "speaker": "Maya",
+          "accent": "en-AU",
+          "text": "Maybe for the big first-year courses. They're taught twice anyway."
+        },
+        {
+          "speaker": "Luke",
+          "accent": "en-GB",
+          "text": "Good point. Let's write that in the survey."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: starting classes at eight o'clock",
+          "match": [
+            "eight|8|earl",
+            "class|start"
+          ]
+        },
+        {
+          "text": "Maya: free afternoons for work or sport",
+          "match": [
+            "afternoon|job|work|sport"
+          ]
+        },
+        {
+          "text": "Luke: long journey, would have to get up early",
+          "match": [
+            "hour|journey|live|far|get up|travel"
+          ]
+        },
+        {
+          "text": "Zoe: young people's body clock",
+          "match": [
+            "clock|sleep|tired|asleep"
+          ]
+        },
+        {
+          "text": "Outcome: suggest two groups for large courses",
+          "match": [
+            "two groups|both|twice|survey|group"
+          ]
+        }
+      ],
+      "model": "The students discussed a plan to start classes at eight o'clock. Maya liked the idea, because she would have free afternoons for her job and for sport. Luke was against it, as he lives an hour away and would have to get up very early. Zoe added that young people's inner clock runs later. Luke suggested offering both times, and they agreed to write in the survey that large courses could be taught in two groups."
+    },
+    {
+      "id": "sgd-020",
+      "title": "An app for the gym",
+      "dialogue": [
+        {
+          "speaker": "Adam",
+          "accent": "en-GB",
+          "text": "The sports centre wants to replace the paper lists with an app. You'd have to book every visit in advance."
+        },
+        {
+          "speaker": "Ella",
+          "accent": "en-US",
+          "text": "I'm in favour. Last week I waited twenty minutes for a machine. With an app, you'd know how full it is."
+        },
+        {
+          "speaker": "Noah",
+          "accent": "en-AU",
+          "text": "I hate planning everything. I go when I've finished work, and I never know when that'll be."
+        },
+        {
+          "speaker": "Adam",
+          "accent": "en-GB",
+          "text": "And if people book and don't come, the place will be empty although it's full on paper."
+        },
+        {
+          "speaker": "Ella",
+          "accent": "en-US",
+          "text": "They could charge a small fee if you don't turn up. That works at my dentist."
+        },
+        {
+          "speaker": "Noah",
+          "accent": "en-AU",
+          "text": "What about keeping a third of the places free for people without a booking?"
+        },
+        {
+          "speaker": "Ella",
+          "accent": "en-US",
+          "text": "That sounds fair. You could be spontaneous, and I could plan."
+        },
+        {
+          "speaker": "Adam",
+          "accent": "en-GB",
+          "text": "I'll pass it on. I'm meeting the manager on Monday."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: booking the gym with an app",
+          "match": [
+            "app|book",
+            "gym|sport"
+          ]
+        },
+        {
+          "text": "Ella: less waiting",
+          "match": [
+            "wait|full|plan"
+          ]
+        },
+        {
+          "text": "Noah: he cannot plan his visits",
+          "match": [
+            "plan|spontan|finish|know when"
+          ]
+        },
+        {
+          "text": "Adam: people may book and not come",
+          "match": [
+            "not come|empty|don't come|turn up|no-show"
+          ]
+        },
+        {
+          "text": "Outcome: keep a third of the places free",
+          "match": [
+            "third|free|without a booking|manager"
+          ]
+        }
+      ],
+      "model": "The group discussed a new app for booking visits to the sports centre. Ella supported it, because she often has to wait for machines. Noah was against it, since he never knows when he will finish work. Adam worried that people would book and not come, so Ella suggested a small fee. Finally, Noah proposed keeping a third of the places free for people without a booking. Everyone agreed, and Adam will tell the manager."
+    },
+    {
+      "id": "sgd-021",
+      "title": "Volunteering or an internship",
+      "dialogue": [
+        {
+          "speaker": "Priya",
+          "accent": "en-US",
+          "text": "I can't decide what to do this summer. I could help at an animal shelter, or I could do an internship at a bank."
+        },
+        {
+          "speaker": "Oscar",
+          "accent": "en-AU",
+          "text": "The internship, definitely. It looks better on your CV, and you might get a job offer."
+        },
+        {
+          "speaker": "Lily",
+          "accent": "en-GB",
+          "text": "Not necessarily. My cousin only made coffee and copies for eight weeks. At the shelter, you'd have real responsibility."
+        },
+        {
+          "speaker": "Priya",
+          "accent": "en-US",
+          "text": "That's true. They said that I could organise their social media."
+        },
+        {
+          "speaker": "Oscar",
+          "accent": "en-AU",
+          "text": "But do you want to work in marketing or with animals later?"
+        },
+        {
+          "speaker": "Priya",
+          "accent": "en-US",
+          "text": "Marketing, I think. I'm just not sure that a bank is the right place for me."
+        },
+        {
+          "speaker": "Lily",
+          "accent": "en-GB",
+          "text": "Then the shelter is marketing experience. You'd have results that you could show."
+        },
+        {
+          "speaker": "Oscar",
+          "accent": "en-AU",
+          "text": "Fair enough. If you can show results, employers will be impressed."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: what Priya should do in the summer",
+          "match": [
+            "summer|internship|shelter|volunteer"
+          ]
+        },
+        {
+          "text": "Oscar: the internship looks better on a CV",
+          "match": [
+            "cv|internship|bank|job offer"
+          ]
+        },
+        {
+          "text": "Lily: interns may only do simple tasks",
+          "match": [
+            "coffee|cop|simple|responsib"
+          ]
+        },
+        {
+          "text": "Priya could run the shelter's social media",
+          "match": [
+            "social media|marketing"
+          ]
+        },
+        {
+          "text": "Outcome: the shelter offers marketing experience with results",
+          "match": [
+            "result|experience|shelter"
+          ]
+        }
+      ],
+      "model": "Priya asked her friends whether she should volunteer at an animal shelter or do an internship at a bank this summer. Oscar recommended the internship, because it looks better on a CV. Lily disagreed, since her cousin only made coffee during an internship, whereas the shelter offers real responsibility. Priya could organise its social media, and she would like to work in marketing. In the end, they agreed that the shelter would give her useful experience and results."
+    },
+    {
+      "id": "sgd-022",
+      "title": "Reducing plastic on campus",
+      "dialogue": [
+        {
+          "speaker": "Tara",
+          "accent": "en-AU",
+          "text": "Our green group wants to ban plastic cups on campus from September. What do you think?"
+        },
+        {
+          "speaker": "Mark",
+          "accent": "en-GB",
+          "text": "I support the aim, but a ban will annoy people. Nobody likes being told what to do."
+        },
+        {
+          "speaker": "Sofia",
+          "accent": "en-US",
+          "text": "In my last college, they charged thirty cents for every cup. Within a month, half of the students had their own."
+        },
+        {
+          "speaker": "Tara",
+          "accent": "en-AU",
+          "text": "Only half? A ban would bring it down to zero."
+        },
+        {
+          "speaker": "Mark",
+          "accent": "en-GB",
+          "text": "And what would happen to visitors? They don't carry a cup around."
+        },
+        {
+          "speaker": "Sofia",
+          "accent": "en-US",
+          "text": "They could borrow one, with a deposit. You bring it back and get your money."
+        },
+        {
+          "speaker": "Tara",
+          "accent": "en-AU",
+          "text": "I hadn't thought of that. So a charge for plastic cups, and a deposit system for the others?"
+        },
+        {
+          "speaker": "Mark",
+          "accent": "en-GB",
+          "text": "That would convince me. And it's much easier to explain to the canteen."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: plastic cups on campus",
+          "match": [
+            "plastic|cup"
+          ]
+        },
+        {
+          "text": "Tara: a complete ban",
+          "match": [
+            "ban"
+          ]
+        },
+        {
+          "text": "Mark: a ban would annoy people, and visitors need cups",
+          "match": [
+            "annoy|visitor|told"
+          ]
+        },
+        {
+          "text": "Sofia: a charge worked at her last college",
+          "match": [
+            "charge|thirty|30|cents|fee"
+          ]
+        },
+        {
+          "text": "Outcome: a charge plus a deposit system",
+          "match": [
+            "deposit|borrow"
+          ]
+        }
+      ],
+      "model": "The students discussed how to reduce plastic cups on campus. Tara wanted a complete ban from September. Mark supported the aim but thought that a ban would annoy people and cause problems for visitors. Sofia described her last college, where a charge of thirty cents per cup persuaded half of the students to bring their own. She also suggested cups that can be borrowed for a deposit. They agreed to combine a charge with a deposit system."
+    },
+    {
+      "id": "sgd-023",
+      "title": "Too many emails",
+      "dialogue": [
+        {
+          "speaker": "Helen",
+          "accent": "en-GB",
+          "text": "I got forty-three emails from the university last week. I only needed five of them."
+        },
+        {
+          "speaker": "George",
+          "accent": "en-US",
+          "text": "I don't read them any more, and that's how I missed the deadline for my exam registration."
+        },
+        {
+          "speaker": "Kim",
+          "accent": "en-AU",
+          "text": "That's dangerous. I sort mine into folders automatically. It took me ten minutes to set up."
+        },
+        {
+          "speaker": "Helen",
+          "accent": "en-GB",
+          "text": "But why is it our job? They could send one message a week with everything in it."
+        },
+        {
+          "speaker": "George",
+          "accent": "en-US",
+          "text": "A weekly summary would be great, as long as urgent things come separately."
+        },
+        {
+          "speaker": "Kim",
+          "accent": "en-AU",
+          "text": "And they should write the deadline in the subject line. Then nobody would miss it."
+        },
+        {
+          "speaker": "Helen",
+          "accent": "en-GB",
+          "text": "I'm on the student council. I could bring both ideas to the next meeting."
+        },
+        {
+          "speaker": "George",
+          "accent": "en-US",
+          "text": "Please do. And in the meantime, Kim, could you show me how the folders work?"
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: too many emails from the university",
+          "match": [
+            "email|message"
+          ]
+        },
+        {
+          "text": "Helen: she needed only five of 43",
+          "match": [
+            "forty|43|five|too many|most"
+          ]
+        },
+        {
+          "text": "George: he missed a deadline",
+          "match": [
+            "miss|deadline|registration"
+          ]
+        },
+        {
+          "text": "Kim: she sorts emails into folders",
+          "match": [
+            "folder|sort"
+          ]
+        },
+        {
+          "text": "Outcome: propose a weekly summary to the student council",
+          "match": [
+            "weekly|week|summary|council"
+          ]
+        }
+      ],
+      "model": "The students complained that the university sends too many emails. Helen received forty-three last week but needed only five. George no longer reads them and therefore missed the deadline for his exam registration. Kim sorts her messages into folders automatically. Helen suggested a single weekly message, and Kim added that deadlines should be in the subject line. Helen will present these ideas to the student council, and Kim will show George how to use folders."
+    },
+    {
+      "id": "sgd-024",
+      "title": "Learning to drive",
+      "dialogue": [
+        {
+          "speaker": "Peter",
+          "accent": "en-US",
+          "text": "I'm taking driving lessons, and it's costing me a fortune. Did you two do it at eighteen?"
+        },
+        {
+          "speaker": "Anna",
+          "accent": "en-AU",
+          "text": "I never did. I live in the city, and I can get everywhere by bike or by train."
+        },
+        {
+          "speaker": "Will",
+          "accent": "en-GB",
+          "text": "You'd change your mind in the country. Where my parents live, there are two buses a day."
+        },
+        {
+          "speaker": "Anna",
+          "accent": "en-AU",
+          "text": "Sure, but then I could still hire someone to drive me, or use a car-sharing service when they're driverless."
+        },
+        {
+          "speaker": "Peter",
+          "accent": "en-US",
+          "text": "People have been promising driverless cars for ten years. I wouldn't wait for them."
+        },
+        {
+          "speaker": "Will",
+          "accent": "en-GB",
+          "text": "And many jobs ask for a licence, even if you don't need to own a car."
+        },
+        {
+          "speaker": "Anna",
+          "accent": "en-AU",
+          "text": "Okay, that's a good argument. Maybe I should learn before I finish my degree, while I still have time."
+        },
+        {
+          "speaker": "Peter",
+          "accent": "en-US",
+          "text": "Come to my driving school. They give a discount if you bring a friend."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: whether to learn to drive",
+          "match": [
+            "driv|licence|license"
+          ]
+        },
+        {
+          "text": "Peter: lessons are expensive",
+          "match": [
+            "expensive|cost|fortune|money"
+          ]
+        },
+        {
+          "text": "Anna: in the city she does not need a car",
+          "match": [
+            "city|bike|train|bicycle"
+          ]
+        },
+        {
+          "text": "Will: in the country and for jobs a licence is useful",
+          "match": [
+            "country|bus|job"
+          ]
+        },
+        {
+          "text": "Outcome: Anna may learn before she finishes her degree",
+          "match": [
+            "before|degree|discount|decid|consider|agree"
+          ]
+        }
+      ],
+      "model": "The friends talked about learning to drive. Peter is taking lessons, which are very expensive. Anna never learned, because she lives in the city and travels by bike or train. Will pointed out that there are few buses in the country and that many jobs ask for a driving licence. Anna hoped for driverless cars, but Peter wouldn't wait for them. In the end, Anna said that she might learn before she finishes her degree."
+    },
+    {
+      "id": "sgd-025",
+      "title": "Music while studying",
+      "dialogue": [
+        {
+          "speaker": "Julia",
+          "accent": "en-AU",
+          "text": "Do you really listen to music while you're revising? I can't concentrate at all."
+        },
+        {
+          "speaker": "Alex",
+          "accent": "en-GB",
+          "text": "I need it. My flat is noisy, and music covers up the noise from the neighbours."
+        },
+        {
+          "speaker": "Dan",
+          "accent": "en-US",
+          "text": "It depends on what you're doing. With maths, I can listen to anything, but if I'm reading, songs with words are terrible."
+        },
+        {
+          "speaker": "Julia",
+          "accent": "en-AU",
+          "text": "That makes sense. The words in the song get mixed up with the words on the page."
+        },
+        {
+          "speaker": "Alex",
+          "accent": "en-GB",
+          "text": "So I should try music without singing for my history reading?"
+        },
+        {
+          "speaker": "Dan",
+          "accent": "en-US",
+          "text": "Or recordings of rain. There are whole channels for that, and some people swear by it."
+        },
+        {
+          "speaker": "Julia",
+          "accent": "en-AU",
+          "text": "I prefer earplugs. They're cheaper, and there's no temptation to change the song every three minutes."
+        },
+        {
+          "speaker": "Alex",
+          "accent": "en-GB",
+          "text": "True, I do that all the time. I'll try it without words this week and see what happens."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: listening to music while studying",
+          "match": [
+            "music",
+            "study|revis|learn|work"
+          ]
+        },
+        {
+          "text": "Julia: she cannot concentrate with music",
+          "match": [
+            "concentrat|distract|earplug"
+          ]
+        },
+        {
+          "text": "Alex: music covers the noise of the neighbours",
+          "match": [
+            "noise|neighbour|neighbor|noisy"
+          ]
+        },
+        {
+          "text": "Dan: it depends on the task; words disturb reading",
+          "match": [
+            "depend|words|reading|maths|math"
+          ]
+        },
+        {
+          "text": "Outcome: Alex will try music without words",
+          "match": [
+            "without words|without singing|instrumental|try"
+          ]
+        }
+      ],
+      "model": "Three students discussed listening to music while studying. Julia can't concentrate with music and prefers earplugs. Alex needs it, because it covers the noise of his neighbours. Dan explained that it depends on the task: for maths, any music is fine, but songs with words disturb people when they are reading. He also recommended recordings of rain. In the end, Alex decided to try music without words for his history reading this week."
+    },
+    {
+      "id": "sgd-026",
+      "title": "An exam at home",
+      "dialogue": [
+        {
+          "speaker": "Rachel",
+          "accent": "en-GB",
+          "text": "The professor has offered us a choice. We can write the exam in the hall or at home with our books."
+        },
+        {
+          "speaker": "Max",
+          "accent": "en-US",
+          "text": "At home, of course. I'm always nervous in that hall, and I forget half of what I know."
+        },
+        {
+          "speaker": "Yuki",
+          "accent": "en-AU",
+          "text": "Be careful. Exams at home are usually harder, because you can't just repeat facts. You have to discuss them."
+        },
+        {
+          "speaker": "Max",
+          "accent": "en-US",
+          "text": "But I'd have two days for it instead of two hours."
+        },
+        {
+          "speaker": "Rachel",
+          "accent": "en-GB",
+          "text": "And what about cheating? Someone could ask a friend or a computer program to write it."
+        },
+        {
+          "speaker": "Yuki",
+          "accent": "en-AU",
+          "text": "The professor said that some students will be asked to explain their answers afterwards."
+        },
+        {
+          "speaker": "Rachel",
+          "accent": "en-GB",
+          "text": "That would be fair. I'd still choose the hall. After two hours, it's over, and I can relax."
+        },
+        {
+          "speaker": "Max",
+          "accent": "en-US",
+          "text": "Then we'll each choose what suits us. That's why it's a good offer."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: an exam at home or in the hall",
+          "match": [
+            "exam",
+            "home|hall"
+          ]
+        },
+        {
+          "text": "Max: less nervous at home and more time",
+          "match": [
+            "nervous|two days|time|home"
+          ]
+        },
+        {
+          "text": "Yuki: exams at home are harder",
+          "match": [
+            "hard|difficult|discuss|facts"
+          ]
+        },
+        {
+          "text": "Rachel: worried about cheating and prefers the hall",
+          "match": [
+            "cheat|hall"
+          ]
+        },
+        {
+          "text": "Outcome: each student chooses what suits him or her",
+          "match": [
+            "each|choose|choice|suit"
+          ]
+        }
+      ],
+      "model": "The students talked about an offer from their professor: they can write the exam in the hall or at home. Max preferred home, because he gets nervous in the hall and would have two days. Yuki warned that such exams are usually harder, since students have to discuss and not just repeat facts. Rachel was worried about cheating and preferred the hall, where it is over after two hours. They concluded that each student should choose what suits them."
+    },
+    {
+      "id": "sgd-027",
+      "title": "A part of campus without cars",
+      "dialogue": [
+        {
+          "speaker": "Ivan",
+          "accent": "en-US",
+          "text": "They're planning to close the main road through the campus to cars. Finally! It's dangerous to cross between lectures."
+        },
+        {
+          "speaker": "Megan",
+          "accent": "en-AU",
+          "text": "I understand that, but I teach in the evening, and I need my car to get home at ten."
+        },
+        {
+          "speaker": "Carlos",
+          "accent": "en-GB",
+          "text": "You could still park at the edge. It's a five-minute walk."
+        },
+        {
+          "speaker": "Megan",
+          "accent": "en-AU",
+          "text": "In the dark, with a heavy bag? I wouldn't feel safe."
+        },
+        {
+          "speaker": "Ivan",
+          "accent": "en-US",
+          "text": "They could improve the lighting and run a small electric bus in the evening."
+        },
+        {
+          "speaker": "Carlos",
+          "accent": "en-GB",
+          "text": "And what about deliveries, and people with a disability?"
+        },
+        {
+          "speaker": "Ivan",
+          "accent": "en-US",
+          "text": "They'd get a permit. That's how it works at the hospital."
+        },
+        {
+          "speaker": "Megan",
+          "accent": "en-AU",
+          "text": "If there's a bus and better lighting, I could live with it. But they should do that first, and then close the road."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: closing the campus road to cars",
+          "match": [
+            "car|road",
+            "campus|close|closing"
+          ]
+        },
+        {
+          "text": "Ivan: the road is dangerous for students",
+          "match": [
+            "dangerous|safe|cross"
+          ]
+        },
+        {
+          "text": "Megan: she needs her car in the evening",
+          "match": [
+            "evening|dark|ten|home|safe"
+          ]
+        },
+        {
+          "text": "Carlos: parking at the edge; thinks of deliveries and disability",
+          "match": [
+            "park|deliver|disab|edge"
+          ]
+        },
+        {
+          "text": "Outcome: bus and lighting first, then close the road",
+          "match": [
+            "light|bus"
+          ]
+        }
+      ],
+      "model": "The speakers discussed a plan to close the main campus road to cars. Ivan supported it, because crossing the road is dangerous. Megan teaches in the evening and needs her car, as she wouldn't feel safe walking in the dark. Carlos said that people could park at the edge, but he also thought of deliveries and people with a disability, who would need a permit. Finally, Megan accepted the plan, provided that better lighting and an electric bus come first."
+    },
+    {
+      "id": "sgd-028",
+      "title": "How to spend the club's money",
+      "dialogue": [
+        {
+          "speaker": "Beth",
+          "accent": "en-AU",
+          "text": "The film club has four hundred dollars left. I'd buy a better projector, because the old one is too dark."
+        },
+        {
+          "speaker": "Arun",
+          "accent": "en-GB",
+          "text": "For four hundred, you only get a cheap one. I'd rather invite a director to speak. That would bring new members."
+        },
+        {
+          "speaker": "Kate",
+          "accent": "en-US",
+          "text": "We did that two years ago. Only fifteen people came, and the speaker was disappointed."
+        },
+        {
+          "speaker": "Arun",
+          "accent": "en-GB",
+          "text": "Because nobody advertised it. We put up two posters."
+        },
+        {
+          "speaker": "Beth",
+          "accent": "en-AU",
+          "text": "The film department has a good projector. Maybe we could borrow theirs and save the money."
+        },
+        {
+          "speaker": "Kate",
+          "accent": "en-US",
+          "text": "Good idea. Then we could spend half on a speaker and half on proper advertising."
+        },
+        {
+          "speaker": "Arun",
+          "accent": "en-GB",
+          "text": "And if a hundred people come, the tickets will pay for the projector next year."
+        },
+        {
+          "speaker": "Beth",
+          "accent": "en-AU",
+          "text": "Agreed. I'll ask the film department this afternoon."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: how to spend the film club's money",
+          "match": [
+            "club",
+            "money|dollars|spend|budget"
+          ]
+        },
+        {
+          "text": "Beth: a new projector",
+          "match": [
+            "projector"
+          ]
+        },
+        {
+          "text": "Arun: invite a director to attract members",
+          "match": [
+            "director|speaker|invite"
+          ]
+        },
+        {
+          "text": "Kate: the last event failed, few people came",
+          "match": [
+            "fifteen|few people|last|two years|disappoint|advertis"
+          ]
+        },
+        {
+          "text": "Outcome: borrow a projector, pay for a speaker and advertising",
+          "match": [
+            "borrow",
+            "advertis|speaker"
+          ]
+        }
+      ],
+      "model": "The members of the film club discussed how to spend four hundred dollars. Beth wanted a better projector, while Arun preferred to invite a director in order to attract new members. Kate remembered that only fifteen people came to such an event two years ago, but Arun blamed poor advertising. Beth then suggested that they could borrow a projector from the film department. They agreed to spend the money on a speaker and on proper advertising."
+    },
+    {
+      "id": "sgd-029",
+      "title": "Learning a second language online",
+      "dialogue": [
+        {
+          "speaker": "Fiona",
+          "accent": "en-GB",
+          "text": "I've been using a language app for a year, but when I met a French person last week, I couldn't say a word."
+        },
+        {
+          "speaker": "Omar",
+          "accent": "en-US",
+          "text": "That's normal. Apps teach you vocabulary. Speaking is something else."
+        },
+        {
+          "speaker": "Jess",
+          "accent": "en-AU",
+          "text": "I have a conversation partner online. She helps me with Spanish, and I help her with English."
+        },
+        {
+          "speaker": "Fiona",
+          "accent": "en-GB",
+          "text": "Isn't that embarrassing, talking to a stranger?"
+        },
+        {
+          "speaker": "Jess",
+          "accent": "en-AU",
+          "text": "The first time, yes. But she makes mistakes as well, so we laugh a lot."
+        },
+        {
+          "speaker": "Omar",
+          "accent": "en-US",
+          "text": "You could also read texts aloud at home. My accent improved a lot that way."
+        },
+        {
+          "speaker": "Fiona",
+          "accent": "en-GB",
+          "text": "Then I'll keep the app for new words, but only ten minutes a day, and I'll look for a partner."
+        },
+        {
+          "speaker": "Jess",
+          "accent": "en-AU",
+          "text": "I'll send you the address of the website. You'll find someone within a day."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: learning to speak a language",
+          "match": [
+            "language|speak|french"
+          ]
+        },
+        {
+          "text": "Fiona: after a year with an app she cannot speak",
+          "match": [
+            "app",
+            "speak|say|word|conversation"
+          ]
+        },
+        {
+          "text": "Omar: apps teach vocabulary; reading aloud helps",
+          "match": [
+            "vocabulary|aloud|accent"
+          ]
+        },
+        {
+          "text": "Jess: an online partner helps",
+          "match": [
+            "partner|online"
+          ]
+        },
+        {
+          "text": "Outcome: Fiona will combine the app with a partner",
+          "match": [
+            "both|look for|combine|keep|find|partner"
+          ]
+        }
+      ],
+      "model": "The friends discussed how to learn to speak a language. Fiona has used an app for a year, but she couldn't speak to a French person. Omar explained that apps mainly teach vocabulary and recommended reading texts aloud to improve the accent. Jess practises with an online partner, and they help each other. Fiona was afraid that this would be embarrassing, but she decided to look for a partner and to use the app only for new words."
+    },
+    {
+      "id": "sgd-030",
+      "title": "The old theatre",
+      "dialogue": [
+        {
+          "speaker": "Martin",
+          "accent": "en-US",
+          "text": "The council wants to sell the old theatre to a supermarket. I think that's a scandal. It's the only beautiful building in the centre."
+        },
+        {
+          "speaker": "Claire",
+          "accent": "en-AU",
+          "text": "It's been empty for nine years, Martin. The roof leaks, and the repairs would cost two million."
+        },
+        {
+          "speaker": "Deepa",
+          "accent": "en-GB",
+          "text": "A supermarket would at least bring people back to the centre. My grandmother has to take a bus to buy milk."
+        },
+        {
+          "speaker": "Martin",
+          "accent": "en-US",
+          "text": "But couldn't they do both? Keep the front and the main hall, and put the shop behind it."
+        },
+        {
+          "speaker": "Claire",
+          "accent": "en-AU",
+          "text": "I've seen that in another town. It's a bookshop now, with the old stage as a café."
+        },
+        {
+          "speaker": "Deepa",
+          "accent": "en-GB",
+          "text": "That would be lovely. And the company would pay for the roof."
+        },
+        {
+          "speaker": "Martin",
+          "accent": "en-US",
+          "text": "The meeting is on the fourth of May. If enough of us go, they'll have to listen."
+        },
+        {
+          "speaker": "Claire",
+          "accent": "en-AU",
+          "text": "I'll come, and I'll bring the photos of that bookshop."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: selling the old theatre to a supermarket",
+          "match": [
+            "theatre|theater",
+            "supermarket|sell"
+          ]
+        },
+        {
+          "text": "Martin: the building is beautiful and should be kept",
+          "match": [
+            "beautiful|keep|scandal|against"
+          ]
+        },
+        {
+          "text": "Claire: it is empty and expensive to repair",
+          "match": [
+            "empty|roof|repair|million"
+          ]
+        },
+        {
+          "text": "Deepa: a supermarket would help people in the centre",
+          "match": [
+            "centre|center|grandmother|milk|people"
+          ]
+        },
+        {
+          "text": "Outcome: keep the front and add a shop; attend the meeting",
+          "match": [
+            "front|both|meeting|hall"
+          ]
+        }
+      ],
+      "model": "The speakers discussed a plan to sell an old theatre to a supermarket. Martin was against it, because it is the only beautiful building in the centre. Claire pointed out that it has been empty for nine years and that repairs would cost two million. Deepa thought that a supermarket would bring people back to the centre. They liked the idea of keeping the front and the hall and putting the shop behind them, and they will go to the council meeting in May."
+    },
+    {
+      "id": "sgd-031",
+      "title": "Working while studying",
+      "dialogue": [
+        {
+          "speaker": "Nora",
+          "accent": "en-AU",
+          "text": "My tutor says that nobody should work more than ten hours a week during the term. That's easy for her to say."
+        },
+        {
+          "speaker": "Felix",
+          "accent": "en-GB",
+          "text": "I work twenty, and my marks have dropped. I'm always tired on Mondays."
+        },
+        {
+          "speaker": "Isla",
+          "accent": "en-US",
+          "text": "I earn money, too, but on campus, in the library. It's quiet, and they understand when I've got exams."
+        },
+        {
+          "speaker": "Nora",
+          "accent": "en-AU",
+          "text": "Are there still jobs like that?"
+        },
+        {
+          "speaker": "Isla",
+          "accent": "en-US",
+          "text": "They advertise in August and in January. You have to be quick."
+        },
+        {
+          "speaker": "Felix",
+          "accent": "en-GB",
+          "text": "My job in the bar pays better, though. With the library, I'd lose sixty dollars a week."
+        },
+        {
+          "speaker": "Nora",
+          "accent": "en-AU",
+          "text": "But if you fail a course, you'll pay for another term. That's much more expensive."
+        },
+        {
+          "speaker": "Felix",
+          "accent": "en-GB",
+          "text": "I've never thought of it that way. Isla, would you tell me when the next advert comes out?"
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: working while studying",
+          "match": [
+            "work|job",
+            "study|term|student|week"
+          ]
+        },
+        {
+          "text": "Nora: the tutor recommends at most ten hours",
+          "match": [
+            "ten|10|tutor"
+          ]
+        },
+        {
+          "text": "Felix: he works 20 hours and his marks have dropped",
+          "match": [
+            "twenty|20|mark|tired"
+          ]
+        },
+        {
+          "text": "Isla: a job in the library is quiet and flexible",
+          "match": [
+            "library|campus"
+          ]
+        },
+        {
+          "text": "Outcome: Felix considers changing his job",
+          "match": [
+            "chang|next advert|advert|consider|fail|interested"
+          ]
+        }
+      ],
+      "model": "The students talked about working during the term. Nora's tutor recommends no more than ten hours a week. Felix works twenty hours in a bar, so he is tired and his marks have dropped, but he needs the money. Isla works in the library, where it is quiet and people understand when she has exams. Nora pointed out that failing a course would be more expensive than earning less. Felix is now interested in a job on campus."
+    },
+    {
+      "id": "sgd-032",
+      "title": "Planning a surprise party",
+      "dialogue": [
+        {
+          "speaker": "Lucy",
+          "accent": "en-GB",
+          "text": "Professor Grant is retiring in June, and we'd like to organise something. I thought of a big party in the main hall."
+        },
+        {
+          "speaker": "Henry",
+          "accent": "en-US",
+          "text": "She'd hate that. She always leaves the Christmas party after half an hour."
+        },
+        {
+          "speaker": "Meera",
+          "accent": "en-AU",
+          "text": "Former students would love to come, though. She's taught here for thirty years."
+        },
+        {
+          "speaker": "Henry",
+          "accent": "en-US",
+          "text": "What about a book? Everyone writes a page about what they learned from her, and we have it printed."
+        },
+        {
+          "speaker": "Lucy",
+          "accent": "en-GB",
+          "text": "That's a lovely idea, but some people will want to see her."
+        },
+        {
+          "speaker": "Meera",
+          "accent": "en-AU",
+          "text": "Then let's have a small tea in the garden, for an hour, and give her the book there."
+        },
+        {
+          "speaker": "Lucy",
+          "accent": "en-GB",
+          "text": "Perfect. I'll write to the former students and ask for their pages by the end of April."
+        },
+        {
+          "speaker": "Henry",
+          "accent": "en-US",
+          "text": "And I'll find out what the printing costs."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: a farewell for a retiring professor",
+          "match": [
+            "professor|retir"
+          ]
+        },
+        {
+          "text": "Lucy: a big party",
+          "match": [
+            "party"
+          ]
+        },
+        {
+          "text": "Henry: she dislikes parties; a book of memories instead",
+          "match": [
+            "book|page|hate|dislike"
+          ]
+        },
+        {
+          "text": "Meera: former students would like to see her",
+          "match": [
+            "former|see her"
+          ]
+        },
+        {
+          "text": "Outcome: a small tea in the garden with the book",
+          "match": [
+            "tea|garden|small"
+          ]
+        }
+      ],
+      "model": "The speakers planned a farewell for Professor Grant, who is retiring in June. Lucy suggested a big party in the main hall, but Henry said that the professor doesn't like parties. He proposed a printed book in which everyone writes a page about what they learned from her. Meera added that former students would like to see her. They decided on a small tea in the garden, where they will give her the book. Lucy will write to the former students."
+    },
+    {
+      "id": "sgd-033",
+      "title": "Group chat rules",
+      "dialogue": [
+        {
+          "speaker": "Ethan",
+          "accent": "en-US",
+          "text": "Our study group's chat drives me crazy. I had a hundred and twenty messages this morning, mostly jokes."
+        },
+        {
+          "speaker": "Chloe",
+          "accent": "en-AU",
+          "text": "The jokes are the best part! Without them, nobody would read the chat at all."
+        },
+        {
+          "speaker": "Ravi",
+          "accent": "en-GB",
+          "text": "But yesterday somebody wrote that the test had been moved, and I only saw it in the evening."
+        },
+        {
+          "speaker": "Ethan",
+          "accent": "en-US",
+          "text": "Exactly. Important things get lost."
+        },
+        {
+          "speaker": "Chloe",
+          "accent": "en-AU",
+          "text": "You could turn off the sound, you know."
+        },
+        {
+          "speaker": "Ethan",
+          "accent": "en-US",
+          "text": "Then I'd miss even more."
+        },
+        {
+          "speaker": "Ravi",
+          "accent": "en-GB",
+          "text": "Why don't we make two groups? One is for jokes, and the other is only for dates and materials."
+        },
+        {
+          "speaker": "Chloe",
+          "accent": "en-AU",
+          "text": "As long as I can stay in both, I'm happy."
+        },
+        {
+          "speaker": "Ethan",
+          "accent": "en-US",
+          "text": "Great. I'll set up the second one tonight, and only dates and files are allowed there."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: the study group's chat",
+          "match": [
+            "chat|message",
+            "group"
+          ]
+        },
+        {
+          "text": "Ethan: too many messages",
+          "match": [
+            "hundred|120|too many|jokes"
+          ]
+        },
+        {
+          "text": "Chloe: she enjoys the jokes",
+          "match": [
+            "joke|enjoy|fun"
+          ]
+        },
+        {
+          "text": "Ravi: he missed important news about a test",
+          "match": [
+            "test|miss|important"
+          ]
+        },
+        {
+          "text": "Outcome: two separate groups",
+          "match": [
+            "two|second|separate"
+          ]
+        }
+      ],
+      "model": "The students discussed the problems with their group chat. Ethan was annoyed by more than a hundred messages a day, most of which are jokes. Chloe enjoys the jokes and thinks that nobody would read the chat without them. Ravi, however, saw an important message about a test too late. He suggested two groups, one for jokes and one only for dates and materials. Everyone was happy with this, and Ethan will set up the second group tonight."
+    },
+    {
+      "id": "sgd-034",
+      "title": "A gap year",
+      "dialogue": [
+        {
+          "speaker": "Simon",
+          "accent": "en-AU",
+          "text": "My sister wants to take a year off between school and university. My parents are horrified."
+        },
+        {
+          "speaker": "Elena",
+          "accent": "en-GB",
+          "text": "Why? I did it, and it was the best decision of my life. I worked for six months and then travelled."
+        },
+        {
+          "speaker": "Paul",
+          "accent": "en-US",
+          "text": "It depends on the plan. A friend of mine stayed in bed until noon for a year."
+        },
+        {
+          "speaker": "Simon",
+          "accent": "en-AU",
+          "text": "She does have a plan. She'd like to work on a farm in New Zealand."
+        },
+        {
+          "speaker": "Elena",
+          "accent": "en-GB",
+          "text": "That's hard work. She'll grow up faster than in any lecture."
+        },
+        {
+          "speaker": "Paul",
+          "accent": "en-US",
+          "text": "And can she keep her place at the university?"
+        },
+        {
+          "speaker": "Simon",
+          "accent": "en-AU",
+          "text": "I'm not sure. I think she has to ask for it before August."
+        },
+        {
+          "speaker": "Elena",
+          "accent": "en-GB",
+          "text": "Then that's the first step. If the place is safe, your parents will relax."
+        },
+        {
+          "speaker": "Simon",
+          "accent": "en-AU",
+          "text": "Good thinking. I'll tell her to call them tomorrow."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: a year off before university",
+          "match": [
+            "year",
+            "gap|off|before university|between"
+          ]
+        },
+        {
+          "text": "Simon: his parents are against it",
+          "match": [
+            "parents"
+          ]
+        },
+        {
+          "text": "Elena: her own year was a very good experience",
+          "match": [
+            "best|work|travel|experience|grow"
+          ]
+        },
+        {
+          "text": "Paul: it depends on having a plan",
+          "match": [
+            "plan"
+          ]
+        },
+        {
+          "text": "Outcome: the sister should first secure her university place",
+          "match": [
+            "place|call|secure|keep|safe"
+          ]
+        }
+      ],
+      "model": "Simon told his friends that his sister wants to take a year off before university and that their parents are horrified. Elena did the same, and she called it the best decision of her life. Paul said that it depends on having a plan, because a friend of his wasted the whole year. Simon's sister wants to work on a farm in New Zealand. They agreed that she should first call the university and make sure that she can keep her place."
+    },
+    {
+      "id": "sgd-035",
+      "title": "Printing at the university",
+      "dialogue": [
+        {
+          "speaker": "Vera",
+          "accent": "en-GB",
+          "text": "Printing has gone up to fifteen cents a page. My thesis will cost a fortune."
+        },
+        {
+          "speaker": "Jonas",
+          "accent": "en-US",
+          "text": "Do you have to print it at all? Our department only wants a file."
+        },
+        {
+          "speaker": "Vera",
+          "accent": "en-GB",
+          "text": "Ours still insists on two printed copies, with a proper cover."
+        },
+        {
+          "speaker": "Alice",
+          "accent": "en-AU",
+          "text": "The shop opposite the station charges five cents, and they're open until nine."
+        },
+        {
+          "speaker": "Jonas",
+          "accent": "en-US",
+          "text": "I think it's a question of principle. The university says that it wants to save paper, and then it demands two copies."
+        },
+        {
+          "speaker": "Alice",
+          "accent": "en-AU",
+          "text": "Maybe nobody has ever asked them to change it. These rules are often twenty years old."
+        },
+        {
+          "speaker": "Vera",
+          "accent": "en-GB",
+          "text": "I could write to the head of the department, but I have to hand it in on Friday."
+        },
+        {
+          "speaker": "Jonas",
+          "accent": "en-US",
+          "text": "Then print it at the station now, and let's write the letter together next week."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: printing costs at the university",
+          "match": [
+            "print"
+          ]
+        },
+        {
+          "text": "Vera: expensive, and she needs two copies",
+          "match": [
+            "fifteen|15|two|copies|expensive|cost"
+          ]
+        },
+        {
+          "text": "Jonas: the university should accept files and save paper",
+          "match": [
+            "file|paper|digital|principle"
+          ]
+        },
+        {
+          "text": "Alice: a shop near the station is cheaper",
+          "match": [
+            "shop|station|five cents|cheaper"
+          ]
+        },
+        {
+          "text": "Outcome: print at the shop now and write a letter later",
+          "match": [
+            "letter|write"
+          ]
+        }
+      ],
+      "model": "The students talked about the cost of printing. Vera complained that the university charges fifteen cents a page and that her department insists on two printed copies of her thesis. Jonas thought that a file should be enough, especially because the university wants to save paper. Alice knew a shop near the station that is much cheaper. They agreed that Vera should print her thesis there now and that they would write a letter to the department together next week."
+    },
+    {
+      "id": "sgd-036",
+      "title": "Moving to a shared flat",
+      "dialogue": [
+        {
+          "speaker": "Clara",
+          "accent": "en-US",
+          "text": "I'm thinking of leaving the student hall. I've found a room in a flat with three people. It's cheaper and has a garden."
+        },
+        {
+          "speaker": "Miles",
+          "accent": "en-AU",
+          "text": "How far is it from the campus?"
+        },
+        {
+          "speaker": "Clara",
+          "accent": "en-US",
+          "text": "Forty minutes by bus. That's the disadvantage."
+        },
+        {
+          "speaker": "Ruby",
+          "accent": "en-GB",
+          "text": "I lived that far out in my second year, and I missed every evening event, because the last bus left at ten."
+        },
+        {
+          "speaker": "Miles",
+          "accent": "en-AU",
+          "text": "On the other hand, you'd have a real kitchen and nobody's fire alarm at three in the morning."
+        },
+        {
+          "speaker": "Ruby",
+          "accent": "en-GB",
+          "text": "True. And have you met the people? That's more important than the garden."
+        },
+        {
+          "speaker": "Clara",
+          "accent": "en-US",
+          "text": "Only one of them. She was nice."
+        },
+        {
+          "speaker": "Ruby",
+          "accent": "en-GB",
+          "text": "Have dinner with all of them before you sign anything."
+        },
+        {
+          "speaker": "Clara",
+          "accent": "en-US",
+          "text": "Good advice. I'll ask them whether I can come on Sunday."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: moving from a student hall to a shared flat",
+          "match": [
+            "flat|apartment",
+            "hall|move|moving|leav"
+          ]
+        },
+        {
+          "text": "Clara: cheaper, with a garden, but far away",
+          "match": [
+            "cheap|garden|forty|40|far"
+          ]
+        },
+        {
+          "text": "Ruby: she missed evening events because of the bus",
+          "match": [
+            "bus|miss|evening"
+          ]
+        },
+        {
+          "text": "Miles: a real kitchen and less noise",
+          "match": [
+            "kitchen|alarm|quiet|noise"
+          ]
+        },
+        {
+          "text": "Outcome: meet all the flatmates before signing",
+          "match": [
+            "meet|dinner|before|sign"
+          ]
+        }
+      ],
+      "model": "Clara was thinking of moving from her student hall to a shared flat, which is cheaper and has a garden but is forty minutes away by bus. Ruby had lived far away herself and missed every evening event, because the last bus left at ten. Miles mentioned the advantages of a real kitchen and no fire alarms at night. Ruby's most important advice was to meet the other people. Clara will have dinner with all of them before she signs anything."
+    },
+    {
+      "id": "sgd-037",
+      "title": "Guest speakers by video",
+      "dialogue": [
+        {
+          "speaker": "Tina",
+          "accent": "en-AU",
+          "text": "We've got a choice for the career day. The engineer can come in person in June, or speak by video in March."
+        },
+        {
+          "speaker": "Kofi",
+          "accent": "en-GB",
+          "text": "I'd take the video. In June, everybody's busy with exams."
+        },
+        {
+          "speaker": "Laila",
+          "accent": "en-US",
+          "text": "But the best part of last year's event was the conversation afterwards. You can't have coffee with a screen."
+        },
+        {
+          "speaker": "Kofi",
+          "accent": "en-GB",
+          "text": "You can have a proper question round, though. Shy people even ask more when they can type."
+        },
+        {
+          "speaker": "Tina",
+          "accent": "en-AU",
+          "text": "We could combine them. The video talk in March, and then a small group visits her company in June."
+        },
+        {
+          "speaker": "Laila",
+          "accent": "en-US",
+          "text": "Would she agree to that?"
+        },
+        {
+          "speaker": "Tina",
+          "accent": "en-AU",
+          "text": "She suggested it herself. They can take twelve people."
+        },
+        {
+          "speaker": "Laila",
+          "accent": "en-US",
+          "text": "Then I'm convinced. Twelve people who are really interested are better than a full hall."
+        },
+        {
+          "speaker": "Kofi",
+          "accent": "en-GB",
+          "text": "Let's do that. I'll prepare the form for the visit."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: a guest speaker in person or by video",
+          "match": [
+            "video",
+            "speaker|talk|engineer|career"
+          ]
+        },
+        {
+          "text": "Kofi: video in March, because of exams in June",
+          "match": [
+            "march|exam|type|question"
+          ]
+        },
+        {
+          "text": "Laila: personal conversation is the best part",
+          "match": [
+            "conversation|coffee|person|contact"
+          ]
+        },
+        {
+          "text": "Tina: combine both",
+          "match": [
+            "combin|both"
+          ]
+        },
+        {
+          "text": "Outcome: video talk in March and a company visit for twelve",
+          "match": [
+            "visit|twelve|12|company"
+          ]
+        }
+      ],
+      "model": "The group discussed whether an engineer should speak at the career day in person in June or by video in March. Kofi preferred the video, because students have exams in June and shy people ask more questions online. Laila said that the personal conversation afterwards was the best part last year. Tina suggested combining both: a video talk in March and a visit to the company for twelve students in June. They all agreed, and Kofi will prepare a form."
+    },
+    {
+      "id": "sgd-038",
+      "title": "Rules for a shared office",
+      "dialogue": [
+        {
+          "speaker": "Gina",
+          "accent": "en-GB",
+          "text": "Since we moved into the shared office, I haven't finished a single chapter. People talk on the phone all day."
+        },
+        {
+          "speaker": "Robert",
+          "accent": "en-US",
+          "text": "I'm one of them, I'm afraid. I have to call the people I'm interviewing."
+        },
+        {
+          "speaker": "Maja",
+          "accent": "en-AU",
+          "text": "There's a small room at the end of the corridor that's always empty. Could you use that?"
+        },
+        {
+          "speaker": "Robert",
+          "accent": "en-US",
+          "text": "I could, but there's no computer, and I need to take notes while I talk."
+        },
+        {
+          "speaker": "Gina",
+          "accent": "en-GB",
+          "text": "You could take your laptop. It's only for an hour or so, isn't it?"
+        },
+        {
+          "speaker": "Maja",
+          "accent": "en-AU",
+          "text": "And we could agree on quiet mornings. No calls before noon."
+        },
+        {
+          "speaker": "Robert",
+          "accent": "en-US",
+          "text": "That would suit me, because the people I interview are mostly free in the afternoon anyway."
+        },
+        {
+          "speaker": "Gina",
+          "accent": "en-GB",
+          "text": "Wonderful. Quiet mornings, and long calls in the small room. I'll put a note on the door."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: noise in a shared office",
+          "match": [
+            "office",
+            "noise|phone|talk|quiet|shared"
+          ]
+        },
+        {
+          "text": "Gina: she cannot work because of phone calls",
+          "match": [
+            "phone|call",
+            "work|finish|concentrat|chapter|disturb"
+          ]
+        },
+        {
+          "text": "Robert: he has to call people for interviews",
+          "match": [
+            "interview"
+          ]
+        },
+        {
+          "text": "Maja: use the small empty room",
+          "match": [
+            "room"
+          ]
+        },
+        {
+          "text": "Outcome: quiet mornings and long calls in the small room",
+          "match": [
+            "morning|noon"
+          ]
+        }
+      ],
+      "model": "Three researchers talked about noise in their shared office. Gina can't finish her work because people are on the phone all day. Robert admitted that he is one of them, since he has to call people for his interviews. Maja pointed out a small empty room at the end of the corridor, where he could take his laptop. She also suggested quiet mornings without calls. Robert agreed, because the people he interviews are usually free in the afternoon."
+    },
+    {
+      "id": "sgd-039",
+      "title": "Choosing a charity",
+      "dialogue": [
+        {
+          "speaker": "Owen",
+          "accent": "en-US",
+          "text": "The running club has collected six hundred pounds. Which charity should get it?"
+        },
+        {
+          "speaker": "Sana",
+          "accent": "en-AU",
+          "text": "The children's hospital. Everybody knows it, and it's only two streets away."
+        },
+        {
+          "speaker": "Pete",
+          "accent": "en-GB",
+          "text": "It already gets a lot of donations. The food bank is struggling. They've got twice as many visitors as last year."
+        },
+        {
+          "speaker": "Sana",
+          "accent": "en-AU",
+          "text": "I didn't know that. But shouldn't we ask the people who ran? It's their money, in a way."
+        },
+        {
+          "speaker": "Owen",
+          "accent": "en-US",
+          "text": "There were eighty runners. We can send them a short survey with three options."
+        },
+        {
+          "speaker": "Pete",
+          "accent": "en-GB",
+          "text": "What would be the third?"
+        },
+        {
+          "speaker": "Owen",
+          "accent": "en-US",
+          "text": "The sports project for young refugees. It fits a running club quite well."
+        },
+        {
+          "speaker": "Sana",
+          "accent": "en-AU",
+          "text": "I like all three now. Let's ask them, and the one with the most votes gets everything."
+        },
+        {
+          "speaker": "Pete",
+          "accent": "en-GB",
+          "text": "Or we could split it. Let them vote on that, too."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: which charity should receive the money",
+          "match": [
+            "charity|donat|money"
+          ]
+        },
+        {
+          "text": "Sana: the children's hospital",
+          "match": [
+            "hospital"
+          ]
+        },
+        {
+          "text": "Pete: the food bank needs it more",
+          "match": [
+            "food bank|food"
+          ]
+        },
+        {
+          "text": "Owen: a sports project for refugees is the third option",
+          "match": [
+            "refugee|sport|third"
+          ]
+        },
+        {
+          "text": "Outcome: the runners will vote",
+          "match": [
+            "vote|survey|runner|ask"
+          ]
+        }
+      ],
+      "model": "The running club has collected six hundred pounds, and three members discussed which charity should receive it. Sana suggested the children's hospital, which is well known and nearby. Pete preferred the food bank, because it has twice as many visitors as last year, while the hospital already gets many donations. Owen mentioned a sports project for young refugees as a third option. They decided to send a survey to the eighty runners and let them vote."
+    },
+    {
+      "id": "sgd-040",
+      "title": "Cancelling the printed newspaper",
+      "dialogue": [
+        {
+          "speaker": "Amy",
+          "accent": "en-AU",
+          "text": "The university newspaper costs nine thousand dollars a year to print. The committee wants to publish it only online."
+        },
+        {
+          "speaker": "Viktor",
+          "accent": "en-GB",
+          "text": "It's about time. I've never seen anybody of our age reading a paper newspaper."
+        },
+        {
+          "speaker": "Joan",
+          "accent": "en-US",
+          "text": "I have. People read it in the canteen, because it's lying on the table. Nobody will visit a website by accident."
+        },
+        {
+          "speaker": "Amy",
+          "accent": "en-AU",
+          "text": "The numbers support you. The website has only two hundred visitors a week."
+        },
+        {
+          "speaker": "Viktor",
+          "accent": "en-GB",
+          "text": "Then the website is bad. With nine thousand dollars, they could make a really good one, and an app."
+        },
+        {
+          "speaker": "Joan",
+          "accent": "en-US",
+          "text": "What about four printed issues a year, with the best articles, and the news online?"
+        },
+        {
+          "speaker": "Amy",
+          "accent": "en-AU",
+          "text": "That would cost about a third. I think the committee would accept it."
+        },
+        {
+          "speaker": "Viktor",
+          "accent": "en-GB",
+          "text": "Fine, as long as the rest of the money goes into the website."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: printing the university newspaper or going online",
+          "match": [
+            "newspaper",
+            "print|online"
+          ]
+        },
+        {
+          "text": "Amy: printing costs 9,000 dollars a year",
+          "match": [
+            "nine thousand|9,000|9000|cost|expensive"
+          ]
+        },
+        {
+          "text": "Viktor: prefers online and a better website",
+          "match": [
+            "online|website|app"
+          ]
+        },
+        {
+          "text": "Joan: people read it because it lies on the table",
+          "match": [
+            "table|canteen|accident"
+          ]
+        },
+        {
+          "text": "Outcome: four printed issues a year and news online",
+          "match": [
+            "four|third|issues"
+          ]
+        }
+      ],
+      "model": "The students discussed whether the university newspaper should be published only online, because printing costs nine thousand dollars a year. Viktor was in favour and wanted to spend the money on a better website. Joan argued that people read the paper because it is lying on the canteen table, and Amy added that the website has few visitors. Joan then suggested four printed issues a year, with the news online. Amy believes that the committee will accept this compromise."
+    },
+    {
+      "id": "sgd-041",
+      "title": "Wearable fitness trackers",
+      "dialogue": [
+        {
+          "speaker": "Todd",
+          "accent": "en-GB",
+          "text": "My health insurance offers me ten per cent off if I wear a fitness watch and share the data."
+        },
+        {
+          "speaker": "Nadia",
+          "accent": "en-US",
+          "text": "I'd never do that. First it's a discount, and in five years people without a watch will have to pay more."
+        },
+        {
+          "speaker": "Grant",
+          "accent": "en-AU",
+          "text": "But it motivates people. Since I've had mine, I walk an extra three kilometres a day."
+        },
+        {
+          "speaker": "Nadia",
+          "accent": "en-US",
+          "text": "You can do that without sending it to a company. They'd know when you sleep and when your heart beats faster."
+        },
+        {
+          "speaker": "Todd",
+          "accent": "en-GB",
+          "text": "They say that the data's anonymous."
+        },
+        {
+          "speaker": "Grant",
+          "accent": "en-AU",
+          "text": "If it's anonymous, how do they know that you deserve the discount?"
+        },
+        {
+          "speaker": "Todd",
+          "accent": "en-GB",
+          "text": "Good question. I hadn't thought of that."
+        },
+        {
+          "speaker": "Nadia",
+          "accent": "en-US",
+          "text": "Wear the watch if it helps you, but keep the data to yourself."
+        },
+        {
+          "speaker": "Todd",
+          "accent": "en-GB",
+          "text": "You're right. Ten per cent isn't worth it."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: sharing fitness data with an insurance company",
+          "match": [
+            "insurance",
+            "data|watch|fitness"
+          ]
+        },
+        {
+          "text": "Todd: he would get a ten per cent discount",
+          "match": [
+            "ten|10|discount"
+          ]
+        },
+        {
+          "text": "Nadia: worried about privacy and higher prices",
+          "match": [
+            "privacy|pay more|know|data|never"
+          ]
+        },
+        {
+          "text": "Grant: the watch motivates him to walk",
+          "match": [
+            "motivat|walk"
+          ]
+        },
+        {
+          "text": "Outcome: Todd will not share his data",
+          "match": [
+            "not worth|not share|won't|keep|decided"
+          ]
+        }
+      ],
+      "model": "Todd's health insurance offers a ten per cent discount if he wears a fitness watch and shares his data. Nadia was strongly against it, because the company would learn private things, and people without a watch might have to pay more one day. Grant said that his watch motivates him to walk more, but he doubted that the data could really be anonymous. Finally, Todd decided that the discount wasn't worth it and that he would keep his data to himself."
+    },
+    {
+      "id": "sgd-042",
+      "title": "A mentor for new students",
+      "dialogue": [
+        {
+          "speaker": "Iris",
+          "accent": "en-US",
+          "text": "In my first weeks here, I got lost every day, and I was too shy to ask. I'd like to start a mentoring programme."
+        },
+        {
+          "speaker": "Colin",
+          "accent": "en-AU",
+          "text": "Nice idea, but everybody's busy. Who'd do it for free?"
+        },
+        {
+          "speaker": "Bea",
+          "accent": "en-GB",
+          "text": "I would. It's two hours a week for one month, and it looks good on a CV."
+        },
+        {
+          "speaker": "Colin",
+          "accent": "en-AU",
+          "text": "We could also ask the university for something in return, such as a credit point."
+        },
+        {
+          "speaker": "Iris",
+          "accent": "en-US",
+          "text": "The international office already has a list of sixty new students who'd like help."
+        },
+        {
+          "speaker": "Bea",
+          "accent": "en-GB",
+          "text": "Sixty? Then every mentor needs a small group. One person can look after five."
+        },
+        {
+          "speaker": "Colin",
+          "accent": "en-AU",
+          "text": "So we need twelve mentors. That sounds possible, actually."
+        },
+        {
+          "speaker": "Iris",
+          "accent": "en-US",
+          "text": "Would you be one of them?"
+        },
+        {
+          "speaker": "Colin",
+          "accent": "en-AU",
+          "text": "If there's a credit point, yes. I'll talk to the dean about it."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: a mentoring programme for new students",
+          "match": [
+            "mentor",
+            "new student|new|first"
+          ]
+        },
+        {
+          "text": "Iris: she was lost and shy at the beginning",
+          "match": [
+            "lost|shy"
+          ]
+        },
+        {
+          "text": "Colin: people are busy and need a reward",
+          "match": [
+            "busy|credit|free|return|reward"
+          ]
+        },
+        {
+          "text": "Bea: she would help; good for a CV",
+          "match": [
+            "cv|two hours|volunteer"
+          ]
+        },
+        {
+          "text": "Outcome: twelve mentors with groups of five",
+          "match": [
+            "twelve|12|five|small group"
+          ]
+        }
+      ],
+      "model": "Iris wants to start a mentoring programme, because she felt lost and shy in her first weeks at university. Colin liked the idea but thought that people are too busy to do it for free, so he suggested a credit point. Bea would volunteer, since it takes only two hours a week and looks good on a CV. Sixty new students would like help, so they need twelve mentors with groups of five. Colin will speak to the dean."
+    },
+    {
+      "id": "sgd-043",
+      "title": "Saving energy in student halls",
+      "dialogue": [
+        {
+          "speaker": "Frank",
+          "accent": "en-AU",
+          "text": "Our hall has the highest electricity bill on campus. They're going to put a meter in every room."
+        },
+        {
+          "speaker": "Lena",
+          "accent": "en-GB",
+          "text": "So everybody pays for what they use? That's fair. My neighbour leaves the heater on with the window open."
+        },
+        {
+          "speaker": "Suki",
+          "accent": "en-US",
+          "text": "It's fair if the rooms are the same. Mine faces north, and it's freezing. I'd pay for the bad windows."
+        },
+        {
+          "speaker": "Frank",
+          "accent": "en-AU",
+          "text": "That's a point. They should repair the windows before they blame the students."
+        },
+        {
+          "speaker": "Lena",
+          "accent": "en-GB",
+          "text": "At my old place, there was a competition between the floors. The winners got a dinner, and the use went down by fifteen per cent."
+        },
+        {
+          "speaker": "Suki",
+          "accent": "en-US",
+          "text": "That sounds like more fun than a meter."
+        },
+        {
+          "speaker": "Frank",
+          "accent": "en-AU",
+          "text": "And it's cheaper. I'll propose it, together with a list of rooms with bad windows."
+        },
+        {
+          "speaker": "Suki",
+          "accent": "en-US",
+          "text": "You can put mine at the top."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: saving energy in a student hall",
+          "match": [
+            "energy|electric|bill|heat"
+          ]
+        },
+        {
+          "text": "Lena: paying for what you use is fair",
+          "match": [
+            "fair|pay"
+          ]
+        },
+        {
+          "text": "Suki: her room is cold because of bad windows",
+          "match": [
+            "window|cold|north"
+          ]
+        },
+        {
+          "text": "Lena: a competition reduced use by 15%",
+          "match": [
+            "competition|fifteen|15"
+          ]
+        },
+        {
+          "text": "Outcome: propose a competition and a list of bad windows",
+          "match": [
+            "propos|list|suggest"
+          ]
+        }
+      ],
+      "model": "The students discussed the high electricity bill of their hall, where a meter will be installed in every room. Lena thought that it was fair to pay for what you use, because her neighbour heats with the window open. Suki disagreed, since her room is cold and has bad windows. Lena then described a competition between floors that reduced electricity use by fifteen per cent. Frank will propose such a competition, together with a list of rooms whose windows need repair."
+    },
+    {
+      "id": "sgd-044",
+      "title": "Reading the original or the film",
+      "dialogue": [
+        {
+          "speaker": "Toby",
+          "accent": "en-GB",
+          "text": "I have to write about a novel of eight hundred pages by Monday. Couldn't I just watch the film?"
+        },
+        {
+          "speaker": "Marie",
+          "accent": "en-US",
+          "text": "You'd regret it. They changed the ending completely, and every lecturer knows that trick."
+        },
+        {
+          "speaker": "Kwame",
+          "accent": "en-AU",
+          "text": "Listen to the audiobook. You can do it while you're cooking or on the bus."
+        },
+        {
+          "speaker": "Toby",
+          "accent": "en-GB",
+          "text": "How long is that?"
+        },
+        {
+          "speaker": "Kwame",
+          "accent": "en-AU",
+          "text": "Thirty-two hours. Perhaps that's not the answer for Monday."
+        },
+        {
+          "speaker": "Marie",
+          "accent": "en-US",
+          "text": "What exactly is the question? Maybe you don't need the whole book in detail."
+        },
+        {
+          "speaker": "Toby",
+          "accent": "en-GB",
+          "text": "It's about how the main character changes."
+        },
+        {
+          "speaker": "Marie",
+          "accent": "en-US",
+          "text": "Then read the first hundred pages and the last hundred carefully, and a good summary of the rest."
+        },
+        {
+          "speaker": "Kwame",
+          "accent": "en-AU",
+          "text": "And tell your lecturer honestly that you started late. She might give you two more days."
+        },
+        {
+          "speaker": "Toby",
+          "accent": "en-GB",
+          "text": "I'll write to her now and then start reading."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: how to prepare an essay about a long novel",
+          "match": [
+            "novel|book",
+            "long|pages|essay|write"
+          ]
+        },
+        {
+          "text": "Toby: he would like to watch the film",
+          "match": [
+            "film|movie"
+          ]
+        },
+        {
+          "text": "Marie: the film has a different ending",
+          "match": [
+            "ending|chang|differ"
+          ]
+        },
+        {
+          "text": "Kwame: the audiobook takes 32 hours",
+          "match": [
+            "audiobook|audio|thirty|32"
+          ]
+        },
+        {
+          "text": "Outcome: read the important parts and ask for more time",
+          "match": [
+            "first|last|summary|ask|more time|two more days"
+          ]
+        }
+      ],
+      "model": "Toby has to write about a very long novel by Monday and asked whether he could watch the film instead. Marie warned him that the film has a different ending and that lecturers know this trick. Kwame recommended the audiobook, but it takes thirty-two hours. Marie then suggested reading the first and the last hundred pages carefully and a summary of the rest. Kwame advised him to be honest and ask for more time, so Toby will write to his lecturer now."
+    },
+    {
+      "id": "sgd-045",
+      "title": "A new language requirement",
+      "dialogue": [
+        {
+          "speaker": "Pia",
+          "accent": "en-US",
+          "text": "From next year, every student will have to take a foreign language for two terms. I think that's excellent."
+        },
+        {
+          "speaker": "Howard",
+          "accent": "en-AU",
+          "text": "As an engineer, I don't have a single free hour. Where should I put it?"
+        },
+        {
+          "speaker": "Zane",
+          "accent": "en-GB",
+          "text": "They say that it replaces two of the optional courses, so it isn't extra."
+        },
+        {
+          "speaker": "Howard",
+          "accent": "en-AU",
+          "text": "But I need those options for my specialisation."
+        },
+        {
+          "speaker": "Pia",
+          "accent": "en-US",
+          "text": "My brother is an engineer, and he works with people from six countries. He says that he'd give anything for better Spanish."
+        },
+        {
+          "speaker": "Zane",
+          "accent": "en-GB",
+          "text": "Most of them speak English at work, though, don't they?"
+        },
+        {
+          "speaker": "Pia",
+          "accent": "en-US",
+          "text": "In meetings, yes. But friendships start at lunch, and there everybody speaks their own language."
+        },
+        {
+          "speaker": "Howard",
+          "accent": "en-AU",
+          "text": "Couldn't they offer technical Spanish? Then it would count for both."
+        },
+        {
+          "speaker": "Zane",
+          "accent": "en-GB",
+          "text": "That's clever. Let's ask for that at the open meeting."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: a compulsory foreign language",
+          "match": [
+            "language",
+            "requir|compulsory|have to|must|every student|all students"
+          ]
+        },
+        {
+          "text": "Pia: she supports it; useful at work",
+          "match": [
+            "support|excellent|useful|work|brother|favour|favor"
+          ]
+        },
+        {
+          "text": "Howard: no time in engineering",
+          "match": [
+            "time|engineer|hour|option"
+          ]
+        },
+        {
+          "text": "Zane: it replaces optional courses; many speak English",
+          "match": [
+            "replac|option|english"
+          ]
+        },
+        {
+          "text": "Outcome: ask for a technical language course",
+          "match": [
+            "technical"
+          ]
+        }
+      ],
+      "model": "The students discussed a new rule: every student will have to take a foreign language for two terms. Pia supported it, because her brother, an engineer, works with people from six countries and needs better Spanish. Howard complained that he has no time and needs his optional courses, which the language would replace. Zane wondered whether English was enough. Howard then suggested technical Spanish, which would count for both, and they will ask for it at the open meeting."
+    },
+    {
+      "id": "sgd-046",
+      "title": "Social media and the job search",
+      "dialogue": [
+        {
+          "speaker": "Lola",
+          "accent": "en-AU",
+          "text": "A company where I applied asked for a link to my profile. Is that even allowed?"
+        },
+        {
+          "speaker": "Brett",
+          "accent": "en-GB",
+          "text": "They can ask, but you don't have to give it to them. Most of them search for you anyway."
+        },
+        {
+          "speaker": "Hugo",
+          "accent": "en-US",
+          "text": "I made everything private before I applied for jobs. There were some terrible party photos."
+        },
+        {
+          "speaker": "Lola",
+          "accent": "en-AU",
+          "text": "If it's private, won't they think that I'm hiding something?"
+        },
+        {
+          "speaker": "Brett",
+          "accent": "en-GB",
+          "text": "I work in an office where we hire people. We mostly look at the professional networks. An empty page there is worse than a private photo album."
+        },
+        {
+          "speaker": "Hugo",
+          "accent": "en-US",
+          "text": "So keep two separate worlds, one professional and one for friends."
+        },
+        {
+          "speaker": "Lola",
+          "accent": "en-AU",
+          "text": "And what do you put on the professional one?"
+        },
+        {
+          "speaker": "Brett",
+          "accent": "en-GB",
+          "text": "Projects, and a short text about what you can do. I could look at yours if you like."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: employers and social media profiles",
+          "match": [
+            "profile|social media",
+            "compan|employ|job"
+          ]
+        },
+        {
+          "text": "Lola: she was asked for a link to her profile",
+          "match": [
+            "link|ask"
+          ]
+        },
+        {
+          "text": "Hugo: he made his photos private",
+          "match": [
+            "private|photo"
+          ]
+        },
+        {
+          "text": "Brett: employers look at professional networks",
+          "match": [
+            "professional|network"
+          ]
+        },
+        {
+          "text": "Outcome: keep private and professional profiles separate",
+          "match": [
+            "separate|two|both"
+          ]
+        }
+      ],
+      "model": "Lola was asked by a company for a link to her social media profile and wondered whether that was allowed. Brett said that companies can ask, but that she doesn't have to answer, and that they mostly look at professional networks. Hugo made all his photos private before he applied for jobs. They concluded that it is best to keep two separate profiles, one for friends and one professional page with projects. Brett offered to look at Lola's."
+    },
+    {
+      "id": "sgd-047",
+      "title": "Choosing a venue for graduation",
+      "dialogue": [
+        {
+          "speaker": "Kelly",
+          "accent": "en-GB",
+          "text": "The main hall is being renovated, so we need another place for the graduation ceremony."
+        },
+        {
+          "speaker": "Amir",
+          "accent": "en-US",
+          "text": "What about the football stadium? There's space for all the families."
+        },
+        {
+          "speaker": "Joy",
+          "accent": "en-AU",
+          "text": "It rained on that weekend three years in a row. My sister's hat was ruined."
+        },
+        {
+          "speaker": "Kelly",
+          "accent": "en-GB",
+          "text": "The old church has a wonderful atmosphere, but there's only room for four hundred people."
+        },
+        {
+          "speaker": "Amir",
+          "accent": "en-US",
+          "text": "With two guests each, we'd need nine hundred seats."
+        },
+        {
+          "speaker": "Joy",
+          "accent": "en-AU",
+          "text": "Then hold two ceremonies in the church, one in the morning and one in the afternoon."
+        },
+        {
+          "speaker": "Kelly",
+          "accent": "en-GB",
+          "text": "Sciences first, and arts after lunch. That could work, and the photos would be beautiful."
+        },
+        {
+          "speaker": "Amir",
+          "accent": "en-US",
+          "text": "The lecturers will have to sit through it twice."
+        },
+        {
+          "speaker": "Joy",
+          "accent": "en-AU",
+          "text": "They can take turns. I'm sure that nobody will complain about that."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: a place for the graduation ceremony",
+          "match": [
+            "graduat|ceremony"
+          ]
+        },
+        {
+          "text": "Amir: the stadium has enough space",
+          "match": [
+            "stadium"
+          ]
+        },
+        {
+          "text": "Joy: it might rain",
+          "match": [
+            "rain|weather"
+          ]
+        },
+        {
+          "text": "Kelly: the church is beautiful but too small",
+          "match": [
+            "church",
+            "small|four hundred|400|room"
+          ]
+        },
+        {
+          "text": "Outcome: two ceremonies in the church",
+          "match": [
+            "two|morning|afternoon|twice"
+          ]
+        }
+      ],
+      "model": "The group had to find a new place for the graduation ceremony, because the main hall is being renovated. Amir suggested the football stadium, which has space for all the families, but Joy reminded them that it often rains on that weekend. Kelly liked the old church because of its atmosphere, although it has room for only four hundred people, and they need nine hundred seats. Joy therefore proposed two ceremonies in the church, one in the morning and one in the afternoon."
+    },
+    {
+      "id": "sgd-048",
+      "title": "Using AI for homework",
+      "dialogue": [
+        {
+          "speaker": "Nathan",
+          "accent": "en-US",
+          "text": "Half of my class uses an AI program to write their homework. I feel stupid doing it all by myself."
+        },
+        {
+          "speaker": "Ingrid",
+          "accent": "en-AU",
+          "text": "You're not stupid. You're the only one who'll pass the exam."
+        },
+        {
+          "speaker": "Theo",
+          "accent": "en-GB",
+          "text": "I use it, but not to write. I ask it to explain things that I haven't understood, and then I write my own text."
+        },
+        {
+          "speaker": "Nathan",
+          "accent": "en-US",
+          "text": "Is that allowed?"
+        },
+        {
+          "speaker": "Theo",
+          "accent": "en-GB",
+          "text": "Our lecturer says so, as long as we mention it at the end."
+        },
+        {
+          "speaker": "Ingrid",
+          "accent": "en-AU",
+          "text": "It also makes mistakes. Last week, it invented a book that doesn't exist, and somebody put it in an essay."
+        },
+        {
+          "speaker": "Nathan",
+          "accent": "en-US",
+          "text": "What happened to them?"
+        },
+        {
+          "speaker": "Ingrid",
+          "accent": "en-AU",
+          "text": "They had to write the essay again, by hand."
+        },
+        {
+          "speaker": "Nathan",
+          "accent": "en-US",
+          "text": "So explaining is fine, but I have to check everything. I'll ask my lecturer about her rules before I try it."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: using AI for homework",
+          "match": [
+            "ai|artificial|program|computer",
+            "homework|essay|write"
+          ]
+        },
+        {
+          "text": "Nathan: many classmates use it to write",
+          "match": [
+            "class|half|many|everyone"
+          ]
+        },
+        {
+          "text": "Theo: he uses it only for explanations",
+          "match": [
+            "explain|explan|understand"
+          ]
+        },
+        {
+          "text": "Ingrid: it makes mistakes, e.g. an invented book",
+          "match": [
+            "mistake|invent|book|wrong"
+          ]
+        },
+        {
+          "text": "Outcome: check everything and ask the lecturer about the rules",
+          "match": [
+            "check|rule|ask|lecturer"
+          ]
+        }
+      ],
+      "model": "The students talked about using AI for homework. Nathan said that half of his class lets a program write their texts. Ingrid believes that they will fail the exam, and she warned that the program makes mistakes: it invented a book, and a student had to write the essay again. Theo uses it only to explain difficult topics and then writes his own text, which his lecturer allows. Nathan decided to ask his lecturer about her rules and to check everything."
+    },
+    {
+      "id": "sgd-049",
+      "title": "A longer library loan",
+      "dialogue": [
+        {
+          "speaker": "Wendy",
+          "accent": "en-AU",
+          "text": "I had to return a book after one week, because somebody else had reserved it. I hadn't even finished the second chapter."
+        },
+        {
+          "speaker": "Hassan",
+          "accent": "en-GB",
+          "text": "I was probably the one who was waiting for it. I'd been on the list for a month."
+        },
+        {
+          "speaker": "Lucas",
+          "accent": "en-US",
+          "text": "One week is too short for a book of five hundred pages. Other universities allow two."
+        },
+        {
+          "speaker": "Hassan",
+          "accent": "en-GB",
+          "text": "Then I'd have waited for two months. For popular books, one week is right."
+        },
+        {
+          "speaker": "Wendy",
+          "accent": "en-AU",
+          "text": "The real problem is that there's only one copy for a course of ninety students."
+        },
+        {
+          "speaker": "Lucas",
+          "accent": "en-US",
+          "text": "Couldn't they scan the chapters that we need?"
+        },
+        {
+          "speaker": "Wendy",
+          "accent": "en-AU",
+          "text": "They're allowed to scan one chapter or ten per cent. I asked."
+        },
+        {
+          "speaker": "Hassan",
+          "accent": "en-GB",
+          "text": "That would be enough for most of us. If the lecturer tells the library which chapter, nobody has to wait."
+        },
+        {
+          "speaker": "Lucas",
+          "accent": "en-US",
+          "text": "Let's ask her after class."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: how long library books can be borrowed",
+          "match": [
+            "library|book",
+            "loan|week|borrow|return"
+          ]
+        },
+        {
+          "text": "Wendy: one week was not enough",
+          "match": [
+            "one week|finish|short"
+          ]
+        },
+        {
+          "text": "Hassan: he waited a month, so loans should be short",
+          "match": [
+            "month|wait|list"
+          ]
+        },
+        {
+          "text": "Lucas: two weeks, as at other universities",
+          "match": [
+            "two weeks|other universit|two"
+          ]
+        },
+        {
+          "text": "Outcome: scan the important chapter",
+          "match": [
+            "scan"
+          ]
+        }
+      ],
+      "model": "The students discussed how long popular library books can be borrowed. Wendy had to return a book after one week, before she had finished it. Hassan had been waiting for a month and thought that a week was right. Lucas wanted two weeks, as at other universities. Wendy explained that the real problem is that there is only one copy for ninety students. They agreed to ask their lecturer to have the most important chapter scanned, so that nobody has to wait."
+    },
+    {
+      "id": "sgd-050",
+      "title": "Uniforms at work",
+      "dialogue": [
+        {
+          "speaker": "Dora",
+          "accent": "en-GB",
+          "text": "My new employer wants everyone to wear a company shirt, even in the office. I feel like a waitress."
+        },
+        {
+          "speaker": "Keith",
+          "accent": "en-US",
+          "text": "I love my uniform. I never have to think about what to wear, and I save a lot of money."
+        },
+        {
+          "speaker": "Sunita",
+          "accent": "en-AU",
+          "text": "For people who meet customers, it makes sense. They need to be recognised. But in an office?"
+        },
+        {
+          "speaker": "Dora",
+          "accent": "en-GB",
+          "text": "The boss says that it creates team spirit."
+        },
+        {
+          "speaker": "Sunita",
+          "accent": "en-AU",
+          "text": "Team spirit comes from how people are treated, not from a shirt."
+        },
+        {
+          "speaker": "Keith",
+          "accent": "en-US",
+          "text": "Have you asked whether it's every day? In my last job, it was only on Fridays and at trade fairs."
+        },
+        {
+          "speaker": "Dora",
+          "accent": "en-GB",
+          "text": "No, I was too surprised to ask anything."
+        },
+        {
+          "speaker": "Keith",
+          "accent": "en-US",
+          "text": "Ask politely, and suggest that. Most bosses have never thought about it."
+        },
+        {
+          "speaker": "Dora",
+          "accent": "en-GB",
+          "text": "One day a week I could live with. I'll speak to him tomorrow."
+        }
+      ],
+      "keyPoints": [
+        {
+          "text": "Topic: wearing a company shirt or uniform at work",
+          "match": [
+            "shirt|uniform",
+            "work|compan|office"
+          ]
+        },
+        {
+          "text": "Dora: she dislikes it",
+          "match": [
+            "dislike|waitress|not like|unhappy|doesn't like|uncomfortable"
+          ]
+        },
+        {
+          "text": "Keith: a uniform saves time and money",
+          "match": [
+            "save|money|think|time"
+          ]
+        },
+        {
+          "text": "Sunita: useful only for people who meet customers",
+          "match": [
+            "customer|spirit|treated"
+          ]
+        },
+        {
+          "text": "Outcome: suggest one day a week",
+          "match": [
+            "one day|friday|week|suggest"
+          ]
+        }
+      ],
+      "model": "Dora's new employer wants everyone in the office to wear a company shirt, and she doesn't like it. Keith loves his uniform, because he saves money and never has to think about what to wear. Sunita believes that uniforms make sense only for people who meet customers, and that team spirit depends on how people are treated. Keith advised Dora to ask whether the shirt could be worn only once a week. Dora will speak to her boss tomorrow."
     }
   ]
 }

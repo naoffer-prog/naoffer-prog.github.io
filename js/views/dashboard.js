@@ -6,6 +6,7 @@ import { auth } from '../auth.js';
 import { accountsEnabled } from '../config.js';
 import { loadCounts } from '../content.js';
 import { getMockResults, mocksLocked, mocksComingSoon, myMockAccess, whatsappButton, unlockSteps } from '../mocks.js';
+import { myPractice, practiceLockCard } from '../practice-access.js';
 import { ZONE_ICONS } from './material.js';
 
 export function skillPanel(est, { title = 'Estimated scores', whose = 'your' } = {}) {
@@ -103,19 +104,21 @@ export default async function dashboard(main, ctx) {
   let attempts = [];
   let loadError = null;
   let accessSet = 'all';
-  const [counts, results] = await Promise.all([
+  const [counts, results, practice] = await Promise.all([
     loadCounts(),
     getMockResults().catch(() => []),
+    myPractice(),
     getAttempts().then((a) => { attempts = a; }).catch((e) => { loadError = e.message; }),
     mocksLocked() ? myMockAccess().then((a) => { accessSet = a; }).catch(() => {}) : null,
   ]);
+  const practiceLock = practice.reached ? await practiceLockCard(practice) : '';
   if (!ctx.alive) return;
   const fulls = results.filter((r) => r.mock_id?.startsWith('full-') && r.scores?.overall).slice(0, 3);
   const fullAvg = fulls.length ? Math.round(fulls.reduce((s, r) => s + r.scores.overall, 0) / fulls.length) : null;
   const locked = accessSet !== 'all' && accessSet.size === 0 && auth.user
     ? html`<section class="card unlock-card"><h2>Unlock your mock tests</h2><p>Our team unlocks mock tests for each student.</p>${unlockSteps()}<div class="q-actions start">${whatsappButton()}</div></section>`
     : '';
-  const top = overview({ attempts, counts, mocksTaken: results.length, fullAvg, locked });
+  const top = overview({ attempts, counts, mocksTaken: results.length, fullAvg, locked: html`${practiceLock}${locked}` });
 
   const wirePlan = () => {
     const form = main.querySelector('#plan-form');

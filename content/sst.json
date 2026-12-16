@@ -8,11 +8,37 @@
       "accent": "en-GB",
       "audioText": "Today we're going to look at microplastics, which are pieces of plastic smaller than five millimetres. Some are manufactured at that size, for example the tiny beads once used in cosmetics, but most come from larger items breaking down: plastic bags, bottles and, perhaps surprisingly, synthetic clothing, which releases fibres every time it's washed. Microplastics have now been found almost everywhere scientists have looked, from deep ocean sediments to Arctic snow, and in drinking water and food. What we don't yet know is how harmful they are to human health. Laboratory studies suggest they can cause inflammation in cells, but the doses used are often much higher than people are actually exposed to. So researchers are calling for better ways to measure exposure, while many governments are acting as a precaution, for instance by banning microbeads and encouraging filters on washing machines.",
       "keyPoints": [
-        {"text": "Microplastics are pieces smaller than 5 mm", "match": ["microplastic", "small|five|5|millimet|tiny|mm"]},
-        {"text": "Most come from larger items and clothing breaking down", "match": ["break|clothing|clothes|fibre|fiber|bottle|bag|cosmetic|bead"]},
-        {"text": "They are found almost everywhere, including food and water", "match": ["everywhere|ocean|snow|water|food|arctic|environment"]},
-        {"text": "Their health effects are still uncertain", "match": ["unknown|unclear|not known|uncertain|don't know|do not know|not yet|health"]},
-        {"text": "Governments act as a precaution: bans and filters", "match": ["ban|filter|precaution|government"]}
+        {
+          "text": "Microplastics are pieces smaller than 5 mm",
+          "match": [
+            "microplastic",
+            "small|five|5|millimet|tiny|mm"
+          ]
+        },
+        {
+          "text": "Most come from larger items and clothing breaking down",
+          "match": [
+            "break|clothing|clothes|fibre|fiber|bottle|bag|cosmetic|bead"
+          ]
+        },
+        {
+          "text": "They are found almost everywhere, including food and water",
+          "match": [
+            "everywhere|ocean|snow|water|food|arctic|environment"
+          ]
+        },
+        {
+          "text": "Their health effects are still uncertain",
+          "match": [
+            "unknown|unclear|not known|uncertain|don't know|do not know|not yet|health"
+          ]
+        },
+        {
+          "text": "Governments act as a precaution: bans and filters",
+          "match": [
+            "ban|filter|precaution|government"
+          ]
+        }
       ],
       "model": "The lecture explained that microplastics are plastic pieces smaller than five millimetres, mostly coming from larger items and synthetic clothing breaking down. They have been found almost everywhere, including in food and water, but their effects on human health remain unclear. Researchers want better measurement, while governments are acting as a precaution by banning microbeads and encouraging washing machine filters."
     },
@@ -22,11 +48,36 @@
       "accent": "en-US",
       "audioText": "Is speaking two languages good for your brain? For decades, researchers have tried to answer this question. Early studies suggested that bilingual children had an advantage in what psychologists call executive function, the ability to switch attention, ignore distractions and plan ahead. The idea was that constantly managing two languages gives the brain a kind of workout. However, more recent and much larger studies have often failed to find this advantage, and some researchers now argue that the original results were influenced by small samples and differences in the participants' backgrounds. There is somewhat stronger evidence that bilingualism may delay the symptoms of dementia by a few years, although this too is debated. What isn't in doubt are the practical benefits: speaking more than one language opens up opportunities for work, travel and connecting with other cultures.",
       "keyPoints": [
-        {"text": "Topic: whether bilingualism benefits the brain", "match": ["bilingual|two languages|second language|more than one language"]},
-        {"text": "Early studies found an advantage in executive function", "match": ["executive|attention|advantage|switch|cognitive"]},
-        {"text": "Larger, recent studies often failed to confirm it", "match": ["larger|recent|fail|not find|didn't find|doubt|sample|question"]},
-        {"text": "It may delay dementia, though this is debated", "match": ["dementia|ageing|aging|alzheimer"]},
-        {"text": "Practical benefits are clear: work, travel, culture", "match": ["practical|work|job|travel|culture|career|opportunit"]}
+        {
+          "text": "Topic: whether bilingualism benefits the brain",
+          "match": [
+            "bilingual|two languages|second language|more than one language"
+          ]
+        },
+        {
+          "text": "Early studies found an advantage in executive function",
+          "match": [
+            "executive|attention|advantage|switch|cognitive"
+          ]
+        },
+        {
+          "text": "Larger, recent studies often failed to confirm it",
+          "match": [
+            "larger|recent|fail|not find|didn't find|doubt|sample|question"
+          ]
+        },
+        {
+          "text": "It may delay dementia, though this is debated",
+          "match": [
+            "dementia|ageing|aging|alzheimer"
+          ]
+        },
+        {
+          "text": "Practical benefits are clear: work, travel, culture",
+          "match": [
+            "practical|work|job|travel|culture|career|opportunit"
+          ]
+        }
       ],
       "model": "The speaker discussed whether bilingualism benefits the brain. Early studies suggested bilingual children had better executive function, but larger recent studies have often failed to confirm this, possibly because of small samples. There is stronger but debated evidence that bilingualism delays dementia. However, its practical benefits for work, travel and cultural connection are clear."
     },
@@ -36,11 +87,37 @@
       "accent": "en-US",
       "audioText": "Every wave of new technology brings fears of mass unemployment, and artificial intelligence is no exception. History offers some reassurance. When agriculture was mechanised, the share of people working on farms collapsed, yet new jobs appeared in factories and later in offices. Economists point out that technology tends to change the tasks within jobs rather than eliminate whole occupations. For example, cash machines were expected to replace bank tellers, but tellers moved on to advising customers instead. However, the transition can be painful. Workers whose skills become outdated may face long periods of lower pay, and the new jobs are often in different places. So the key challenge for governments is not preventing automation but helping people retrain and move into new roles.",
       "keyPoints": [
-        {"text": "Topic: fears that automation will destroy jobs", "match": ["automat|technolog|artificial|machine", "job|work|employ|occupation"]},
-        {"text": "History: new jobs appeared after earlier changes, such as farming", "match": ["histor|past|farm|agricultur|new jobs|factor"]},
-        {"text": "Technology changes tasks rather than whole jobs (bank tellers)", "match": ["task|bank|teller|cash machine"]},
-        {"text": "The transition can be painful: outdated skills, lower pay", "match": ["painful|difficult|lower pay|outdated|hard|struggle"]},
-        {"text": "Governments should help people retrain", "match": ["retrain|train|skill|educat"]}
+        {
+          "text": "Topic: fears that automation will destroy jobs",
+          "match": [
+            "automat|technolog|artificial|machine",
+            "job|work|employ|occupation"
+          ]
+        },
+        {
+          "text": "History: new jobs appeared after earlier changes, such as farming",
+          "match": [
+            "histor|past|farm|agricultur|new jobs|factor"
+          ]
+        },
+        {
+          "text": "Technology changes tasks rather than whole jobs (bank tellers)",
+          "match": [
+            "task|bank|teller|cash machine"
+          ]
+        },
+        {
+          "text": "The transition can be painful: outdated skills, lower pay",
+          "match": [
+            "painful|difficult|lower pay|outdated|hard|struggle"
+          ]
+        },
+        {
+          "text": "Governments should help people retrain",
+          "match": [
+            "retrain|train|skill|educat"
+          ]
+        }
       ],
       "model": "The speaker discusses fears that automation and artificial intelligence will destroy jobs. History suggests new jobs usually appear, as happened when farming was mechanised, and technology often changes tasks rather than whole occupations, as with bank tellers. However, the transition can be painful, with outdated skills leading to lower pay. Therefore, governments should focus on helping workers retrain rather than preventing automation."
     },
@@ -50,11 +127,37 @@
       "accent": "en-GB",
       "audioText": "Does the language we speak shape the way we think? Early in the twentieth century, some scholars claimed that it determined thought completely, so that speakers of different languages lived in different mental worlds. That strong version has largely been rejected: people can clearly think about things their language has no word for. However, research supports a weaker version. For example, some languages describe directions using north, south, east and west rather than left and right, and speakers of these languages are remarkably good at keeping track of where they are. Similarly, languages that have separate basic words for light blue and dark blue seem to help their speakers tell those shades apart slightly faster. So language doesn't imprison thought, but it can make certain distinctions easier and more habitual.",
       "keyPoints": [
-        {"text": "Topic: whether language shapes thought", "match": ["language", "think|thought|mind"]},
-        {"text": "The strong claim that language determines thought is rejected", "match": ["reject|strong|determin|completely"]},
-        {"text": "A weaker version is supported", "match": ["weak|influenc|shape|affect"]},
-        {"text": "Examples: compass directions, words for blue", "match": ["direction|north|compass|colour|color|blue|shade"]},
-        {"text": "Language makes some distinctions easier", "match": ["easier|habitual|distinction|notice"]}
+        {
+          "text": "Topic: whether language shapes thought",
+          "match": [
+            "language",
+            "think|thought|mind"
+          ]
+        },
+        {
+          "text": "The strong claim that language determines thought is rejected",
+          "match": [
+            "reject|strong|determin|completely"
+          ]
+        },
+        {
+          "text": "A weaker version is supported",
+          "match": [
+            "weak|influenc|shape|affect"
+          ]
+        },
+        {
+          "text": "Examples: compass directions, words for blue",
+          "match": [
+            "direction|north|compass|colour|color|blue|shade"
+          ]
+        },
+        {
+          "text": "Language makes some distinctions easier",
+          "match": [
+            "easier|habitual|distinction|notice"
+          ]
+        }
       ],
       "model": "The lecture asks whether language shapes thought. The strong claim that language completely determines thinking has been rejected, because people can think about things they have no words for. However, a weaker version is supported: speakers who use compass directions track their location well, and languages with two words for blue help speakers distinguish shades. Language therefore makes some distinctions easier rather than limiting thought."
     },
@@ -64,11 +167,36 @@
       "accent": "en-AU",
       "audioText": "In 1912, the German scientist Alfred Wegener proposed that the continents had once been joined together and had slowly drifted apart. He pointed to the way the coastlines of South America and Africa fit together like puzzle pieces, and to matching fossils and rock formations on opposite sides of the Atlantic. Yet most geologists rejected his idea for decades, mainly because he couldn't explain what force could move entire continents. The breakthrough came in the 1950s and 1960s, when studies of the ocean floor revealed that new crust is constantly forming at mid-ocean ridges and spreading outwards. This evidence led to the theory of plate tectonics, which explains not only continental drift but also earthquakes, volcanoes and the formation of mountains. Wegener's story shows that a correct idea may need a convincing mechanism before it is accepted.",
       "keyPoints": [
-        {"text": "Wegener proposed that the continents drifted apart", "match": ["wegener|continent|drift"]},
-        {"text": "Evidence: matching coastlines and fossils", "match": ["coast|fossil|fit|rock|puzzle"]},
-        {"text": "Rejected for decades because there was no mechanism", "match": ["reject|mechanism|force|explain"]},
-        {"text": "Ocean-floor studies led to plate tectonics", "match": ["ocean floor|sea floor|seafloor|ridge|crust|spread|plate"]},
-        {"text": "Plate tectonics also explains earthquakes, volcanoes and mountains", "match": ["earthquake|volcano|mountain"]}
+        {
+          "text": "Wegener proposed that the continents drifted apart",
+          "match": [
+            "wegener|continent|drift"
+          ]
+        },
+        {
+          "text": "Evidence: matching coastlines and fossils",
+          "match": [
+            "coast|fossil|fit|rock|puzzle"
+          ]
+        },
+        {
+          "text": "Rejected for decades because there was no mechanism",
+          "match": [
+            "reject|mechanism|force|explain"
+          ]
+        },
+        {
+          "text": "Ocean-floor studies led to plate tectonics",
+          "match": [
+            "ocean floor|sea floor|seafloor|ridge|crust|spread|plate"
+          ]
+        },
+        {
+          "text": "Plate tectonics also explains earthquakes, volcanoes and mountains",
+          "match": [
+            "earthquake|volcano|mountain"
+          ]
+        }
       ],
       "model": "Wegener proposed in 1912 that the continents had drifted apart, citing matching coastlines and fossils across the Atlantic. Geologists rejected the idea for decades because he could not explain the force involved. In the 1950s and 1960s, ocean floor studies showed new crust spreading from ridges, leading to plate tectonics, which also explains earthquakes, volcanoes and mountains."
     },
@@ -78,11 +206,36 @@
       "accent": "en-US",
       "audioText": "Behavioural economists have shown that small changes in how choices are presented can have large effects on what people do. One of the most powerful tools is the default option, meaning what happens if a person makes no active choice. Take workplace pension schemes. When employees have to sign up themselves, many never get round to it, even though they intend to save. But when companies enrol workers automatically and allow them to opt out, participation rises dramatically, often to around ninety per cent. Crucially, nobody is forced to save; the choice remains open. Critics, however, warn that defaults can also be used to steer people towards options that benefit companies rather than customers, such as subscriptions that renew automatically. So designing defaults carries real responsibility.",
       "keyPoints": [
-        {"text": "Topic: default options shape behaviour", "match": ["default|choice|present"]},
-        {"text": "Automatic pension enrolment greatly increases saving", "match": ["pension|enrol|saving|save"]},
-        {"text": "People remain free to opt out", "match": ["opt out|opt-out|free to|forced|letting them"]},
-        {"text": "Defaults can be misused by companies", "match": ["misus|compan|subscription|steer|manipulat"]},
-        {"text": "Designing defaults is a responsibility", "match": ["responsib|careful|ethic"]}
+        {
+          "text": "Topic: default options shape behaviour",
+          "match": [
+            "default|choice|present"
+          ]
+        },
+        {
+          "text": "Automatic pension enrolment greatly increases saving",
+          "match": [
+            "pension|enrol|saving|save"
+          ]
+        },
+        {
+          "text": "People remain free to opt out",
+          "match": [
+            "opt out|opt-out|free to|forced|letting them"
+          ]
+        },
+        {
+          "text": "Defaults can be misused by companies",
+          "match": [
+            "misus|compan|subscription|steer|manipulat"
+          ]
+        },
+        {
+          "text": "Designing defaults is a responsibility",
+          "match": [
+            "responsib|careful|ethic"
+          ]
+        }
       ],
       "model": "The speaker explains that default options, what happens when people make no active choice, strongly influence behaviour. Automatically enrolling employees in pension schemes raises participation to around ninety per cent, while still letting them opt out. However, companies can also use defaults to steer customers into options such as automatic subscriptions, so designing defaults carries real responsibility."
     },
@@ -92,11 +245,36 @@
       "accent": "en-GB",
       "audioText": "The story of penicillin is often told as a lucky accident. In 1928, Alexander Fleming returned from holiday to find that mould had contaminated one of his bacterial cultures, and that the bacteria around the mould had been killed. But the accident was only the beginning. Fleming found it difficult to produce penicillin in useful quantities, and for about a decade little progress was made. It was a team at Oxford, led by Howard Florey and Ernst Chain, who purified the drug and showed that it could cure infections in mice and then in people. During the Second World War, American companies developed methods of mass production. So penicillin wasn't the work of one lucky scientist but of many people, combining chance with years of careful research and industrial effort.",
       "keyPoints": [
-        {"text": "Fleming noticed mould killing bacteria in 1928", "match": ["fleming|mould|mold|1928"]},
-        {"text": "Producing it was difficult and progress was slow", "match": ["difficult|hard|quantit|progress"]},
-        {"text": "An Oxford team (Florey and Chain) purified and tested it", "match": ["oxford|florey|chain|purif"]},
-        {"text": "Mass production during the Second World War", "match": ["mass|war|industr|american"]},
-        {"text": "Conclusion: the work of many people, not just luck", "match": ["many|team|not just|not only|collaborat"]}
+        {
+          "text": "Fleming noticed mould killing bacteria in 1928",
+          "match": [
+            "fleming|mould|mold|1928"
+          ]
+        },
+        {
+          "text": "Producing it was difficult and progress was slow",
+          "match": [
+            "difficult|hard|quantit|progress"
+          ]
+        },
+        {
+          "text": "An Oxford team (Florey and Chain) purified and tested it",
+          "match": [
+            "oxford|florey|chain|purif"
+          ]
+        },
+        {
+          "text": "Mass production during the Second World War",
+          "match": [
+            "mass|war|industr|american"
+          ]
+        },
+        {
+          "text": "Conclusion: the work of many people, not just luck",
+          "match": [
+            "many|team|not just|not only|collaborat"
+          ]
+        }
       ],
       "model": "Penicillin's discovery is often described as luck: in 1928 Fleming noticed mould killing bacteria. However, producing it was difficult, and little progress was made until an Oxford team led by Florey and Chain purified it and showed it cured infections. American companies then developed mass production during the war. Penicillin therefore resulted from many people's work, not just chance."
     },
@@ -106,11 +284,36 @@
       "accent": "en-AU",
       "audioText": "Why do false stories spread so easily online? Research suggests that it's not simply because people are gullible. One factor is repetition: the more often we encounter a claim, the more familiar it feels, and familiarity is easily mistaken for truth. Another is emotion. Posts that provoke anger or surprise are shared more widely, and false stories are often designed to do exactly that. Interestingly, studies have found that many people share misleading content not because they believe it, but because they don't stop to think about accuracy before clicking. Simple prompts that ask users to consider whether a headline is accurate can significantly reduce the sharing of false news. So improving the information environment may depend less on correcting individual beliefs and more on encouraging people to pause before they share.",
       "keyPoints": [
-        {"text": "Topic: why false stories spread online", "match": ["false|misinform|fake|mislead"]},
-        {"text": "Repetition makes claims feel familiar and true", "match": ["repet|repeat|familiar"]},
-        {"text": "Emotional posts are shared more", "match": ["emotion|anger|angry|surprise"]},
-        {"text": "People share without thinking about accuracy", "match": ["accura|without thinking|pause|attention"]},
-        {"text": "Accuracy prompts reduce sharing", "match": ["prompt|remind|nudge|reduce"]}
+        {
+          "text": "Topic: why false stories spread online",
+          "match": [
+            "false|misinform|fake|mislead"
+          ]
+        },
+        {
+          "text": "Repetition makes claims feel familiar and true",
+          "match": [
+            "repet|repeat|familiar"
+          ]
+        },
+        {
+          "text": "Emotional posts are shared more",
+          "match": [
+            "emotion|anger|angry|surprise"
+          ]
+        },
+        {
+          "text": "People share without thinking about accuracy",
+          "match": [
+            "accura|without thinking|pause|attention"
+          ]
+        },
+        {
+          "text": "Accuracy prompts reduce sharing",
+          "match": [
+            "prompt|remind|nudge|reduce"
+          ]
+        }
       ],
       "model": "The speaker explains why false stories spread online. Repetition makes claims feel familiar and therefore true, and emotional posts provoking anger or surprise are shared widely. Many people share misleading content without thinking about accuracy, so simple prompts asking users to consider accuracy reduce sharing. Encouraging people to pause before sharing may matter more than correcting beliefs."
     },
@@ -120,11 +323,36 @@
       "accent": "en-US",
       "audioText": "Over the past fifteen years, scientists have learned to extract DNA from bones that are tens of thousands of years old. This has transformed our understanding of human history. For example, ancient DNA has shown that most people whose ancestors lived outside Africa carry a small percentage of Neanderthal DNA, which means our ancestors interbred with Neanderthals. It has also revealed a previously unknown group of ancient humans, the Denisovans, identified largely from a single finger bone found in a Siberian cave. Closer to the present, ancient DNA has shown that prehistoric populations moved and mixed far more than archaeologists once assumed. There are limits, though. DNA survives best in cold, dry conditions, so samples from hot regions such as much of Africa are scarce, which leaves important gaps in the story.",
       "keyPoints": [
-        {"text": "Scientists can now extract ancient DNA", "match": ["dna|genetic|genom"]},
-        {"text": "Our ancestors interbred with Neanderthals", "match": ["neanderthal|interbre"]},
-        {"text": "The Denisovans were found from a finger bone", "match": ["denisovan|finger|siberia"]},
-        {"text": "Prehistoric populations moved and mixed a lot", "match": ["mix|moved|migrat"]},
-        {"text": "Limits: DNA survives poorly in hot regions", "match": ["hot|limit|scarce|gap"]}
+        {
+          "text": "Scientists can now extract ancient DNA",
+          "match": [
+            "dna|genetic|genom"
+          ]
+        },
+        {
+          "text": "Our ancestors interbred with Neanderthals",
+          "match": [
+            "neanderthal|interbre"
+          ]
+        },
+        {
+          "text": "The Denisovans were found from a finger bone",
+          "match": [
+            "denisovan|finger|siberia"
+          ]
+        },
+        {
+          "text": "Prehistoric populations moved and mixed a lot",
+          "match": [
+            "mix|moved|migrat"
+          ]
+        },
+        {
+          "text": "Limits: DNA survives poorly in hot regions",
+          "match": [
+            "hot|limit|scarce|gap"
+          ]
+        }
       ],
       "model": "Scientists can now extract DNA from ancient bones, transforming human history. It shows that people with ancestors outside Africa carry some Neanderthal DNA, and it revealed the Denisovans from a single finger bone. Prehistoric populations also moved and mixed more than expected. However, DNA survives poorly in hot regions, so samples from much of Africa are scarce, leaving gaps."
     },
@@ -134,13 +362,1614 @@
       "accent": "en-GB",
       "audioText": "Tourism brings enormous benefits to many places, supporting jobs and helping to preserve historic buildings. But in some popular destinations, such as certain historic city centres and small islands, the number of visitors has grown so large that it's damaging the very things people come to see. This is often called overtourism. Residents complain of crowded streets and rising rents, as homes are converted into short-term holiday rentals. Fragile sites can be physically worn down by millions of feet. In response, some cities have introduced entry fees for day visitors, limits on cruise ships and restrictions on holiday rentals. Experts also suggest spreading visitors more evenly, by promoting less famous attractions and travel outside the peak season.",
       "keyPoints": [
-        {"text": "Tourism brings benefits: jobs, preserving buildings", "match": ["benefit|job|econom|preserv|income"]},
-        {"text": "Overtourism damages popular destinations", "match": ["overtourism|too many|damag"]},
-        {"text": "Residents face crowding and rising rents", "match": ["rent|resident|housing|crowd"]},
-        {"text": "Responses: entry fees, cruise limits, rental rules", "match": ["fee|limit|restrict|cruise"]},
-        {"text": "Spread visitors across places and seasons", "match": ["spread|less famous|season|evenly|off-peak|off peak"]}
+        {
+          "text": "Tourism brings benefits: jobs, preserving buildings",
+          "match": [
+            "benefit|job|econom|preserv|income"
+          ]
+        },
+        {
+          "text": "Overtourism damages popular destinations",
+          "match": [
+            "overtourism|too many|damag"
+          ]
+        },
+        {
+          "text": "Residents face crowding and rising rents",
+          "match": [
+            "rent|resident|housing|crowd"
+          ]
+        },
+        {
+          "text": "Responses: entry fees, cruise limits, rental rules",
+          "match": [
+            "fee|limit|restrict|cruise"
+          ]
+        },
+        {
+          "text": "Spread visitors across places and seasons",
+          "match": [
+            "spread|less famous|season|evenly|off-peak|off peak"
+          ]
+        }
       ],
       "model": "Although tourism supports jobs and helps preserve historic buildings, overtourism is damaging some popular destinations. Residents suffer crowded streets and rising rents as homes become holiday rentals, and fragile sites are worn down. Some cities have responded with entry fees, limits on cruise ships and rental restrictions, while experts recommend spreading visitors to less famous attractions and outside peak season."
+    },
+    {
+      "id": "sst-011",
+      "title": "The problem with plastic recycling",
+      "accent": "en-US",
+      "audioText": "Most plastic products carry a small triangle with a number in it, and many people believe that this means they'll be recycled. It doesn't. The number only tells us what kind of plastic it is. In fact, only about nine per cent of all the plastic ever produced has been recycled. There are several reasons. There are thousands of different plastics, and they can't be melted together. Food packaging often consists of several thin layers that are almost impossible to separate. And each time plastic is melted, its quality drops, so that a bottle becomes a carpet, and the carpet becomes rubbish. New plastic, meanwhile, is cheap, because oil is cheap. That doesn't mean that sorting your rubbish is pointless. Clear bottles, for example, are recycled very successfully in countries with a deposit. But the greatest effect comes from using less, and from designing products with a single material, so that they can actually be used again.",
+      "keyPoints": [
+        {
+          "text": "Topic: the limits of plastic recycling",
+          "match": [
+            "plastic",
+            "recycl"
+          ]
+        },
+        {
+          "text": "Only about 9% has been recycled",
+          "match": [
+            "nine|9|little|only|small"
+          ]
+        },
+        {
+          "text": "Reasons: many types and layers, falling quality",
+          "match": [
+            "type|kind|different|layer|quality|separate"
+          ]
+        },
+        {
+          "text": "New plastic is cheap",
+          "match": [
+            "cheap"
+          ]
+        },
+        {
+          "text": "Solutions: use less, deposits, simple design",
+          "match": [
+            "less|deposit|design|single"
+          ]
+        }
+      ],
+      "model": "The lecture explained why so little plastic is recycled. Only about nine percent has ever been recycled, because there are many different types, packaging consists of several layers, and the quality falls each time it is melted. New plastic is also cheap. Deposits on bottles work well, but the best solutions are to use less plastic and to design products with a single material."
+    },
+    {
+      "id": "sst-012",
+      "title": "Why we need strangers",
+      "accent": "en-AU",
+      "audioText": "We spend most of our energy on family and close friends, and that's quite natural. But in 1973, the sociologist Mark Granovetter discovered something that surprised him. He asked people how they'd found their jobs. Most of them had heard about the job from someone they knew, but usually not from a close friend. It was an old colleague, or the friend of a friend, somebody they saw perhaps twice a year. He called it the strength of weak ties. The explanation is simple. Our close friends know the same people and the same things as we do. People on the edge of our circle move in different worlds, so they bring us news that we wouldn't hear otherwise. Later, researchers tested this with twenty million users of a professional network, and the result was confirmed. It seems that weak ties also make us happier. So it's worth greeting the neighbour, and it's worth going to that party where you hardly know anyone.",
+      "keyPoints": [
+        {
+          "text": "Topic: the value of weak ties, or distant contacts",
+          "match": [
+            "weak ties|acquaintance|distant|stranger|contact"
+          ]
+        },
+        {
+          "text": "Granovetter asked people how they found their jobs",
+          "match": [
+            "job|granovetter"
+          ]
+        },
+        {
+          "text": "Most heard about them from people they rarely saw",
+          "match": [
+            "rarely|not close|not from close|old colleague|friend of a friend"
+          ]
+        },
+        {
+          "text": "Close friends know the same things as we do",
+          "match": [
+            "same|close friends|different"
+          ]
+        },
+        {
+          "text": "Confirmed by a large study; worth meeting people",
+          "match": [
+            "confirm|million|large|worth|happier"
+          ]
+        }
+      ],
+      "model": "The speaker talked about the value of weak ties. In 1973, the sociologist Granovetter found that most people had heard about their jobs from someone they rarely saw, and not from close friends. Close friends know the same things as we do, while distant contacts bring new information. A study with millions of users confirmed this, so it is worth meeting new people."
+    },
+    {
+      "id": "sst-013",
+      "title": "Learning from shipwrecks",
+      "accent": "en-GB",
+      "audioText": "There are an estimated three million shipwrecks on the floor of the world's oceans, and fewer than one per cent have been explored. For archaeologists, each one is a time capsule. On land, a house is used for centuries, repaired and finally emptied. A ship sinks within an hour, with everything on board, so that we see a single ordinary day. A wreck off the coast of Turkey, more than three thousand years old, carried copper from Cyprus, glass from Egypt and amber from the Baltic. It proved that trade in the Bronze Age was far more international than anyone had thought. The sea is a good museum when it's cold, dark and poor in oxygen. But wrecks are in danger. Treasure hunters damage them, fishing nets tear them apart, and warmer water helps the organisms that eat wood. Robots can now produce a complete three-dimensional model in a few hours. In many cases, it's the best way to save a ship, at least as a picture.",
+      "keyPoints": [
+        {
+          "text": "Topic: what shipwrecks tell archaeologists",
+          "match": [
+            "shipwreck|wreck"
+          ]
+        },
+        {
+          "text": "A wreck shows a single day, like a time capsule",
+          "match": [
+            "time capsule|single day|one day|everything on board|moment"
+          ]
+        },
+        {
+          "text": "A wreck near Turkey proved international trade in the Bronze Age",
+          "match": [
+            "turkey|trade|bronze"
+          ]
+        },
+        {
+          "text": "Wrecks are in danger",
+          "match": [
+            "danger|damag|treasure|fishing|warm|threat"
+          ]
+        },
+        {
+          "text": "Robots can record them in 3D",
+          "match": [
+            "robot|model|3d|three-dimensional|record"
+          ]
+        }
+      ],
+      "model": "The lecture was about shipwrecks, of which there are about three million. For archaeologists, each one is like a time capsule, because it shows a single day. A very old wreck near Turkey proved that trade in the Bronze Age was surprisingly international. However, wrecks are threatened by treasure hunters, fishing nets and warmer water, so robots are used to record them as models."
+    },
+    {
+      "id": "sst-014",
+      "title": "The invention of paper",
+      "accent": "en-US",
+      "audioText": "We take paper for granted, but for most of history it was a secret. It was developed in China about two thousand years ago, from tree bark, old cloth and fishing nets. The fibres were beaten in water, spread on a screen and dried. For several centuries, the method hardly left East Asia. Then it reached the Islamic world, where the first large paper mills were built in Baghdad, and paper helped scholars to copy and exchange books at a much lower cost. Europe was still writing on animal skin, which was so expensive that a single Bible needed the skins of about two hundred animals. Paper mills appeared in Spain and Italy only in the twelfth and thirteenth centuries. Without them, the printing press would have made little sense, since there'd have been nothing cheap to print on. So behind every famous invention, there's often a quieter one that made it possible.",
+      "keyPoints": [
+        {
+          "text": "Topic: the history of paper",
+          "match": [
+            "paper"
+          ]
+        },
+        {
+          "text": "Developed in China about 2,000 years ago",
+          "match": [
+            "china|chinese"
+          ]
+        },
+        {
+          "text": "It reached the Islamic world and helped scholars",
+          "match": [
+            "islamic|baghdad|scholar|arab"
+          ]
+        },
+        {
+          "text": "Europe used expensive animal skin and adopted paper late",
+          "match": [
+            "europe|skin|expensive|late"
+          ]
+        },
+        {
+          "text": "Paper made the printing press useful",
+          "match": [
+            "print"
+          ]
+        }
+      ],
+      "model": "The lecture described the history of paper, which was invented in China about two thousand years ago from bark and old cloth. It later reached the Islamic world, where it helped scholars to copy books cheaply. Europe used expensive animal skin until the twelfth century. Without cheap paper, the printing press would have been of little use."
+    },
+    {
+      "id": "sst-015",
+      "title": "Loneliness",
+      "accent": "en-AU",
+      "audioText": "Loneliness isn't the same as being alone. You can feel lonely in a crowd, and you can live by yourself and be perfectly content. Psychologists define it as the gap between the relationships that we have and those that we'd like to have. In small amounts it's useful, rather like hunger, because it pushes us to look for company. But when it lasts for years, it damages our health. Large studies have linked it with heart disease, poor sleep and an earlier death. Some doctors compare the risk with that of smoking. We often think of old people, yet in many surveys the loneliest group are those between sixteen and twenty-four. What helps? Simply bringing people into the same room isn't enough. Projects work better when people do something together, like cooking, repairing things or singing in a choir. It seems that we make friends most easily when we're not trying to.",
+      "keyPoints": [
+        {
+          "text": "Topic: loneliness",
+          "match": [
+            "lonel"
+          ]
+        },
+        {
+          "text": "It is not the same as being alone; a gap in relationships",
+          "match": [
+            "alone|gap|relationship|differ"
+          ]
+        },
+        {
+          "text": "In the long term it damages health",
+          "match": [
+            "health|heart|death|disease|sleep"
+          ]
+        },
+        {
+          "text": "Young people are often the loneliest",
+          "match": [
+            "young|sixteen|16|teen"
+          ]
+        },
+        {
+          "text": "Shared activities help most",
+          "match": [
+            "activit|together|cook|sing"
+          ]
+        }
+      ],
+      "model": "The speaker explained that loneliness is not the same as being alone, but a gap between the relationships we have and those we want. If it lasts for years, it harms health and is linked to heart disease and early death. Surprisingly, young people are often the loneliest. Projects that involve shared activities, such as cooking or singing, help most."
+    },
+    {
+      "id": "sst-016",
+      "title": "How tea shaped trade",
+      "accent": "en-GB",
+      "audioText": "In the eighteenth century, Britain fell in love with tea, and this had consequences that nobody had planned. All the tea came from China, and the Chinese wanted silver in exchange, since they had little interest in British goods. As silver flowed out of the country, British traders looked for something else to sell, and they found opium, which was grown in India. The Chinese government tried to stop the trade, and the result was war. At the same time, a tax on tea became a symbol of injustice in the American colonies. In 1773, protesters threw a whole shipload into Boston harbour. Finally, the British set up their own plantations in India, partly with plants and knowledge taken secretly from China. Today, India is one of the largest producers in the world. So a simple drink changed empires, caused wars and moved people across continents. It's a good reminder that trade is never only about money.",
+      "keyPoints": [
+        {
+          "text": "Topic: how tea influenced trade and history",
+          "match": [
+            "tea"
+          ]
+        },
+        {
+          "text": "Britain bought tea from China with silver",
+          "match": [
+            "china|chinese|silver"
+          ]
+        },
+        {
+          "text": "Traders sold opium, which led to war",
+          "match": [
+            "opium|war"
+          ]
+        },
+        {
+          "text": "The tea tax caused protest in America",
+          "match": [
+            "america|boston|tax|protest"
+          ]
+        },
+        {
+          "text": "Britain started plantations in India",
+          "match": [
+            "india|plantation"
+          ]
+        }
+      ],
+      "model": "The lecture explained how tea shaped world trade. Britain bought tea from China and paid with silver, so traders began to sell opium instead, which led to war. In America, a tax on tea caused protests in Boston. Later, the British created their own plantations in India. A simple drink therefore changed empires and politics."
+    },
+    {
+      "id": "sst-017",
+      "title": "Reading the human genome",
+      "accent": "en-US",
+      "audioText": "In 2003, after thirteen years of work and almost three billion dollars, scientists announced that they'd read the human genome, the complete set of instructions in our cells. Many people expected a revolution in medicine within a few years. It didn't come that quickly. The main surprise was that we have only about twenty thousand genes, roughly as many as a worm. What matters is how they work together and when they're switched on. Most common diseases aren't caused by a single gene but by hundreds of small differences, together with diet, stress and chance. Still, progress has been real. Reading a genome now costs a few hundred dollars and takes about a day. Doctors use it to choose the best treatment for some kinds of cancer and to identify rare diseases in babies. The instructions have been read, you might say. Understanding them will keep us busy for a long time.",
+      "keyPoints": [
+        {
+          "text": "Topic: reading the human genome",
+          "match": [
+            "genome|genes|genetic"
+          ]
+        },
+        {
+          "text": "Finished in 2003 after 13 years and 3 billion dollars",
+          "match": [
+            "2003|thirteen|13|billion"
+          ]
+        },
+        {
+          "text": "Humans have only about 20,000 genes",
+          "match": [
+            "twenty thousand|20,000|20000|few|worm|only"
+          ]
+        },
+        {
+          "text": "Most diseases have many causes",
+          "match": [
+            "disease",
+            "many|hundreds|several|single|diet"
+          ]
+        },
+        {
+          "text": "It is now cheap and used for cancer and rare diseases",
+          "match": [
+            "cheap|cancer|rare|treatment|cost"
+          ]
+        }
+      ],
+      "model": "The speaker discussed the human genome, which was first read in 2003 at enormous cost. Surprisingly, humans have only about twenty thousand genes, and most common diseases are caused by many small differences together with lifestyle. Reading a genome is now quick and cheap, and it helps doctors to treat some cancers and to identify rare diseases."
+    },
+    {
+      "id": "sst-018",
+      "title": "The sense of smell",
+      "accent": "en-AU",
+      "audioText": "Smell is the sense that we respect least. In surveys, many young people say that they'd rather lose it than their phone. Those who actually lose it, for example after an infection, tell a different story. Food becomes boring, because most of what we call taste is really smell. They can't notice smoke or spoiled milk, and many report that they feel cut off from other people. There's another special quality. Signals from the nose go almost directly to the parts of the brain that deal with emotion and memory, which is why the scent of a certain soap can take you back to your grandmother's bathroom in an instant. The good news is that the sense can be trained. Patients who smell four strong scents, such as lemon and rose, twice a day for several months often recover faster. It's free, it's simple, and it's a nice way to start the morning.",
+      "keyPoints": [
+        {
+          "text": "Topic: the importance of the sense of smell",
+          "match": [
+            "smell"
+          ]
+        },
+        {
+          "text": "People underestimate it",
+          "match": [
+            "underestimat|respect|least|rather lose|phone|undervalu"
+          ]
+        },
+        {
+          "text": "Losing it affects food and safety",
+          "match": [
+            "food|taste|smoke|danger|lose|losing"
+          ]
+        },
+        {
+          "text": "It is closely linked with emotion and memory",
+          "match": [
+            "memor|emotion"
+          ]
+        },
+        {
+          "text": "It can be trained",
+          "match": [
+            "train|recover|practis|practic|scent"
+          ]
+        }
+      ],
+      "model": "The lecture was about the sense of smell, which many people underestimate. Those who lose it find that food becomes boring, they cannot notice dangers such as smoke, and they feel cut off from others. Smell is also closely linked to memory and emotion. Fortunately, it can be trained, for example by smelling strong scents twice a day."
+    },
+    {
+      "id": "sst-019",
+      "title": "Rivers without dams",
+      "accent": "en-GB",
+      "audioText": "During the twentieth century, the world built more than fifty thousand large dams. They brought electricity, drinking water and protection from floods, and they were symbols of progress. Today, some countries are pulling them down. In the United States alone, more than two thousand have been removed. Why would anyone do that? Many of them are old and unsafe, and repairing them would cost more than they earn. Dams also block the way for fish such as salmon, and they hold back the sand and mud that river mouths need. When two dams on the Elwha River in Washington State were removed, salmon returned within months, and a new beach formed at the coast. That doesn't mean that all dams are bad. Countries that are short of energy continue to build them. But every dam has a limited life, and its removal should be part of the plan, and of the price, from the very beginning.",
+      "keyPoints": [
+        {
+          "text": "Topic: the removal of dams",
+          "match": [
+            "dam"
+          ]
+        },
+        {
+          "text": "Dams brought electricity, water and flood protection",
+          "match": [
+            "electric|water|flood|benefit|energy"
+          ]
+        },
+        {
+          "text": "Many are old, unsafe or too expensive to repair",
+          "match": [
+            "old|unsafe|repair|expensive|cost"
+          ]
+        },
+        {
+          "text": "They block fish and sediment",
+          "match": [
+            "fish|salmon|sand|mud|sediment|block"
+          ]
+        },
+        {
+          "text": "After removal, nature recovered; removal should be planned",
+          "match": [
+            "return|recover|plan|beach|came back"
+          ]
+        }
+      ],
+      "model": "The speaker talked about removing dams. In the twentieth century, dams provided electricity, water and flood protection, but many are now old, unsafe and expensive to repair. They also block fish and hold back sand. When two dams were removed from an American river, salmon returned within months. The removal of a dam should therefore be planned from the beginning."
+    },
+    {
+      "id": "sst-020",
+      "title": "Why we need dictionaries",
+      "accent": "en-US",
+      "audioText": "How does a new word get into the dictionary? Many people imagine a committee of professors who decide what's correct. In fact, it works the other way round. Editors collect evidence. They search through billions of words from newspapers, novels, social media and conversations. If a word has been used by many different people over several years, and if its meaning is clear, it goes in, whether the editors like it or not. That's why you'll find slang and words that some people hate. A dictionary, they say, is a mirror and not a police officer. It also works slowly on purpose. Many fashionable words disappear after a year or two, and it would be embarrassing to print them. Once a word is in, however, it's hardly ever removed, since somebody may come across it in an old book. The Oxford English Dictionary, for example, contains more than half a million words, and many haven't been used for centuries.",
+      "keyPoints": [
+        {
+          "text": "Topic: how words enter the dictionary",
+          "match": [
+            "dictionar|word"
+          ]
+        },
+        {
+          "text": "Editors collect evidence instead of deciding what is correct",
+          "match": [
+            "evidence|collect|editor"
+          ]
+        },
+        {
+          "text": "A word must be used widely over several years",
+          "match": [
+            "many|several years|widely|often|years|different people"
+          ]
+        },
+        {
+          "text": "A dictionary describes language",
+          "match": [
+            "mirror|describ|not a police|reflect|slang"
+          ]
+        },
+        {
+          "text": "Words are rarely removed",
+          "match": [
+            "remov|delet|stay|never"
+          ]
+        }
+      ],
+      "model": "The lecture explained how new words enter a dictionary. Editors do not decide what is correct, but collect evidence from books, newspapers and conversations. A word is added if many different people have used it over several years with a clear meaning. A dictionary therefore reflects language like a mirror, and words are hardly ever removed."
+    },
+    {
+      "id": "sst-021",
+      "title": "Earthquake warnings",
+      "accent": "en-AU",
+      "audioText": "We can't predict earthquakes, but we can sometimes warn people a few seconds before the shaking begins. How is that possible? An earthquake sends out two kinds of waves. The first ones are fast, but they do little damage. The second ones are slower and much more destructive. Sensors near the centre detect the first waves and send an electronic signal, which travels far faster than the ground can shake. In Japan and Mexico, phones and loudspeakers then sound an alarm. If you're a hundred kilometres away, you may have twenty seconds. It sounds like nothing. But it's enough to stop trains, to open the doors of lifts, and for a surgeon to lift the knife. People close to the centre, unfortunately, get no warning at all. Recently, engineers have begun to use ordinary smartphones as sensors, so that poorer countries can have a warning system without spending millions on equipment.",
+      "keyPoints": [
+        {
+          "text": "Topic: early warning of earthquakes",
+          "match": [
+            "earthquake",
+            "warn"
+          ]
+        },
+        {
+          "text": "Fast, harmless waves arrive before destructive ones",
+          "match": [
+            "wave",
+            "fast|first|slow|second"
+          ]
+        },
+        {
+          "text": "Sensors send a signal that is faster than the shaking",
+          "match": [
+            "sensor|signal"
+          ]
+        },
+        {
+          "text": "A few seconds are enough to stop trains",
+          "match": [
+            "seconds|train|lift|stop"
+          ]
+        },
+        {
+          "text": "Limits: no warning near the centre; smartphones may help poorer countries",
+          "match": [
+            "centre|center|smartphone|phone|near"
+          ]
+        }
+      ],
+      "model": "The speaker described how earthquake warnings work. An earthquake sends out fast, harmless waves before the slower, destructive ones. Sensors detect the first waves and send a signal, so people further away have some seconds to react, for example to stop trains. Those near the centre receive no warning. Smartphones may soon provide cheap sensors for poorer countries."
+    },
+    {
+      "id": "sst-022",
+      "title": "Why do languages die?",
+      "accent": "en-GB",
+      "audioText": "There are about seven thousand languages in the world, and experts fear that at least half of them will have disappeared by the end of this century. Languages rarely die because all their speakers die. Usually, parents stop using them with their children. They've often been told that the language is useless, or they were punished for speaking it at school, and they want their children to have a better life. So the decision is understandable, but it's based on a mistake. Children can easily learn two or three languages at once. When a language is lost, we lose songs and stories, and also knowledge about plants and the land that has never been written down. There are encouraging examples. Maori in New Zealand was declining quickly until grandparents began to look after small children in special nurseries, where only Maori was spoken. A language lives, it turns out, as long as children play in it.",
+      "keyPoints": [
+        {
+          "text": "Topic: why languages disappear",
+          "match": [
+            "language",
+            "die|disappear|lost|lose|death"
+          ]
+        },
+        {
+          "text": "Half of about 7,000 may vanish by the end of the century",
+          "match": [
+            "half|seven thousand|7,000|7000|century"
+          ]
+        },
+        {
+          "text": "Parents stop speaking them to their children",
+          "match": [
+            "parent|children"
+          ]
+        },
+        {
+          "text": "Knowledge, songs and stories are lost",
+          "match": [
+            "knowledge|song|stor|plants"
+          ]
+        },
+        {
+          "text": "Maori nurseries show that languages can be saved",
+          "match": [
+            "maori|nurser|grandparent|saved|new zealand"
+          ]
+        }
+      ],
+      "model": "The lecture was about dying languages. At least half of the world's seven thousand languages may disappear this century, mainly because parents stop speaking them to their children, believing that they are useless. Songs, stories and knowledge about nature are then lost. However, special nurseries in New Zealand helped to save Maori, which shows that children can keep a language alive."
+    },
+    {
+      "id": "sst-023",
+      "title": "The sharing of risk",
+      "accent": "en-US",
+      "audioText": "Insurance may not be the most exciting topic, but modern life would be impossible without it. The idea is ancient. Chinese merchants who sailed down dangerous rivers divided their goods between several boats, so that an accident would cost each of them a little instead of ruining one of them. The principle hasn't changed. Many people pay a small amount, and the few who are unlucky are helped. This works only under certain conditions. The risks must be independent, because if everyone's house is flooded on the same day, the money won't be enough. And people mustn't become careless simply because they're insured. Climate change is a challenge for both reasons. Storms and floods now affect whole regions at once, and in some places companies have stopped offering insurance altogether. Governments will have to decide whether to step in, or whether to tell people honestly that they shouldn't build there any more.",
+      "keyPoints": [
+        {
+          "text": "Topic: how insurance works",
+          "match": [
+            "insurance|insur|risk"
+          ]
+        },
+        {
+          "text": "Old idea: Chinese merchants divided their goods",
+          "match": [
+            "chinese|merchant|boat|ancient"
+          ]
+        },
+        {
+          "text": "Many pay a little, and the unlucky few are helped",
+          "match": [
+            "many|small amount|few|unlucky|share"
+          ]
+        },
+        {
+          "text": "It works only if risks are independent and people stay careful",
+          "match": [
+            "independent|same time|careless|careful|condition"
+          ]
+        },
+        {
+          "text": "Climate change threatens the system",
+          "match": [
+            "climate|flood|storm"
+          ]
+        }
+      ],
+      "model": "The speaker explained the principle of insurance, which goes back to Chinese merchants who divided their goods between several boats. Many people pay a little, and the unlucky few are helped. This works only if risks are independent and people remain careful. Climate change is a problem, because floods and storms affect whole regions, and some companies no longer offer insurance."
+    },
+    {
+      "id": "sst-024",
+      "title": "Clean water in a bottle",
+      "accent": "en-AU",
+      "audioText": "In many rich countries, tap water is tested several times a day, and it's perfectly safe. Even so, sales of bottled water have grown for decades, and in some places people drink more of it than any other drink. Part of the reason is taste, and part of it is convenience. But marketing has played a major role. Pictures of mountains suggest purity, although some brands are simply filtered tap water. The environmental cost is considerable. It takes about three litres of water to produce one litre in a bottle, and most of the plastic isn't recycled. In blind tests, by the way, most people can't tell the difference. I should be fair, though. In many parts of the world, tap water really is dangerous, and bottles save lives. For the rest of us, a glass, a tap and perhaps a fountain in every park would be cheaper, cleaner and just as healthy.",
+      "keyPoints": [
+        {
+          "text": "Topic: bottled water compared with tap water",
+          "match": [
+            "bottle",
+            "water"
+          ]
+        },
+        {
+          "text": "Tap water is safe in many rich countries, yet sales have grown",
+          "match": [
+            "tap|safe",
+            "sales|grow|popular|buy|grown|increas"
+          ]
+        },
+        {
+          "text": "Marketing suggests purity",
+          "match": [
+            "marketing|advertis|pure|purity|mountain|image"
+          ]
+        },
+        {
+          "text": "Environmental cost: water and plastic",
+          "match": [
+            "plastic|environment|recycl|litre|liter"
+          ]
+        },
+        {
+          "text": "In some countries it is necessary; elsewhere the tap is better",
+          "match": [
+            "dangerous|necessary|some countries|poor|parts of the world|unsafe"
+          ]
+        }
+      ],
+      "model": "The lecture compared bottled water with tap water. In rich countries, tap water is safe, yet sales of bottled water have grown, mainly because marketing suggests purity. The environmental cost is high, since production wastes water and most plastic is not recycled. Where tap water is dangerous, bottles save lives, but elsewhere the tap is cheaper and just as healthy."
+    },
+    {
+      "id": "sst-025",
+      "title": "The history of zero",
+      "accent": "en-GB",
+      "audioText": "It's hard to imagine mathematics without zero, but for a long time people managed without it. The Romans had no symbol for it, and if you've ever tried to multiply with Roman numbers, you'll know how awkward that is. The Babylonians used a sign for an empty place, rather like the zero in two hundred and five, but they didn't treat it as a number. That step was taken in India. Around the year 628, the mathematician Brahmagupta wrote down rules for calculating with zero. The idea travelled to the Arab world and from there to Europe, where it met with suspicion. In 1299, the city of Florence even banned the new numbers, because a zero could so easily be changed into a six or a nine. Merchants used them secretly, because they were so practical. Today, zero is half of the language of computers. Not bad for a number that stands for nothing.",
+      "keyPoints": [
+        {
+          "text": "Topic: the history of zero",
+          "match": [
+            "zero"
+          ]
+        },
+        {
+          "text": "The Romans had none; the Babylonians used only a sign",
+          "match": [
+            "roman|babylon"
+          ]
+        },
+        {
+          "text": "In India it became a real number",
+          "match": [
+            "india|brahmagupta"
+          ]
+        },
+        {
+          "text": "It reached Europe through the Arab world and was distrusted",
+          "match": [
+            "arab|europe|florence|ban|suspic"
+          ]
+        },
+        {
+          "text": "Merchants used it; computers depend on it",
+          "match": [
+            "merchant|computer|practical"
+          ]
+        }
+      ],
+      "model": "The speaker described the history of zero. The Romans had no symbol for it, and the Babylonians used only a sign for an empty place. In India, Brahmagupta wrote rules for calculating with it around 628. The idea reached Europe through the Arab world, where Florence even banned it. Today, zero is essential for computers."
+    },
+    {
+      "id": "sst-026",
+      "title": "Cities and noise",
+      "accent": "en-US",
+      "audioText": "When we talk about pollution, we think of dirty air or water. Noise is the forgotten one. According to the World Health Organization, it's the second largest environmental cause of health problems in western Europe, after air pollution. Our ears don't close at night. Even if a truck doesn't wake you, your heart beats faster and your body releases stress hormones. Over many years, that raises the risk of high blood pressure and heart attacks. Children suffer too. Pupils whose classrooms face a busy road learn to read more slowly. There are solutions, and most aren't expensive. A lower speed limit at night makes a clear difference. So do quiet road surfaces and trees, although trees mostly help because we no longer see the traffic. Paris has even tested a kind of camera that measures the sound of a vehicle and photographs its number plate. Silence, it seems, needs its own police.",
+      "keyPoints": [
+        {
+          "text": "Topic: noise pollution and health",
+          "match": [
+            "noise",
+            "pollution|health|city|cities"
+          ]
+        },
+        {
+          "text": "It is the second largest environmental health problem in western Europe",
+          "match": [
+            "second|after air|world health|europe"
+          ]
+        },
+        {
+          "text": "The body reacts even during sleep, raising heart risks",
+          "match": [
+            "heart|sleep|stress|blood pressure|night"
+          ]
+        },
+        {
+          "text": "Children near busy roads learn more slowly",
+          "match": [
+            "children|pupil|read|school|learn"
+          ]
+        },
+        {
+          "text": "Solutions: lower speed limits, quiet surfaces, cameras",
+          "match": [
+            "speed|limit|surface|camera|solution"
+          ]
+        }
+      ],
+      "model": "The lecture was about noise, which is the second largest environmental health problem in western Europe after air pollution. It affects the body even during sleep and raises the risk of heart disease. Children near busy roads also learn to read more slowly. Solutions include lower speed limits at night and quiet road surfaces, and Paris has tested cameras that identify loud vehicles."
+    },
+    {
+      "id": "sst-027",
+      "title": "Good and bad zoos",
+      "accent": "en-AU",
+      "audioText": "Are zoos still acceptable? Fifty years ago, hardly anybody asked. Today the question divides people. Critics say that no cage can replace the wild, and they're right to point to animals like elephants and polar bears, which walk the same few steps all day. Defenders reply that modern zoos have changed. Some species, such as the Arabian oryx, died out in nature and survived only because zoos had bred them. Today more than a thousand live in the wild again. Zoos also pay for research and for the protection of natural areas. The difficulty is that good zoos and bad zoos share the same name. Only a small minority belong to associations with strict standards. My own view is that a zoo should be able to answer two questions. Does this animal have a decent life here? And does its presence help its relatives in the wild? If the answer's no, the animal shouldn't be there.",
+      "keyPoints": [
+        {
+          "text": "Topic: whether zoos are acceptable",
+          "match": [
+            "zoo"
+          ]
+        },
+        {
+          "text": "Critics: animals such as elephants suffer",
+          "match": [
+            "critic|suffer|cage|elephant|polar bear"
+          ]
+        },
+        {
+          "text": "Defenders: zoos have saved species",
+          "match": [
+            "saved|species|oryx|surviv|breed|bred"
+          ]
+        },
+        {
+          "text": "They also finance research and protection",
+          "match": [
+            "research|protect|money|pay|conservation"
+          ]
+        },
+        {
+          "text": "Conclusion: a zoo must offer a decent life and help wild animals",
+          "match": [
+            "decent|standard|question|wild|good zoos|help"
+          ]
+        }
+      ],
+      "model": "The speaker discussed whether zoos are still acceptable. Critics argue that animals such as elephants suffer in cages. Defenders say that zoos have saved species like the Arabian oryx and pay for research and protection. However, only a minority follow strict standards. The speaker believes that a zoo must offer animals a decent life and help their relatives in the wild."
+    },
+    {
+      "id": "sst-028",
+      "title": "The science of crowds",
+      "accent": "en-GB",
+      "audioText": "When a crowd gets out of control, newspapers write about panic. People who study crowds dislike the word. They've analysed many disasters, and they've found that victims rarely behaved selfishly. Most of them helped strangers. What kills is density. With two people per square metre, everyone can walk normally. With six or more, individuals lose control over their own movement, and the crowd begins to flow like water. A small push at the back can then crush people at the front, who can't turn round and can't be heard. So the causes are usually practical: too many tickets, an exit that's too narrow, two streams of people that meet. That's good news, because practical problems can be solved. Cameras can measure density and give a warning in time. And if you ever find yourself in a dense crowd, keep your arms in front of your chest, go with the flow and move sideways towards the edge.",
+      "keyPoints": [
+        {
+          "text": "Topic: the science of crowds and crowd disasters",
+          "match": [
+            "crowd"
+          ]
+        },
+        {
+          "text": "People rarely panic or act selfishly",
+          "match": [
+            "panic|selfish|help"
+          ]
+        },
+        {
+          "text": "The real danger is density",
+          "match": [
+            "dens|too many|square metre|square meter|six"
+          ]
+        },
+        {
+          "text": "Causes are practical: exits, tickets, planning",
+          "match": [
+            "exit|ticket|narrow|practical|plan"
+          ]
+        },
+        {
+          "text": "Cameras can warn; advice for individuals",
+          "match": [
+            "camera|warn|arms|sideways|measure"
+          ]
+        }
+      ],
+      "model": "The lecture was about crowd disasters. Researchers have found that people rarely panic or act selfishly. The real danger is density: with six or more people per square metre, individuals lose control of their movement. The causes are usually practical, such as narrow exits or too many tickets, so they can be prevented, for example with cameras that measure density."
+    },
+    {
+      "id": "sst-029",
+      "title": "Cooking oil as fuel",
+      "accent": "en-US",
+      "audioText": "After frying, a restaurant is left with something that nobody wants: used oil. If it's poured down the drain, it blocks the pipes. In London, one lump of fat in a sewer weighed as much as eleven double-decker buses. Yet the same oil can be turned into fuel. It's cleaned, treated with alcohol and then used in diesel engines, and recently also in aircraft. Compared with ordinary fuel, it can reduce carbon emissions by up to eighty per cent, because the plants absorbed the carbon while they were growing. There are two problems. The first is quantity. Even if we collected every drop in the world, it would only cover a few per cent of what aircraft need. The second is fraud. Since used oil is now worth more than fresh oil in some places, there's a temptation to sell new palm oil as waste. So it's a good idea, but it isn't a miracle.",
+      "keyPoints": [
+        {
+          "text": "Topic: used cooking oil as fuel",
+          "match": [
+            "oil",
+            "fuel"
+          ]
+        },
+        {
+          "text": "Poured away, it blocks pipes",
+          "match": [
+            "pipe|drain|sewer|block"
+          ]
+        },
+        {
+          "text": "It can be turned into fuel and cuts emissions by up to 80%",
+          "match": [
+            "emission|carbon|80|eighty"
+          ]
+        },
+        {
+          "text": "There is too little of it",
+          "match": [
+            "quantity|too little|not enough|few per cent|few percent|small|limited"
+          ]
+        },
+        {
+          "text": "There is fraud with fresh oil",
+          "match": [
+            "fraud|fresh|palm|cheat|new oil"
+          ]
+        }
+      ],
+      "model": "The speaker explained how used cooking oil can become fuel. Poured down the drain, it blocks pipes, but after treatment it can power diesel engines and aircraft and reduce emissions by up to eighty percent. There are two problems: there is not enough of it, and some traders commit fraud by selling fresh palm oil as waste."
+    },
+    {
+      "id": "sst-030",
+      "title": "How children learn to lie",
+      "accent": "en-AU",
+      "audioText": "Parents are usually shocked when their child tells the first lie. Psychologists tend to congratulate them. Lying is hard work. To do it, a child has to understand that other people don't know everything that he or she knows. That's a major step, and most children take it at around the age of three or four. In a typical experiment, a child is left alone with a hidden toy and asked not to look. Nearly all of them look. At two, most admit it. By the age of four, about eighty per cent deny it, although many give themselves away by telling you what the toy is. Children who lie earlier tend to do better in tests of attention and self-control. That doesn't mean that lying should be encouraged. What works best, studies suggest, isn't punishment, which only makes children better at hiding things. It's praising them when they've been brave enough to tell the truth.",
+      "keyPoints": [
+        {
+          "text": "Topic: how and why children learn to lie",
+          "match": [
+            "lie|lying",
+            "child"
+          ]
+        },
+        {
+          "text": "It requires understanding what others know",
+          "match": [
+            "understand|know|others|mental"
+          ]
+        },
+        {
+          "text": "It usually begins at about three or four",
+          "match": [
+            "three|four|age"
+          ]
+        },
+        {
+          "text": "Early liars do better in attention and self-control",
+          "match": [
+            "attention|self-control|self control|better|tests"
+          ]
+        },
+        {
+          "text": "Praise for honesty works better than punishment",
+          "match": [
+            "prais|punish|honest|truth"
+          ]
+        }
+      ],
+      "model": "The lecture was about children's first lies. Lying is a sign of development, because a child must understand that other people do not know everything. It usually begins at three or four, and children who lie early often do better in tests of attention and self-control. Parents should praise honesty, since punishment only teaches children to hide things better."
+    },
+    {
+      "id": "sst-031",
+      "title": "Fertiliser and the modern world",
+      "accent": "en-GB",
+      "audioText": "If I asked you to name the most important invention of the twentieth century, you probably wouldn't say fertiliser. But think about this. Plants need nitrogen. The air is full of it, but they can't use it in that form. In 1909, the German chemist Fritz Haber found a way to turn nitrogen from the air into ammonia, and Carl Bosch made the process work in factories. Harvests rose enormously. It's been estimated that almost half of the people alive today are fed thanks to it. There's a dark side. The same process was used to make explosives in the First World War. It needs so much energy that it causes more than one per cent of all carbon emissions. And when too much fertiliser is spread on the fields, it's washed into rivers, where it kills fish. The challenge now is to produce it with clean energy and to use far less of it.",
+      "keyPoints": [
+        {
+          "text": "Topic: the invention of artificial fertiliser",
+          "match": [
+            "fertili"
+          ]
+        },
+        {
+          "text": "Haber and Bosch turned nitrogen from the air into ammonia",
+          "match": [
+            "nitrogen|haber|bosch|ammonia"
+          ]
+        },
+        {
+          "text": "It feeds almost half of the world's people",
+          "match": [
+            "half|feed|fed|harvest|food"
+          ]
+        },
+        {
+          "text": "Negative effects: explosives, emissions, polluted rivers",
+          "match": [
+            "explosive|emission|energy|river|fish|pollut"
+          ]
+        },
+        {
+          "text": "Future: clean energy and less use",
+          "match": [
+            "clean|less|future|challenge|reduc"
+          ]
+        }
+      ],
+      "model": "The speaker described the importance of artificial fertiliser. In 1909, Fritz Haber discovered how to turn nitrogen from the air into ammonia, which increased harvests so much that it feeds almost half of humanity. However, the process causes carbon emissions, and too much fertiliser pollutes rivers. It should be produced with clean energy and used in smaller amounts."
+    },
+    {
+      "id": "sst-032",
+      "title": "Trust in online reviews",
+      "accent": "en-US",
+      "audioText": "Before we book a hotel or buy a toaster, most of us read the reviews. We trust them almost as much as the advice of a friend. Should we? There are three reasons to be careful. First, some reviews are simply false. Researchers estimate that up to a third may be fake on certain sites, and you can buy good ones for a few dollars. Second, even honest reviews aren't typical. People write when they're delighted or furious, and those who are just satisfied stay silent. Third, we copy each other. In one experiment, a comment that had been given a single positive vote at the start ended up with a rating that was twenty-five per cent higher. So what can you do? Ignore the average and read the reviews in the middle, with three stars. They tend to mention both the good and the bad. And look for details that only a real customer would know.",
+      "keyPoints": [
+        {
+          "text": "Topic: how far online reviews can be trusted",
+          "match": [
+            "review"
+          ]
+        },
+        {
+          "text": "Some are fake",
+          "match": [
+            "fake|false"
+          ]
+        },
+        {
+          "text": "Only delighted or angry customers write",
+          "match": [
+            "extreme|delight|furious|angry|very satisfied|typical|satisfied"
+          ]
+        },
+        {
+          "text": "People are influenced by earlier votes",
+          "match": [
+            "influenc|copy|vote|others|earlier"
+          ]
+        },
+        {
+          "text": "Advice: read three-star reviews and look for details",
+          "match": [
+            "three|middle|detail"
+          ]
+        }
+      ],
+      "model": "The lecture warned that online reviews are less reliable than we think. Some are fake, and honest ones are often written by extremely happy or angry customers. People are also influenced by earlier votes, which changes the ratings. The speaker advised listeners to ignore the average, to read three-star reviews and to look for details that only a real customer would know."
+    },
+    {
+      "id": "sst-033",
+      "title": "The slow food movement",
+      "accent": "en-AU",
+      "audioText": "In 1986, a fast food restaurant was about to open near the Spanish Steps, in the heart of Rome. A journalist named Carlo Petrini didn't organise a violent protest. He handed out plates of pasta. Out of that small demonstration grew the slow food movement, which now has supporters in about one hundred and sixty countries. Its idea is that food should be good, clean and fair. Good means that it tastes of something. Clean means that it's been produced without harming the environment. And fair means that the producers are paid properly. The movement also keeps a catalogue of foods that are in danger of disappearing, from rare beans to old types of cheese. Critics call it a hobby for the wealthy, because such food costs more and takes time to prepare. Its supporters answer that cheap food isn't really cheap. We pay for it later, they say, through our health and the environment.",
+      "keyPoints": [
+        {
+          "text": "Topic: the slow food movement",
+          "match": [
+            "slow food"
+          ]
+        },
+        {
+          "text": "It began in 1986 as a protest in Rome",
+          "match": [
+            "1986|rome|protest|petrini"
+          ]
+        },
+        {
+          "text": "Its aims: good, clean and fair food",
+          "match": [
+            "good|clean|fair"
+          ]
+        },
+        {
+          "text": "It protects foods that may disappear",
+          "match": [
+            "disappear|rare|catalogue|protect|cheese"
+          ]
+        },
+        {
+          "text": "Critics say it is for the wealthy",
+          "match": [
+            "wealthy|rich|expensive|critic"
+          ]
+        }
+      ],
+      "model": "The speaker described the slow food movement, which began in 1986 as a peaceful protest against a fast food restaurant in Rome. It demands food that is good, clean and fair, and it protects rare foods that might disappear. Critics say that it is a hobby for the wealthy, but supporters argue that cheap food harms health and the environment."
+    },
+    {
+      "id": "sst-034",
+      "title": "Why plants don't burn in the sun",
+      "accent": "en-GB",
+      "audioText": "Plants can't put on a hat or walk into the shade, and yet they spend the whole day in the sun. How do they avoid being burned? They've got several tricks. The first is a kind of sunscreen. Their leaves produce substances that absorb harmful ultraviolet light before it reaches the sensitive parts. The second is movement. Many plants turn their leaves at midday, so that the sun hits only the edge. The third is the most elegant. When there's more light than a plant can use, it changes the energy into harmless warmth, and it can switch this protection on within a minute or two. Switching it off takes longer, and during that time the plant wastes light. A few years ago, researchers changed some genes in soybean plants so that they relaxed faster when a cloud passed. In a first trial, the harvest rose by about twenty per cent. In a hungry world, that could be important.",
+      "keyPoints": [
+        {
+          "text": "Topic: how plants protect themselves from the sun",
+          "match": [
+            "plant",
+            "sun|light|protect"
+          ]
+        },
+        {
+          "text": "They produce a natural sunscreen",
+          "match": [
+            "sunscreen|substance|ultraviolet|absorb"
+          ]
+        },
+        {
+          "text": "They turn their leaves",
+          "match": [
+            "turn|leaves|move"
+          ]
+        },
+        {
+          "text": "They change extra energy into heat",
+          "match": [
+            "heat|warmth|energy"
+          ]
+        },
+        {
+          "text": "Faster switching raised soybean harvests by about 20%",
+          "match": [
+            "soy|harvest|20|twenty|gene"
+          ]
+        }
+      ],
+      "model": "The lecture explained how plants protect themselves from strong sunlight. They produce substances that work like sunscreen, they turn their leaves at midday, and they change extra energy into harmless heat. Because switching off this protection takes time, some light is wasted. Researchers changed the genes of soybeans to make this faster, and the harvest rose by about twenty percent."
+    },
+    {
+      "id": "sst-035",
+      "title": "Tall buildings in Chicago",
+      "accent": "en-US",
+      "audioText": "In 1871, a great fire destroyed the centre of Chicago. It was a disaster for the people who lived there, but for architects it was a unique opportunity. Land in the centre was expensive, so owners wanted to build upwards. With traditional stone walls, this had a limit, because the higher the building, the thicker the walls at the bottom have to be. In one of the last tall stone buildings, they're almost two metres thick. The solution was a frame of iron and later of steel, which carries the weight like a skeleton. The walls became a thin skin, and large windows were suddenly possible. The first building of this kind, completed in 1885, had only ten floors, but it's often called the first skyscraper. Two other inventions were just as important: the safety lift and the telephone. Without them, nobody would have wanted an office on the twentieth floor.",
+      "keyPoints": [
+        {
+          "text": "Topic: the origin of skyscrapers in Chicago",
+          "match": [
+            "chicago|skyscraper|tall building"
+          ]
+        },
+        {
+          "text": "The fire of 1871 created an opportunity",
+          "match": [
+            "fire|1871"
+          ]
+        },
+        {
+          "text": "Stone walls limited the height",
+          "match": [
+            "stone|wall|thick|limit"
+          ]
+        },
+        {
+          "text": "Steel frames carried the weight",
+          "match": [
+            "steel|iron|frame|skeleton"
+          ]
+        },
+        {
+          "text": "The lift and the telephone were also necessary",
+          "match": [
+            "lift|elevator|telephone"
+          ]
+        }
+      ],
+      "model": "The speaker talked about the first skyscrapers. After the great fire of 1871, land in the centre of Chicago was expensive, so owners wanted taller buildings. Stone walls limited the height, but a frame of iron or steel could carry the weight and allowed large windows. The safety lift and the telephone were just as important for tall offices."
+    },
+    {
+      "id": "sst-036",
+      "title": "Memory and photographs",
+      "accent": "en-AU",
+      "audioText": "We take more photographs today than ever before, partly because we're afraid of forgetting. But does a camera help us to remember? The psychologist Linda Henkel took students to a museum and asked them to photograph some of the objects and simply to look at others. The next day, they remembered fewer details of the objects that they'd photographed. It seems that the brain leaves the job to the camera. There was one interesting exception. When students zoomed in on a part of an object, they remembered the whole of it well, probably because they'd paid attention. Later research has added that photographs can improve our memory of what we saw, but at the expense of what we heard. So you don't have to leave your phone at home. Take one or two pictures that you've really thought about, put the phone away and, most importantly, look at the photos again afterwards. Hardly anyone does.",
+      "keyPoints": [
+        {
+          "text": "Topic: the effect of photographs on memory",
+          "match": [
+            "photo|picture|camera",
+            "memor|remember|forget"
+          ]
+        },
+        {
+          "text": "Museum study: photographed objects were remembered less well",
+          "match": [
+            "museum|fewer|less|worse"
+          ]
+        },
+        {
+          "text": "Exception: zooming in helped",
+          "match": [
+            "zoom|attention|exception|detail"
+          ]
+        },
+        {
+          "text": "Photos help with what we see, not with what we hear",
+          "match": [
+            "hear|heard|saw|see"
+          ]
+        },
+        {
+          "text": "Advice: take few photos and look at them again",
+          "match": [
+            "few|again|one or two|look at|put"
+          ]
+        }
+      ],
+      "model": "In a museum study, students remembered fewer details of objects that they had photographed, because the brain relied on the camera. Zooming in on a detail was an exception, since it required attention. Photographs help us to remember what we saw, but not what we heard. The speaker advised us to take only a few thoughtful pictures and to look at them again afterwards."
+    },
+    {
+      "id": "sst-037",
+      "title": "The price of medicines",
+      "accent": "en-GB",
+      "audioText": "A single treatment for a rare disease can cost more than two million dollars. How can that be justified? Companies point to the cost of research. It takes ten years or more to develop a new medicine, and about nine out of ten candidates fail along the way. The successful one has to pay for all the others. With a rare disease, that cost is shared by only a few patients. Critics accept that research is expensive. But they say that much of it is done at universities and is financed by the public, and that companies spend large sums on marketing. They ask for more openness about the real costs. Several countries are trying out a compromise. The health service pays the full price only if the treatment works. If the patient doesn't improve, the company returns part of the money. It's fairer, though it means that somebody has to measure, for years, what improvement really is.",
+      "keyPoints": [
+        {
+          "text": "Topic: the high price of medicines",
+          "match": [
+            "medicine|drug|treatment",
+            "price|cost|expensive"
+          ]
+        },
+        {
+          "text": "Companies: development is long and most candidates fail",
+          "match": [
+            "research|develop|fail|ten years"
+          ]
+        },
+        {
+          "text": "Rare diseases have few patients",
+          "match": [
+            "rare|few patients"
+          ]
+        },
+        {
+          "text": "Critics: public money and marketing",
+          "match": [
+            "public|universit|marketing|critic"
+          ]
+        },
+        {
+          "text": "Compromise: pay only if it works",
+          "match": [
+            "only if|works|compromise|return|result"
+          ]
+        }
+      ],
+      "model": "The speaker discussed the high price of some medicines. Companies argue that research takes many years, that most candidates fail, and that rare diseases have few patients. Critics reply that universities do much of the research with public money and that companies spend a lot on marketing. As a compromise, some countries pay the full price only if the treatment works."
+    },
+    {
+      "id": "sst-038",
+      "title": "Learning to read late",
+      "accent": "en-US",
+      "audioText": "In most countries, children start to learn to read at five or six. In Finland, they begin at seven, and by the age of fifteen Finnish students have often been among the best readers in the world. Does that prove that we should all wait? Not necessarily. Finnish spelling is extremely regular, so that a child can master it within months, while English children need years for a system full of exceptions. And Finnish children don't simply lose a year. In kindergarten, they play with sounds, rhymes and stories, and their parents borrow more library books than almost anyone else. What research does show is that an early start brings little long-term advantage. Children who learn at five are ahead at first, but by the age of eleven the difference has gone. Meanwhile, pressure at a young age may spoil the pleasure of reading. And pleasure, in the end, is the best predictor of who becomes a good reader.",
+      "keyPoints": [
+        {
+          "text": "Topic: the best age to learn to read",
+          "match": [
+            "read",
+            "age|learn|early|late|start"
+          ]
+        },
+        {
+          "text": "Finnish children start at seven and do well",
+          "match": [
+            "finland|finnish|seven|7"
+          ]
+        },
+        {
+          "text": "Finnish spelling is regular",
+          "match": [
+            "spelling|regular"
+          ]
+        },
+        {
+          "text": "They are prepared by play, stories and libraries",
+          "match": [
+            "play|stor|librar|rhyme|kindergarten"
+          ]
+        },
+        {
+          "text": "An early start has no lasting advantage; enjoyment matters",
+          "match": [
+            "advantage|eleven|pleasure|enjoy|pressure"
+          ]
+        }
+      ],
+      "model": "The lecture asked when children should learn to read. Finnish children start at seven and still become excellent readers, partly because Finnish spelling is regular and because they play with sounds and stories in kindergarten. Research shows that an early start brings no lasting advantage. Too much pressure may spoil the enjoyment of reading, which matters most."
+    },
+    {
+      "id": "sst-039",
+      "title": "Rare earths",
+      "accent": "en-AU",
+      "audioText": "Your phone, an electric car and a wind turbine have something in common. They all contain rare earths, a group of seventeen metals with names that few people can pronounce. The name is misleading, by the way. They aren't particularly rare. The trouble is that they're spread so thinly through the rock that huge quantities have to be dug up, and that separating them from each other needs strong acids. The waste is poisonous and sometimes slightly radioactive. In the 1980s, the United States was the largest producer. Then production moved to China, where costs were lower and environmental rules were weaker, and today China controls most of the market. Other countries have realised how dependent they are. They're opening new mines, but that takes more than ten years. Recycling would be an alternative. At present, though, less than five per cent is recovered, because the amounts in each device are so tiny.",
+      "keyPoints": [
+        {
+          "text": "Topic: rare earths and their importance",
+          "match": [
+            "rare earth|rare-earth"
+          ]
+        },
+        {
+          "text": "They are needed for phones, electric cars and wind turbines",
+          "match": [
+            "phone|car|turbine"
+          ]
+        },
+        {
+          "text": "They are not really rare, but hard to separate",
+          "match": [
+            "not rare|separat|acid|thin|not really|not particularly"
+          ]
+        },
+        {
+          "text": "Production causes poisonous waste",
+          "match": [
+            "poison|waste|pollut|toxic"
+          ]
+        },
+        {
+          "text": "China dominates; others open mines or could recycle",
+          "match": [
+            "china|depend|mine|recycl"
+          ]
+        }
+      ],
+      "model": "The speaker explained the importance of rare earths, which are needed for phones, electric cars and wind turbines. They are not really rare, but separating them is difficult and produces poisonous waste. Production has moved to China, which now controls most of the market. Other countries are opening mines, while recycling is still rare because devices contain tiny amounts."
+    },
+    {
+      "id": "sst-040",
+      "title": "The benefits of forgetting",
+      "accent": "en-GB",
+      "audioText": "We usually think of forgetting as a failure. Imagine, though, that you remembered everything, every telephone number, every breakfast, every unkind word. There are a few people who come close to this, and many of them describe it as a burden. One woman said that her past ran through her head like a film that she couldn't stop. For most of us, the brain is constantly clearing up. It weakens what we don't use, so that we can find what we need. It also removes details and keeps the general pattern, and that's how we learn. If you remembered each dog that you'd ever seen as a separate thing, you'd have difficulty forming the idea of a dog. Forgetting old passwords helps you to remember the new one. So the next time you can't recall the name of an actor, don't be too hard on yourself. A good memory isn't one that keeps everything. It's one that keeps what matters.",
+      "keyPoints": [
+        {
+          "text": "Topic: the advantages of forgetting",
+          "match": [
+            "forget"
+          ]
+        },
+        {
+          "text": "People who remember everything find it a burden",
+          "match": [
+            "everything|burden|woman|stop"
+          ]
+        },
+        {
+          "text": "The brain removes what we do not use",
+          "match": [
+            "brain|remov|weaken|clear|use"
+          ]
+        },
+        {
+          "text": "Losing details helps us to see patterns",
+          "match": [
+            "detail|pattern|general|idea"
+          ]
+        },
+        {
+          "text": "Conclusion: a good memory keeps what matters",
+          "match": [
+            "matter|important|good memory|need"
+          ]
+        }
+      ],
+      "model": "The lecture explained why forgetting is useful. People who remember almost everything often describe it as a burden. The brain weakens information that we do not use, so that we can find what we need. By losing details, it also recognises general patterns, which helps us to learn. A good memory does not keep everything, but only what matters."
+    },
+    {
+      "id": "sst-041",
+      "title": "Night shifts",
+      "accent": "en-US",
+      "audioText": "About one worker in five does some kind of shift work. Hospitals, power stations and bakeries couldn't function without it. But the human body has an inner clock that's set by daylight, and it doesn't adapt easily. People who work at night sleep one or two hours less on average, and they do it at a time when the body wants to be awake. In the long run, they have a higher risk of heart disease, diabetes and accidents on the way home. We can't abolish night work, but we can organise it better. It helps if shifts rotate forwards, from morning to evening to night, because staying up late is easier than getting up early. No more than three nights in a row are recommended. Bright light at the beginning of the shift helps, and sunglasses on the way home. Finally, some people are natural night owls. Wherever possible, they should be asked first.",
+      "keyPoints": [
+        {
+          "text": "Topic: night work and shift work",
+          "match": [
+            "night|shift"
+          ]
+        },
+        {
+          "text": "The inner clock is set by daylight and hardly adapts",
+          "match": [
+            "clock|daylight|adapt|body"
+          ]
+        },
+        {
+          "text": "Health risks: less sleep, heart disease, diabetes, accidents",
+          "match": [
+            "heart|diabet|accident|health|sleep"
+          ]
+        },
+        {
+          "text": "Shifts should rotate forwards, with at most three nights",
+          "match": [
+            "rotat|three|forward|in a row"
+          ]
+        },
+        {
+          "text": "Light, sunglasses and choosing night owls help",
+          "match": [
+            "light|sunglass|owl"
+          ]
+        }
+      ],
+      "model": "The speaker talked about night shifts. The body's inner clock is set by daylight and hardly adapts, so night workers sleep less and have a higher risk of heart disease, diabetes and accidents. Shifts should rotate forwards, with no more than three nights in a row. Bright light at the beginning helps, and natural night owls should be asked first."
+    },
+    {
+      "id": "sst-042",
+      "title": "The story of the potato",
+      "accent": "en-AU",
+      "audioText": "When the potato arrived in Europe from South America in the sixteenth century, nobody wanted to eat it. It wasn't mentioned in the Bible, it grew under the ground, and it was related to poisonous plants. People fed it to animals. Yet it had enormous advantages. It produced up to four times as much food per field as wheat, and soldiers couldn't burn or steal it so easily. Some rulers used tricks to make it popular. It's said that a French pharmacist had his field guarded during the day, so that people would think that the plants were valuable, and left it unguarded at night, so that they could steal them. Once accepted, the potato helped the population to grow quickly. But dependence was dangerous. In Ireland, millions lived on a single variety. When a disease destroyed the harvest in the 1840s, about a million people died. The potato teaches us two things: be open to the new, and never rely on it alone.",
+      "keyPoints": [
+        {
+          "text": "Topic: the history of the potato in Europe",
+          "match": [
+            "potato"
+          ]
+        },
+        {
+          "text": "At first it was rejected",
+          "match": [
+            "reject|nobody|suspic|refus|animals|not want|distrust|afraid"
+          ]
+        },
+        {
+          "text": "It produced much more food than wheat",
+          "match": [
+            "wheat|more food|four|advantage|harvest"
+          ]
+        },
+        {
+          "text": "Tricks made it popular",
+          "match": [
+            "trick|guard|steal|french|popular"
+          ]
+        },
+        {
+          "text": "Dependence led to famine in Ireland",
+          "match": [
+            "ireland|irish|famine|million|disease"
+          ]
+        }
+      ],
+      "model": "The lecture told the story of the potato in Europe. At first, people rejected it, although it produced far more food than wheat. Rulers and scientists used tricks to make it popular, and it later helped the population to grow. However, Ireland depended on a single variety, and about a million people died when a disease destroyed the harvest."
+    },
+    {
+      "id": "sst-043",
+      "title": "Waiting rooms and fairness",
+      "accent": "en-GB",
+      "audioText": "Nobody likes waiting, but not all waiting is the same. A famous example comes from an airport in Houston. Passengers complained that their luggage took too long, so the airport employed more staff and cut the time to eight minutes. The complaints continued. Then somebody noticed that passengers walked for one minute and stood waiting for seven. The airport moved the arrival gates further away, so that the walk took six minutes longer. The complaints almost disappeared, although nobody got a suitcase any faster. Time feels longer when we've nothing to do. It also feels longer when we don't know how long it will last, which is why a sign that says ten minutes is better than no sign. But the worst thing is unfairness. People accept a long queue if it's served in order. They become furious if somebody who came later is served first. A good waiting room, therefore, offers information, something to do and clear rules.",
+      "keyPoints": [
+        {
+          "text": "Topic: how people experience waiting",
+          "match": [
+            "wait"
+          ]
+        },
+        {
+          "text": "Houston airport: complaints stopped when passengers had to walk further",
+          "match": [
+            "airport|houston|luggage|walk"
+          ]
+        },
+        {
+          "text": "Time feels longer when we have nothing to do",
+          "match": [
+            "nothing to do|longer|busy|occupied"
+          ]
+        },
+        {
+          "text": "Not knowing how long makes it worse",
+          "match": [
+            "know|information|sign|uncertain"
+          ]
+        },
+        {
+          "text": "Unfairness is the worst",
+          "match": [
+            "unfair|fair|order|first"
+          ]
+        }
+      ],
+      "model": "The speaker explained how people experience waiting. At an airport in Houston, complaints about luggage stopped when passengers had to walk further instead of standing still. Time feels longer when we have nothing to do or do not know how long we must wait. Unfairness is even worse, so good waiting rooms offer information, distraction and clear rules."
+    },
+    {
+      "id": "sst-044",
+      "title": "Artificial light and insects",
+      "accent": "en-US",
+      "audioText": "On a summer night, look at a street lamp, and you'll see insects circling around it. For a long time, scientists believed that they confused the lamp with the moon. High-speed cameras have recently suggested a different answer. Insects keep their backs turned towards the light, because in nature the sky is always brighter than the ground. Near a lamp, this makes them tilt, and they get trapped in endless circles. Whatever the reason, the effect is deadly. It's estimated that a third of the insects around a lamp die before morning, from exhaustion or because they're eaten. Plants that depend on moths receive fewer visits and produce less fruit. The solutions are simple and cheap. Use warm, yellowish light instead of cold white, point lamps downwards, and switch them off when nobody needs them. We'd save energy, protect insects and, as a bonus, see the stars again.",
+      "keyPoints": [
+        {
+          "text": "Topic: the effect of artificial light on insects",
+          "match": [
+            "insect",
+            "light|lamp"
+          ]
+        },
+        {
+          "text": "They turn their backs to the light and become trapped",
+          "match": [
+            "back|circle|trap|tilt"
+          ]
+        },
+        {
+          "text": "About a third die",
+          "match": [
+            "third|die|dead|death|kill"
+          ]
+        },
+        {
+          "text": "Plants receive fewer visits",
+          "match": [
+            "plant|fruit|pollinat|moth"
+          ]
+        },
+        {
+          "text": "Solutions: warm light, pointing down, switching off",
+          "match": [
+            "warm|yellow|switch|down|turn off|solution"
+          ]
+        }
+      ],
+      "model": "The lecture was about artificial light and insects. Insects turn their backs towards the brightest light, so they become trapped in circles around lamps, and about a third of them die before morning. Plants that depend on moths also suffer. Simple solutions include warm light, lamps that point downwards and switching them off when nobody needs them."
+    },
+    {
+      "id": "sst-045",
+      "title": "The gift economy",
+      "accent": "en-AU",
+      "audioText": "In the early twentieth century, the anthropologist Bronislaw Malinowski lived on a group of islands near New Guinea. He noticed that the men made long and dangerous voyages in canoes to give away necklaces and armbands made of shells. The objects had no practical use, and nobody kept them for long. After a year or two, they were passed on to the next island. Malinowski understood that the gifts weren't the point. The relationships were. A man with partners on other islands had friends to protect him, people to trade with and a good reputation. It may seem exotic, but we're not so different. Think of the rounds of drinks in a pub, or the cards that we send at New Year. A gift that's returned immediately and with exactly the same value feels like a payment, and somehow it's an insult. What holds people together is that there's always something left to give back.",
+      "keyPoints": [
+        {
+          "text": "Topic: the social meaning of gifts",
+          "match": [
+            "gift|giv"
+          ]
+        },
+        {
+          "text": "Malinowski studied islanders near New Guinea",
+          "match": [
+            "malinowski|island|guinea"
+          ]
+        },
+        {
+          "text": "They exchanged shells that had no practical use",
+          "match": [
+            "shell|necklace|no practical|useless"
+          ]
+        },
+        {
+          "text": "The aim was to create relationships",
+          "match": [
+            "relationship|partner|friend|trust|connect"
+          ]
+        },
+        {
+          "text": "We do something similar, e.g. drinks and cards",
+          "match": [
+            "similar|drinks|cards|we|today"
+          ]
+        }
+      ],
+      "model": "The speaker discussed the social meaning of gifts. The anthropologist Malinowski studied islanders near New Guinea who made dangerous voyages to exchange shell necklaces that had no practical use. The real purpose was to create relationships, which offered protection and trade. We behave in a similar way when we buy rounds of drinks or send cards at New Year."
+    },
+    {
+      "id": "sst-046",
+      "title": "Saving the ozone layer",
+      "accent": "en-GB",
+      "audioText": "Environmental news is often depressing, so let me tell you a success story. In the 1970s, chemists discovered that certain gases, used in refrigerators and spray cans, could destroy the ozone layer, which protects us from dangerous ultraviolet rays. The industry called it a theory. Then, in 1985, British researchers reported a huge hole over the Antarctic. The world reacted with surprising speed. Only two years later, in Montreal, governments signed an agreement to stop producing these gases, and in the end every country in the world joined. Why did it work? The science was clear, substitutes were available, and rich countries helped poorer ones to pay for the change. Today the layer is slowly recovering, and it should be back to normal around the middle of this century. Climate change is a much harder problem, of course. But the ozone story proves that cooperation isn't a dream. We've done it once.",
+      "keyPoints": [
+        {
+          "text": "Topic: the rescue of the ozone layer",
+          "match": [
+            "ozone"
+          ]
+        },
+        {
+          "text": "Gases in refrigerators and sprays damaged it",
+          "match": [
+            "gas|refrigerat|spray"
+          ]
+        },
+        {
+          "text": "A hole was found over the Antarctic in 1985",
+          "match": [
+            "hole|antarctic|1985"
+          ]
+        },
+        {
+          "text": "The Montreal agreement stopped production",
+          "match": [
+            "montreal|agreement|1987|sign"
+          ]
+        },
+        {
+          "text": "It succeeded because of clear science, substitutes and aid; the layer is recovering",
+          "match": [
+            "recover|substitute|success|help"
+          ]
+        }
+      ],
+      "model": "The lecture described how the ozone layer was saved. Gases from refrigerators and spray cans were destroying it, and a large hole was found over the Antarctic in 1985. Two years later, governments signed an agreement in Montreal to stop producing them. Clear science, substitutes and support for poorer countries made it a success, and the layer is now recovering."
+    },
+    {
+      "id": "sst-047",
+      "title": "Public benches",
+      "accent": "en-US",
+      "audioText": "Let's talk about something very ordinary, the public bench. Planners used to think of benches as furniture. Today many of them see benches as a kind of social service. For an older person, a bench every two hundred metres can mean the difference between going out and staying at home. People sit down, they watch children play, and sometimes they begin to talk to a stranger. In Zimbabwe, grandmothers have been trained to listen to people with mental problems while sitting on a bench outside the clinic. It's called the friendship bench, and studies have shown that it works remarkably well. Yet in many cities, benches are disappearing, or they're designed with metal bars so that nobody can lie on them. The idea is to keep homeless people away. It doesn't solve the problem of homelessness. It simply makes the city less comfortable for everyone. You can learn a lot about a society from its benches.",
+      "keyPoints": [
+        {
+          "text": "Topic: the social role of public benches",
+          "match": [
+            "bench"
+          ]
+        },
+        {
+          "text": "They help older people to go out",
+          "match": [
+            "old|elderly|go out"
+          ]
+        },
+        {
+          "text": "They encourage contact",
+          "match": [
+            "talk|stranger|contact|social|meet"
+          ]
+        },
+        {
+          "text": "Friendship benches in Zimbabwe support mental health",
+          "match": [
+            "zimbabwe|grandmother|mental|friendship"
+          ]
+        },
+        {
+          "text": "Cities remove them or add bars because of homeless people",
+          "match": [
+            "homeless|bars|remov|disappear|uncomfortable"
+          ]
+        }
+      ],
+      "model": "The speaker explained why public benches are important. They allow older people to go out and encourage contact between strangers. In Zimbabwe, trained grandmothers successfully help people with mental problems on so-called friendship benches. However, many cities remove benches or add metal bars to keep homeless people away, which makes life less comfortable for everyone."
+    },
+    {
+      "id": "sst-048",
+      "title": "Counting calories",
+      "accent": "en-AU",
+      "audioText": "Every food package tells us how many calories it contains, and the numbers look wonderfully exact. They aren't. The system goes back to the 1890s, when an American chemist burned food in a small oven and measured the heat. But your body isn't an oven. How much energy you get depends on how the food was prepared. Cooked starch gives you more than raw starch. Whole almonds, it was discovered, provide about a quarter fewer calories than the label says, because some pieces pass through the body undigested. It also depends on the person and on the bacteria in the gut. Two people may eat the same sandwich and receive different amounts of energy. Are labels useless, then? No. They're good enough to compare similar products. But if you choose your lunch by a difference of twenty calories, you're fooling yourself. What you eat matters more than a number on a package.",
+      "keyPoints": [
+        {
+          "text": "Topic: the accuracy of calorie labels",
+          "match": [
+            "calori"
+          ]
+        },
+        {
+          "text": "The method goes back to the 1890s, when food was burned",
+          "match": [
+            "1890|burn|old|oven|nineteenth"
+          ]
+        },
+        {
+          "text": "Cooking and the type of food change the energy",
+          "match": [
+            "cook|raw|almond|prepar"
+          ]
+        },
+        {
+          "text": "People absorb different amounts",
+          "match": [
+            "person|people|bacteria|gut|differ"
+          ]
+        },
+        {
+          "text": "Labels are useful for comparison, but not exact",
+          "match": [
+            "compar|exact|useful|approximate"
+          ]
+        }
+      ],
+      "model": "The lecture explained why calorie labels are not exact. The method goes back to the 1890s, when food was burned to measure its heat. However, the energy that we receive depends on how food is prepared, on the person and on bacteria in the gut. Labels are useful for comparing similar products, but small differences mean very little."
+    },
+    {
+      "id": "sst-049",
+      "title": "The end of handwriting?",
+      "accent": "en-GB",
+      "audioText": "In several countries, schools no longer teach joined handwriting, and some have stopped giving marks for it. Children need to type, people argue, and time at school is limited. That's a fair point. But neuroscientists have some concerns. When children write a letter by hand, areas of the brain that are used for reading become active. When they press a key, this hardly happens. The reason seems to be that each letter written by hand is slightly different, so that the brain learns what is essential about an A. Children who learn letters by writing recognise them earlier. Does it have to be joined writing? There's far less evidence for that. Many experts recommend a compromise. Teach a simple, clear form of handwriting first, and introduce typing at the age of nine or ten. Pens may become less common in offices. In the classroom, they still have a job to do.",
+      "keyPoints": [
+        {
+          "text": "Topic: whether handwriting should still be taught",
+          "match": [
+            "handwrit|writing by hand|write by hand"
+          ]
+        },
+        {
+          "text": "Argument against: typing is more important, time is limited",
+          "match": [
+            "typ|time|computer"
+          ]
+        },
+        {
+          "text": "Writing letters activates areas used for reading",
+          "match": [
+            "brain|reading|active"
+          ]
+        },
+        {
+          "text": "Little evidence that joined writing is necessary",
+          "match": [
+            "joined|evidence"
+          ]
+        },
+        {
+          "text": "Compromise: simple handwriting first, typing later",
+          "match": [
+            "compromise|first|later|nine|both|simple"
+          ]
+        }
+      ],
+      "model": "The speaker asked whether schools should still teach handwriting. Some argue that typing is more important. However, writing letters by hand activates areas of the brain that are used for reading, so children recognise letters earlier. There is little evidence that joined writing is necessary. Experts therefore recommend teaching simple handwriting first and typing at nine or ten."
+    },
+    {
+      "id": "sst-050",
+      "title": "The history of seaside holidays",
+      "accent": "en-US",
+      "audioText": "Until about 1750, hardly anybody went to the coast for pleasure. The sea was dangerous, and the beach was a place of work for fishermen. Then doctors began to recommend cold sea water as a cure for almost everything. Wealthy patients were pushed under the waves by strong assistants, and they were even told to drink the water. Gradually, the cure turned into a holiday. The king of England visited the seaside, so the rich followed. When railways arrived in the 1840s, ordinary families could travel to the coast for a day, and quiet fishing villages became crowded towns with piers and hotels. In the 1960s, cheap flights took the tourists to warmer countries, and many of these towns fell into poverty. Some are now recovering, with galleries, good food and people who work from home. The sea hasn't changed at all. What has changed, again and again, is what we expect from it.",
+      "keyPoints": [
+        {
+          "text": "Topic: the history of seaside holidays",
+          "match": [
+            "sea|seaside|coast|beach",
+            "holiday|visit|travel|tour"
+          ]
+        },
+        {
+          "text": "Before 1750, the coast was a place of work and danger",
+          "match": [
+            "work|danger|fisher"
+          ]
+        },
+        {
+          "text": "Doctors recommended sea water as a cure",
+          "match": [
+            "doctor|cure|health"
+          ]
+        },
+        {
+          "text": "Railways brought ordinary families",
+          "match": [
+            "railway|train|ordinary"
+          ]
+        },
+        {
+          "text": "Cheap flights caused decline; some towns recover",
+          "match": [
+            "flight|declin|poverty|recover"
+          ]
+        }
+      ],
+      "model": "The lecture described the history of seaside holidays. Before 1750, the coast was a dangerous place of work. Then doctors recommended sea water as a cure, and the rich began to visit. Railways later brought ordinary families, and villages became busy resorts. Cheap flights caused their decline in the 1960s, but some towns are now recovering."
     }
   ]
 }

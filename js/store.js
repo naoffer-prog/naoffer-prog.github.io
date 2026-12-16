@@ -17,12 +17,31 @@ function write(key, list) {
 }
 
 let remote = null; // cached attempts for the signed-in student, newest first
+let recent = []; // practice questions answered since the page loaded
+let recentUser = null;
 
 auth.onChange(() => { remote = null; });
 
-/** attempt: { item_id, item_type, score, max_score, duration_ms, response } */
+/** The database needs the same columns in every row it's sent. */
+const forServer = (rows) => rows.map((r) => ({ ...r, mock: Boolean(r.mock) }));
+
+/**
+ * Practice questions (not mock tests) this browser knows about, oldest first.
+ * Guests: everything they've done. Signed in: answers that may not have
+ * reached the database yet.
+ */
+export function practisedHere() {
+  if (!auth.user) return read(GUEST_KEY).filter((a) => !a.mock).reverse();
+  return [...read(PENDING_KEY).filter((a) => !a.mock).reverse(), ...(recentUser === auth.user.id ? recent : [])];
+}
+
+/** attempt: { item_id, item_type, score, max_score, duration_ms, response, mock } */
 export async function recordAttempt(attempt) {
-  const row = { ...attempt, created_at: new Date().toISOString() };
+  const row = { ...attempt, mock: Boolean(attempt.mock), created_at: new Date().toISOString() };
+  if (auth.user && !row.mock) {
+    if (recentUser !== auth.user.id) { recentUser = auth.user.id; recent = []; }
+    recent.push({ item_id: row.item_id, item_type: row.item_type });
+  }
   if (!auth.user) {
     write(GUEST_KEY, [row, ...read(GUEST_KEY)].slice(0, GUEST_LIMIT));
     return;
@@ -51,7 +70,7 @@ export async function flushPending() {
   const pending = read(PENDING_KEY);
   if (!auth.user || !pending.length) return;
   try {
-    await rest('attempts', { method: 'POST', body: pending, prefer: 'return=minimal' });
+    await rest('attempts', { method: 'POST', body: forServer(pending), prefer: 'return=minimal' });
     write(PENDING_KEY, []);
     remote = null;
   } catch (e) {
@@ -65,7 +84,7 @@ export async function claimGuestAttempts() {
   const guest = read(GUEST_KEY).slice(0, CLAIM_LIMIT);
   if (!auth.user || !guest.length) return 0;
   try {
-    await rest('attempts', { method: 'POST', body: guest, prefer: 'return=minimal' });
+    await rest('attempts', { method: 'POST', body: forServer(guest), prefer: 'return=minimal' });
     localStorage.removeItem(GUEST_KEY);
     remote = null;
     return guest.length;

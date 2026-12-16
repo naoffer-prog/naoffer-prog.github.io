@@ -16,8 +16,8 @@ export default function privacy(main) {
       <li><strong>With an account:</strong> your name, email address and mobile number, how you sign in (Google or email), when you joined and last signed in, and, for each answer, the question, your score, the time taken and a short record of your answer (for speaking, the text the speech recogniser heard). This lets you see your progress on any device.</li>
       <li><strong>Google sign-in:</strong> if you continue with Google, we receive your name and email address from Google. We don’t get your Google password or access to anything else in your Google account.</li>
       <li><strong>Your mobile number</strong> is used only so the site team can contact you about your account. We don’t send text messages or marketing.</li>
-      <li><strong>Mock tests:</strong> which mock tests are unlocked for you, and the scores of the mock tests you finish.</li>
-      ${config.whatsappNumber ? html`<li><strong>WhatsApp:</strong> if you message us on WhatsApp to unlock mock tests, the message (with your name and email) goes to the site team through WhatsApp, which is run by Meta under its own privacy policy. We only use it to find your account and reply.</li>` : ''}
+      <li><strong>Practice and mock tests:</strong> whether practice is unlocked for you, which mock tests are unlocked for you, and the scores of the mock tests you finish.</li>
+      ${config.whatsappNumber ? html`<li><strong>WhatsApp:</strong> if you message us on WhatsApp to unlock practice questions or mock tests, the message (with your name and email) goes to the site team through WhatsApp, which is run by Meta under its own privacy policy. We only use it to find your account and reply.</li>` : ''}
       <li><strong>Voice recordings:</strong> your recordings stay in your browser so you can play them back. We never upload or keep them.</li>
     </ul>
 

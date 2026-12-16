@@ -40,10 +40,16 @@ export const config = {
   // false: every signed-in student can take every mock test.
   lockMockTests: true,
 
+  // How many different practice questions a student can do before they have to
+  // message you on WhatsApp. They can repeat those as often as they like. You
+  // unlock the rest on the admin page (open a student -> "Practice access").
+  // 0 = no limit: all practice questions are open to every signed-in student.
+  freePracticeLimit: 5,
+
   // Your WhatsApp number, with the country code and digits only, e.g.
   // '919876543210'. Students see a "Message us on WhatsApp" button that opens
   // a chat with you, already filled in with their name and email, to ask for
-  // their mock tests. Leave empty to hide the button.
+  // more practice or their mock tests. Leave empty to hide the button.
   whatsappNumber: '917034474555',
 
   // Country picked first in the phone-number box (two-letter code, e.g. 'IN',

@@ -96,12 +96,17 @@ export async function initAuth() {
   if (!accountsEnabled) return {};
   const fragment = location.hash.startsWith('#') ? location.hash.slice(1) : '';
 
-  if (/(^|&)(access_token|error_description)=/.test(fragment)) {
+  if (/(^|&)(access_token|error|error_description)=/.test(fragment)) {
     const p = new URLSearchParams(fragment);
-    if (p.get('error_description')) {
-      history.replaceState(null, '', `${location.pathname}${location.search}#/login`);
-      const msg = p.get('error_description').replace(/\+/g, ' ');
-      return { error: /expired|invalid/i.test(msg) ? 'That link has expired or was already used. Please request a new one.' : msg };
+    if (p.get('error') || p.get('error_description')) {
+      history.replaceState(null, '', `${location.pathname}#/login`);
+      const msg = (p.get('error_description') || '').replace(/\+/g, ' ');
+      if (/expired|invalid/i.test(msg)) return { error: 'That link has expired or was already used. Please request a new one.' };
+      // The student pressed Cancel on Google's page. Google may not send a description.
+      if (p.get('error') === 'access_denied' && (!msg || /denied|cancel/i.test(msg))) {
+        return { error: 'You didn’t finish signing in with Google. Try again, or use your email instead.' };
+      }
+      return { error: msg || 'Sign-in didn’t work. Please try again.' };
     }
     const recovery = p.get('type') === 'recovery';
     history.replaceState(null, '', `${location.pathname}${location.search}#/${recovery ? 'reset' : 'dashboard'}`);

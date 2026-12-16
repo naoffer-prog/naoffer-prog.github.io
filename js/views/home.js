@@ -2,6 +2,7 @@ import { html, mount, meter } from '../ui.js';
 import { SECTIONS, TYPES, COMING_SOON, SKILLS, SKILL_NAMES } from '../types.js';
 import { loadCounts } from '../content.js';
 import { getAttempts, summarize } from '../store.js';
+import { practiceLimit } from '../practice-access.js';
 import { skillEstimates } from '../scoring.js';
 import { auth } from '../auth.js';
 import { accountsEnabled, config } from '../config.js';
@@ -61,7 +62,7 @@ export default async function home(main, ctx) {
               ? html`<a class="btn primary" href="#/signup">Create free account</a><a class="btn" href="#/login">Sign in</a>`
               : html`<a class="btn primary" href="#/practice/${TYPES[0].id}">Start practising</a>${mocksComingSoon() ? '' : html`<a class="btn" href="#/mock">Take a mock test</a>`}`}
           </div>
-          <p class="hero-note">${signUpFirst ? `Sign up with ${signUpWith} in under a minute. No card needed.`
+          <p class="hero-note">${signUpFirst ? `Sign up with ${signUpWith} in under a minute. ${practiceLimit() ? `Try any ${practiceLimit()} questions straight away, then message us on WhatsApp to unlock the rest for free.` : 'No card needed.'}`
             : auth.user ? 'Your progress saves to your account.'
             : accountsEnabled ? 'No account needed to start. Sign up to keep your progress on any device.'
             : 'No account needed. Your progress is saved in this browser.'}</p>

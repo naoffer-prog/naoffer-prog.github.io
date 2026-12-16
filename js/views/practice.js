@@ -7,6 +7,7 @@ import { itemTitle, difficulties, bookmarks, toggleBookmark, bookmarkIcon } from
 import { percent } from '../scoring.js';
 import { auth } from '../auth.js';
 import { accountsEnabled } from '../config.js';
+import { myPractice, canPractise, practiceNote, practiceLockCard, practiceButton } from '../practice-access.js';
 import notFound from './not-found.js';
 
 const EXAM_KEY = 'op.testConditions';
@@ -14,12 +15,29 @@ const EXAM_KEY = 'op.testConditions';
 export default async function practice(main, ctx, typeId, number) {
   const type = getType(typeId);
   if (!type || !renderers[type.id]) return notFound(main);
-  const [items, attempts] = await Promise.all([loadItems(type.id), getAttempts().catch(() => [])]);
+  const [items, attempts, allowed] = await Promise.all([loadItems(type.id), getAttempts().catch(() => []), myPractice()]);
   if (!ctx.alive) return;
+  let access = allowed;
   const index = Number(number) - 1;
   const item = items[index];
   if (!item) return notFound(main);
   const zone = ZONES.find((z) => z.id === zoneOf(type));
+
+  if (!canPractise(access, item.id)) {
+    const card = await practiceLockCard(access);
+    if (!ctx.alive) return;
+    mount(main, html`<div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="#/practice">Practice Material</a> › <a href="#/practice/${type.id}">${type.name}</a> › Question ${index + 1} of ${items.length}
+      </nav>
+      <span class="badge">${zone?.name}</span>
+      <h1>${type.name}</h1>
+      ${card}
+      <div class="q-actions start"><a class="btn" href="#/practice/${type.id}">All ${type.name} questions</a></div>
+    </div>`);
+    return;
+  }
+
   const level = difficulties(items).get(item.id);
   let tries = attempts.filter((a) => a.item_id === item.id).length;
 
@@ -63,6 +81,7 @@ export default async function practice(main, ctx, typeId, number) {
             <span class="level level-${level.toLowerCase()}">${level}</span>
             <button type="button" class="bm-btn ${bookmarks().has(item.id) ? 'on' : ''}" data-act="mark" aria-pressed="${bookmarks().has(item.id)}" title="Bookmark this question">${raw(bookmarkIcon(bookmarks().has(item.id)))}<span>${bookmarks().has(item.id) ? 'Bookmarked' : 'Bookmark'}</span></button>
             <span class="small muted" data-tries>${tries ? `Attempted ${tries}×` : 'Not attempted yet'}</span>
+            ${practiceNote(access)}
           </div>
           <label class="jump">Question
             <select data-act="jump" aria-label="Go to question">
@@ -133,7 +152,7 @@ export default async function practice(main, ctx, typeId, number) {
       const triesEl = main.querySelector('[data-tries]');
       if (triesEl) triesEl.textContent = `Attempted ${tries}×`;
       main.querySelector('#result').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-      await recordAttempt({
+      const saving = recordAttempt({
         item_id: item.id,
         item_type: type.id,
         score: result.score,
@@ -144,11 +163,30 @@ export default async function practice(main, ctx, typeId, number) {
           : type.kind === 'writing' ? { words: response.trim().split(/\s+/).filter(Boolean).length, traits: result.traits.map((t) => [t.key, t.score]) }
             : response,
       });
+      await Promise.all([saving, countFree()]);
     }
 
     const qctx = { exam, onCleanup: (fn) => tryCleanups.push(fn), autoSubmit: () => submit() };
     controller = renderers[type.id](main.querySelector('#question'), item, qctx);
     submitBtn.addEventListener('click', submit);
+  }
+
+  /** Counts this question towards the free ones, and says so when they run out. */
+  async function countFree() {
+    if (access.unlimited || access.used.has(item.id)) return;
+    access = await myPractice();
+    if (!ctx.alive || access.unlimited) return;
+    const note = main.querySelector('[data-free-note]');
+    if (note) note.textContent = `${access.used.size} of ${access.limit} free questions used`;
+    const box = main.querySelector('#free-left');
+    if (!box || !access.reached) return;
+    mount(box, html`<div class="card unlock-card practice-lock">
+      <h2>That was your last free question</h2>
+      <p>${auth.user
+        ? 'You can repeat your free questions any time. To unlock the rest for free, send us your mail ID on WhatsApp. It’s already in the message.'
+        : 'Create a free account, then message us on WhatsApp and we’ll unlock the rest for free.'}</p>
+      <div class="q-actions start">${auth.user ? practiceButton() : html`<a class="btn primary" href="#/signup">Create free account</a>`}</div>
+    </div>`);
   }
 
   function showResult(result, controller) {
@@ -170,6 +208,7 @@ export default async function practice(main, ctx, typeId, number) {
         ${controller.transcript ? html`<details><summary>Show transcript</summary><p class="transcript">${controller.transcript}</p></details>` : ''}
         ${guestNote}
       </div>
+      <div id="free-left"></div>
     `);
   }
 

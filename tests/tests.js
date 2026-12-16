@@ -14,6 +14,7 @@ import { friendlyError } from '../js/auth.js';
 import { config } from '../js/config.js';
 import { MOCK_KINDS, parseMockId, mockTitle, mockId, kindTypes, whatsappLink } from '../js/mocks.js';
 import { difficulties, itemTitle } from '../js/item-meta.js';
+import { practiceState, canPractise, practiceButtonLabel } from '../js/practice-access.js';
 
 const results = [];
 function test(name, fn) {
@@ -81,11 +82,30 @@ test('WhatsApp link has the number and a filled-in message', () => {
     ok(/have a question/.test(help) && !/unlock/.test(help) && !/Email:/.test(help), 'help message, guest');
     const reset = decodeURIComponent(whatsappLink({ email: 'a@b.test' }, null, 'reset').split('text=')[1]);
     ok(/forgotten my .* password/.test(reset) && /Email: a@b\.test/.test(reset) && !/unlock/.test(reset), 'reset message has the email');
+    const practice = decodeURIComponent(whatsappLink({ email: 'a@b.test', provider: 'google' }, { full_name: 'Asha Rao' }, 'practice').split('text=')[1]);
+    ok(/unlock free practising/.test(practice) && /Google sign-up mail ID: a@b\.test/.test(practice) && /Name: Asha Rao/.test(practice), 'practice message, Google');
+    const practiceEmail = decodeURIComponent(whatsappLink({ email: 'a@b.test', provider: 'email' }, null, 'practice').split('text=')[1]);
+    ok(/Sign-up mail ID: a@b\.test/.test(practiceEmail) && !/Google/.test(practiceEmail), 'practice message, email');
     config.whatsappNumber = '';
     eq(whatsappLink({ email: 'a@b.c' }, null), null, 'no number, no link');
   } finally {
     config.whatsappNumber = saved;
   }
+});
+test('free practice: 5 different questions, then locked until unlocked', () => {
+  const did = (...ids) => ids.map((id) => ({ item_id: id, item_type: id.split('-')[0] }));
+  const none = practiceState(5, false, []);
+  ok(!none.unlimited && !none.reached && canPractise(none, 'ra-001'), 'new student can start');
+  const four = practiceState(5, false, did('ra-001', 'ra-001', 'ra-001', 'rs-002', 'wfd-001', 'ro-004'));
+  eq(four.used.size, 4, 'repeats count once');
+  ok(canPractise(four, 'asq-001'), 'a fifth question is open');
+  const five = practiceState(5, false, did('ra-001', 'rs-002', 'wfd-001', 'ro-004', 'asq-001', 'hcs-009'));
+  ok(five.reached && five.used.size === 5, 'limit reached');
+  ok(canPractise(five, 'ra-001') && canPractise(five, 'asq-001'), 'free questions stay open');
+  ok(!canPractise(five, 'hcs-009') && !canPractise(five, 'di-001'), 'everything else is locked');
+  ok(canPractise(practiceState(5, true, did('a-1', 'b-1', 'c-1', 'd-1', 'e-1', 'f-1')), 'di-001'), 'unlocked by an admin');
+  ok(practiceState(0, false, did('a-1')).unlimited, '0 means no limit');
+  ok(/Google sign-up mail ID/.test(practiceButtonLabel({ provider: 'google' })) && !/Google/.test(practiceButtonLabel({ provider: 'email' })), 'button names the right mail ID');
 });
 test('difficulty splits a type into thirds, with an override', () => {
   const items = ['a', 'bb', 'ccc', 'dddd', 'eeeee', 'ffffff'].map((text, i) => ({ id: `x-${i}`, text }));
@@ -367,6 +387,31 @@ for (const { type, data } of files) {
     data.items.forEach((it) => validateItem(type, it, seen));
   });
 }
+test('there are questions for 50 mock tests of each kind', () => {
+  const size = new Map(files.map(({ type, data }) => [type.id, data?.items.length ?? 0]));
+  for (const kind of MOCK_KINDS) {
+    const n = Math.min(...kindTypes(kind).map((t) => size.get(t.id)));
+    ok(n >= 50, `only ${n} ${kind.name} tests`);
+  }
+});
+const savedCounts = await fetch('../content/counts.json').then((r) => (r.ok ? r.json() : null));
+test('content/counts.json matches the question files', () => {
+  ok(savedCounts, 'file missing: run python dev/update_counts.py');
+  for (const { type, data } of files) eq(savedCounts[type.id], data?.items.length, `${type.id}: run python dev/update_counts.py`);
+});
+test('no title or question text is used twice in a type', () => {
+  for (const { type, data } of files) {
+    for (const key of ['title', 'audioText', 'sentence', 'text', 'passage', 'prompt', 'situation']) {
+      const seen = new Set();
+      for (const it of data?.items ?? []) {
+        if (!it[key]) continue;
+        const v = it[key].toLowerCase().trim();
+        ok(!seen.has(v), `${it.id}: ${key} is the same as another ${type.id} question`);
+        seen.add(v);
+      }
+    }
+  }
+});
 test('key points of sample answers are covered', () => {
   for (const { type, data } of files) {
     for (const it of data?.items ?? []) {
