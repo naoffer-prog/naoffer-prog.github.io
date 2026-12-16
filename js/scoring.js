@@ -174,6 +174,17 @@ export function contentFromCoverage(ratio, max) {
   return Math.round(clamp(ratio, 0, 1) * max);
 }
 
+/**
+ * True when speech recognition clearly missed most of an answer, so the words it
+ * did catch would give an unfair score. Even slow speech is over one word a second.
+ * m: { voicedMs, unheardMs }, from the recorder
+ */
+export function heardTooLittle(m, transcript, recognition = 'ok') {
+  if (!m || !transcript) return false;
+  if (m.voicedMs >= 6000 && words(transcript).length < (m.voicedMs / 1000) * 0.7) return true;
+  return recognition === 'failed' && m.unheardMs >= 5000; // it stopped for good partway through
+}
+
 const FILLERS = new Set(['um', 'umm', 'uh', 'uhh', 'er', 'erm', 'ah', 'hmm']);
 
 /**

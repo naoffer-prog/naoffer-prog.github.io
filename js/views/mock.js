@@ -223,9 +223,16 @@ export default async function mock(main, ctx) {
         if (busy) return;
         busy = true;
         nextBtn.disabled = true;
+        const label = nextBtn.textContent;
         nextBtn.textContent = 'Saving…';
-        if (controller.finish) await controller.finish();
+        const markFirst = controller.finish ? await controller.finish() : false;
         if (!ctx.alive) return;
+        if (markFirst === true) {
+          busy = false;
+          nextBtn.disabled = false;
+          nextBtn.textContent = label;
+          return;
+        }
         const response = controller.response();
         const result = controller.score(response);
         const entry = { type, item, result, response };

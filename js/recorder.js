@@ -14,6 +14,8 @@ import { html, mount, formatDuration } from './ui.js';
 const SAMPLE_MS = 50;
 const LONG_PAUSE_MS = 1000;
 const STOP_SILENCE_MS = 3000;
+const STALLED_MS = 3500; // this much speech with no new words means recognition has stopped
+const MAX_FAILS = 4;
 
 export const recognitionSupported = () => Boolean(window.SpeechRecognition || window.webkitSpeechRecognition);
 
@@ -57,6 +59,11 @@ export function createRecorder(slot, { prep = 0, answer = 40, lang = 'en-US', ex
   let sessionText = '';
   let sessionSure = []; // [confidence, words] for each finished phrase, where the browser gives it
   let sure = [];
+  let useTrack = true;
+  let heardAny = false;
+  let fails = 0; // errors in a row
+  let unheardMs = 0; // speech since the last recognised words
+  let restart = null;
   let recognition = recognitionSupported() ? 'ok' : 'unsupported';
 
   // Loudness tracking
@@ -159,6 +166,7 @@ export function createRecorder(slot, { prep = 0, answer = 40, lang = 'en-US', ex
         }
         const levelEl = box.querySelector('[data-level]');
         if (levelEl) levelEl.style.width = `${Math.min(100, Math.round(rms * 600))}%`;
+        checkRecognition(samples.at(-1));
         checkAutoStop(t);
       }, SAMPLE_MS);
     } catch (e) {
@@ -193,42 +201,75 @@ export function createRecorder(slot, { prep = 0, answer = 40, lang = 'en-US', ex
     if (last && t - last.t >= STOP_SILENCE_MS) finish();
   }
 
+  // Speech recognition can drop out partway through an answer (a network blip, or
+  // the browser closing it). So it listens to the same microphone track we record,
+  // and starts again after an error, or when there is speech but no new words.
   function startRecognition() {
+    if (!recognitionSupported()) return;
     const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-    if (!SR) return;
+    const r = new SR();
+    recog = r;
+    unheardMs = 0;
+    r.lang = lang;
+    r.continuous = true;
+    r.interimResults = true;
+    r.onresult = (e) => {
+      if (recog !== r) return;
+      fails = 0;
+      unheardMs = 0;
+      heardAny = true;
+      sessionText = [...e.results].map((x) => x[0].transcript.trim()).join(' ').trim();
+      sessionSure = [...e.results].filter((x) => x.isFinal && x[0].confidence > 0)
+        .map((x) => [x[0].confidence, x[0].transcript.trim().split(/\s+/).length]);
+    };
+    r.onerror = (e) => {
+      if (recog !== r || ['no-speech', 'aborted'].includes(e.error)) return;
+      console.warn('Speech recognition error', e.error);
+      fails += 1;
+      if (['not-allowed', 'service-not-allowed'].includes(e.error) || fails > MAX_FAILS) recognition = 'failed';
+      else if (!heardAny) useTrack = !useTrack;
+    };
+    r.onend = () => { if (recog === r) nextSession(); };
     try {
-      recog = new SR();
-      recog.lang = lang;
-      recog.continuous = true;
-      recog.interimResults = true;
-      recog.onresult = (e) => {
-        let text = '';
-        for (let i = 0; i < e.results.length; i += 1) text += `${e.results[i][0].transcript} `;
-        sessionText = text.trim();
-        sessionSure = [...e.results].filter((r) => r.isFinal && r[0].confidence > 0)
-          .map((r) => [r[0].confidence, r[0].transcript.trim().split(/\s+/).length]);
-      };
-      recog.onerror = (e) => {
-        if (['not-allowed', 'service-not-allowed', 'network', 'audio-capture', 'language-not-supported'].includes(e.error)) recognition = 'failed';
-      };
-      recog.onend = () => {
-        if (sessionText) committed.push(sessionText);
-        sessionText = '';
-        sure.push(...sessionSure);
-        sessionSure = [];
-        if (state === 'recording' && recognition === 'ok') {
-          try { recog.start(); } catch { /* already started */ }
-        }
-      };
-      recog.start();
+      const track = stream?.getAudioTracks()[0];
+      if (useTrack && track) r.start(track); // older browsers ignore the track and open the microphone
+      else r.start();
     } catch (e) {
       console.warn('Speech recognition failed to start', e);
-      recognition = 'failed';
+      fails += 1;
+      useTrack = !useTrack;
+      if (fails > MAX_FAILS) recognition = 'failed';
+      nextSession();
     }
+  }
+
+  /** Keeps the words heard so far and, while still recording, listens again. */
+  function nextSession() {
+    recog = null;
+    if (sessionText) committed.push(sessionText);
+    sessionText = '';
+    sure.push(...sessionSure);
+    sessionSure = [];
+    clearTimeout(restart);
+    if (state === 'recording' && recognition === 'ok') {
+      restart = setTimeout(() => { if (state === 'recording') startRecognition(); }, 100 + 300 * fails);
+    }
+  }
+
+  /** Called for each loudness sample: restarts recognition if it has gone quiet on us. */
+  function checkRecognition(sample) {
+    if (!voiced(sample)) return;
+    unheardMs += SAMPLE_MS;
+    if (!recog || unheardMs < STALLED_MS) return;
+    const old = recog;
+    if (!heardAny) useTrack = !useTrack;
+    nextSession();
+    try { old.abort(); } catch { /* already ended */ }
   }
 
   function stopRecognition() {
     return new Promise((resolve) => {
+      clearTimeout(restart);
       if (!recog) return resolve();
       const done = () => { clearTimeout(timer); resolve(); };
       const timer = setTimeout(done, 1500); // wait briefly for the last words
@@ -247,7 +288,7 @@ export function createRecorder(slot, { prep = 0, answer = 40, lang = 'en-US', ex
 
   function metrics() {
     const v = samples.filter(voiced);
-    if (!v.length) return { speechMs: 0, longPauses: 0, startDelayMs: null, totalMs: samples.at(-1)?.t ?? 0 };
+    if (!v.length) return { speechMs: 0, voicedMs: 0, unheardMs: 0, longPauses: 0, startDelayMs: null, totalMs: samples.at(-1)?.t ?? 0 };
     const first = v[0].t;
     const last = v.at(-1).t;
     let longPauses = 0;
@@ -261,7 +302,7 @@ export function createRecorder(slot, { prep = 0, answer = 40, lang = 'en-US', ex
         silentSince = s.t;
       }
     }
-    return { speechMs: Math.round(last - first + SAMPLE_MS), longPauses, startDelayMs: Math.round(first), totalMs: Math.round(samples.at(-1).t) };
+    return { speechMs: Math.round(last - first + SAMPLE_MS), voicedMs: v.length * SAMPLE_MS, unheardMs, longPauses, startDelayMs: Math.round(first), totalMs: Math.round(samples.at(-1).t) };
   }
 
   async function finish() {
@@ -301,6 +342,7 @@ export function createRecorder(slot, { prep = 0, answer = 40, lang = 'en-US', ex
       destroyed = true;
       clearInterval(ticker);
       clearInterval(sampler);
+      clearTimeout(restart);
       try { recog?.abort(); } catch { /* ignore */ }
       try { if (mediaRecorder?.state === 'recording') mediaRecorder.stop(); } catch { /* ignore */ }
       releaseMic();

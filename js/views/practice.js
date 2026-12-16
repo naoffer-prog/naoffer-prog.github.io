@@ -140,8 +140,14 @@ export default async function practice(main, ctx, typeId, number) {
       submitBtn.disabled = true;
       submitBtn.textContent = 'Checking…';
       clearInterval(timer);
-      if (controller.finish) await controller.finish();
+      const markFirst = controller.finish ? await controller.finish() : false;
       if (!ctx.alive) return;
+      if (markFirst === true) {
+        state = 'open';
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Check answer';
+        return;
+      }
       tryCleanups.forEach((f) => f()); // stop audio and release the microphone
       tryCleanups = [];
       const response = controller.response();
@@ -186,7 +192,7 @@ export default async function practice(main, ctx, typeId, number) {
       await Promise.all([countFree(), scoring]);
     }
 
-    const qctx = { exam, onCleanup: (fn) => tryCleanups.push(fn), autoSubmit: () => submit() };
+    const qctx = { exam, onCleanup: (fn) => tryCleanups.push(fn), autoSubmit: () => submit(), restart: start };
     controller = renderers[type.id](main.querySelector('#question'), item, qctx);
     submitBtn.addEventListener('click', submit);
   }

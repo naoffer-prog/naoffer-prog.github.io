@@ -4,7 +4,7 @@
 import {
   normalizeWord, scoreBlanks, scoreMultiple, scoreSingle, scoreReorder, scoreDictation,
   alignWords, readAloudContent, repeatContent, shortAnswerContent, keyPointCoverage, contentFromCoverage,
-  fluencyEstimate, countWords, countSentences, writingForm, writingChecks, skillEstimates,
+  fluencyEstimate, heardTooLittle, countWords, countSentences, writingForm, writingChecks, skillEstimates,
 } from '../js/scoring.js';
 import { parseMarked, blanksOf, spokenText, hiwTokens } from '../js/parse.js';
 import { TYPES, zoneOf } from '../js/types.js';
@@ -201,6 +201,16 @@ test('key point coverage with prefixes and groups', () => {
   const c = keyPointCoverage(kps, 'Use increased a lot. The bus is used by a third.');
   eq(c.covered, [true, true, false]);
   eq(contentFromCoverage(c.ratio, 5), 3);
+});
+test('too few words recognised', () => {
+  const four = 'volunteering offers benefits that';
+  eq(heardTooLittle({ voicedMs: 18000, unheardMs: 0 }, four), true); // a full answer, cut off
+  eq(heardTooLittle({ voicedMs: 3000, unheardMs: 0 }, four), false); // a short answer
+  eq(heardTooLittle({ voicedMs: 18000, unheardMs: 0 }, 'word '.repeat(20)), false); // slow speech
+  eq(heardTooLittle({ voicedMs: 30000, unheardMs: 12000 }, 'word '.repeat(40), 'failed'), true);
+  eq(heardTooLittle({ voicedMs: 30000, unheardMs: 12000 }, 'word '.repeat(40), 'ok'), false);
+  eq(heardTooLittle({ voicedMs: 18000, unheardMs: 18000 }, ''), false); // nothing heard is handled separately
+  eq(heardTooLittle(null, four), false);
 });
 test('fluency estimate', () => {
   eq(fluencyEstimate({ speechMs: 30000, longPauses: 0, startDelayMs: 500, wordCount: 70, transcript: '' }).score, 5);

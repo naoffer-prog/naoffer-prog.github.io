@@ -11,6 +11,7 @@ import { renderChart } from './chart.js';
 import { spokenText } from './parse.js';
 import { aiScored } from './ai.js';
 import {
+  heardTooLittle,
   words, readAloudContent, repeatContent, shortAnswerContent, keyPointCoverage, contentFromCoverage,
   fluencyEstimate, writingForm, writingChecks, totalTraits,
 } from './scoring.js';
@@ -81,10 +82,13 @@ export function speaking(type) {
       lang: item.accent === 'en-GB' || item.accent === 'en-AU' ? item.accent : 'en-US',
       exam,
       onDone: (o) => {
+        // Don't score a full answer on the few words recognition caught before it dropped out.
+        const partial = heardTooLittle(o.metrics, o.transcript, o.recognition) ? o.transcript : '';
+        if (partial) o = { ...o, transcript: '', confidence: null, partial };
         outcome = o;
         const heard = Boolean(o.transcript);
         const spoke = (o.metrics?.speechMs ?? 0) > 2000;
-        if (o.blocked || (!heard && (o.recognition !== 'ok' || spoke))) {
+        if (o.blocked || partial || (!heard && (o.recognition !== 'ok' || spoke))) {
           selfNeeded = true;
           showSelfCheck(o);
           resolveDone();
@@ -108,9 +112,11 @@ export function speaking(type) {
     }
 
     function showSelfCheck(o) {
+      const canRepeat = Boolean(ctx.restart) && !o.blocked && o.recognition !== 'unsupported';
       const why = o.blocked
         ? 'We couldn’t use your microphone, so say your answer aloud and mark it yourself.'
-        : 'Speech recognition isn’t available in this browser, so listen to your recording and mark the content yourself.';
+        : o.recognition === 'unsupported' ? 'Speech recognition isn’t available in this browser, so listen to your recording and mark the content yourself.'
+        : `${o.partial ? `Speech recognition missed most of your answer. It only caught “${o.partial}”, so we haven’t scored it.` : 'Speech recognition didn’t catch any words, so we haven’t scored this.'} ${canRepeat ? 'Record it again, or listen' : 'Listen'} to your recording and mark the content yourself.`;
       let body;
       if (type.id === 'ra' || type.id === 'rs') {
         body = html`<fieldset class="options"><legend class="question">How many words did you say correctly?</legend>
@@ -130,9 +136,11 @@ export function speaking(type) {
       mount(el.querySelector('.self-slot'), html`
         <div class="notice info"><p>${why}</p></div>
         ${o.audioUrl ? html`<audio controls src="${o.audioUrl}" class="playback"></audio>` : ''}
+        ${canRepeat ? html`<p><button type="button" class="btn" data-act="again">Record again</button></p>` : ''}
         ${body}
         <p class="small muted">Then press <strong>${exam ? 'Next' : 'Check answer'}</strong>.</p>
       `);
+      el.querySelector('[data-act="again"]')?.addEventListener('click', () => ctx.restart());
     }
 
     function readSelf() {
@@ -147,7 +155,9 @@ export function speaking(type) {
 
     return {
       transcript: type.audio ? (type.id === 'sgd' ? item.dialogue.map((p) => `${p.speaker}: ${p.text}`).join('\n') : spokenText(speakingAudio(type, item).text)) : null,
+      /** Resolves to true when the student now has to mark their own answer before it can be scored. */
       async finish() {
+        const asked = selfNeeded;
         if (recorder.state === 'starting') await new Promise((r) => { setTimeout(r, 500); });
         if (recorder.state === 'recording') await recorder.finish();
         else if (!outcome && recorder.state !== 'stopping') {
@@ -157,6 +167,7 @@ export function speaking(type) {
           resolveDone();
         }
         await done;
+        return selfNeeded && !asked;
       },
       response: () => ({
         transcript: outcome?.transcript ?? '',
