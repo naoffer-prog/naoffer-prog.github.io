@@ -200,10 +200,8 @@ export const TYPES = [
   },
 ];
 
-export const COMING_SOON = [
-  { name: 'AI marking for speaking', note: 'Content and pronunciation', live: true },
-  { name: 'AI marking for writing', note: 'Grammar, vocabulary, spelling and structure', live: true }, // live: hidden while config.aiScoring is on
-];
+// Shown on the home page under "Coming next", as { name, note }. Hidden while empty.
+export const COMING_SOON = [];
 
 export function getType(id) {
   return TYPES.find((t) => t.id === id) ?? null;

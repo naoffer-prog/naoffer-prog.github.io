@@ -216,7 +216,7 @@ export default async function practice(main, ctx, typeId, number) {
     const estimate = type.kind !== 'objective';
     const note = !estimate ? type.scoring
       : byAi ? 'Scored by AI and by what we can measure in your browser.'
-        : `Scored on the traits we can measure in your browser.${aiScored(type) ? '' : ' Traits marked “coming soon” will be added with AI marking.'}`;
+        : `Scored on the traits we can measure in your browser.${aiScored(type) ? '' : ' Traits marked “—” aren’t counted.'}`;
     return html`
         <div class="result-head">
           <span class="result-score">${result.score}/${result.max}</span>

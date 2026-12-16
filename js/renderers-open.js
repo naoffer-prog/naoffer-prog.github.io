@@ -15,7 +15,7 @@ import {
   fluencyEstimate, writingForm, writingChecks, totalTraits,
 } from './scoring.js';
 
-const AI_LATER = 'Needs AI marking (coming soon)';
+const AI_LATER = 'Not measured on this site, so it isn’t counted';
 
 export function traitTable(traits) {
   return html`<div class="table-wrap"><table class="data traits">

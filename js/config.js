@@ -47,9 +47,10 @@ export const config = {
   freePracticeLimit: 5,
 
   // AI scores for speaking and writing practice, from Google Gemini's free plan.
+  // Off since 16 December 2026: the free plan's daily limits were too small.
   // Set to true after the database, the ai-feedback function and the Gemini
   // key are in place (README.md, "AI scoring"). Students must be 18+.
-  aiScoring: true,
+  aiScoring: false,
 
   // Your WhatsApp number, with the country code and digits only, e.g.
   // '919876543210'. Students see a "Message us on WhatsApp" button that opens

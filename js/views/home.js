@@ -1,5 +1,4 @@
 import { html, mount, meter } from '../ui.js';
-import { aiOn } from '../ai.js';
 import { SECTIONS, TYPES, COMING_SOON, SKILLS, SKILL_NAMES } from '../types.js';
 import { loadCounts } from '../content.js';
 import { getAttempts, summarize } from '../store.js';
@@ -23,7 +22,6 @@ export default async function home(main, ctx) {
   const { byType } = summarize(attempts);
   const totalQuestions = Object.values(counts).reduce((a, b) => a + b, 0);
   const est = skillEstimates(attempts, TYPES);
-  const soon = COMING_SOON.filter((c) => !(aiOn() && c.live));
   const mine = SKILLS.some((s) => est[s].estimate !== null);
   const signUpFirst = accountsEnabled && config.requireSignIn && !auth.user;
   const signUpWith = !config.googleSignIn ? 'your email' : config.emailSignIn ? 'Google or email' : 'Google';
@@ -98,9 +96,9 @@ export default async function home(main, ctx) {
           <div class="type-grid">${TYPES.filter((t) => t.section === s.id).map(card)}</div>
         </section>`)}
 
-      ${soon.length ? html`<section class="section" aria-labelledby="sec-soon">
+      ${COMING_SOON.length ? html`<section class="section" aria-labelledby="sec-soon">
         <div class="section-head"><h2 id="sec-soon">Coming next</h2></div>
-        <div class="type-grid">${soon.map((c) => html`
+        <div class="type-grid">${COMING_SOON.map((c) => html`
           <div class="type-card soon"><span class="tc-title">${c.name}</span><span class="small">${c.note}</span></div>`)}
         </div>
       </section>` : ''}
